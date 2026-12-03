@@ -33,6 +33,8 @@ uv.lock or Dockerfile):
 
 The experiments run these services on a Docker Compose stack that pulls
 third-party images carrying their own licences, also not redistributed here:
-PostgreSQL (PostgreSQL License) and OOPS! (OntOlogy Pitfall Scanner!,
-Apache-2.0). The language and embedding models are served outside the stack;
-their weights are not distributed here.
+PostgreSQL (PostgreSQL License), OOPS! (OntOlogy Pitfall Scanner!,
+Apache-2.0) and vLLM (Apache-2.0), which serves gpt-oss-120b inside the
+stack. The other language and embedding models are served outside the stack.
+No model weights are distributed here; vLLM loads them from the local
+Hugging Face cache.
