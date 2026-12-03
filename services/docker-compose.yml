@@ -1,0 +1,149 @@
+# The five OntoOps services on one host; README.md has the steps. Addresses between the services
+# are set here, every address outside this file (database, LiteLLM, Langfuse) comes from .env.
+services:
+  odl:
+    build: ./odl
+    image: ${ODL_IMAGE:-odl:local}
+    ports:
+      - "127.0.0.1:48672:48672"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:48672/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    restart: unless-stopped
+
+  hermit:
+    build: ./hermit
+    image: ${HERMIT_IMAGE:-hermit:local}
+    ports:
+      - "127.0.0.1:48673:48673"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:48673/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    restart: unless-stopped
+
+  oops:
+    image: mpovedavillalon/oops:v2
+    ports:
+      - "127.0.0.1:48676:8080"
+    healthcheck:
+      # The image has no health route; an open Tomcat port is the signal.
+      test: ["CMD", "bash", "-c", "</dev/tcp/localhost/8080"]
+      interval: 30s
+      timeout: 5s
+      retries: 10
+      # Tomcat takes up to three minutes to start.
+      start_period: 180s
+    restart: unless-stopped
+
+  cq-generation:
+    build: ./cq-generation
+    image: ${CQ_GENERATION_IMAGE:-cq-generation:local}
+    ports:
+      - "48674:48674"
+    env_file: .env
+    # Lets host.docker.internal in .env reach the host on Linux too; macOS and Windows have it anyway.
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      ODL_BASE_URL: http://odl:48672
+    depends_on:
+      odl:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:48674/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    restart: unless-stopped
+
+  ontoagent:
+    build: ./ontoagent
+    image: ${ONTOAGENT_IMAGE:-ontoagent:local}
+    ports:
+      - "48675:48675"
+    env_file: .env
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      HERMIT_ENDPOINT: http://hermit:48673
+      OOPS_ENDPOINT: http://oops:8080/OOPS/rest
+    # No wait for oops: its scan is advisory and tbox-verify records a scan it could not run.
+    depends_on:
+      hermit:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:48675/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    restart: unless-stopped
+
+  ontorouter:
+    build: ./ontorouter
+    image: ${ONTOROUTER_IMAGE:-ontorouter:local}
+    ports:
+      - "48678:48678"
+    environment:
+      TTL_DIR: /data/runs
+    # The run directories holding the TBox/ABox snapshots, read-only; one directory per run.
+    volumes:
+      - ${ONTOROUTER_TTL_DIR:-./ontorouter/runs}:/data/runs:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:48678/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    restart: unless-stopped
+
+  # One-off schema creation, opted into with --profile migrate. The two schemas reference no
+  # table of each other, so the two run in any order.
+  cq-migrate:
+    profiles: ["migrate"]
+    build: ./cq-generation
+    image: ${CQ_GENERATION_IMAGE:-cq-generation:local}
+    command: ["python", "scripts/create_schema.py"]
+    env_file: .env
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: "no"
+
+  ontoagent-migrate:
+    profiles: ["migrate"]
+    build: ./ontoagent
+    image: ${ONTOAGENT_IMAGE:-ontoagent:local}
+    command: ["python", "scripts/create_schema.py"]
+    env_file: .env
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: "no"
+
+  # A local PostgreSQL, opted into with --profile db; DATABASE_URL then names db:5432.
+  db:
+    profiles: ["db"]
+    image: postgres:16
+    ports:
+      - "127.0.0.1:48677:5432"
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-}
+      POSTGRES_DB: ${POSTGRES_DB:-}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  pgdata:

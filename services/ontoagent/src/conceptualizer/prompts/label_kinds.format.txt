@@ -1,0 +1,2 @@
+Answer with one JSON object and nothing else, one entry per triple in order:
+{"kinds": [{"n": 1, "kind": "intensional|extensional|other"}]}

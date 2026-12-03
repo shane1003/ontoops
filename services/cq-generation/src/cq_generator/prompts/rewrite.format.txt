@@ -1,0 +1,7 @@
+Return a single JSON object and nothing else, with exactly this shape:
+{"question":"text","answer":"text"}
+
+- "question" is the revised question as a string.
+- "answer" is the answer as a string: the current answer unchanged unless the revised
+  question requires a change.
+- Output only the JSON object: no prose, no code fences.

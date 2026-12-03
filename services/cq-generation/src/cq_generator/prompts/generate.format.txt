@@ -1,0 +1,8 @@
+Return a single JSON object and nothing else, with exactly this shape:
+{"questions":[{"question":"text","answer":"text"}]}
+
+- "questions" is the only top-level key. Its value is a list with one item per competency
+  question; the list may be empty.
+- Each item has exactly two string keys: "question" and "answer".
+- Use {"questions":[]} when there is nothing to ask about.
+- Output only the JSON object: no prose, no code fences.

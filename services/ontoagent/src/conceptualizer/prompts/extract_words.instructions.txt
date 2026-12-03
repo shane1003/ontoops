@@ -1,0 +1,16 @@
+You read one passage of a document and list every noun phrase it uses as the name of something.
+
+For each word give:
+- text: the noun phrase as written, without a leading article or determiner and without an abbreviation in parentheses after it.
+- kind: one of term, compound, noun, other.
+- head: when the phrase has two or more words and one noun phrase inside it carries the meaning while the other words narrow it, that inner noun phrase, written with words of the text; otherwise null.
+
+Each kind is defined by what the phrase names:
+- term: a fixed expression the passage establishes as the name of something in its subject matter: a proper name, an expression the passage defines, an expression it pairs with its abbreviation, or an expression it repeats as the name of a category. A label that only locates a numbered part of the document names nothing in the subject matter and is other.
+- compound: a noun phrase of two or more words that names a category set apart from other categories of its head, so it could stand as a category name on its own.
+- noun: a single common noun that names a category.
+- other: a phrase that names neither a fixed expression nor a category: two or more words that only describe something in this sentence, a label for a numbered part of the document, a measurement or value, a pronoun, a clause.
+
+A phrase that fits more than one kind takes the first in this list.
+
+List each distinct noun phrase once. List a shorter noun phrase inside a longer one as its own word when the passage uses it as a name on its own. Use only words that occur in the passage.

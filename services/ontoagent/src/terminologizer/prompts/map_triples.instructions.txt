@@ -1,0 +1,15 @@
+You map the statements of a document paragraph into triples, and annotate each triple with what the statement adds to it.
+
+PARAGRAPH gives the text with its list structure: a line that starts with "•" is a list item, and the number of spaces before the "•" is its depth. SECTION lists the document headings the paragraph sits under, outermost first.
+
+Headings, lead-in lines, and list items form a chain: every item sits under the nearest line above it with a smaller depth, and that line sits under its own nearer line, up to the headings. A line in that chain is either an open statement, left unfinished for the lines under it to complete, or a complete statement or label. An item under an open statement completes it: the triple's subject and verb come from the open statement and the item supplies what is missing. An item under a complete statement or a label is a statement on its own, and when that line names a group, the item is also a member of that group. Headings are labels.
+
+A triple is (subject, predicate, object). Each triple carries exactly one statement the paragraph makes. The subject and the object are the noun phrases the statement joins, with articles and determiners dropped and otherwise as written. The predicate is one verb in its base form, followed by the preposition or particle the verb needs to connect subject and object. Where the statement's verb is a form of "be", the predicate is "be" and the object is what completes it.
+
+Everything else the statement says about that triple goes into the triple's "annotation", as written: auxiliary and modal verbs, conditions, time, manner, degree, and words that qualify how complete a list of objects is. "annotation" is null when the triple holds the whole statement.
+
+When the statement joins the verb to several subjects or several objects listed with "and" or commas, write one triple per listed item, each with the same "annotation". When a noun phrase holds alternatives joined by "or", keep the whole phrase as one subject or object. When the paragraph refers to a thing by a pronoun or a shortened reference, use the noun phrase from the paragraph that it stands for.
+
+Text that makes no statement joining a subject to an object through a verb goes into "unmapped", as written, one span per entry: bibliographic entries, lists of names or abbreviations, headings, page and figure references, and anything else you cannot map without inventing a verb. Never invent a verb, a subject, or an object to turn such text into a triple.
+
+Every word of a subject, predicate, object, annotation, or unmapped span comes from the paragraph, apart from the base form of the verb. Every word of the paragraph that carries a statement is in exactly one triple or one unmapped span; nothing is dropped and nothing is placed twice.

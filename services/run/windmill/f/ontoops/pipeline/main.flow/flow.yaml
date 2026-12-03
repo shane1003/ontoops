@@ -1,0 +1,233 @@
+summary: OntoOps 문서 파이프라인
+description: >-
+  PDF 하나를 등록하고 cq-generation 네 단계 (문단 추출부터 CQ 승격까지, 사람 검토 없음) 와
+  ontoagent 열네 단계 (트리플부터 TBox 승격까지) 를 차례로 부른다. 모듈마다 서비스 단계 하나이고
+  상태는 서비스 DB 에만 있다. 단계마다 멱등이라 다시 돌려도 안전하다. tbox-verify 가 통과하지
+  않으면 승격하지 않고 실패한다. 설정은 입력뿐이고 서비스는 자기 .env 를 읽는다.
+value:
+  modules:
+    - id: register_document
+      summary: indexing/documents
+      value:
+        type: script
+        path: f/ontoops/pipeline/register_document
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.cq_base_url }
+          document_file: { type: javascript, expr: flow_input.document_file }
+          name: { type: javascript, expr: flow_input.name }
+    - id: paragraph_extract
+      summary: indexing/paragraph-extract
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.cq_base_url }
+          path: { type: static, value: indexing/paragraph-extract }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: cq_generate
+      summary: indexing/cq-generate
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.cq_base_url }
+          path: { type: static, value: indexing/cq-generate }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: cq_refine
+      summary: indexing/cq-refine
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.cq_base_url }
+          path: { type: static, value: indexing/cq-refine }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: cq_promote
+      summary: indexing/cq-promote
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.cq_base_url }
+          path: { type: static, value: indexing/cq-promote }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: triple_map
+      summary: indexing/triple-map
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+          path: { type: static, value: indexing/triple-map }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: triple_review
+      summary: indexing/triple-review
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+          path: { type: static, value: indexing/triple-review }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: triple_promote
+      summary: indexing/triple-promote
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+          path: { type: static, value: indexing/triple-promote }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: concept_support
+      summary: indexing/concept-support
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+          path: { type: static, value: indexing/concept-support }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: concept_lexicon
+      summary: indexing/concept-lexicon
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+          path: { type: static, value: indexing/concept-lexicon }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: concept_cluster
+      summary: indexing/concept-cluster
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+          path: { type: static, value: indexing/concept-cluster }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: concept_prefer
+      summary: indexing/concept-prefer
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+          path: { type: static, value: indexing/concept-prefer }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: concept_verify
+      summary: indexing/concept-verify
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+          path: { type: static, value: indexing/concept-verify }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: concept_structure
+      summary: indexing/concept-structure
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+          path: { type: static, value: indexing/concept-structure }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: concept_kind
+      summary: indexing/concept-kind
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+          path: { type: static, value: indexing/concept-kind }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: concept_classify
+      summary: indexing/concept-classify
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+          path: { type: static, value: indexing/concept-classify }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: tbox_draft
+      summary: indexing/tbox-draft
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+          path: { type: static, value: indexing/tbox-draft }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: tbox_verify
+      summary: indexing/tbox-verify
+      value:
+        type: script
+        path: f/ontoops/pipeline/call_stage
+        input_transforms:
+          base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+          path: { type: static, value: indexing/tbox-verify }
+          document_id: { type: javascript, expr: results.register_document.document_id }
+    - id: tbox_gate
+      summary: tbox-verify 통과일 때만 승격
+      value:
+        type: branchone
+        branches:
+          - summary: 검증 통과
+            expr: results.tbox_verify.passed === true
+            modules:
+              - id: tbox_promote
+                summary: indexing/tbox-promote
+                value:
+                  type: script
+                  path: f/ontoops/pipeline/call_stage
+                  input_transforms:
+                    base_url: { type: javascript, expr: flow_input.ontoagent_base_url }
+                    path: { type: static, value: indexing/tbox-promote }
+                    document_id: { type: javascript, expr: results.register_document.document_id }
+                    base_iri: { type: javascript, expr: flow_input.base_iri }
+        default:
+          - id: tbox_verify_failed
+            summary: 검증 실패, 승격하지 않음
+            value:
+              type: rawscript
+              language: bun
+              input_transforms: {}
+              content: |
+                export async function main() {
+                    throw new Error("tbox-verify failed; see its report");
+                }
+schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  order:
+    - document_file
+    - name
+    - cq_base_url
+    - ontoagent_base_url
+    - base_iri
+  properties:
+    document_file:
+      type: object
+      description: 입력 PDF의 S3 객체
+      format: resource-s3_object
+    name:
+      type: string
+      description: 문서 이름 (document.name)
+    cq_base_url:
+      type: string
+      description: cq-generation API 주소 (worker 에서 닿는 주소)
+      default: http://localhost:48674/api/v1
+    ontoagent_base_url:
+      type: string
+      description: ontoagent API 주소 (worker 에서 닿는 주소)
+      default: http://localhost:48675/api/v1
+    base_iri:
+      type: string
+      description: tbox-promote 가 Turtle 을 쓰는 base IRI (/ 나 # 로 끝남)
+      default: http://ontoops.local/default/
+  required:
+    - document_file
+    - name
+    - cq_base_url
+    - ontoagent_base_url

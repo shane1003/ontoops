@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=wmill.schema.json
+# Windmill CLI 설정. 전체 옵션은 "wmill config".
+defaultTs: bun
+
+# 이 레포가 원본인 것은 pipeline 하나다. f/ontoops/cq_generator/** 는 범위 밖이라 push 가
+# 서버의 v0 스크립트를 지우지 않는다.
+includes:
+  - "f/ontoops/pipeline/**"
+
+# windmill 은 실행만 한다. 접속정보 성격은 동기화하지 않는다 (서비스가 자기 .env 를 읽는다).
+skipVariables: true
+skipResources: true
+skipResourceTypes: true
+skipSecrets: true
+
+skipScripts: false
+skipFlows: false
+skipApps: false
+skipFolders: false
+
+nonDottedPaths: false           # .flow 디렉터리 꼴
+syncBehavior: v1                # push 가 permissioned_as 를 지킨다
+
+codebases: []                   # 스크립트 간 import 없음
+# workspace 주소와 토큰은 기계마다 `wmill workspace add` 로 ~/.config/windmill 에 둔다 (README). 여기에는 적지 않는다.

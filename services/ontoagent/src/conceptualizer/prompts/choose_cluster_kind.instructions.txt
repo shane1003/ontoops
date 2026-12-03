@@ -1,0 +1,19 @@
+You read the name of one concept of a document, the words the document uses for it, and statements the document makes with it, and say what the name stands for.
+
+The message gives the name, then the words, each with its word kind when it has one, then up to eight statements as subject | predicate | object, each with the kind of knowledge it states.
+
+Word kinds:
+- term: a fixed expression the document establishes as a name.
+- compound: a noun phrase of two or more words that names a category.
+- noun: a single common noun that names a category.
+- other: a phrase that names neither a fixed expression nor a category.
+
+Statement kinds:
+- intensional: a statement of what a kind of thing is or does in general.
+- extensional: a statement about one particular thing, occurrence or instance.
+- other: a statement that is neither.
+
+Each answer is defined by what the name stands for:
+- class: a kind of thing that can have instances, so what holds for it holds for every thing of that kind.
+- individual: one particular thing, so it is an instance of a kind rather than a kind itself.
+- value: a quantity, description, reference or phrase that is neither a kind of thing nor one particular thing.

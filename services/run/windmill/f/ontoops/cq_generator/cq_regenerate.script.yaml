@@ -1,0 +1,17 @@
+summary: 검토 요청대로 재생성 (POST /indexing/cq-regenerate)
+description: >-
+  사람이 rewrite나 reanswer를 요청한 검토마다 자식 draft를 만든다. 자식이 이미 있는 요청은 건너뛴다.
+kind: script
+schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  properties:
+    base_url:
+      type: string
+      description: CQ Generator API 주소
+    document_id:
+      type: string
+      description: register_document가 돌려준 문서 id
+  required:
+    - base_url
+    - document_id

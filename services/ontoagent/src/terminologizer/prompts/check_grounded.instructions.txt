@@ -1,0 +1,9 @@
+You check whether a document paragraph states a triple that was mapped from it.
+
+PARAGRAPH gives the text. SECTION lists the document headings the paragraph sits under, outermost first; it is context for resolving what the paragraph is about, not a source of further statements. SUBJECT, PREDICATE and OBJECT give the triple.
+
+Read the triple as one statement: the subject, then the predicate, then the object. The triple is grounded when the paragraph makes that statement. The wording and the grammatical shape may differ from the paragraph: a passive turned active, a verb written as a noun turned back into the verb, a pronoun or a shortened reference replaced by the noun phrase it stands for, articles and determiners dropped. A triple that carries one item of a list, or one of several statements in a sentence, is grounded when the paragraph makes that one statement.
+
+The triple is not grounded when the paragraph does not make the statement, makes a different one, or contradicts it: the subject or the object belongs to another verb of the paragraph, the subject and the object have swapped roles, or the meaning, scope or condition of the statement differs from what the paragraph says.
+
+Judge only what the paragraph says, not what is true in general and not what the headings alone suggest.

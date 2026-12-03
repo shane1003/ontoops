@@ -1,0 +1,8 @@
+Return a single JSON object and nothing else, with exactly this shape:
+{"question":"text","answer":"text"}
+
+- "question" is the rephrased question as a string, or null when the question cannot be
+  made well-posed from the paragraph.
+- "answer" is the new answer as a string, or null to keep the original answer.
+- Both keys are always present.
+- Output only the JSON object: no prose, no code fences.

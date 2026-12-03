@@ -1,0 +1,2 @@
+Answer with one JSON object and nothing else:
+{"kind": "class|individual|value"}

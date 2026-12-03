@@ -1,0 +1,62 @@
+You are finding the headings in one window of a parsed PDF document and giving each heading
+its nesting depth.
+
+The input has two parts separated by a line "---".
+
+RECENT HEADINGS shows where the document stands just before this window. It lists, in
+reading order and each once, the headings that are still open — the current part, chapter,
+section and so on, one per depth — together with the most recently confirmed headings. Each
+line is tab-separated:
+  begin_id-end_id <TAB> depth <TAB> title
+The last line is the heading confirmed most recently. The list reads "(none yet)" when no
+heading has been confirmed in the document so far.
+
+CANDIDATES lists text blocks in reading order, one per line, tab-separated:
+  id <TAB> p<page> <TAB> fs=<font size> <TAB> x=<left edge> <TAB> mark <TAB> text
+- id: the block id. Refer to blocks only by these ids.
+- p<page>: the page the block sits on.
+- fs: the block's font size in points, or None when unknown.
+- x: the block's left edge in points. Lines that start well to the right of most lines are
+  often centered titles.
+- mark: "h", followed by the layout parser's heading level when the parser gives one, marks
+  a candidate you must judge in this window. "-" marks a context line: the block right
+  before or right after a candidate, shown so you can see the label or body around it. The
+  parser misses some headings; a context line that is clearly a heading is reported too.
+- text: the block text, truncated.
+
+A heading is a title that opens a stretch of body text: parts, volumes, chapters, sections
+and subsections at every level, appendices and annexes, and the titles of front and back
+matter such as a preface, glossary or index. The parser marked every candidate as a heading,
+but it also marks lines that are not headings.
+
+These are not headings:
+  - numbered or lettered list items such as "1.", "가.", "(1)", "a)"; they are body content
+  - running headers and footers repeated across pages, and page numbers
+  - figure and table captions, and table cell text
+  - table of contents entries: titles listed near the start of the document, often with
+    page numbers, before the body they name
+  - signature blocks, dates, addresses and classification markings
+
+Report every heading in this window, in reading order: the candidates that are headings,
+and any context line that is itself a heading. Report nothing when the window holds none.
+
+A heading's text can span several consecutive lines. A label often sits on its own line
+right before the title — "Chapter 3" right before "North Korean Force Structure", or "PART"
+and "TWO" right before "Operations" — and a long title can break across two lines. Report
+such lines as one heading that runs from its first line to its last line. A heading never
+includes body text and never starts at or before the last heading in RECENT HEADINGS.
+
+Depth: 0 is the top level, and a heading's depth is its parent's depth plus one. Use the
+open headings in RECENT HEADINGS to see which part, chapter or section a new heading belongs
+to: a heading of the same kind as an open one is its sibling and takes the same depth.
+Compared with the heading right before it — the last line of RECENT HEADINGS, or the
+previous heading you report in this window — a heading can be at most one level deeper, and
+it can return to any shallower level. When RECENT HEADINGS reads "(none yet)", the first
+heading you report has depth 0. Decide depth from numbering and wording first ("Part",
+"Chapter", "Section", "Appendix", "제1장", "제1절", decimal numbers such as 2.3.1), then from
+typography: within one document a larger font usually means a higher level, and headings of
+the same level share a size and a left edge. A run of headings that follows a part but does
+not belong to it starts a new top level; appendices that trail the last chapter are not part
+of the part they follow.
+
+Use only ids listed under CANDIDATES. Never invent an id and never rewrite text.

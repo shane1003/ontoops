@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets / local config
+.env
+runs/
+
+# Review artifacts
+.mr-review/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

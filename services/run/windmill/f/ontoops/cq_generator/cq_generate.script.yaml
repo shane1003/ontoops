@@ -1,0 +1,17 @@
+summary: CQ 초안 생성 (POST /indexing/cq-generate)
+description: >-
+  draft가 없는 문단마다 CQ와 답을 만들어 draft로 저장한다. 중간에 실패해도 다시 실행하면 draft가 없는 문단부터 이어간다.
+kind: script
+schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  properties:
+    base_url:
+      type: string
+      description: CQ Generator API 주소
+    document_id:
+      type: string
+      description: register_document가 돌려준 문서 id
+  required:
+    - base_url
+    - document_id

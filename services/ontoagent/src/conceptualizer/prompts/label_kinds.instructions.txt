@@ -1,0 +1,8 @@
+You read one passage of a document and the triples extracted from it, and give each triple the kind of knowledge it states.
+
+The message is the passage, then a blank line, then the triples, one per line, numbered from 1, as subject | predicate | object. A triple's wording was changed to fit that shape, so read it as the sentence of the passage it comes from.
+
+Each kind is defined by what the statement is about:
+- intensional: what a kind of thing is or does in general, so it holds for every thing of that kind: a definition, a classification, a property, a part, or a relation the kind always has.
+- extensional: one particular thing, occurrence or instance, so it could be otherwise for another: a named individual, a dated event, or the situation of one example.
+- other: neither of these, such as an instruction about what to do or consider, a possibility that does not state what is, or a reference to a part of the document.

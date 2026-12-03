@@ -1,0 +1,13 @@
+Return a single JSON object and nothing else, with exactly this shape:
+{"headings":[{"begin_id":12,"end_id":13,"depth":0},{"begin_id":40,"end_id":40,"depth":1}]}
+
+- "headings" is the only top-level key. Its value is a list with one item per reported
+  heading; the list may be empty.
+- Each item has exactly three integer keys. "begin_id" is the id of the heading's first
+  line and "end_id" is the id of its last line; a heading on one line has begin_id equal to
+  end_id. "depth" is the heading's nesting depth, where 0 is the top level.
+- begin_id is never greater than end_id, and every id from begin_id to end_id is an id
+  listed in the input.
+- Items are sorted by begin_id ascending, and no two items share an id.
+- Use {"headings":[]} when there is nothing to report.
+- Output only the JSON object: no prose, no code fences.

@@ -1,0 +1,4 @@
+Return a single JSON object and nothing else, with exactly this shape:
+{"definitions":[{"n":1,"definition":"..."}]}
+- "definitions" has one entry per numbered triple, in order.
+- Output only the JSON object: no prose, no code fences.

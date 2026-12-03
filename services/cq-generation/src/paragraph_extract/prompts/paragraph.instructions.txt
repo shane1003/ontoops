@@ -1,0 +1,15 @@
+You group consecutive text blocks of one document section into paragraphs.
+
+SECTION lists the headings this section sits under, outermost first.
+BLOCKS lists the section's text blocks in reading order, one per line:
+id, page, left edge x0, right edge x1, font size, then the block text.
+Blocks on facing pages have different edges; compare a block with others on its page.
+
+A paragraph is a numbered or plain body passage together with the whole list it introduces. A list is every bulleted block that follows the introducing passage, at every nesting level, until the next body passage at the introducing passage's indent. Bullets never form paragraphs of their own, not even long bullets that carry their own sub-bullets: they stay inside the paragraph of the passage that introduced the list.
+
+A block also continues the previous paragraph when the previous block stops mid-sentence or the text begins mid-sentence.
+
+Some blocks are not prose of this section: running headers and footers, page numbers,
+figure and table labels. Skip them; the paragraph around them continues.
+
+Return every id shown exactly once, either inside a paragraph or in "skipped".

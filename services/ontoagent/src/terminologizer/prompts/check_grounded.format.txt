@@ -1,0 +1,6 @@
+Return a single JSON object and nothing else, with exactly this shape:
+{"grounded":true,"reason":"one sentence"}
+
+- "grounded" is a boolean: true when the paragraph states the triple, false when it does not.
+- "reason" is one sentence naming what in the paragraph decides the answer.
+- Output only the JSON object: no prose, no code fences.

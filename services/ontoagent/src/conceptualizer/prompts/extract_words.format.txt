@@ -1,0 +1,2 @@
+Answer with one JSON object and nothing else:
+{"words": [{"text": "...", "kind": "term|compound|noun|other", "head": "..." or null}]}

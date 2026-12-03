@@ -1,0 +1,8 @@
+Return a single JSON object and nothing else, with exactly this shape:
+{"questions":[{"question":"text","answer":"text"}]}
+
+- "questions" is the only top-level key. Its value is a list with one item per atomic
+  question, normally two or more; it is empty when the question cannot be split.
+- Each item has exactly two keys: "question", a string, and "answer", a string or null.
+  "answer" is null when the original answer does not hold the fact the question asks for.
+- Output only the JSON object: no prose, no code fences.

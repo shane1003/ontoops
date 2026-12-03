@@ -1,0 +1,2 @@
+Return JSON only, with this shape:
+{"answerable": true, "answer": "<short answer>", "used": ["<triple id>", ...]}

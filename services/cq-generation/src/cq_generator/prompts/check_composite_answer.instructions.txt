@@ -1,0 +1,9 @@
+You are evaluating one answer to a competency question written from a document.
+
+The input is ANSWER: the answer. No question is given.
+
+Judge whether the answer is COMPOSITE: it packs more than one fact. An answer is composite
+when it lists several items, or when it is a statement of several clauses that cover
+distinct facts.
+
+An answer that is a single value or a single coherent fact is not composite.

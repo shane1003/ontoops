@@ -1,0 +1,5 @@
+Return a single JSON object and nothing else, with exactly this shape:
+{"answer":"text"}
+
+- "answer" is the revised answer as a string. It is the only key.
+- Output only the JSON object: no prose, no code fences.

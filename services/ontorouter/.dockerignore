@@ -1,10 +1,6 @@
-.git
 .venv
-.env*
-!.env.*.example
-__pycache__
+.env
 .pytest_cache
-.mypy_cache
 .ruff_cache
-docs
+**/__pycache__
 tests

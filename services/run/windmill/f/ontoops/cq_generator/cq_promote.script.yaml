@@ -1,0 +1,17 @@
+summary: 확정 CQ 승격 (POST /indexing/cq-promote)
+description: >-
+  모든 검토가 통과인 draft를 확정 CQ로 복사한다. 다시 실행해도 같은 목록이 나온다.
+kind: script
+schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  properties:
+    base_url:
+      type: string
+      description: CQ Generator API 주소
+    document_id:
+      type: string
+      description: register_document가 돌려준 문서 id
+  required:
+    - base_url
+    - document_id

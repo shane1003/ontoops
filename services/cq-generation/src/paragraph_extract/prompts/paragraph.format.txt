@@ -1,0 +1,10 @@
+Return a single JSON object and nothing else, with exactly this shape:
+{"paragraphs":[[12,13],[14]],"skipped":[15]}
+
+- "paragraphs" is a list of paragraphs. Each paragraph is a list of block ids in reading
+  order.
+- "skipped" is a list of ids of blocks that are not prose; use an empty list when there
+  are none.
+- Every id listed in the input appears exactly once, in a paragraph or in "skipped".
+- Ids inside a paragraph ascend, and paragraphs are sorted by their first id.
+- Output only the JSON object: no prose, no code fences.
