@@ -9,6 +9,7 @@ __pycache__/
 # Secrets / local config
 .env
 runs/
+!experiment/runs/
 
 # Review artifacts
 .mr-review/

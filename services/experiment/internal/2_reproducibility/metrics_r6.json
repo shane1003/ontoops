@@ -1,0 +1,1807 @@
+{
+ "IPB": {
+  "documents": {
+   "r0": "e8c6266d-f3be-4f01-8d71-8ad246549b37",
+   "r1": "3956572b-abdd-4b24-af75-d449f21f1d7f",
+   "r2": "71617cdc-6f3c-49e7-b886-6c59c0ca0611"
+  },
+  "counts": {
+   "r0": {
+    "paragraph_rows": 753,
+    "class": 1801,
+    "individual": 359,
+    "object_property": 195,
+    "datatype_property": 307,
+    "subclass": 219,
+    "assertion": 4056,
+    "class_distinct": 1801,
+    "individual_distinct": 359,
+    "object_property_distinct": 195,
+    "datatype_property_distinct": 307,
+    "subclass_distinct": 219,
+    "assertion_distinct": 4056,
+    "paragraph_set": 753,
+    "cq_set": 3274,
+    "triple_set": 5768,
+    "concept_triple_set": 4061,
+    "cluster_kind_prefs": 4664
+   },
+   "r1": {
+    "paragraph_rows": 730,
+    "class": 1804,
+    "individual": 366,
+    "object_property": 195,
+    "datatype_property": 307,
+    "subclass": 215,
+    "assertion": 4052,
+    "class_distinct": 1804,
+    "individual_distinct": 366,
+    "object_property_distinct": 195,
+    "datatype_property_distinct": 307,
+    "subclass_distinct": 215,
+    "assertion_distinct": 4052,
+    "paragraph_set": 730,
+    "cq_set": 3253,
+    "triple_set": 5762,
+    "concept_triple_set": 4057,
+    "cluster_kind_prefs": 4676
+   },
+   "r2": {
+    "paragraph_rows": 767,
+    "class": 1801,
+    "individual": 365,
+    "object_property": 194,
+    "datatype_property": 306,
+    "subclass": 217,
+    "assertion": 4095,
+    "class_distinct": 1801,
+    "individual_distinct": 365,
+    "object_property_distinct": 194,
+    "datatype_property_distinct": 306,
+    "subclass_distinct": 217,
+    "assertion_distinct": 4095,
+    "paragraph_set": 767,
+    "cq_set": 3310,
+    "triple_set": 5790,
+    "concept_triple_set": 4103,
+    "cluster_kind_prefs": 4713
+   }
+  },
+  "pairs": {
+   "r0-r1": {
+    "paragraph.jaccard": 0.9564643799472295,
+    "cq.jaccard": 0.8766532489936745,
+    "triple.jaccard": 0.9496110923233007,
+    "concept_triple.jaccard": 0.8980593874210896,
+    "cluster_kind.agreement": 0.9920529801324504,
+    "cluster_kind.common_share": 0.9417879417879418,
+    "class.jaccard_pref": 0.9465442764578834,
+    "class.match_pref": 0.9725388149722192,
+    "class.match_forms": 0.9730936003772233,
+    "class.label_drift": 0.0005547854050040879,
+    "individual.jaccard_pref": 0.8831168831168831,
+    "individual.match_pref": 0.9380184787737644,
+    "individual.match_forms": 0.9380184787737644,
+    "individual.label_drift": 0.0,
+    "object_property.jaccard_pref": 0.9024390243902439,
+    "object_property.match_pref": 0.9487179487179487,
+    "object_property.match_forms": 0.9692307692307692,
+    "object_property.label_drift": 0.02051282051282055,
+    "datatype_property.jaccard_pref": 0.9247648902821317,
+    "datatype_property.match_pref": 0.9609120521172638,
+    "datatype_property.match_forms": 0.9739413680781759,
+    "datatype_property.label_drift": 0.013029315960912058,
+    "subclass.jaccard_pref": 0.9118942731277533,
+    "subclass.match_pref": 0.9539980885632366,
+    "subclass.match_forms": 0.9539980885632366,
+    "subclass.label_drift": 0.0,
+    "assertion.jaccard_pref": 0.897495904516733,
+    "assertion.match_pref": 0.9459795099602601,
+    "assertion.match_forms": 0.9594229649662864,
+    "assertion.label_drift": 0.013443455006026284
+   },
+   "r0-r2": {
+    "paragraph.jaccard": 0.9714656290531777,
+    "cq.jaccard": 0.8263522884882109,
+    "triple.jaccard": 0.9327759197324414,
+    "concept_triple.jaccard": 0.8635014836795252,
+    "cluster_kind.agreement": 0.9928952042628775,
+    "cluster_kind.common_share": 0.924276626308229,
+    "class.jaccard_pref": 0.9344790547798066,
+    "class.match_pref": 0.966129927817879,
+    "class.match_forms": 0.9677956690727374,
+    "class.label_drift": 0.0016657412548584105,
+    "individual.jaccard_pref": 0.8805194805194805,
+    "individual.match_pref": 0.936528408440493,
+    "individual.match_forms": 0.9392910291143588,
+    "individual.label_drift": 0.00276262067386579,
+    "object_property.jaccard_pref": 0.8701923076923077,
+    "object_property.match_pref": 0.9305974094633889,
+    "object_property.match_forms": 0.9537272006344172,
+    "object_property.label_drift": 0.023129791171028313,
+    "datatype_property.jaccard_pref": 0.8575757575757575,
+    "datatype_property.match_pref": 0.9233303527708586,
+    "datatype_property.match_forms": 0.9477975772285027,
+    "datatype_property.label_drift": 0.024467224457644043,
+    "subclass.jaccard_pref": 0.8956521739130435,
+    "subclass.match_pref": 0.9449740125833807,
+    "subclass.match_forms": 0.9541485175599183,
+    "subclass.label_drift": 0.0091745049765376,
+    "assertion.jaccard_pref": 0.8626599634369287,
+    "assertion.match_pref": 0.9262879214802291,
+    "assertion.match_forms": 0.9488623555931248,
+    "assertion.label_drift": 0.022574434112895725
+   },
+   "r1-r2": {
+    "paragraph.jaccard": 0.9366106080206986,
+    "cq.jaccard": 0.8159933591588268,
+    "triple.jaccard": 0.9208513468573329,
+    "concept_triple.jaccard": 0.8608893956670467,
+    "cluster_kind.agreement": 0.990191707534552,
+    "cluster_kind.common_share": 0.9149500305935142,
+    "class.jaccard_pref": 0.9288389513108615,
+    "class.match_pref": 0.9631074630871492,
+    "class.match_forms": 0.9642165722172087,
+    "class.label_drift": 0.0011091091300594602,
+    "individual.jaccard_pref": 0.8553299492385786,
+    "individual.match_pref": 0.9220263492776406,
+    "individual.match_forms": 0.9247623325099183,
+    "individual.label_drift": 0.00273598323227775,
+    "object_property.jaccard_pref": 0.8792270531400966,
+    "object_property.match_pref": 0.9357388316151203,
+    "object_property.match_forms": 0.9511498810467882,
+    "object_property.label_drift": 0.015411049431667934,
+    "datatype_property.jaccard_pref": 0.8803680981595092,
+    "datatype_property.match_pref": 0.9363809584637329,
+    "datatype_property.match_forms": 0.9575855314981585,
+    "datatype_property.label_drift": 0.021204573034425578,
+    "subclass.jaccard_pref": 0.8701298701298701,
+    "subclass.match_pref": 0.9305755010181116,
+    "subclass.match_forms": 0.9398349587396848,
+    "subclass.label_drift": 0.009259457721573217,
+    "assertion.jaccard_pref": 0.8604704270381366,
+    "assertion.match_pref": 0.9250288375658563,
+    "assertion.match_forms": 0.9413536721039188,
+    "assertion.label_drift": 0.01632483453806255
+   }
+  },
+  "summary": {
+   "paragraph.jaccard": {
+    "mean": 0.9548468723403686,
+    "sd": 0.01748371730889427,
+    "min": 0.9366106080206986,
+    "max": 0.9714656290531777
+   },
+   "cq.jaccard": {
+    "mean": 0.8396662988802374,
+    "sd": 0.032447691955410446,
+    "min": 0.8159933591588268,
+    "max": 0.8766532489936745
+   },
+   "triple.jaccard": {
+    "mean": 0.9344127863043583,
+    "sd": 0.014449575735899889,
+    "min": 0.9208513468573329,
+    "max": 0.9496110923233007
+   },
+   "concept_triple.jaccard": {
+    "mean": 0.8741500889225539,
+    "sd": 0.02074720865478769,
+    "min": 0.8608893956670467,
+    "max": 0.8980593874210896
+   },
+   "cluster_kind.agreement": {
+    "mean": 0.9917132973099599,
+    "sd": 0.0013833878541240484,
+    "min": 0.990191707534552,
+    "max": 0.9928952042628775
+   },
+   "cluster_kind.common_share": {
+    "mean": 0.927004866229895,
+    "sd": 0.013625374825032309,
+    "min": 0.9149500305935142,
+    "max": 0.9417879417879418
+   },
+   "class.jaccard_pref": {
+    "mean": 0.9366207608495172,
+    "sd": 0.009044877738655074,
+    "min": 0.9288389513108615,
+    "max": 0.9465442764578834
+   },
+   "class.match_pref": {
+    "mean": 0.9672587352924158,
+    "sd": 0.004815937533952314,
+    "min": 0.9631074630871492,
+    "max": 0.9725388149722192
+   },
+   "class.match_forms": {
+    "mean": 0.9683686138890565,
+    "sd": 0.0044661623974429155,
+    "min": 0.9642165722172087,
+    "max": 0.9730936003772233
+   },
+   "class.label_drift": {
+    "mean": 0.0011098785966406528,
+    "sd": 0.0005554783246360741,
+    "min": 0.0005547854050040879,
+    "max": 0.0016657412548584105
+   },
+   "individual.jaccard_pref": {
+    "mean": 0.8729887709583141,
+    "sd": 0.015348032885692493,
+    "min": 0.8553299492385786,
+    "max": 0.8831168831168831
+   },
+   "individual.match_pref": {
+    "mean": 0.9321910788306327,
+    "sd": 0.008834385805681504,
+    "min": 0.9220263492776406,
+    "max": 0.9380184787737644
+   },
+   "individual.match_forms": {
+    "mean": 0.9340239467993472,
+    "sd": 0.008045990959909856,
+    "min": 0.9247623325099183,
+    "max": 0.9392910291143588
+   },
+   "individual.label_drift": {
+    "mean": 0.0018328679687145133,
+    "sd": 0.0015873660987240274,
+    "min": 0.0,
+    "max": 0.00276262067386579
+   },
+   "object_property.jaccard_pref": {
+    "mean": 0.8839527950742161,
+    "sd": 0.01663466747699397,
+    "min": 0.8701923076923077,
+    "max": 0.9024390243902439
+   },
+   "object_property.match_pref": {
+    "mean": 0.9383513965988193,
+    "sd": 0.009338501355386117,
+    "min": 0.9305974094633889,
+    "max": 0.9487179487179487
+   },
+   "object_property.match_forms": {
+    "mean": 0.9580359503039916,
+    "sd": 0.009780266978293534,
+    "min": 0.9511498810467882,
+    "max": 0.9692307692307692
+   },
+   "object_property.label_drift": {
+    "mean": 0.019684553705172265,
+    "sd": 0.00392546340426515,
+    "min": 0.015411049431667934,
+    "max": 0.023129791171028313
+   },
+   "datatype_property.jaccard_pref": {
+    "mean": 0.8875695820057995,
+    "sd": 0.03416856619248128,
+    "min": 0.8575757575757575,
+    "max": 0.9247648902821317
+   },
+   "datatype_property.match_pref": {
+    "mean": 0.9402077877839518,
+    "sd": 0.01908086733944407,
+    "min": 0.9233303527708586,
+    "max": 0.9609120521172638
+   },
+   "datatype_property.match_forms": {
+    "mean": 0.9597748256016123,
+    "sd": 0.013208679211087974,
+    "min": 0.9477975772285027,
+    "max": 0.9739413680781759
+   },
+   "datatype_property.label_drift": {
+    "mean": 0.01956703781766056,
+    "sd": 0.005892162496444975,
+    "min": 0.013029315960912058,
+    "max": 0.024467224457644043
+   },
+   "subclass.jaccard_pref": {
+    "mean": 0.8925587723902223,
+    "sd": 0.02105334152049131,
+    "min": 0.8701298701298701,
+    "max": 0.9118942731277533
+   },
+   "subclass.match_pref": {
+    "mean": 0.9431825340549096,
+    "sd": 0.011813612839252068,
+    "min": 0.9305755010181116,
+    "max": 0.9539980885632366
+   },
+   "subclass.match_forms": {
+    "mean": 0.9493271882876132,
+    "sd": 0.008220856011613679,
+    "min": 0.9398349587396848,
+    "max": 0.9541485175599183
+   },
+   "subclass.label_drift": {
+    "mean": 0.006144654232703606,
+    "sd": 0.0053215961864683066,
+    "min": 0.0,
+    "max": 0.009259457721573217
+   },
+   "assertion.jaccard_pref": {
+    "mean": 0.8735420983305995,
+    "sd": 0.02077347203797542,
+    "min": 0.8604704270381366,
+    "max": 0.897495904516733
+   },
+   "assertion.match_pref": {
+    "mean": 0.9324320896687819,
+    "sd": 0.011749288084446929,
+    "min": 0.9250288375658563,
+    "max": 0.9459795099602601
+   },
+   "assertion.match_forms": {
+    "mean": 0.94987966422111,
+    "sd": 0.009077500965019605,
+    "min": 0.9413536721039188,
+    "max": 0.9594229649662864
+   },
+   "assertion.label_drift": {
+    "mean": 0.017447574552328187,
+    "sd": 0.0046678800024472,
+    "min": 0.013443455006026284,
+    "max": 0.022574434112895725
+   }
+  },
+  "class_core": {
+   "union": 1891,
+   "all_runs": 1714,
+   "one_run": 90,
+   "all_runs_share": 0.9063987308302486,
+   "one_run_share": 0.047593865679534636
+  },
+  "parent_agreement": {
+   "children_in_all_runs": 202,
+   "same_parents": 199,
+   "share": 0.9851485148514851
+  }
+ },
+ "ADRP": {
+  "documents": {
+   "r0": "9bce50a1-3d15-46e4-a93a-ce28dc2f8123",
+   "r1": "3fa802f4-2e85-4b0d-8768-28b2026a3332",
+   "r2": "1e5310ee-37a7-4e89-801d-57e7326bcb35"
+  },
+  "counts": {
+   "r0": {
+    "paragraph_rows": 333,
+    "class": 821,
+    "individual": 109,
+    "object_property": 157,
+    "datatype_property": 200,
+    "subclass": 95,
+    "assertion": 1854,
+    "class_distinct": 821,
+    "individual_distinct": 109,
+    "object_property_distinct": 157,
+    "datatype_property_distinct": 200,
+    "subclass_distinct": 95,
+    "assertion_distinct": 1854,
+    "paragraph_set": 333,
+    "cq_set": 1580,
+    "triple_set": 2683,
+    "concept_triple_set": 1855,
+    "cluster_kind_prefs": 2035
+   },
+   "r1": {
+    "paragraph_rows": 335,
+    "class": 816,
+    "individual": 107,
+    "object_property": 154,
+    "datatype_property": 210,
+    "subclass": 98,
+    "assertion": 1866,
+    "class_distinct": 816,
+    "individual_distinct": 107,
+    "object_property_distinct": 154,
+    "datatype_property_distinct": 210,
+    "subclass_distinct": 98,
+    "assertion_distinct": 1866,
+    "paragraph_set": 335,
+    "cq_set": 1591,
+    "triple_set": 2667,
+    "concept_triple_set": 1873,
+    "cluster_kind_prefs": 2051
+   },
+   "r2": {
+    "paragraph_rows": 333,
+    "class": 817,
+    "individual": 107,
+    "object_property": 162,
+    "datatype_property": 199,
+    "subclass": 98,
+    "assertion": 1856,
+    "class_distinct": 817,
+    "individual_distinct": 107,
+    "object_property_distinct": 162,
+    "datatype_property_distinct": 199,
+    "subclass_distinct": 98,
+    "assertion_distinct": 1856,
+    "paragraph_set": 333,
+    "cq_set": 1585,
+    "triple_set": 2690,
+    "concept_triple_set": 1862,
+    "cluster_kind_prefs": 2042
+   }
+  },
+  "pairs": {
+   "r0-r1": {
+    "paragraph.jaccard": 0.9880952380952381,
+    "cq.jaccard": 0.9300060864272672,
+    "triple.jaccard": 0.9497084548104956,
+    "concept_triple.jaccard": 0.8809283551967709,
+    "cluster_kind.agreement": 0.9879518072289156,
+    "cluster_kind.common_share": 0.9512893982808023,
+    "class.jaccard_pref": 0.9395734597156398,
+    "class.match_pref": 0.9688544875928446,
+    "class.match_forms": 0.9712980045855126,
+    "class.label_drift": 0.0024435169926679823,
+    "individual.jaccard_pref": 0.8782608695652174,
+    "individual.match_pref": 0.9352653691160079,
+    "individual.match_forms": 0.9352653691160079,
+    "individual.label_drift": 0.0,
+    "object_property.jaccard_pref": 0.9197530864197531,
+    "object_property.match_pref": 0.9582885267598644,
+    "object_property.match_forms": 0.9775208867565556,
+    "object_property.label_drift": 0.01923235999669115,
+    "datatype_property.jaccard_pref": 0.8552036199095022,
+    "datatype_property.match_pref": 0.9225,
+    "datatype_property.match_forms": 0.954047619047619,
+    "datatype_property.label_drift": 0.03154761904761905,
+    "subclass.jaccard_pref": 0.8207547169811321,
+    "subclass.match_pref": 0.9017722878625134,
+    "subclass.match_forms": 0.9121374865735767,
+    "subclass.label_drift": 0.01036519871106334,
+    "assertion.jaccard_pref": 0.8787878787878788,
+    "assertion.match_pref": 0.9354936055526072,
+    "assertion.match_forms": 0.9642547442394476,
+    "assertion.label_drift": 0.028761138686840382
+   },
+   "r0-r2": {
+    "paragraph.jaccard": 1.0,
+    "cq.jaccard": 0.934596577017115,
+    "triple.jaccard": 0.9425162689804772,
+    "concept_triple.jaccard": 0.8373702422145328,
+    "cluster_kind.agreement": 0.9914357682619648,
+    "cluster_kind.common_share": 0.9488527724665392,
+    "class.jaccard_pref": 0.9453681710213777,
+    "class.match_pref": 0.9719227678578084,
+    "class.match_forms": 0.9743647848624762,
+    "class.label_drift": 0.0024420170046678402,
+    "individual.jaccard_pref": 0.8620689655172413,
+    "individual.match_pref": 0.9260053159564434,
+    "individual.match_forms": 0.9260053159564434,
+    "individual.label_drift": 0.0,
+    "object_property.jaccard_pref": 0.9101796407185628,
+    "object_property.match_pref": 0.9532122355901549,
+    "object_property.match_forms": 0.975112054729889,
+    "object_property.label_drift": 0.021899819139734156,
+    "datatype_property.jaccard_pref": 0.8558139534883721,
+    "datatype_property.match_pref": 0.9223115577889447,
+    "datatype_property.match_forms": 0.9448743718592965,
+    "datatype_property.label_drift": 0.022562814070351767,
+    "subclass.jaccard_pref": 0.8921568627450981,
+    "subclass.match_pref": 0.943233082706767,
+    "subclass.match_forms": 0.9535982814178303,
+    "subclass.label_drift": 0.01036519871106334,
+    "assertion.jaccard_pref": 0.8348170128585559,
+    "assertion.match_pref": 0.909973310270431,
+    "assertion.match_forms": 0.9514827562958004,
+    "assertion.label_drift": 0.04150944602536932
+   },
+   "r1-r2": {
+    "paragraph.jaccard": 0.9880952380952381,
+    "cq.jaccard": 0.9271844660194175,
+    "triple.jaccard": 0.9173228346456693,
+    "concept_triple.jaccard": 0.7948101874098991,
+    "cluster_kind.agreement": 0.9832826747720365,
+    "cluster_kind.common_share": 0.931571495988674,
+    "class.jaccard_pref": 0.9234393404004712,
+    "class.match_pref": 0.9601963184294526,
+    "class.match_forms": 0.9601963184294526,
+    "class.label_drift": 0.0,
+    "individual.jaccard_pref": 0.7833333333333333,
+    "individual.match_pref": 0.8785046728971962,
+    "individual.match_forms": 0.8785046728971962,
+    "individual.label_drift": 0.0,
+    "object_property.jaccard_pref": 0.8809523809523809,
+    "object_property.match_pref": 0.9373096039762706,
+    "object_property.match_forms": 0.9688151354818022,
+    "object_property.label_drift": 0.03150553150553159,
+    "datatype_property.jaccard_pref": 0.8258928571428571,
+    "datatype_property.match_pref": 0.9053003110792055,
+    "datatype_property.match_forms": 0.9419358698253171,
+    "datatype_property.label_drift": 0.036635558746111574,
+    "subclass.jaccard_pref": 0.8148148148148148,
+    "subclass.match_pref": 0.8979591836734694,
+    "subclass.match_forms": 0.8979591836734694,
+    "subclass.label_drift": 0.0,
+    "assertion.jaccard_pref": 0.7945998071359691,
+    "assertion.match_pref": 0.885551798055956,
+    "assertion.match_forms": 0.9395532463872565,
+    "assertion.label_drift": 0.054001448331300494
+   }
+  },
+  "summary": {
+   "paragraph.jaccard": {
+    "mean": 0.9920634920634921,
+    "sd": 0.006873217490352663,
+    "min": 0.9880952380952381,
+    "max": 1.0
+   },
+   "cq.jaccard": {
+    "mean": 0.9305957098212666,
+    "sd": 0.003741067918470654,
+    "min": 0.9271844660194175,
+    "max": 0.934596577017115
+   },
+   "triple.jaccard": {
+    "mean": 0.9365158528122141,
+    "sd": 0.01700620016374517,
+    "min": 0.9173228346456693,
+    "max": 0.9497084548104956
+   },
+   "concept_triple.jaccard": {
+    "mean": 0.8377029282737343,
+    "sd": 0.04306004779087506,
+    "min": 0.7948101874098991,
+    "max": 0.8809283551967709
+   },
+   "cluster_kind.agreement": {
+    "mean": 0.987556750087639,
+    "sd": 0.004090878386426705,
+    "min": 0.9832826747720365,
+    "max": 0.9914357682619648
+   },
+   "cluster_kind.common_share": {
+    "mean": 0.9439045555786718,
+    "sd": 0.010750002580349085,
+    "min": 0.931571495988674,
+    "max": 0.9512893982808023
+   },
+   "class.jaccard_pref": {
+    "mean": 0.9361269903791629,
+    "sd": 0.011363406895185918,
+    "min": 0.9234393404004712,
+    "max": 0.9453681710213777
+   },
+   "class.match_pref": {
+    "mean": 0.9669911912933685,
+    "sd": 0.00608122593509543,
+    "min": 0.9601963184294526,
+    "max": 0.9719227678578084
+   },
+   "class.match_forms": {
+    "mean": 0.9686197026258139,
+    "sd": 0.00745428308467179,
+    "min": 0.9601963184294526,
+    "max": 0.9743647848624762
+   },
+   "class.label_drift": {
+    "mean": 0.0016285113324452742,
+    "sd": 0.0014103323836663511,
+    "min": 0.0,
+    "max": 0.0024435169926679823
+   },
+   "individual.jaccard_pref": {
+    "mean": 0.8412210561385973,
+    "sd": 0.05078174650264631,
+    "min": 0.7833333333333333,
+    "max": 0.8782608695652174
+   },
+   "individual.match_pref": {
+    "mean": 0.9132584526565491,
+    "sd": 0.030451700310503146,
+    "min": 0.8785046728971962,
+    "max": 0.9352653691160079
+   },
+   "individual.match_forms": {
+    "mean": 0.9132584526565491,
+    "sd": 0.030451700310503146,
+    "min": 0.8785046728971962,
+    "max": 0.9352653691160079
+   },
+   "individual.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "object_property.jaccard_pref": {
+    "mean": 0.9036283693635656,
+    "sd": 0.02021294272159662,
+    "min": 0.8809523809523809,
+    "max": 0.9197530864197531
+   },
+   "object_property.match_pref": {
+    "mean": 0.9496034554420967,
+    "sd": 0.01094514828167085,
+    "min": 0.9373096039762706,
+    "max": 0.9582885267598644
+   },
+   "object_property.match_forms": {
+    "mean": 0.9738160256560823,
+    "sd": 0.004495252477289992,
+    "min": 0.9688151354818022,
+    "max": 0.9775208867565556
+   },
+   "object_property.label_drift": {
+    "mean": 0.024212570213985634,
+    "sd": 0.006455176052590797,
+    "min": 0.01923235999669115,
+    "max": 0.03150553150553159
+   },
+   "datatype_property.jaccard_pref": {
+    "mean": 0.8456368101802438,
+    "sd": 0.017101487886329446,
+    "min": 0.8258928571428571,
+    "max": 0.8558139534883721
+   },
+   "datatype_property.match_pref": {
+    "mean": 0.9167039562893834,
+    "sd": 0.009876295898586511,
+    "min": 0.9053003110792055,
+    "max": 0.9225
+   },
+   "datatype_property.match_forms": {
+    "mean": 0.9469526202440776,
+    "sd": 0.006317670026807103,
+    "min": 0.9419358698253171,
+    "max": 0.954047619047619
+   },
+   "datatype_property.label_drift": {
+    "mean": 0.030248663954694128,
+    "sd": 0.0071257279577147895,
+    "min": 0.022562814070351767,
+    "max": 0.036635558746111574
+   },
+   "subclass.jaccard_pref": {
+    "mean": 0.842575464847015,
+    "sd": 0.04304133911232764,
+    "min": 0.8148148148148148,
+    "max": 0.8921568627450981
+   },
+   "subclass.match_pref": {
+    "mean": 0.9143215180809166,
+    "sd": 0.025110632563222476,
+    "min": 0.8979591836734694,
+    "max": 0.943233082706767
+   },
+   "subclass.match_forms": {
+    "mean": 0.9212316505549588,
+    "sd": 0.028912889225081565,
+    "min": 0.8979591836734694,
+    "max": 0.9535982814178303
+   },
+   "subclass.label_drift": {
+    "mean": 0.006910132474042226,
+    "sd": 0.005984350266036381,
+    "min": 0.0,
+    "max": 0.01036519871106334
+   },
+   "assertion.jaccard_pref": {
+    "mean": 0.8360682329274679,
+    "sd": 0.04210798042963359,
+    "min": 0.7945998071359691,
+    "max": 0.8787878787878788
+   },
+   "assertion.match_pref": {
+    "mean": 0.910339571292998,
+    "sd": 0.02497291821875511,
+    "min": 0.885551798055956,
+    "max": 0.9354936055526072
+   },
+   "assertion.match_forms": {
+    "mean": 0.9517635823075015,
+    "sd": 0.012353143181882353,
+    "min": 0.9395532463872565,
+    "max": 0.9642547442394476
+   },
+   "assertion.label_drift": {
+    "mean": 0.0414240110145034,
+    "sd": 0.012620371709774153,
+    "min": 0.028761138686840382,
+    "max": 0.054001448331300494
+   }
+  },
+  "class_core": {
+   "union": 857,
+   "all_runs": 776,
+   "one_run": 36,
+   "all_runs_share": 0.9054842473745625,
+   "one_run_share": 0.042007001166861145
+  },
+  "parent_agreement": {
+   "children_in_all_runs": 85,
+   "same_parents": 85,
+   "share": 1.0
+  }
+ },
+ "ADP": {
+  "documents": {
+   "r0": "2ad9e683-d7a8-4646-957b-747f299d3cc2",
+   "r1": "64b5e379-43f5-4ba9-91d1-a2a124976076",
+   "r2": "7a073cd7-0d1f-443a-933a-f1edb245db05"
+  },
+  "counts": {
+   "r0": {
+    "paragraph_rows": 457,
+    "class": 1162,
+    "individual": 132,
+    "object_property": 196,
+    "datatype_property": 251,
+    "subclass": 165,
+    "assertion": 2370,
+    "class_distinct": 1161,
+    "individual_distinct": 132,
+    "object_property_distinct": 196,
+    "datatype_property_distinct": 251,
+    "subclass_distinct": 165,
+    "assertion_distinct": 2370,
+    "paragraph_set": 457,
+    "cq_set": 2280,
+    "triple_set": 3402,
+    "concept_triple_set": 2383,
+    "cluster_kind_prefs": 2747
+   },
+   "r1": {
+    "paragraph_rows": 457,
+    "class": 1169,
+    "individual": 128,
+    "object_property": 195,
+    "datatype_property": 251,
+    "subclass": 162,
+    "assertion": 2372,
+    "class_distinct": 1168,
+    "individual_distinct": 128,
+    "object_property_distinct": 195,
+    "datatype_property_distinct": 251,
+    "subclass_distinct": 162,
+    "assertion_distinct": 2372,
+    "paragraph_set": 457,
+    "cq_set": 2285,
+    "triple_set": 3414,
+    "concept_triple_set": 2384,
+    "cluster_kind_prefs": 2754
+   },
+   "r2": {
+    "paragraph_rows": 457,
+    "class": 1158,
+    "individual": 129,
+    "object_property": 192,
+    "datatype_property": 255,
+    "subclass": 159,
+    "assertion": 2360,
+    "class_distinct": 1157,
+    "individual_distinct": 129,
+    "object_property_distinct": 192,
+    "datatype_property_distinct": 255,
+    "subclass_distinct": 159,
+    "assertion_distinct": 2360,
+    "paragraph_set": 457,
+    "cq_set": 2266,
+    "triple_set": 3407,
+    "concept_triple_set": 2366,
+    "cluster_kind_prefs": 2731
+   }
+  },
+  "pairs": {
+   "r0-r1": {
+    "paragraph.jaccard": 1.0,
+    "cq.jaccard": 0.9237252423093131,
+    "triple.jaccard": 0.9524491549699227,
+    "concept_triple.jaccard": 0.8327566320645905,
+    "cluster_kind.agreement": 0.9932685115931189,
+    "cluster_kind.common_share": 0.9458790237000354,
+    "class.jaccard_pref": 0.9456975772765246,
+    "class.match_pref": 0.9720998076764245,
+    "class.match_forms": 0.9755347893289913,
+    "class.label_drift": 0.0034349816525668375,
+    "individual.jaccard_pref": 0.8705035971223022,
+    "individual.match_pref": 0.9309895833333333,
+    "individual.match_forms": 0.9309895833333333,
+    "individual.label_drift": 0.0,
+    "object_property.jaccard_pref": 0.9261083743842364,
+    "object_property.match_pref": 0.961643118785976,
+    "object_property.match_forms": 0.9744243851386709,
+    "object_property.label_drift": 0.012781266352694942,
+    "datatype_property.jaccard_pref": 0.953307392996109,
+    "datatype_property.match_pref": 0.9760956175298805,
+    "datatype_property.match_forms": 0.9900398406374502,
+    "datatype_property.label_drift": 0.013944223107569709,
+    "subclass.jaccard_pref": 0.5645933014354066,
+    "subclass.match_pref": 0.7217732884399551,
+    "subclass.match_forms": 0.7401234567901234,
+    "subclass.label_drift": 0.018350168350168228,
+    "assertion.jaccard_pref": 0.8315952105059868,
+    "assertion.match_pref": 0.9080558342405419,
+    "assertion.match_forms": 0.9361031656242662,
+    "assertion.label_drift": 0.028047331383724283
+   },
+   "r0-r2": {
+    "paragraph.jaccard": 1.0,
+    "cq.jaccard": 0.9213863060016906,
+    "triple.jaccard": 0.9628134909195734,
+    "concept_triple.jaccard": 0.724400871459695,
+    "cluster_kind.agreement": 0.9917818453492716,
+    "cluster_kind.common_share": 0.955730096394145,
+    "class.jaccard_pref": 0.9397489539748954,
+    "class.match_pref": 0.9689416255917431,
+    "class.match_forms": 0.9719622237260074,
+    "class.label_drift": 0.003020598134264252,
+    "individual.jaccard_pref": 0.9333333333333333,
+    "individual.match_pref": 0.9656448202959831,
+    "individual.match_forms": 0.9656448202959831,
+    "individual.label_drift": 0.0,
+    "object_property.jaccard_pref": 0.8743961352657005,
+    "object_property.match_pref": 0.9330888605442177,
+    "object_property.match_forms": 0.9743303571428572,
+    "object_property.label_drift": 0.041241496598639515,
+    "datatype_property.jaccard_pref": 0.9166666666666666,
+    "datatype_property.match_pref": 0.956581517068979,
+    "datatype_property.match_forms": 0.9881415514412937,
+    "datatype_property.label_drift": 0.031560034372314694,
+    "subclass.jaccard_pref": 0.6446700507614214,
+    "subclass.match_pref": 0.7842195540308747,
+    "subclass.match_forms": 0.8027444253859348,
+    "subclass.label_drift": 0.01852487135506009,
+    "assertion.jaccard_pref": 0.7212518195050946,
+    "assertion.match_pref": 0.8380587141528999,
+    "assertion.match_forms": 0.9433445970106558,
+    "assertion.label_drift": 0.10528588285775586
+   },
+   "r1-r2": {
+    "paragraph.jaccard": 1.0,
+    "cq.jaccard": 0.9113817723645528,
+    "triple.jaccard": 0.95276266819353,
+    "concept_triple.jaccard": 0.7763649962602842,
+    "cluster_kind.agreement": 0.9940029985007496,
+    "cluster_kind.common_share": 0.9471068512602059,
+    "class.jaccard_pref": 0.9456066945606695,
+    "class.match_pref": 0.9720647695386037,
+    "class.match_forms": 0.9733571559654752,
+    "class.label_drift": 0.0012923864268715723,
+    "individual.jaccard_pref": 0.8897058823529411,
+    "individual.match_pref": 0.9416484980620154,
+    "individual.match_forms": 0.9416484980620154,
+    "individual.label_drift": 0.0,
+    "object_property.jaccard_pref": 0.8970588235294118,
+    "object_property.match_pref": 0.9457932692307692,
+    "object_property.match_forms": 0.9794070512820513,
+    "object_property.label_drift": 0.03361378205128207,
+    "datatype_property.jaccard_pref": 0.9312977099236641,
+    "datatype_property.match_pref": 0.96448714944145,
+    "datatype_property.match_forms": 0.9940863995000391,
+    "datatype_property.label_drift": 0.0295992500585891,
+    "subclass.jaccard_pref": 0.7351351351351352,
+    "subclass.match_pref": 0.8474260423945958,
+    "subclass.match_forms": 0.8474260423945958,
+    "subclass.label_drift": 0.0,
+    "assertion.jaccard_pref": 0.7729486699138254,
+    "assertion.match_pref": 0.8719413639351759,
+    "assertion.match_forms": 0.9575299396918855,
+    "assertion.label_drift": 0.08558857575670964
+   }
+  },
+  "summary": {
+   "paragraph.jaccard": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "cq.jaccard": {
+    "mean": 0.9188311068918521,
+    "sd": 0.006556454410540023,
+    "min": 0.9113817723645528,
+    "max": 0.9237252423093131
+   },
+   "triple.jaccard": {
+    "mean": 0.9560084380276753,
+    "sd": 0.0058954330868470975,
+    "min": 0.9524491549699227,
+    "max": 0.9628134909195734
+   },
+   "concept_triple.jaccard": {
+    "mean": 0.7778408332615232,
+    "sd": 0.05419295420261775,
+    "min": 0.724400871459695,
+    "max": 0.8327566320645905
+   },
+   "cluster_kind.agreement": {
+    "mean": 0.9930177851477133,
+    "sd": 0.0011316042344386161,
+    "min": 0.9917818453492716,
+    "max": 0.9940029985007496
+   },
+   "cluster_kind.common_share": {
+    "mean": 0.9495719904514621,
+    "sd": 0.005368295048742964,
+    "min": 0.9458790237000354,
+    "max": 0.955730096394145
+   },
+   "class.jaccard_pref": {
+    "mean": 0.9436844086040298,
+    "sd": 0.0034085066041437883,
+    "min": 0.9397489539748954,
+    "max": 0.9456975772765246
+   },
+   "class.match_pref": {
+    "mean": 0.9710354009355904,
+    "sd": 0.0018133472669769023,
+    "min": 0.9689416255917431,
+    "max": 0.9720998076764245
+   },
+   "class.match_forms": {
+    "mean": 0.973618056340158,
+    "sd": 0.0018005160374287552,
+    "min": 0.9719622237260074,
+    "max": 0.9755347893289913
+   },
+   "class.label_drift": {
+    "mean": 0.002582655404567554,
+    "sd": 0.001136452353230738,
+    "min": 0.0012923864268715723,
+    "max": 0.0034349816525668375
+   },
+   "individual.jaccard_pref": {
+    "mean": 0.8978476042695256,
+    "sd": 0.03219642316954142,
+    "min": 0.8705035971223022,
+    "max": 0.9333333333333333
+   },
+   "individual.match_pref": {
+    "mean": 0.9460943005637773,
+    "sd": 0.017750217805645552,
+    "min": 0.9309895833333333,
+    "max": 0.9656448202959831
+   },
+   "individual.match_forms": {
+    "mean": 0.9460943005637773,
+    "sd": 0.017750217805645552,
+    "min": 0.9309895833333333,
+    "max": 0.9656448202959831
+   },
+   "individual.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "object_property.jaccard_pref": {
+    "mean": 0.8991877777264495,
+    "sd": 0.02592177179791099,
+    "min": 0.8743961352657005,
+    "max": 0.9261083743842364
+   },
+   "object_property.match_pref": {
+    "mean": 0.946841749520321,
+    "sd": 0.014305974245833068,
+    "min": 0.9330888605442177,
+    "max": 0.961643118785976
+   },
+   "object_property.match_forms": {
+    "mean": 0.9760539311878598,
+    "sd": 0.0029042677374085646,
+    "min": 0.9743303571428572,
+    "max": 0.9794070512820513
+   },
+   "object_property.label_drift": {
+    "mean": 0.029212181667538844,
+    "sd": 0.01473182747885241,
+    "min": 0.012781266352694942,
+    "max": 0.041241496598639515
+   },
+   "datatype_property.jaccard_pref": {
+    "mean": 0.9337572565288133,
+    "sd": 0.01844377221759281,
+    "min": 0.9166666666666666,
+    "max": 0.953307392996109
+   },
+   "datatype_property.match_pref": {
+    "mean": 0.9657214280134365,
+    "sd": 0.009815427239529006,
+    "min": 0.956581517068979,
+    "max": 0.9760956175298805
+   },
+   "datatype_property.match_forms": {
+    "mean": 0.990755930526261,
+    "sd": 0.0030364276966585277,
+    "min": 0.9881415514412937,
+    "max": 0.9940863995000391
+   },
+   "datatype_property.label_drift": {
+    "mean": 0.025034502512824502,
+    "sd": 0.009654371639117795,
+    "min": 0.013944223107569709,
+    "max": 0.031560034372314694
+   },
+   "subclass.jaccard_pref": {
+    "mean": 0.6481328291106544,
+    "sd": 0.08532363321986706,
+    "min": 0.5645933014354066,
+    "max": 0.7351351351351352
+   },
+   "subclass.match_pref": {
+    "mean": 0.7844729616218086,
+    "sd": 0.0628267602670369,
+    "min": 0.7217732884399551,
+    "max": 0.8474260423945958
+   },
+   "subclass.match_forms": {
+    "mean": 0.7967646415235513,
+    "sd": 0.053900645456542565,
+    "min": 0.7401234567901234,
+    "max": 0.8474260423945958
+   },
+   "subclass.label_drift": {
+    "mean": 0.012291679901742772,
+    "sd": 0.010645265444795634,
+    "min": 0.0,
+    "max": 0.01852487135506009
+   },
+   "assertion.jaccard_pref": {
+    "mean": 0.7752652333083023,
+    "sd": 0.055208159124031805,
+    "min": 0.7212518195050946,
+    "max": 0.8315952105059868
+   },
+   "assertion.match_pref": {
+    "mean": 0.8726853041095393,
+    "sd": 0.035004489574599125,
+    "min": 0.8380587141528999,
+    "max": 0.9080558342405419
+   },
+   "assertion.match_forms": {
+    "mean": 0.9456592341089358,
+    "sd": 0.010899303666232594,
+    "min": 0.9361031656242662,
+    "max": 0.9575299396918855
+   },
+   "assertion.label_drift": {
+    "mean": 0.0729739299993966,
+    "sd": 0.04013471594690223,
+    "min": 0.028047331383724283,
+    "max": 0.10528588285775586
+   }
+  },
+  "class_core": {
+   "union": 1212,
+   "all_runs": 1111,
+   "one_run": 49,
+   "all_runs_share": 0.9166666666666666,
+   "one_run_share": 0.040429042904290426
+  },
+  "parent_agreement": {
+   "children_in_all_runs": 146,
+   "same_parents": 108,
+   "share": 0.7397260273972602
+  }
+ },
+ "sen": {
+  "documents": {
+   "r0": "bb9ac645-5cc6-4112-a64f-325b5a0c973f",
+   "r1": "16b68d82-977e-472a-a0cf-3b93c77a73d1",
+   "r2": "031f6ba8-e558-4621-80e0-3bcaa7f9b61e"
+  },
+  "counts": {
+   "r0": {
+    "paragraph_rows": 71,
+    "class": 40,
+    "individual": 14,
+    "object_property": 9,
+    "datatype_property": 24,
+    "subclass": 1,
+    "assertion": 79,
+    "class_distinct": 40,
+    "individual_distinct": 14,
+    "object_property_distinct": 9,
+    "datatype_property_distinct": 24,
+    "subclass_distinct": 1,
+    "assertion_distinct": 79,
+    "paragraph_set": 71,
+    "cq_set": 146,
+    "triple_set": 109,
+    "concept_triple_set": 83,
+    "cluster_kind_prefs": 122
+   },
+   "r1": {
+    "paragraph_rows": 71,
+    "class": 37,
+    "individual": 14,
+    "object_property": 9,
+    "datatype_property": 25,
+    "subclass": 0,
+    "assertion": 77,
+    "class_distinct": 37,
+    "individual_distinct": 14,
+    "object_property_distinct": 9,
+    "datatype_property_distinct": 25,
+    "subclass_distinct": 0,
+    "assertion_distinct": 77,
+    "paragraph_set": 71,
+    "cq_set": 146,
+    "triple_set": 109,
+    "concept_triple_set": 82,
+    "cluster_kind_prefs": 120
+   },
+   "r2": {
+    "paragraph_rows": 71,
+    "class": 40,
+    "individual": 14,
+    "object_property": 9,
+    "datatype_property": 24,
+    "subclass": 1,
+    "assertion": 79,
+    "class_distinct": 40,
+    "individual_distinct": 14,
+    "object_property_distinct": 9,
+    "datatype_property_distinct": 24,
+    "subclass_distinct": 1,
+    "assertion_distinct": 79,
+    "paragraph_set": 71,
+    "cq_set": 147,
+    "triple_set": 109,
+    "concept_triple_set": 83,
+    "cluster_kind_prefs": 122
+   }
+  },
+  "pairs": {
+   "r0-r1": {
+    "paragraph.jaccard": 1.0,
+    "cq.jaccard": 1.0,
+    "triple.jaccard": 0.9464285714285714,
+    "concept_triple.jaccard": 0.9642857142857143,
+    "cluster_kind.agreement": 0.9831932773109243,
+    "cluster_kind.common_share": 0.967479674796748,
+    "class.jaccard_pref": 0.925,
+    "class.match_pref": 0.9625,
+    "class.match_forms": 0.9625,
+    "class.label_drift": 0.0,
+    "individual.jaccard_pref": 1.0,
+    "individual.match_pref": 1.0,
+    "individual.match_forms": 1.0,
+    "individual.label_drift": 0.0,
+    "object_property.jaccard_pref": 1.0,
+    "object_property.match_pref": 1.0,
+    "object_property.match_forms": 1.0,
+    "object_property.label_drift": 0.0,
+    "datatype_property.jaccard_pref": 0.96,
+    "datatype_property.match_pref": 0.98,
+    "datatype_property.match_forms": 0.98,
+    "datatype_property.label_drift": 0.0,
+    "subclass.jaccard_pref": 0.0,
+    "subclass.match_pref": 0.5,
+    "subclass.match_forms": 0.5,
+    "subclass.label_drift": 0.0,
+    "assertion.jaccard_pref": 0.95,
+    "assertion.match_pref": 0.9745191517343417,
+    "assertion.match_forms": 0.9745191517343417,
+    "assertion.label_drift": 0.0
+   },
+   "r0-r2": {
+    "paragraph.jaccard": 1.0,
+    "cq.jaccard": 0.9533333333333334,
+    "triple.jaccard": 0.9818181818181818,
+    "concept_triple.jaccard": 1.0,
+    "cluster_kind.agreement": 1.0,
+    "cluster_kind.common_share": 1.0,
+    "class.jaccard_pref": 1.0,
+    "class.match_pref": 1.0,
+    "class.match_forms": 1.0,
+    "class.label_drift": 0.0,
+    "individual.jaccard_pref": 1.0,
+    "individual.match_pref": 1.0,
+    "individual.match_forms": 1.0,
+    "individual.label_drift": 0.0,
+    "object_property.jaccard_pref": 1.0,
+    "object_property.match_pref": 1.0,
+    "object_property.match_forms": 1.0,
+    "object_property.label_drift": 0.0,
+    "datatype_property.jaccard_pref": 1.0,
+    "datatype_property.match_pref": 1.0,
+    "datatype_property.match_forms": 1.0,
+    "datatype_property.label_drift": 0.0,
+    "subclass.jaccard_pref": 1.0,
+    "subclass.match_pref": 1.0,
+    "subclass.match_forms": 1.0,
+    "subclass.label_drift": 0.0,
+    "assertion.jaccard_pref": 1.0,
+    "assertion.match_pref": 1.0,
+    "assertion.match_forms": 1.0,
+    "assertion.label_drift": 0.0
+   },
+   "r1-r2": {
+    "paragraph.jaccard": 1.0,
+    "cq.jaccard": 0.9533333333333334,
+    "triple.jaccard": 0.963963963963964,
+    "concept_triple.jaccard": 0.9642857142857143,
+    "cluster_kind.agreement": 0.9831932773109243,
+    "cluster_kind.common_share": 0.967479674796748,
+    "class.jaccard_pref": 0.925,
+    "class.match_pref": 0.9625,
+    "class.match_forms": 0.9625,
+    "class.label_drift": 0.0,
+    "individual.jaccard_pref": 1.0,
+    "individual.match_pref": 1.0,
+    "individual.match_forms": 1.0,
+    "individual.label_drift": 0.0,
+    "object_property.jaccard_pref": 1.0,
+    "object_property.match_pref": 1.0,
+    "object_property.match_forms": 1.0,
+    "object_property.label_drift": 0.0,
+    "datatype_property.jaccard_pref": 0.96,
+    "datatype_property.match_pref": 0.98,
+    "datatype_property.match_forms": 0.98,
+    "datatype_property.label_drift": 0.0,
+    "subclass.jaccard_pref": 0.0,
+    "subclass.match_pref": 0.5,
+    "subclass.match_forms": 0.5,
+    "subclass.label_drift": 0.0,
+    "assertion.jaccard_pref": 0.95,
+    "assertion.match_pref": 0.9745191517343417,
+    "assertion.match_forms": 0.9745191517343417,
+    "assertion.label_drift": 0.0
+   }
+  },
+  "summary": {
+   "paragraph.jaccard": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "cq.jaccard": {
+    "mean": 0.9688888888888889,
+    "sd": 0.026943012562182518,
+    "min": 0.9533333333333334,
+    "max": 1.0
+   },
+   "triple.jaccard": {
+    "mean": 0.964070239070239,
+    "sd": 0.01769504455153379,
+    "min": 0.9464285714285714,
+    "max": 0.9818181818181818
+   },
+   "concept_triple.jaccard": {
+    "mean": 0.9761904761904762,
+    "sd": 0.020619652471058052,
+    "min": 0.9642857142857143,
+    "max": 1.0
+   },
+   "cluster_kind.agreement": {
+    "mean": 0.9887955182072828,
+    "sd": 0.009703365868733235,
+    "min": 0.9831932773109243,
+    "max": 1.0
+   },
+   "cluster_kind.common_share": {
+    "mean": 0.978319783197832,
+    "sd": 0.018775618510231705,
+    "min": 0.967479674796748,
+    "max": 1.0
+   },
+   "class.jaccard_pref": {
+    "mean": 0.9500000000000001,
+    "sd": 0.043301270189221905,
+    "min": 0.925,
+    "max": 1.0
+   },
+   "class.match_pref": {
+    "mean": 0.975,
+    "sd": 0.021650635094610952,
+    "min": 0.9625,
+    "max": 1.0
+   },
+   "class.match_forms": {
+    "mean": 0.975,
+    "sd": 0.021650635094610952,
+    "min": 0.9625,
+    "max": 1.0
+   },
+   "class.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "individual.jaccard_pref": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "individual.match_pref": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "individual.match_forms": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "individual.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "object_property.jaccard_pref": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "object_property.match_pref": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "object_property.match_forms": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "object_property.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "datatype_property.jaccard_pref": {
+    "mean": 0.9733333333333333,
+    "sd": 0.023094010767585053,
+    "min": 0.96,
+    "max": 1.0
+   },
+   "datatype_property.match_pref": {
+    "mean": 0.9866666666666667,
+    "sd": 0.011547005383792526,
+    "min": 0.98,
+    "max": 1.0
+   },
+   "datatype_property.match_forms": {
+    "mean": 0.9866666666666667,
+    "sd": 0.011547005383792526,
+    "min": 0.98,
+    "max": 1.0
+   },
+   "datatype_property.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "subclass.jaccard_pref": {
+    "mean": 0.3333333333333333,
+    "sd": 0.5773502691896257,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "subclass.match_pref": {
+    "mean": 0.6666666666666666,
+    "sd": 0.28867513459481287,
+    "min": 0.5,
+    "max": 1.0
+   },
+   "subclass.match_forms": {
+    "mean": 0.6666666666666666,
+    "sd": 0.28867513459481287,
+    "min": 0.5,
+    "max": 1.0
+   },
+   "subclass.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "assertion.jaccard_pref": {
+    "mean": 0.9666666666666667,
+    "sd": 0.028867513459481315,
+    "min": 0.95,
+    "max": 1.0
+   },
+   "assertion.match_pref": {
+    "mean": 0.9830127678228945,
+    "sd": 0.014711374605357845,
+    "min": 0.9745191517343417,
+    "max": 1.0
+   },
+   "assertion.match_forms": {
+    "mean": 0.9830127678228945,
+    "sd": 0.014711374605357845,
+    "min": 0.9745191517343417,
+    "max": 1.0
+   },
+   "assertion.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "class_core": {
+   "union": 40,
+   "all_runs": 37,
+   "one_run": 0,
+   "all_runs_share": 0.925,
+   "one_run_share": 0.0
+  },
+  "parent_agreement": {
+   "children_in_all_runs": 0,
+   "same_parents": 0,
+   "share": 0.0
+  }
+ },
+ "equi": {
+  "documents": {
+   "r0": "9fd9a499-f280-41f2-ae02-11f903bca056",
+   "r1": "f4389cd7-6b4c-4bab-a509-b6c9758c2d15",
+   "r2": "c3c7a670-4a4b-48af-8560-76d32879ebf9"
+  },
+  "counts": {
+   "r0": {
+    "paragraph_rows": 58,
+    "class": 47,
+    "individual": 11,
+    "object_property": 13,
+    "datatype_property": 23,
+    "subclass": 2,
+    "assertion": 95,
+    "class_distinct": 47,
+    "individual_distinct": 11,
+    "object_property_distinct": 13,
+    "datatype_property_distinct": 23,
+    "subclass_distinct": 2,
+    "assertion_distinct": 95,
+    "paragraph_set": 58,
+    "cq_set": 147,
+    "triple_set": 131,
+    "concept_triple_set": 100,
+    "cluster_kind_prefs": 144
+   },
+   "r1": {
+    "paragraph_rows": 58,
+    "class": 47,
+    "individual": 11,
+    "object_property": 14,
+    "datatype_property": 24,
+    "subclass": 2,
+    "assertion": 94,
+    "class_distinct": 47,
+    "individual_distinct": 11,
+    "object_property_distinct": 14,
+    "datatype_property_distinct": 24,
+    "subclass_distinct": 2,
+    "assertion_distinct": 94,
+    "paragraph_set": 58,
+    "cq_set": 148,
+    "triple_set": 132,
+    "concept_triple_set": 99,
+    "cluster_kind_prefs": 142
+   },
+   "r2": {
+    "paragraph_rows": 58,
+    "class": 47,
+    "individual": 11,
+    "object_property": 13,
+    "datatype_property": 23,
+    "subclass": 2,
+    "assertion": 97,
+    "class_distinct": 47,
+    "individual_distinct": 11,
+    "object_property_distinct": 13,
+    "datatype_property_distinct": 23,
+    "subclass_distinct": 2,
+    "assertion_distinct": 97,
+    "paragraph_set": 58,
+    "cq_set": 147,
+    "triple_set": 131,
+    "concept_triple_set": 102,
+    "cluster_kind_prefs": 146
+   }
+  },
+  "pairs": {
+   "r0-r1": {
+    "paragraph.jaccard": 1.0,
+    "cq.jaccard": 0.9798657718120806,
+    "triple.jaccard": 0.9481481481481482,
+    "concept_triple.jaccard": 0.9320388349514563,
+    "cluster_kind.agreement": 0.9928057553956835,
+    "cluster_kind.common_share": 0.9455782312925171,
+    "class.jaccard_pref": 0.9583333333333334,
+    "class.match_pref": 0.9787234042553191,
+    "class.match_forms": 0.9787234042553191,
+    "class.label_drift": 0.0,
+    "individual.jaccard_pref": 1.0,
+    "individual.match_pref": 1.0,
+    "individual.match_forms": 1.0,
+    "individual.label_drift": 0.0,
+    "object_property.jaccard_pref": 0.9285714285714286,
+    "object_property.match_pref": 0.9642857142857143,
+    "object_property.match_forms": 0.9642857142857143,
+    "object_property.label_drift": 0.0,
+    "datatype_property.jaccard_pref": 0.9583333333333334,
+    "datatype_property.match_pref": 0.9791666666666667,
+    "datatype_property.match_forms": 0.9791666666666667,
+    "datatype_property.label_drift": 0.0,
+    "subclass.jaccard_pref": 1.0,
+    "subclass.match_pref": 1.0,
+    "subclass.match_forms": 1.0,
+    "subclass.label_drift": 0.0,
+    "assertion.jaccard_pref": 0.9285714285714286,
+    "assertion.match_pref": 0.9629899216125419,
+    "assertion.match_forms": 0.9629899216125419,
+    "assertion.label_drift": 0.0
+   },
+   "r0-r2": {
+    "paragraph.jaccard": 1.0,
+    "cq.jaccard": 1.0,
+    "triple.jaccard": 0.9699248120300752,
+    "concept_triple.jaccard": 0.9423076923076923,
+    "cluster_kind.agreement": 1.0,
+    "cluster_kind.common_share": 0.9594594594594594,
+    "class.jaccard_pref": 0.9583333333333334,
+    "class.match_pref": 0.9787234042553191,
+    "class.match_forms": 0.9787234042553191,
+    "class.label_drift": 0.0,
+    "individual.jaccard_pref": 0.8333333333333334,
+    "individual.match_pref": 0.9090909090909091,
+    "individual.match_forms": 0.9090909090909091,
+    "individual.label_drift": 0.0,
+    "object_property.jaccard_pref": 1.0,
+    "object_property.match_pref": 1.0,
+    "object_property.match_forms": 1.0,
+    "object_property.label_drift": 0.0,
+    "datatype_property.jaccard_pref": 1.0,
+    "datatype_property.match_pref": 1.0,
+    "datatype_property.match_forms": 1.0,
+    "datatype_property.label_drift": 0.0,
+    "subclass.jaccard_pref": 1.0,
+    "subclass.match_pref": 1.0,
+    "subclass.match_forms": 1.0,
+    "subclass.label_drift": 0.0,
+    "assertion.jaccard_pref": 0.9393939393939394,
+    "assertion.match_pref": 0.9688551275094954,
+    "assertion.match_forms": 0.9688551275094954,
+    "assertion.label_drift": 0.0
+   },
+   "r1-r2": {
+    "paragraph.jaccard": 1.0,
+    "cq.jaccard": 0.9798657718120806,
+    "triple.jaccard": 0.9197080291970803,
+    "concept_triple.jaccard": 0.8785046728971962,
+    "cluster_kind.agreement": 0.9927007299270073,
+    "cluster_kind.common_share": 0.9072847682119205,
+    "class.jaccard_pref": 0.9183673469387755,
+    "class.match_pref": 0.9574468085106383,
+    "class.match_forms": 0.9574468085106383,
+    "class.label_drift": 0.0,
+    "individual.jaccard_pref": 0.8333333333333334,
+    "individual.match_pref": 0.9090909090909091,
+    "individual.match_forms": 0.9090909090909091,
+    "individual.label_drift": 0.0,
+    "object_property.jaccard_pref": 0.9285714285714286,
+    "object_property.match_pref": 0.9642857142857143,
+    "object_property.match_forms": 0.9642857142857143,
+    "object_property.label_drift": 0.0,
+    "datatype_property.jaccard_pref": 0.9583333333333334,
+    "datatype_property.match_pref": 0.9791666666666667,
+    "datatype_property.match_forms": 0.9791666666666667,
+    "datatype_property.label_drift": 0.0,
+    "subclass.jaccard_pref": 1.0,
+    "subclass.match_pref": 1.0,
+    "subclass.match_forms": 1.0,
+    "subclass.label_drift": 0.0,
+    "assertion.jaccard_pref": 0.8725490196078431,
+    "assertion.match_pref": 0.932167141917087,
+    "assertion.match_forms": 0.932167141917087,
+    "assertion.label_drift": 0.0
+   }
+  },
+  "summary": {
+   "paragraph.jaccard": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "cq.jaccard": {
+    "mean": 0.9865771812080537,
+    "sd": 0.011624502064220636,
+    "min": 0.9798657718120806,
+    "max": 1.0
+   },
+   "triple.jaccard": {
+    "mean": 0.9459269964584346,
+    "sd": 0.025181966874046623,
+    "min": 0.9197080291970803,
+    "max": 0.9699248120300752
+   },
+   "concept_triple.jaccard": {
+    "mean": 0.9176170667187816,
+    "sd": 0.03425925963432037,
+    "min": 0.8785046728971962,
+    "max": 0.9423076923076923
+   },
+   "cluster_kind.agreement": {
+    "mean": 0.9951688284408969,
+    "sd": 0.004184246833347958,
+    "min": 0.9927007299270073,
+    "max": 1.0
+   },
+   "cluster_kind.common_share": {
+    "mean": 0.9374408196546323,
+    "sd": 0.02702244812775649,
+    "min": 0.9072847682119205,
+    "max": 0.9594594594594594
+   },
+   "class.jaccard_pref": {
+    "mean": 0.9450113378684808,
+    "sd": 0.02307437300332689,
+    "min": 0.9183673469387755,
+    "max": 0.9583333333333334
+   },
+   "class.match_pref": {
+    "mean": 0.9716312056737588,
+    "sd": 0.012284048280630289,
+    "min": 0.9574468085106383,
+    "max": 0.9787234042553191
+   },
+   "class.match_forms": {
+    "mean": 0.9716312056737588,
+    "sd": 0.012284048280630289,
+    "min": 0.9574468085106383,
+    "max": 0.9787234042553191
+   },
+   "class.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "individual.jaccard_pref": {
+    "mean": 0.888888888888889,
+    "sd": 0.0962250448649376,
+    "min": 0.8333333333333334,
+    "max": 1.0
+   },
+   "individual.match_pref": {
+    "mean": 0.9393939393939393,
+    "sd": 0.05248638810814781,
+    "min": 0.9090909090909091,
+    "max": 1.0
+   },
+   "individual.match_forms": {
+    "mean": 0.9393939393939393,
+    "sd": 0.05248638810814781,
+    "min": 0.9090909090909091,
+    "max": 1.0
+   },
+   "individual.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "object_property.jaccard_pref": {
+    "mean": 0.9523809523809524,
+    "sd": 0.041239304942116105,
+    "min": 0.9285714285714286,
+    "max": 1.0
+   },
+   "object_property.match_pref": {
+    "mean": 0.9761904761904762,
+    "sd": 0.020619652471058052,
+    "min": 0.9642857142857143,
+    "max": 1.0
+   },
+   "object_property.match_forms": {
+    "mean": 0.9761904761904762,
+    "sd": 0.020619652471058052,
+    "min": 0.9642857142857143,
+    "max": 1.0
+   },
+   "object_property.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "datatype_property.jaccard_pref": {
+    "mean": 0.9722222222222222,
+    "sd": 0.024056261216234387,
+    "min": 0.9583333333333334,
+    "max": 1.0
+   },
+   "datatype_property.match_pref": {
+    "mean": 0.9861111111111112,
+    "sd": 0.01202813060811716,
+    "min": 0.9791666666666667,
+    "max": 1.0
+   },
+   "datatype_property.match_forms": {
+    "mean": 0.9861111111111112,
+    "sd": 0.01202813060811716,
+    "min": 0.9791666666666667,
+    "max": 1.0
+   },
+   "datatype_property.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "subclass.jaccard_pref": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "subclass.match_pref": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "subclass.match_forms": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "subclass.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "assertion.jaccard_pref": {
+    "mean": 0.913504795857737,
+    "sd": 0.03587914981293972,
+    "min": 0.8725490196078431,
+    "max": 0.9393939393939394
+   },
+   "assertion.match_pref": {
+    "mean": 0.9546707303463748,
+    "sd": 0.019708089181843448,
+    "min": 0.932167141917087,
+    "max": 0.9688551275094954
+   },
+   "assertion.match_forms": {
+    "mean": 0.9546707303463748,
+    "sd": 0.019708089181843448,
+    "min": 0.932167141917087,
+    "max": 0.9688551275094954
+   },
+   "assertion.label_drift": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "class_core": {
+   "union": 49,
+   "all_runs": 45,
+   "one_run": 2,
+   "all_runs_share": 0.9183673469387755,
+   "one_run_share": 0.04081632653061224
+  },
+  "parent_agreement": {
+   "children_in_all_runs": 2,
+   "same_parents": 2,
+   "share": 1.0
+  }
+ }
+}

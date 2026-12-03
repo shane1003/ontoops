@@ -1,0 +1,1273 @@
+@prefix od: <http://ontoops.local/equi/r1/> .
+@prefix ontoops: <http://ontoops.local/ns/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+od:0469b3db-bef5-461b-9bf7-d7032edca2a3 a rdf:Statement ;
+    rdf:object "right to contest claim" ;
+    rdf:predicate od:c6821d4b-b8f9-4490-9b91-f0de1184e1c4 ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0ce9a1bd-2ee5-4d12-9c43-ef0bf77fc36b .
+
+od:04b215a2-fd34-4f02-814b-a21c735ba987 a rdf:Statement ;
+    rdf:object "received" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:6a1605cb-0eb4-403f-82a3-f5de7d8e69f1 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960 .
+
+od:056e2ef8-f88e-4ed3-84c7-5714878b1c34 a rdf:Statement ;
+    rdf:object "to Company at its Administrative Office" ;
+    rdf:predicate od:8c738f7e-0e84-42d5-9874-b0109cb0dfc8 ;
+    rdf:subject od:5bdd0643-7c2f-4663-82a0-58b94b0f2e6c ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:6be98bf3-1ecb-4d3d-9d5c-e3566d59c0cf .
+
+od:057a0360-923d-4419-b33a-ec5cfc0e888f a rdf:Statement ;
+    rdf:object "date of reinstatement" ;
+    rdf:predicate od:5e5331cd-7d13-425b-a39d-18fff2150660 ;
+    rdf:subject od:795817c2-6a2e-4ef9-86a0-a0242fdfa5a2 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:dc58d6aa-df3c-46d7-94d8-c44a3c7ea6d2 .
+
+od:08c5db3d-3e39-45db-80ad-ae6abcead67c a rdf:Statement ;
+    rdf:object "underwriting class of Insured" ;
+    rdf:predicate od:4a278a06-0c5c-4e3d-8a43-4b06675508a2 ;
+    rdf:subject od:bec5b15b-116f-4686-a9de-f5da45d444a1 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:c65b0636-c30f-436e-9266-83ab57dbee40 .
+
+od:0a8c28b2-d8d0-4a53-b24c-48a51fd659d4 a rdf:Statement ;
+    rdf:object "last known address of the Policy Owner as reflected in its records" ;
+    rdf:predicate od:4891e57f-16b1-475a-879f-b8bdbe43db00 ;
+    rdf:subject od:44aed8f5-25ae-485c-b0d4-ed3a5699d865 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:7513a269-9383-4fca-ac19-d584b76c7b27 .
+
+od:0c206448-8965-4abd-9877-df50108de823 a rdf:Statement ;
+    rdf:object "subordinate to those of any such beneficiary" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:5d20f432-2246-4f33-8791-75949a5a0ff6 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:852f4639-aed9-4e02-af11-4cc7565393b3 .
+
+od:0eaf5808-3086-47f8-800c-1cf0cd5d2202 a rdf:Statement ;
+    rdf:object "electing optional forms of benefits" ;
+    rdf:predicate od:57fbd65f-205b-470c-9aac-f19d62c80d50 ;
+    rdf:subject od:d0d1f4a0-32c5-4b9a-bc2e-686c5f0b7e56 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:55486b65-087f-40f8-a0b3-3f3c00befef7 .
+
+od:0fc09172-3f81-40ff-8d15-9db8e7f767e0 a rdf:Statement ;
+    rdf:object "amount Policy Owner must pay to keep this Policy in force" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:5bdd0643-7c2f-4663-82a0-58b94b0f2e6c ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:dbd84276-e24b-4a32-878c-7443746ee394 .
+
+od:10d8833f-47f8-4489-8f09-913e32dbfac9 a rdf:Statement ;
+    rdf:object "person who owns and controls all rights under this Policy" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:affbab7a-b176-4c49-abed-0b96e9ae350c ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:428a1722-59b2-4358-a029-508e4dd7be0e .
+
+od:155c8b58-d5bf-4411-9972-a3624f54d6ff a rdf:Statement ;
+    rdf:object od:0a47d37a-ff50-4c7c-a26b-0cffb443dbe9 ;
+    rdf:predicate od:b2366cce-a228-4b1c-a53e-0e819caa6c97 ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ded11506-eba8-470f-8a1c-2197dfb33b20 .
+
+od:16cb4acf-e8d6-4f61-887b-627effe575e8 a rdf:Statement ;
+    rdf:object od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    rdf:predicate od:5267d73d-82d2-496f-990a-d37c5ab98fe8 ;
+    rdf:subject od:d88179a3-d4f7-420d-864b-be82a2413b31 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:575ca08f-5891-4a2d-b336-84dccc6b4704 .
+
+od:18b865a1-624d-46ba-a6fa-f19d48231c18 a rdf:Statement ;
+    rdf:object "individual named on the Policy Specifications as the Insured Person" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:cb84c6b7-3f9a-4454-94dd-4e335106afd8 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:da8514c1-5305-455b-9a34-befb9d711cc0 .
+
+od:1951d470-1ff7-423f-a12c-dd6186a93470 a rdf:Statement ;
+    rdf:object "anew from the date of reinstatement" ;
+    rdf:predicate od:5e5331cd-7d13-425b-a39d-18fff2150660 ;
+    rdf:subject od:db614b0a-fe41-4292-a322-31b2dcdb4d55 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:2d7ceea2-3bee-4b95-9399-7f69c1389a8f .
+
+od:1b8b789e-93a1-4eaa-b7ec-30c558aa1bab a rdf:Statement ;
+    rdf:object od:f5e8ec06-b731-465d-9514-1ba0b3786aeb ;
+    rdf:predicate od:680c8b6c-45ad-4cc7-ba23-5ee9ce9f4a38 ;
+    rdf:subject od:d88179a3-d4f7-420d-864b-be82a2413b31 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:575ca08f-5891-4a2d-b336-84dccc6b4704 .
+
+od:1c9f62ae-0dc2-40f8-af97-34dd531acacf a rdf:Statement ;
+    rdf:object "Male" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:41c56fa5-4c71-47d9-860e-d67e53867cb2 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:e5d6a806-63e6-4782-b72e-02b26296e382 .
+
+od:20f30e29-b1c4-4c29-8581-bd192c39785c a rdf:Statement ;
+    rdf:object "equal shares" ;
+    rdf:predicate od:8c738f7e-0e84-42d5-9874-b0109cb0dfc8 ;
+    rdf:subject od:bf74b884-d655-4e72-9da7-1423c839c28a ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:575ca08f-5891-4a2d-b336-84dccc6b4704 .
+
+od:22b7fc30-7c3f-4a3a-9849-f3028b499b64 a rdf:Statement ;
+    rdf:object od:bf74b884-d655-4e72-9da7-1423c839c28a ;
+    rdf:predicate rdfs:subClassOf ;
+    rdf:subject od:52da5e14-20d6-40d1-8263-a7a3e360ef3d ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 .
+
+od:23c0348a-4160-4033-8caa-d00b236a82fe a rdf:Statement ;
+    rdf:object "as of date request is signed" ;
+    rdf:predicate od:70492bda-de79-4188-85c6-fb4f15686580 ;
+    rdf:subject od:9e7e8f55-6828-4ed2-a6ed-9c8989712550 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:8a01edff-b2b2-434c-83fe-4b3cc26da8ed .
+
+od:23d0516c-3f2a-4631-9dca-2774a9327932 a rdf:Statement ;
+    rdf:object "amount premium paid would have purchased at correct age and sex" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:9b8bd8f8-d401-44f7-bb42-e302cd12cb20 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:81f6fa85-6e82-4b61-8775-05cf28da0c32 .
+
+od:2a37b3c7-fe86-4e67-9b62-505e336b52e1 a rdf:Statement ;
+    rdf:object "termination of the Policy due to nonpayment of premiums after the grace period" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:009a0021-c8b1-473a-bb1f-2c38a13f4f95 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0871d36a-7dcb-4140-8ece-a3e4cdc6376a .
+
+od:2d1ce3e5-25ac-430b-b6df-f0adf38c94cd a rdf:Statement ;
+    rdf:object "Company’s receipt and recording of such notice" ;
+    rdf:predicate od:70492bda-de79-4188-85c6-fb4f15686580 ;
+    rdf:subject od:b32e9787-74de-4578-984f-a4bee89cb3d9 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:852f4639-aed9-4e02-af11-4cc7565393b3 .
+
+od:2e456b62-692a-4e35-9d22-b98ee36ce7ce a rdf:Statement ;
+    rdf:object "periodic statements or confirmations of coverage" ;
+    rdf:predicate od:8c14c77f-b4d4-4f08-827b-739f1c94d417 ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:59c8fff2-c563-41ff-b300-3634154e2410 .
+
+od:2ea9616d-c0fc-4514-9e0b-812b75a7630d a rdf:Statement ;
+    rdf:object "full force and effect" ;
+    rdf:predicate od:d9233c7e-aa60-4b98-bd93-d021bba8f73f ;
+    rdf:subject od:e11b4e78-0703-491f-87ea-e2922c19d199 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:d910f5ed-fb31-460a-a0f9-69e4008f2e9c .
+
+od:2f4f760b-a328-4ce2-b689-2e5a3c35610d a rdf:Statement ;
+    rdf:object od:0a47d37a-ff50-4c7c-a26b-0cffb443dbe9 ;
+    rdf:predicate od:55b95713-c797-467f-8660-5ff963e25ae7 ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ded11506-eba8-470f-8a1c-2197dfb33b20 .
+
+od:300bf206-190a-47ab-b1c8-37685f45ec38 a rdf:Statement ;
+    rdf:object "complete agreement between the parties" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:ef4f3695-f806-4a9e-950d-d4ba8eb1becd ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:f7ee4eac-e1ef-466d-b274-aef072d4ce6c .
+
+od:31af441d-4371-425c-94ec-f5fd67d64476 a rdf:Statement ;
+    rdf:object "allowed for the payment of each premium after the first" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:d946df6f-fbe3-4c76-b148-52465e73b165 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:9d0cf796-112e-439c-bdf8-757d86006c84 .
+
+od:3482c748-eb21-404f-985c-87a67dce1b0b a rdf:Statement ;
+    rdf:object "validity of the Policy" ;
+    rdf:predicate od:bb9f70a8-8c01-4962-a292-bffe53044b53 ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:53d455bf-5ff2-4894-8279-ff3a810d951e .
+
+od:413e1d18-1e55-4193-96ac-ae5f05f1ce87 a rdf:Statement ;
+    rdf:object od:900e8324-933d-4eb2-b5cf-0118d499ab82 ;
+    rdf:predicate od:05b69fb7-caf7-409d-ac8c-03639fce359f ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:65d4a477-5db9-4175-809a-1e5df270907c .
+
+od:43dcc760-1c3f-40b4-9f02-700349263b5c a rdf:Statement ;
+    rdf:object "incorporated into this Policy" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:a81fd098-322c-4fe1-bb3f-966eb74b2d62 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ca098094-cce2-43c9-985a-d90cc6f8db11 .
+
+od:4522c87e-b238-4540-9676-97a982068961 a rdf:Statement ;
+    rdf:object "resolved in court of competent jurisdiction located in State of New York" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:5af5050b-737e-4161-b17a-9a9bb7e326b9 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:5630f9d7-7fbb-4db7-9c0a-67c06f6ba45b .
+
+od:47c61e94-e338-43b5-9bb6-8fa6098be576 a rdf:Statement ;
+    rdf:object "payable in advance on or before due date shown in Policy Specifications" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:5bdd0643-7c2f-4663-82a0-58b94b0f2e6c ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:6be98bf3-1ecb-4d3d-9d5c-e3566d59c0cf .
+
+od:48ca2f82-a458-44ef-af18-ca68f9e6b847 a rdf:Statement ;
+    rdf:object "binding on all parties with an interest in the Policy" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:8d99636e-bf3f-4986-ad87-bfbe2bb6b521 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:55486b65-087f-40f8-a0b3-3f3c00befef7 .
+
+od:4b709bb7-aa56-430d-ad70-834f3ebbba38 a rdf:Statement ;
+    rdf:object od:affbab7a-b176-4c49-abed-0b96e9ae350c ;
+    rdf:predicate od:eb5d87eb-bb91-4603-8d3c-9345d9069508 ;
+    rdf:subject od:38076896-fd58-4854-a67d-f31dfd072e42 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:17fddf69-82c9-4692-9af0-6e040c0093d1 .
+
+od:4dc1e6c1-14ae-4a67-9e0d-2d87f88d480c a rdf:Statement ;
+    rdf:object "exercise of certain rights under the Policy" ;
+    rdf:predicate od:9b299d5f-da57-4c1a-94b6-67ba89ba2adc ;
+    rdf:subject od:b32e9787-74de-4578-984f-a4bee89cb3d9 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:852f4639-aed9-4e02-af11-4cc7565393b3 .
+
+od:4e2b1bd8-5a59-412d-8e29-daa8d9a7d52b a rdf:Statement ;
+    rdf:object "Nonparticipating" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:ef4f3695-f806-4a9e-950d-d4ba8eb1becd ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:c65b0636-c30f-436e-9266-83ab57dbee40 .
+
+od:5216e39f-835b-4b59-8519-3f1a05f178ed a rdf:Statement ;
+    rdf:object "yearly anniversary of Policy's Issue Date" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:7a6a61d2-b035-4e97-b91a-9b465a32a9ae ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:58d285b1-a1af-4887-b661-4a1dace019c3 .
+
+od:549d2f76-ff0b-405d-89ac-b7c89aa7c2fd a rdf:Statement ;
+    rdf:object "date of reinstatement" ;
+    rdf:predicate od:5c542e60-0eb1-4301-bcab-1c76b789b217 ;
+    rdf:subject od:795817c2-6a2e-4ef9-86a0-a0242fdfa5a2 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:2d7ceea2-3bee-4b95-9399-7f69c1389a8f .
+
+od:559b7f35-73ff-41aa-8a15-fe69a4d125cf a rdf:Statement ;
+    rdf:object "31-day period after a premium due date during which the Policy remains in force" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:9e706c68-8d45-4da9-af8f-e503db2b6ca1 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0871d36a-7dcb-4140-8ece-a3e4cdc6376a .
+
+od:5d326fc2-2970-46b0-92cf-ab1e834b026e a rdf:Statement ;
+    rdf:object od:a6b66781-6cd5-443f-9ed6-5b5bdf710a31 ;
+    rdf:predicate od:05b69fb7-caf7-409d-ac8c-03639fce359f ;
+    rdf:subject od:affbab7a-b176-4c49-abed-0b96e9ae350c ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:3f1118d3-e87c-452f-98a0-267fe435f779,
+        od:bf06fe6b-7c6e-4fd3-8af1-24ffe5b02ff5 .
+
+od:611ea31e-a6db-4550-9ac4-69f093c53734 a rdf:Statement ;
+    rdf:object "in force" ;
+    rdf:predicate od:d9233c7e-aa60-4b98-bd93-d021bba8f73f ;
+    rdf:subject od:ef4f3695-f806-4a9e-950d-d4ba8eb1becd ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:9d0cf796-112e-439c-bdf8-757d86006c84 .
+
+od:6257c7f0-ec5a-45e1-a3f9-89bc7abb656a a rdf:Statement ;
+    rdf:object "representations and not warranties" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:356bca4b-0ec6-40c3-90f2-39b0c22b6fc4 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ea77b1a4-6c66-4396-bf46-f1f223beef75 .
+
+od:6ab50f63-1a1d-4b12-9dd5-f215165a946d a rdf:Statement ;
+    rdf:object "null" ;
+    rdf:predicate od:e3e02ce8-eea9-45ff-9469-b4ebf6fb3dc9 ;
+    rdf:subject od:5bdd0643-7c2f-4663-82a0-58b94b0f2e6c ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:81f6fa85-6e82-4b61-8775-05cf28da0c32 .
+
+od:6cb1c1b9-0161-4ef2-8e1a-a3e32d372d2a a rdf:Statement ;
+    rdf:object "person(s) designated to receive death benefit proceeds" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:2d625bbc-7414-43e2-959e-d3cf5f59695e ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:6887c3b6-efa1-4404-9a25-a36ec9dbab94 .
+
+od:7eeb1a00-4c35-408b-8905-9675361cacaa a rdf:Statement ;
+    rdf:object "submitted" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:fd453e94-1c02-49b2-a3ec-563caf4efb16 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960 .
+
+od:7f29b448-1af3-47d2-8ef4-b6f918a8c4c7 a rdf:Statement ;
+    rdf:object "in full force" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:ef4f3695-f806-4a9e-950d-d4ba8eb1becd ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:2d7ceea2-3bee-4b95-9399-7f69c1389a8f .
+
+od:82c70c35-0863-4710-8d45-643d20342663 a rdf:Statement ;
+    rdf:object "two-year period" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:99b014d4-7c54-4ba8-bae8-db88c6bef8bb ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:fbd51f07-c876-4d28-bbf1-37d6a192bb6c .
+
+od:83b9c3a0-3432-4235-8e93-e4b0fb55d69e a rdf:Statement ;
+    rdf:object "claims purposes" ;
+    rdf:predicate od:6683e596-f66b-4c5c-88f8-dcdfff5d4dcb ;
+    rdf:subject od:e345c8d9-26c0-4c9b-b4b8-c9f2acf4f213 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ded11506-eba8-470f-8a1c-2197dfb33b20 .
+
+od:83e1e1d2-c151-48c2-b326-c22e42dba250 a rdf:Statement ;
+    rdf:object "Policy Owner’s estate" ;
+    rdf:predicate od:8e9a9894-11c7-40db-9ed4-e735b5d4f78c ;
+    rdf:subject od:bf74b884-d655-4e72-9da7-1423c839c28a ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:c8e2104c-b7c4-462f-b197-891820f577ef .
+
+od:8532c9c5-31e0-458e-92ba-7b74d3418dd9 a rdf:Statement ;
+    rdf:object "confidential" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:e345c8d9-26c0-4c9b-b4b8-c9f2acf4f213 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ded11506-eba8-470f-8a1c-2197dfb33b20 .
+
+od:8cf7544c-4047-4fcc-b383-6257f01ebaf5 a rdf:Statement ;
+    rdf:object "process of restoring lapsed Policy to active status" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:aa8cadf0-b343-4ea0-9368-1bbddf47afc2 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:1e9457e8-6ce3-4cee-8526-07cfc9b875ec .
+
+od:8d813829-d7fc-4b77-bda5-c3b11f18fcbf a rdf:Statement ;
+    rdf:object od:6456111c-c440-4126-bd51-a723554d0140 ;
+    rdf:predicate od:38b257db-0fd9-4c44-943e-e5347eaec16a ;
+    rdf:subject od:dd2c6dfc-06d2-44c6-ace2-0f45035c5df8 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ea77b1a4-6c66-4396-bf46-f1f223beef75 .
+
+od:9020c20e-8537-45ea-9133-1611eb7f7e55 a rdf:Statement ;
+    rdf:object "Insured’s estate" ;
+    rdf:predicate od:fbf280a8-d88b-4673-9d12-b79d2d6fc0ef ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:434b5719-d858-4098-a232-bc97de7ae3f3 .
+
+od:92b33ef5-fd21-4a4a-b594-bd018357a56b a rdf:Statement ;
+    rdf:object "due proof of Insured’s death" ;
+    rdf:predicate od:7ddf57dd-d6c5-400e-ae00-8bcdfb42ca6f ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0ce9a1bd-2ee5-4d12-9c43-ef0bf77fc36b .
+
+od:951026df-3297-4c9d-b27c-53c02b84f2a7 a rdf:Statement ;
+    rdf:object "Company’s pricing standards" ;
+    rdf:predicate od:4a278a06-0c5c-4e3d-8a43-4b06675508a2 ;
+    rdf:subject od:bec5b15b-116f-4686-a9de-f5da45d444a1 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:c65b0636-c30f-436e-9266-83ab57dbee40 .
+
+od:96faf9a2-89de-412a-8878-0f2fc91f3419 a rdf:Statement ;
+    rdf:object "submitted" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:76ed80ff-ddb8-4b7a-9544-891ee08b6970 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:f8ce98c5-205c-4ce0-ab01-eccb9adf06de .
+
+od:9a321a67-e39f-4d5d-9dd2-c941867f202c a rdf:Statement ;
+    rdf:object "Annual" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:9f99d889-c66d-48ce-a659-aa6bd4165149 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:62b2d77d-47aa-4d2d-9cc3-9bdaf4198ed1 .
+
+od:9b14fc32-35ee-4c3f-9539-bf123624272e a rdf:Statement ;
+    rdf:object od:6b2eda3c-69b0-4883-b5aa-e997fbda8727 ;
+    rdf:predicate od:00b6f2bd-3caf-4c96-8093-e0d7f4cc7587 ;
+    rdf:subject od:07de7324-5da5-49ac-9439-84cf16d3b016 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:434b5719-d858-4098-a232-bc97de7ae3f3 .
+
+od:a4482a3a-f58f-4a6b-87f1-28266effdb29 a rdf:Statement ;
+    rdf:object "legal contract between Policy Owner and Equivita Mutual Life Insurance Company" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:618a9b0b-750b-4a6c-ae45-c9dc32de7bf2 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ab76e724-75f2-4753-8788-9c38230c55bf .
+
+od:a8731f29-6f96-42d5-bb46-3e0dd5219c35 a rdf:Statement ;
+    rdf:object "31 days" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:9e706c68-8d45-4da9-af8f-e503db2b6ca1 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:62b2d77d-47aa-4d2d-9cc3-9bdaf4198ed1 .
+
+od:aa2be870-fe1e-479a-b2cd-e888dbf26136 a rdf:Statement ;
+    rdf:object "insurance described in this Policy" ;
+    rdf:predicate od:f2116a0e-c22b-401a-8a3b-340745da4d3c ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ab76e724-75f2-4753-8788-9c38230c55bf .
+
+od:aa41673d-86b7-4f76-a53d-c58799227e0f a rdf:Statement ;
+    rdf:object "requesting policy information" ;
+    rdf:predicate od:57fbd65f-205b-470c-9aac-f19d62c80d50 ;
+    rdf:subject od:d0d1f4a0-32c5-4b9a-bc2e-686c5f0b7e56 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:55486b65-087f-40f8-a0b3-3f3c00befef7 .
+
+od:ab35c56f-c4ae-489c-af00-09974f8f1550 a rdf:Statement ;
+    rdf:object "Beneficiary predeceased the Insured" ;
+    rdf:predicate od:10efd25a-9f84-4903-9a39-41b7e252cd71 ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:c8e2104c-b7c4-462f-b197-891820f577ef .
+
+od:ab9df46f-7694-4029-a72b-3aa808041215 a rdf:Statement ;
+    rdf:object "accepted" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:fd453e94-1c02-49b2-a3ec-563caf4efb16 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960 .
+
+od:b747bea6-100f-41e2-aaff-47e120d466fb a rdf:Statement ;
+    rdf:object "amount equal to total premiums paid" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:6b2eda3c-69b0-4883-b5aa-e997fbda8727 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:c365e12c-bd1b-4cd1-b061-2a1bfd1ec68f .
+
+od:bbac9617-d83c-4f73-a499-151784792e36 a rdf:Statement ;
+    rdf:object "Policy Owner’s responsibility to notify the Company promptly of any change in address" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:86da4e03-cc3d-40ff-b2fe-02987343a9ac ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:7513a269-9383-4fca-ac19-d584b76c7b27 .
+
+od:bd266aaf-6f45-4fbd-a03f-3d3aff654c9c a rdf:Statement ;
+    rdf:object "20-Year Level Term" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:0b111f84-a64e-45fa-b771-7dadab055f36 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:6bcb81bd-8b5a-4f4a-9b93-c40e67a1ccb7 .
+
+od:c1a2d1e8-e133-4dcc-ae3e-3bcea4617c7b a rdf:Statement ;
+    rdf:object od:9ca02d8f-5d41-4796-8329-5e7e5594f048 ;
+    rdf:predicate od:51832028-fa8a-4f55-908b-cf83ae39774f ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:81f6fa85-6e82-4b61-8775-05cf28da0c32 .
+
+od:c6637bf8-d452-49c3-bc80-04361f91a30f a rdf:Statement ;
+    rdf:object "lump sum" ;
+    rdf:predicate od:2773a14d-7510-433b-9d0e-894aab4335ca ;
+    rdf:subject od:52da5e14-20d6-40d1-8263-a7a3e360ef3d ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:17fddf69-82c9-4692-9af0-6e040c0093d1 .
+
+od:c8121c6b-07ae-4f98-bfee-70076e24a5bf a rdf:Statement ;
+    rdf:object "eligible to convert this Policy to a permanent life insurance policy offered by the Company without evidence of insurability" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:affbab7a-b176-4c49-abed-0b96e9ae350c ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:9649cc8e-79b4-4728-8be7-163daa8640d9 .
+
+od:ccd9e95f-931b-44ea-b105-82fdea0faa8e a rdf:Statement ;
+    rdf:object "assigning the Policy" ;
+    rdf:predicate od:57fbd65f-205b-470c-9aac-f19d62c80d50 ;
+    rdf:subject od:d0d1f4a0-32c5-4b9a-bc2e-686c5f0b7e56 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:55486b65-087f-40f8-a0b3-3f3c00befef7 .
+
+od:cf9fdce3-4071-43d9-b0a0-8c9cc1c1bbf5 a rdf:Statement ;
+    rdf:object "exercise of certain rights under the Policy" ;
+    rdf:predicate od:51d51bc7-d610-484f-934a-d963fc5a5d4e ;
+    rdf:subject od:b32e9787-74de-4578-984f-a4bee89cb3d9 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:852f4639-aed9-4e02-af11-4cc7565393b3 .
+
+od:d0b743cd-4d2d-4284-a9be-9dae221968c1 a rdf:Statement ;
+    rdf:object "right to investigate cause and circumstances of death" ;
+    rdf:predicate od:c6821d4b-b8f9-4490-9b91-f0de1184e1c4 ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0ce9a1bd-2ee5-4d12-9c43-ef0bf77fc36b .
+
+od:d46c9c6e-94ee-446d-87ec-2b617e1e1800 a rdf:Statement ;
+    rdf:object od:6a1605cb-0eb4-403f-82a3-f5de7d8e69f1 ;
+    rdf:predicate od:6159a930-7182-4f69-9e46-389f2a8e0917 ;
+    rdf:subject od:affbab7a-b176-4c49-abed-0b96e9ae350c ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:f8ce98c5-205c-4ce0-ab01-eccb9adf06de .
+
+od:d93d0def-228f-4dc1-bb7e-9439e4f780c6 a rdf:Statement ;
+    rdf:object "any person deemed by the Company to be equitably entitled, including one who incurred expenses related to the Insured’s last illness or burial" ;
+    rdf:predicate od:fbf280a8-d88b-4673-9d12-b79d2d6fc0ef ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:434b5719-d858-4098-a232-bc97de7ae3f3 .
+
+od:d9f3701e-0b5c-4a4b-9575-fe5da5cce7c5 a rdf:Statement ;
+    rdf:object "paid" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:e013561e-0040-43c0-a583-75383697eb9b ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960 .
+
+od:da9b432f-997e-4829-8d28-6ca122c1174d a rdf:Statement ;
+    rdf:object "Taylor Ellis (Spouse)" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:2d625bbc-7414-43e2-959e-d3cf5f59695e ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:bf06fe6b-7c6e-4fd3-8af1-24ffe5b02ff5,
+        od:d6ff08b1-ecdb-46c1-8056-bf01a72e61bc .
+
+od:dc55f130-859b-462b-9883-65fc3b340385 a rdf:Statement ;
+    rdf:object od:702f3ba0-442c-4b77-97fe-34f664024cab ;
+    rdf:predicate od:8f739d1c-e4f2-4068-a4e7-14d6d1ed8801 ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:53d455bf-5ff2-4894-8279-ff3a810d951e .
+
+od:df25b8e2-5695-498a-badd-1cf3d3946084 a rdf:Statement ;
+    rdf:object od:9402bc80-1f8c-41bc-a7e4-4fc28bfd1d59 ;
+    rdf:predicate od:6d5a63ae-59a7-4e85-9d33-fbd3ee5fecbf ;
+    rdf:subject od:e345c8d9-26c0-4c9b-b4b8-c9f2acf4f213 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ded11506-eba8-470f-8a1c-2197dfb33b20 .
+
+od:e0ad988a-25f6-4887-91b4-0e0054c6bd27 a rdf:Statement ;
+    rdf:object "from the death benefit" ;
+    rdf:predicate od:55f09562-b715-443f-a33e-9e040b3fe052 ;
+    rdf:subject od:c7b8040a-7ecb-428d-985e-b63ed13f73eb ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:9d0cf796-112e-439c-bdf8-757d86006c84 .
+
+od:e4a771d9-1fe3-4cb5-8ded-e52b2237c77e a rdf:Statement ;
+    rdf:object "person or persons designated by the Policy Owner to receive the death benefit upon the death of the Insured" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:2d625bbc-7414-43e2-959e-d3cf5f59695e ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:575ca08f-5891-4a2d-b336-84dccc6b4704 .
+
+od:e67dcddd-c93d-4ba3-8b27-75f2f6de3307 a rdf:Statement ;
+    rdf:object "due date of unpaid premium" ;
+    rdf:predicate od:5552d60a-797c-474c-8902-a136e9f38da4 ;
+    rdf:subject od:ef4f3695-f806-4a9e-950d-d4ba8eb1becd ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:7ac5a92a-dd78-41e6-966d-932f63628f1e .
+
+od:ec7fc036-fc25-4c77-9997-07ead2834017 a rdf:Statement ;
+    rdf:object "construed in accordance with laws of State of New York" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:ef4f3695-f806-4a9e-950d-d4ba8eb1becd ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:5630f9d7-7fbb-4db7-9c0a-67c06f6ba45b .
+
+od:ecfb7e7b-4fb0-495e-b092-6255b93e2043 a rdf:Statement ;
+    rdf:object od:a6b66781-6cd5-443f-9ed6-5b5bdf710a31 ;
+    rdf:predicate od:05b69fb7-caf7-409d-ac8c-03639fce359f ;
+    rdf:subject od:f38fa3da-3e72-4597-8397-3b019425eb94 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:456368c3-7855-461f-a6c3-4ad4b0864688,
+        od:bf06fe6b-7c6e-4fd3-8af1-24ffe5b02ff5 .
+
+od:ed3ce17e-6f1f-499b-8d9f-03f88655600a a rdf:Statement ;
+    rdf:object "underwriting purposes" ;
+    rdf:predicate od:6683e596-f66b-4c5c-88f8-dcdfff5d4dcb ;
+    rdf:subject od:e345c8d9-26c0-4c9b-b4b8-c9f2acf4f213 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ded11506-eba8-470f-8a1c-2197dfb33b20 .
+
+od:edf20113-daf9-4fcc-a3c1-af9150a5aad7 a rdf:Statement ;
+    rdf:object "limited" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:4ef85c8e-5d55-4765-b328-466cd77ede0c ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:fbd51f07-c876-4d28-bbf1-37d6a192bb6c .
+
+od:efa166e6-cd42-48f1-bd27-7f892d1b7952 a rdf:Statement ;
+    rdf:object "Standard Non-Smoker" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:4e4c2fc5-71fc-41ce-83cb-9a75d13a0ae6 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:6c4ff90f-7993-4020-9094-3030f034de68 .
+
+od:efab3bcc-70ad-4522-b833-ffa49238173b a rdf:Statement ;
+    rdf:object "Face Amount shown in the Policy Specifications, less any unpaid premiums or indebtedness" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:4ef85c8e-5d55-4765-b328-466cd77ede0c ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:fa4e647f-27f7-46d6-95b9-20eb3f0277bf .
+
+od:f1bdcb68-02bb-4810-a305-f6e11d73f4e4 a rdf:Statement ;
+    rdf:object "changing the Beneficiary" ;
+    rdf:predicate od:57fbd65f-205b-470c-9aac-f19d62c80d50 ;
+    rdf:subject od:d0d1f4a0-32c5-4b9a-bc2e-686c5f0b7e56 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:55486b65-087f-40f8-a0b3-3f3c00befef7 .
+
+od:f3833337-ed20-4441-918a-960932b8880e a rdf:Statement ;
+    rdf:object od:6555fc2a-5949-4989-aedb-6921efbf9aa2 ;
+    rdf:predicate od:186a13c3-789d-4460-a828-9be2df3d1275 ;
+    rdf:subject od:affbab7a-b176-4c49-abed-0b96e9ae350c ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:6be98bf3-1ecb-4d3d-9d5c-e3566d59c0cf .
+
+od:f394b375-e1e0-4807-956e-7b66dcbddd65 a rdf:Statement ;
+    rdf:object od:5bdd0643-7c2f-4663-82a0-58b94b0f2e6c ;
+    rdf:predicate rdfs:subClassOf ;
+    rdf:subject od:e013561e-0040-43c0-a583-75383697eb9b ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 .
+
+od:f433f7ca-6cb0-4598-b601-35b2df9b6e0b a rdf:Statement ;
+    rdf:object od:2d625bbc-7414-43e2-959e-d3cf5f59695e ;
+    rdf:predicate od:eb5d87eb-bb91-4603-8d3c-9345d9069508 ;
+    rdf:subject od:38076896-fd58-4854-a67d-f31dfd072e42 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:17fddf69-82c9-4692-9af0-6e040c0093d1 .
+
+od:f6476845-f3c8-4c96-8d73-f479b1889f85 a rdf:Statement ;
+    rdf:object "treated as having predeceased the Insured" ;
+    rdf:predicate od:f0766028-cd54-4350-86d2-c54e737cacc1 ;
+    rdf:subject od:3a3f2350-c7c6-412a-aaa0-76452599c2bf ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:17fb53cc-ce3c-4730-8a58-c0a3f349a411 .
+
+od:f690dda5-e2f7-4eab-8350-456d8887a84f a rdf:Statement ;
+    rdf:object "to authorized agent in exchange for official receipt" ;
+    rdf:predicate od:8c738f7e-0e84-42d5-9874-b0109cb0dfc8 ;
+    rdf:subject od:5bdd0643-7c2f-4663-82a0-58b94b0f2e6c ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:6be98bf3-1ecb-4d3d-9d5c-e3566d59c0cf .
+
+od:f8ec563d-5c2e-487e-80d1-0d1aa312b63b a rdf:Statement ;
+    rdf:object "Administrative Office as shown in the Policy Specifications" ;
+    rdf:predicate od:4891e57f-16b1-475a-879f-b8bdbe43db00 ;
+    rdf:subject od:217b666c-9cc7-4b1a-9fee-4cc064876972 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:7513a269-9383-4fca-ac19-d584b76c7b27 .
+
+od:ffac0919-5dc9-4865-94f9-563a4d591753 a rdf:Statement ;
+    rdf:object od:ef4f3695-f806-4a9e-950d-d4ba8eb1becd ;
+    rdf:predicate od:c53ed1f4-d619-49f0-ab42-25b96f6e120a ;
+    rdf:subject od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 ;
+    prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:53d455bf-5ff2-4894-8279-ff3a810d951e .
+
+od:009a0021-c8b1-473a-bb1f-2c38a13f4f95 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0871d36a-7dcb-4140-8ece-a3e4cdc6376a .
+
+od:00b6f2bd-3caf-4c96-8093-e0d7f4cc7587 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:434b5719-d858-4098-a232-bc97de7ae3f3 .
+
+od:07de7324-5da5-49ac-9439-84cf16d3b016 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:17fddf69-82c9-4692-9af0-6e040c0093d1,
+        od:434b5719-d858-4098-a232-bc97de7ae3f3,
+        od:9d0cf796-112e-439c-bdf8-757d86006c84,
+        od:ca098094-cce2-43c9-985a-d90cc6f8db11 .
+
+od:0b111f84-a64e-45fa-b771-7dadab055f36 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:6bcb81bd-8b5a-4f4a-9b93-c40e67a1ccb7,
+        od:bf06fe6b-7c6e-4fd3-8af1-24ffe5b02ff5 .
+
+od:10efd25a-9f84-4903-9a39-41b7e252cd71 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:c8e2104c-b7c4-462f-b197-891820f577ef .
+
+od:186a13c3-789d-4460-a828-9be2df3d1275 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:6be98bf3-1ecb-4d3d-9d5c-e3566d59c0cf .
+
+od:217b666c-9cc7-4b1a-9fee-4cc064876972 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:7513a269-9383-4fca-ac19-d584b76c7b27 .
+
+od:2773a14d-7510-433b-9d0e-894aab4335ca prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:17fddf69-82c9-4692-9af0-6e040c0093d1 .
+
+od:356bca4b-0ec6-40c3-90f2-39b0c22b6fc4 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ea77b1a4-6c66-4396-bf46-f1f223beef75 .
+
+od:38b257db-0fd9-4c44-943e-e5347eaec16a prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ea77b1a4-6c66-4396-bf46-f1f223beef75 .
+
+od:3a3f2350-c7c6-412a-aaa0-76452599c2bf prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:17fb53cc-ce3c-4730-8a58-c0a3f349a411 .
+
+od:41c56fa5-4c71-47d9-860e-d67e53867cb2 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:81f6fa85-6e82-4b61-8775-05cf28da0c32,
+        od:e5d6a806-63e6-4782-b72e-02b26296e382 .
+
+od:44aed8f5-25ae-485c-b0d4-ed3a5699d865 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:7513a269-9383-4fca-ac19-d584b76c7b27,
+        od:852f4639-aed9-4e02-af11-4cc7565393b3,
+        od:ca098094-cce2-43c9-985a-d90cc6f8db11 .
+
+od:4e4c2fc5-71fc-41ce-83cb-9a75d13a0ae6 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:6c4ff90f-7993-4020-9094-3030f034de68 .
+
+od:51832028-fa8a-4f55-908b-cf83ae39774f prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:81f6fa85-6e82-4b61-8775-05cf28da0c32 .
+
+od:51d51bc7-d610-484f-934a-d963fc5a5d4e prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:852f4639-aed9-4e02-af11-4cc7565393b3 .
+
+od:5267d73d-82d2-496f-990a-d37c5ab98fe8 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:575ca08f-5891-4a2d-b336-84dccc6b4704 .
+
+od:5552d60a-797c-474c-8902-a136e9f38da4 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:7ac5a92a-dd78-41e6-966d-932f63628f1e .
+
+od:55b95713-c797-467f-8660-5ff963e25ae7 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ded11506-eba8-470f-8a1c-2197dfb33b20 .
+
+od:55f09562-b715-443f-a33e-9e040b3fe052 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:9d0cf796-112e-439c-bdf8-757d86006c84 .
+
+od:5af5050b-737e-4161-b17a-9a9bb7e326b9 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:5630f9d7-7fbb-4db7-9c0a-67c06f6ba45b .
+
+od:5c542e60-0eb1-4301-bcab-1c76b789b217 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:2d7ceea2-3bee-4b95-9399-7f69c1389a8f .
+
+od:5d20f432-2246-4f33-8791-75949a5a0ff6 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:852f4639-aed9-4e02-af11-4cc7565393b3 .
+
+od:6159a930-7182-4f69-9e46-389f2a8e0917 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:f8ce98c5-205c-4ce0-ab01-eccb9adf06de .
+
+od:618a9b0b-750b-4a6c-ae45-c9dc32de7bf2 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ab76e724-75f2-4753-8788-9c38230c55bf .
+
+od:6456111c-c440-4126-bd51-a723554d0140 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ea77b1a4-6c66-4396-bf46-f1f223beef75 .
+
+od:6555fc2a-5949-4989-aedb-6921efbf9aa2 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:6be98bf3-1ecb-4d3d-9d5c-e3566d59c0cf .
+
+od:680c8b6c-45ad-4cc7-ba23-5ee9ce9f4a38 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:575ca08f-5891-4a2d-b336-84dccc6b4704 .
+
+od:6d5a63ae-59a7-4e85-9d33-fbd3ee5fecbf prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ded11506-eba8-470f-8a1c-2197dfb33b20 .
+
+od:702f3ba0-442c-4b77-97fe-34f664024cab prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0ce9a1bd-2ee5-4d12-9c43-ef0bf77fc36b,
+        od:2d7ceea2-3bee-4b95-9399-7f69c1389a8f,
+        od:53d455bf-5ff2-4894-8279-ff3a810d951e,
+        od:ded11506-eba8-470f-8a1c-2197dfb33b20,
+        od:ea77b1a4-6c66-4396-bf46-f1f223beef75 .
+
+od:76ed80ff-ddb8-4b7a-9544-891ee08b6970 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:f8ce98c5-205c-4ce0-ab01-eccb9adf06de .
+
+od:7a6a61d2-b035-4e97-b91a-9b465a32a9ae prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:58d285b1-a1af-4887-b661-4a1dace019c3 .
+
+od:7ddf57dd-d6c5-400e-ae00-8bcdfb42ca6f prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0ce9a1bd-2ee5-4d12-9c43-ef0bf77fc36b .
+
+od:86da4e03-cc3d-40ff-b2fe-02987343a9ac prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:7513a269-9383-4fca-ac19-d584b76c7b27 .
+
+od:8c14c77f-b4d4-4f08-827b-739f1c94d417 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:59c8fff2-c563-41ff-b300-3634154e2410 .
+
+od:8d99636e-bf3f-4986-ad87-bfbe2bb6b521 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:55486b65-087f-40f8-a0b3-3f3c00befef7 .
+
+od:8e9a9894-11c7-40db-9ed4-e735b5d4f78c prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:c8e2104c-b7c4-462f-b197-891820f577ef .
+
+od:8f739d1c-e4f2-4068-a4e7-14d6d1ed8801 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:53d455bf-5ff2-4894-8279-ff3a810d951e .
+
+od:900e8324-933d-4eb2-b5cf-0118d499ab82 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:65d4a477-5db9-4175-809a-1e5df270907c,
+        od:ab76e724-75f2-4753-8788-9c38230c55bf,
+        od:bf06fe6b-7c6e-4fd3-8af1-24ffe5b02ff5 .
+
+od:9402bc80-1f8c-41bc-a7e4-4fc28bfd1d59 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ded11506-eba8-470f-8a1c-2197dfb33b20 .
+
+od:99b014d4-7c54-4ba8-bae8-db88c6bef8bb prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:fbd51f07-c876-4d28-bbf1-37d6a192bb6c .
+
+od:9b299d5f-da57-4c1a-94b6-67ba89ba2adc prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:852f4639-aed9-4e02-af11-4cc7565393b3 .
+
+od:9b8bd8f8-d401-44f7-bb42-e302cd12cb20 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:81f6fa85-6e82-4b61-8775-05cf28da0c32 .
+
+od:9ca02d8f-5d41-4796-8329-5e7e5594f048 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:81f6fa85-6e82-4b61-8775-05cf28da0c32 .
+
+od:9e7e8f55-6828-4ed2-a6ed-9c8989712550 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:7513a269-9383-4fca-ac19-d584b76c7b27,
+        od:8a01edff-b2b2-434c-83fe-4b3cc26da8ed,
+        od:ca098094-cce2-43c9-985a-d90cc6f8db11 .
+
+od:9f99d889-c66d-48ce-a659-aa6bd4165149 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:62b2d77d-47aa-4d2d-9cc3-9bdaf4198ed1 .
+
+od:a81fd098-322c-4fe1-bb3f-966eb74b2d62 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ca098094-cce2-43c9-985a-d90cc6f8db11 .
+
+od:aa8cadf0-b343-4ea0-9368-1bbddf47afc2 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:1e9457e8-6ce3-4cee-8526-07cfc9b875ec,
+        od:2d7ceea2-3bee-4b95-9399-7f69c1389a8f,
+        od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960,
+        od:dc58d6aa-df3c-46d7-94d8-c44a3c7ea6d2 .
+
+od:b2366cce-a228-4b1c-a53e-0e819caa6c97 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ded11506-eba8-470f-8a1c-2197dfb33b20 .
+
+od:bb9f70a8-8c01-4962-a292-bffe53044b53 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:53d455bf-5ff2-4894-8279-ff3a810d951e .
+
+od:c53ed1f4-d619-49f0-ab42-25b96f6e120a prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:53d455bf-5ff2-4894-8279-ff3a810d951e .
+
+od:c7b8040a-7ecb-428d-985e-b63ed13f73eb prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:9d0cf796-112e-439c-bdf8-757d86006c84 .
+
+od:cb84c6b7-3f9a-4454-94dd-4e335106afd8 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0ce9a1bd-2ee5-4d12-9c43-ef0bf77fc36b,
+        od:17fb53cc-ce3c-4730-8a58-c0a3f349a411,
+        od:17fddf69-82c9-4692-9af0-6e040c0093d1,
+        od:434b5719-d858-4098-a232-bc97de7ae3f3,
+        od:53d455bf-5ff2-4894-8279-ff3a810d951e,
+        od:55486b65-087f-40f8-a0b3-3f3c00befef7,
+        od:575ca08f-5891-4a2d-b336-84dccc6b4704,
+        od:6887c3b6-efa1-4404-9a25-a36ec9dbab94,
+        od:81f6fa85-6e82-4b61-8775-05cf28da0c32,
+        od:8a01edff-b2b2-434c-83fe-4b3cc26da8ed,
+        od:9649cc8e-79b4-4728-8be7-163daa8640d9,
+        od:9d0cf796-112e-439c-bdf8-757d86006c84,
+        od:c365e12c-bd1b-4cd1-b061-2a1bfd1ec68f,
+        od:c65b0636-c30f-436e-9266-83ab57dbee40,
+        od:c8e2104c-b7c4-462f-b197-891820f577ef,
+        od:da8514c1-5305-455b-9a34-befb9d711cc0,
+        od:ea77b1a4-6c66-4396-bf46-f1f223beef75,
+        od:fa4e647f-27f7-46d6-95b9-20eb3f0277bf,
+        od:fbd51f07-c876-4d28-bbf1-37d6a192bb6c .
+
+od:d946df6f-fbe3-4c76-b148-52465e73b165 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:9d0cf796-112e-439c-bdf8-757d86006c84 .
+
+od:db614b0a-fe41-4292-a322-31b2dcdb4d55 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:2d7ceea2-3bee-4b95-9399-7f69c1389a8f,
+        od:c365e12c-bd1b-4cd1-b061-2a1bfd1ec68f .
+
+od:dd2c6dfc-06d2-44c6-ace2-0f45035c5df8 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ea77b1a4-6c66-4396-bf46-f1f223beef75 .
+
+od:e11b4e78-0703-491f-87ea-e2922c19d199 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:d910f5ed-fb31-460a-a0f9-69e4008f2e9c .
+
+od:e3e02ce8-eea9-45ff-9469-b4ebf6fb3dc9 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:81f6fa85-6e82-4b61-8775-05cf28da0c32 .
+
+od:f2116a0e-c22b-401a-8a3b-340745da4d3c prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ab76e724-75f2-4753-8788-9c38230c55bf .
+
+od:f38fa3da-3e72-4597-8397-3b019425eb94 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:456368c3-7855-461f-a6c3-4ad4b0864688,
+        od:bf06fe6b-7c6e-4fd3-8af1-24ffe5b02ff5,
+        od:da8514c1-5305-455b-9a34-befb9d711cc0 .
+
+od:f5e8ec06-b731-465d-9514-1ba0b3786aeb prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:575ca08f-5891-4a2d-b336-84dccc6b4704,
+        od:f7ee4eac-e1ef-466d-b274-aef072d4ce6c .
+
+ontoops:Document a owl:Class ;
+    rdfs:subClassOf prov:Entity .
+
+od:0a47d37a-ff50-4c7c-a26b-0cffb443dbe9 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ded11506-eba8-470f-8a1c-2197dfb33b20 .
+
+od:38076896-fd58-4854-a67d-f31dfd072e42 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:17fddf69-82c9-4692-9af0-6e040c0093d1 .
+
+od:4891e57f-16b1-475a-879f-b8bdbe43db00 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:7513a269-9383-4fca-ac19-d584b76c7b27 .
+
+od:4a278a06-0c5c-4e3d-8a43-4b06675508a2 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:c65b0636-c30f-436e-9266-83ab57dbee40 .
+
+od:4ef85c8e-5d55-4765-b328-466cd77ede0c prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0ce9a1bd-2ee5-4d12-9c43-ef0bf77fc36b,
+        od:17fddf69-82c9-4692-9af0-6e040c0093d1,
+        od:575ca08f-5891-4a2d-b336-84dccc6b4704,
+        od:81f6fa85-6e82-4b61-8775-05cf28da0c32,
+        od:9d0cf796-112e-439c-bdf8-757d86006c84,
+        od:c8e2104c-b7c4-462f-b197-891820f577ef,
+        od:fa4e647f-27f7-46d6-95b9-20eb3f0277bf,
+        od:fbd51f07-c876-4d28-bbf1-37d6a192bb6c .
+
+od:52da5e14-20d6-40d1-8263-a7a3e360ef3d prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:17fddf69-82c9-4692-9af0-6e040c0093d1,
+        od:6887c3b6-efa1-4404-9a25-a36ec9dbab94 .
+
+od:5e5331cd-7d13-425b-a39d-18fff2150660 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:2d7ceea2-3bee-4b95-9399-7f69c1389a8f,
+        od:dc58d6aa-df3c-46d7-94d8-c44a3c7ea6d2 .
+
+od:6683e596-f66b-4c5c-88f8-dcdfff5d4dcb prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ded11506-eba8-470f-8a1c-2197dfb33b20 .
+
+od:6a1605cb-0eb4-403f-82a3-f5de7d8e69f1 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960,
+        od:f8ce98c5-205c-4ce0-ab01-eccb9adf06de .
+
+od:6b2eda3c-69b0-4883-b5aa-e997fbda8727 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:434b5719-d858-4098-a232-bc97de7ae3f3,
+        od:c365e12c-bd1b-4cd1-b061-2a1bfd1ec68f .
+
+od:70492bda-de79-4188-85c6-fb4f15686580 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:852f4639-aed9-4e02-af11-4cc7565393b3,
+        od:8a01edff-b2b2-434c-83fe-4b3cc26da8ed .
+
+od:795817c2-6a2e-4ef9-86a0-a0242fdfa5a2 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:2d7ceea2-3bee-4b95-9399-7f69c1389a8f,
+        od:dc58d6aa-df3c-46d7-94d8-c44a3c7ea6d2 .
+
+od:9e706c68-8d45-4da9-af8f-e503db2b6ca1 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0871d36a-7dcb-4140-8ece-a3e4cdc6376a,
+        od:62b2d77d-47aa-4d2d-9cc3-9bdaf4198ed1,
+        od:6be98bf3-1ecb-4d3d-9d5c-e3566d59c0cf,
+        od:7ac5a92a-dd78-41e6-966d-932f63628f1e,
+        od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960,
+        od:9d0cf796-112e-439c-bdf8-757d86006c84 .
+
+od:a6b66781-6cd5-443f-9ed6-5b5bdf710a31 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:3f1118d3-e87c-452f-98a0-267fe435f779,
+        od:456368c3-7855-461f-a6c3-4ad4b0864688,
+        od:bf06fe6b-7c6e-4fd3-8af1-24ffe5b02ff5 .
+
+od:bec5b15b-116f-4686-a9de-f5da45d444a1 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:c65b0636-c30f-436e-9266-83ab57dbee40 .
+
+od:c6821d4b-b8f9-4490-9b91-f0de1184e1c4 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0ce9a1bd-2ee5-4d12-9c43-ef0bf77fc36b .
+
+od:d88179a3-d4f7-420d-864b-be82a2413b31 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:575ca08f-5891-4a2d-b336-84dccc6b4704 .
+
+od:d9233c7e-aa60-4b98-bd93-d021bba8f73f prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:9d0cf796-112e-439c-bdf8-757d86006c84,
+        od:d910f5ed-fb31-460a-a0f9-69e4008f2e9c .
+
+od:e013561e-0040-43c0-a583-75383697eb9b prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960,
+        od:f8ce98c5-205c-4ce0-ab01-eccb9adf06de .
+
+od:eb5d87eb-bb91-4603-8d3c-9345d9069508 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:17fddf69-82c9-4692-9af0-6e040c0093d1 .
+
+od:fbf280a8-d88b-4673-9d12-b79d2d6fc0ef prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:434b5719-d858-4098-a232-bc97de7ae3f3 .
+
+od:fd453e94-1c02-49b2-a3ec-563caf4efb16 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960,
+        od:9649cc8e-79b4-4728-8be7-163daa8640d9 .
+
+od:05b69fb7-caf7-409d-ac8c-03639fce359f prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:3f1118d3-e87c-452f-98a0-267fe435f779,
+        od:456368c3-7855-461f-a6c3-4ad4b0864688,
+        od:65d4a477-5db9-4175-809a-1e5df270907c,
+        od:bf06fe6b-7c6e-4fd3-8af1-24ffe5b02ff5 .
+
+od:6bcb81bd-8b5a-4f4a-9b93-c40e67a1ccb7 a ontoops:Paragraph .
+
+od:6c4ff90f-7993-4020-9094-3030f034de68 a ontoops:Paragraph .
+
+od:8c738f7e-0e84-42d5-9874-b0109cb0dfc8 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:575ca08f-5891-4a2d-b336-84dccc6b4704,
+        od:6be98bf3-1ecb-4d3d-9d5c-e3566d59c0cf .
+
+od:b32e9787-74de-4578-984f-a4bee89cb3d9 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:55486b65-087f-40f8-a0b3-3f3c00befef7,
+        od:852f4639-aed9-4e02-af11-4cc7565393b3 .
+
+od:bf74b884-d655-4e72-9da7-1423c839c28a prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:17fb53cc-ce3c-4730-8a58-c0a3f349a411,
+        od:434b5719-d858-4098-a232-bc97de7ae3f3,
+        od:575ca08f-5891-4a2d-b336-84dccc6b4704,
+        od:c8e2104c-b7c4-462f-b197-891820f577ef .
+
+od:d6ff08b1-ecdb-46c1-8056-bf01a72e61bc a ontoops:Paragraph .
+
+od:e5d6a806-63e6-4782-b72e-02b26296e382 a ontoops:Paragraph .
+
+od:2d625bbc-7414-43e2-959e-d3cf5f59695e prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:17fb53cc-ce3c-4730-8a58-c0a3f349a411,
+        od:17fddf69-82c9-4692-9af0-6e040c0093d1,
+        od:434b5719-d858-4098-a232-bc97de7ae3f3,
+        od:55486b65-087f-40f8-a0b3-3f3c00befef7,
+        od:575ca08f-5891-4a2d-b336-84dccc6b4704,
+        od:6887c3b6-efa1-4404-9a25-a36ec9dbab94,
+        od:852f4639-aed9-4e02-af11-4cc7565393b3,
+        od:8a01edff-b2b2-434c-83fe-4b3cc26da8ed,
+        od:bf06fe6b-7c6e-4fd3-8af1-24ffe5b02ff5,
+        od:c8e2104c-b7c4-462f-b197-891820f577ef,
+        od:d6ff08b1-ecdb-46c1-8056-bf01a72e61bc,
+        od:fa4e647f-27f7-46d6-95b9-20eb3f0277bf .
+
+od:3f1118d3-e87c-452f-98a0-267fe435f779 a ontoops:Paragraph .
+
+od:456368c3-7855-461f-a6c3-4ad4b0864688 a ontoops:Paragraph .
+
+od:57fbd65f-205b-470c-9aac-f19d62c80d50 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:55486b65-087f-40f8-a0b3-3f3c00befef7 .
+
+od:58d285b1-a1af-4887-b661-4a1dace019c3 a ontoops:Paragraph .
+
+od:59c8fff2-c563-41ff-b300-3634154e2410 a ontoops:Paragraph .
+
+od:d0d1f4a0-32c5-4b9a-bc2e-686c5f0b7e56 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0ce9a1bd-2ee5-4d12-9c43-ef0bf77fc36b,
+        od:428a1722-59b2-4358-a029-508e4dd7be0e,
+        od:55486b65-087f-40f8-a0b3-3f3c00befef7,
+        od:852f4639-aed9-4e02-af11-4cc7565393b3 .
+
+od:d910f5ed-fb31-460a-a0f9-69e4008f2e9c a ontoops:Paragraph .
+
+od:e345c8d9-26c0-4c9b-b4b8-c9f2acf4f213 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:ded11506-eba8-470f-8a1c-2197dfb33b20 .
+
+od:1e9457e8-6ce3-4cee-8526-07cfc9b875ec a ontoops:Paragraph .
+
+od:428a1722-59b2-4358-a029-508e4dd7be0e a ontoops:Paragraph .
+
+od:5630f9d7-7fbb-4db7-9c0a-67c06f6ba45b a ontoops:Paragraph .
+
+od:62b2d77d-47aa-4d2d-9cc3-9bdaf4198ed1 a ontoops:Paragraph .
+
+od:65d4a477-5db9-4175-809a-1e5df270907c a ontoops:Paragraph .
+
+od:7ac5a92a-dd78-41e6-966d-932f63628f1e a ontoops:Paragraph .
+
+od:da8514c1-5305-455b-9a34-befb9d711cc0 a ontoops:Paragraph .
+
+od:dbd84276-e24b-4a32-878c-7443746ee394 a ontoops:Paragraph .
+
+od:dc58d6aa-df3c-46d7-94d8-c44a3c7ea6d2 a ontoops:Paragraph .
+
+od:f7ee4eac-e1ef-466d-b274-aef072d4ce6c a ontoops:Paragraph .
+
+od:17fb53cc-ce3c-4730-8a58-c0a3f349a411 a ontoops:Paragraph .
+
+od:5bdd0643-7c2f-4663-82a0-58b94b0f2e6c prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0871d36a-7dcb-4140-8ece-a3e4cdc6376a,
+        od:53d455bf-5ff2-4894-8279-ff3a810d951e,
+        od:6be98bf3-1ecb-4d3d-9d5c-e3566d59c0cf,
+        od:7ac5a92a-dd78-41e6-966d-932f63628f1e,
+        od:81f6fa85-6e82-4b61-8775-05cf28da0c32,
+        od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960,
+        od:9649cc8e-79b4-4728-8be7-163daa8640d9,
+        od:9d0cf796-112e-439c-bdf8-757d86006c84,
+        od:ca098094-cce2-43c9-985a-d90cc6f8db11,
+        od:dbd84276-e24b-4a32-878c-7443746ee394,
+        od:f8ce98c5-205c-4ce0-ab01-eccb9adf06de,
+        od:fa4e647f-27f7-46d6-95b9-20eb3f0277bf .
+
+od:6887c3b6-efa1-4404-9a25-a36ec9dbab94 a ontoops:Paragraph .
+
+od:affbab7a-b176-4c49-abed-0b96e9ae350c prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:17fddf69-82c9-4692-9af0-6e040c0093d1,
+        od:3f1118d3-e87c-452f-98a0-267fe435f779,
+        od:428a1722-59b2-4358-a029-508e4dd7be0e,
+        od:55486b65-087f-40f8-a0b3-3f3c00befef7,
+        od:575ca08f-5891-4a2d-b336-84dccc6b4704,
+        od:6be98bf3-1ecb-4d3d-9d5c-e3566d59c0cf,
+        od:7513a269-9383-4fca-ac19-d584b76c7b27,
+        od:81f6fa85-6e82-4b61-8775-05cf28da0c32,
+        od:852f4639-aed9-4e02-af11-4cc7565393b3,
+        od:8a01edff-b2b2-434c-83fe-4b3cc26da8ed,
+        od:9649cc8e-79b4-4728-8be7-163daa8640d9,
+        od:ab76e724-75f2-4753-8788-9c38230c55bf,
+        od:bf06fe6b-7c6e-4fd3-8af1-24ffe5b02ff5,
+        od:c65b0636-c30f-436e-9266-83ab57dbee40,
+        od:c8e2104c-b7c4-462f-b197-891820f577ef,
+        od:ca098094-cce2-43c9-985a-d90cc6f8db11,
+        od:dbd84276-e24b-4a32-878c-7443746ee394,
+        od:ea77b1a4-6c66-4396-bf46-f1f223beef75,
+        od:f8ce98c5-205c-4ce0-ab01-eccb9adf06de .
+
+od:fbd51f07-c876-4d28-bbf1-37d6a192bb6c a ontoops:Paragraph .
+
+od:0871d36a-7dcb-4140-8ece-a3e4cdc6376a a ontoops:Paragraph .
+
+od:8a01edff-b2b2-434c-83fe-4b3cc26da8ed a ontoops:Paragraph .
+
+od:c365e12c-bd1b-4cd1-b061-2a1bfd1ec68f a ontoops:Paragraph .
+
+od:ef4f3695-f806-4a9e-950d-d4ba8eb1becd prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0871d36a-7dcb-4140-8ece-a3e4cdc6376a,
+        od:1e9457e8-6ce3-4cee-8526-07cfc9b875ec,
+        od:2d7ceea2-3bee-4b95-9399-7f69c1389a8f,
+        od:428a1722-59b2-4358-a029-508e4dd7be0e,
+        od:53d455bf-5ff2-4894-8279-ff3a810d951e,
+        od:55486b65-087f-40f8-a0b3-3f3c00befef7,
+        od:5630f9d7-7fbb-4db7-9c0a-67c06f6ba45b,
+        od:58d285b1-a1af-4887-b661-4a1dace019c3,
+        od:59c8fff2-c563-41ff-b300-3634154e2410,
+        od:65d4a477-5db9-4175-809a-1e5df270907c,
+        od:6887c3b6-efa1-4404-9a25-a36ec9dbab94,
+        od:7ac5a92a-dd78-41e6-966d-932f63628f1e,
+        od:81f6fa85-6e82-4b61-8775-05cf28da0c32,
+        od:852f4639-aed9-4e02-af11-4cc7565393b3,
+        od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960,
+        od:9649cc8e-79b4-4728-8be7-163daa8640d9,
+        od:9d0cf796-112e-439c-bdf8-757d86006c84,
+        od:ab76e724-75f2-4753-8788-9c38230c55bf,
+        od:c365e12c-bd1b-4cd1-b061-2a1bfd1ec68f,
+        od:c65b0636-c30f-436e-9266-83ab57dbee40,
+        od:ca098094-cce2-43c9-985a-d90cc6f8db11,
+        od:d910f5ed-fb31-460a-a0f9-69e4008f2e9c,
+        od:da8514c1-5305-455b-9a34-befb9d711cc0,
+        od:dbd84276-e24b-4a32-878c-7443746ee394,
+        od:dc58d6aa-df3c-46d7-94d8-c44a3c7ea6d2,
+        od:ded11506-eba8-470f-8a1c-2197dfb33b20,
+        od:ea77b1a4-6c66-4396-bf46-f1f223beef75,
+        od:f7ee4eac-e1ef-466d-b274-aef072d4ce6c,
+        od:f8ce98c5-205c-4ce0-ab01-eccb9adf06de,
+        od:fa4e647f-27f7-46d6-95b9-20eb3f0277bf .
+
+od:9649cc8e-79b4-4728-8be7-163daa8640d9 a ontoops:Paragraph .
+
+od:fa4e647f-27f7-46d6-95b9-20eb3f0277bf a ontoops:Paragraph .
+
+od:ab76e724-75f2-4753-8788-9c38230c55bf a ontoops:Paragraph .
+
+od:0ce9a1bd-2ee5-4d12-9c43-ef0bf77fc36b a ontoops:Paragraph .
+
+od:c65b0636-c30f-436e-9266-83ab57dbee40 a ontoops:Paragraph .
+
+od:c8e2104c-b7c4-462f-b197-891820f577ef a ontoops:Paragraph .
+
+od:ca098094-cce2-43c9-985a-d90cc6f8db11 a ontoops:Paragraph .
+
+od:434b5719-d858-4098-a232-bc97de7ae3f3 a ontoops:Paragraph .
+
+od:53d455bf-5ff2-4894-8279-ff3a810d951e a ontoops:Paragraph .
+
+od:7513a269-9383-4fca-ac19-d584b76c7b27 a ontoops:Paragraph .
+
+od:bf06fe6b-7c6e-4fd3-8af1-24ffe5b02ff5 a ontoops:Paragraph .
+
+od:f8ce98c5-205c-4ce0-ab01-eccb9adf06de a ontoops:Paragraph .
+
+od:17fddf69-82c9-4692-9af0-6e040c0093d1 a ontoops:Paragraph .
+
+od:2d7ceea2-3bee-4b95-9399-7f69c1389a8f a ontoops:Paragraph .
+
+od:6be98bf3-1ecb-4d3d-9d5c-e3566d59c0cf a ontoops:Paragraph .
+
+od:ea77b1a4-6c66-4396-bf46-f1f223beef75 a ontoops:Paragraph .
+
+od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960 a ontoops:Paragraph .
+
+od:55486b65-087f-40f8-a0b3-3f3c00befef7 a ontoops:Paragraph .
+
+od:9d0cf796-112e-439c-bdf8-757d86006c84 a ontoops:Paragraph .
+
+od:81f6fa85-6e82-4b61-8775-05cf28da0c32 a ontoops:Paragraph .
+
+od:575ca08f-5891-4a2d-b336-84dccc6b4704 a ontoops:Paragraph .
+
+od:852f4639-aed9-4e02-af11-4cc7565393b3 a ontoops:Paragraph .
+
+od:f7818c2d-a5c8-4cfa-bf0a-b61986ccf673 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0ce9a1bd-2ee5-4d12-9c43-ef0bf77fc36b,
+        od:1e9457e8-6ce3-4cee-8526-07cfc9b875ec,
+        od:2d7ceea2-3bee-4b95-9399-7f69c1389a8f,
+        od:434b5719-d858-4098-a232-bc97de7ae3f3,
+        od:53d455bf-5ff2-4894-8279-ff3a810d951e,
+        od:575ca08f-5891-4a2d-b336-84dccc6b4704,
+        od:59c8fff2-c563-41ff-b300-3634154e2410,
+        od:65d4a477-5db9-4175-809a-1e5df270907c,
+        od:6be98bf3-1ecb-4d3d-9d5c-e3566d59c0cf,
+        od:7513a269-9383-4fca-ac19-d584b76c7b27,
+        od:81f6fa85-6e82-4b61-8775-05cf28da0c32,
+        od:852f4639-aed9-4e02-af11-4cc7565393b3,
+        od:8a01edff-b2b2-434c-83fe-4b3cc26da8ed,
+        od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960,
+        od:9649cc8e-79b4-4728-8be7-163daa8640d9,
+        od:ab76e724-75f2-4753-8788-9c38230c55bf,
+        od:c365e12c-bd1b-4cd1-b061-2a1bfd1ec68f,
+        od:c65b0636-c30f-436e-9266-83ab57dbee40,
+        od:c8e2104c-b7c4-462f-b197-891820f577ef,
+        od:ca098094-cce2-43c9-985a-d90cc6f8db11,
+        od:ded11506-eba8-470f-8a1c-2197dfb33b20,
+        od:ea77b1a4-6c66-4396-bf46-f1f223beef75,
+        od:f7ee4eac-e1ef-466d-b274-aef072d4ce6c,
+        od:f8ce98c5-205c-4ce0-ab01-eccb9adf06de,
+        od:fa4e647f-27f7-46d6-95b9-20eb3f0277bf .
+
+od:ded11506-eba8-470f-8a1c-2197dfb33b20 a ontoops:Paragraph .
+
+od:f0766028-cd54-4350-86d2-c54e737cacc1 prov:wasDerivedFrom od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 ;
+    prov:wasQuotedFrom od:0871d36a-7dcb-4140-8ece-a3e4cdc6376a,
+        od:17fb53cc-ce3c-4730-8a58-c0a3f349a411,
+        od:1e9457e8-6ce3-4cee-8526-07cfc9b875ec,
+        od:2d7ceea2-3bee-4b95-9399-7f69c1389a8f,
+        od:428a1722-59b2-4358-a029-508e4dd7be0e,
+        od:55486b65-087f-40f8-a0b3-3f3c00befef7,
+        od:5630f9d7-7fbb-4db7-9c0a-67c06f6ba45b,
+        od:575ca08f-5891-4a2d-b336-84dccc6b4704,
+        od:58d285b1-a1af-4887-b661-4a1dace019c3,
+        od:62b2d77d-47aa-4d2d-9cc3-9bdaf4198ed1,
+        od:6887c3b6-efa1-4404-9a25-a36ec9dbab94,
+        od:6bcb81bd-8b5a-4f4a-9b93-c40e67a1ccb7,
+        od:6be98bf3-1ecb-4d3d-9d5c-e3566d59c0cf,
+        od:6c4ff90f-7993-4020-9094-3030f034de68,
+        od:7513a269-9383-4fca-ac19-d584b76c7b27,
+        od:81f6fa85-6e82-4b61-8775-05cf28da0c32,
+        od:852f4639-aed9-4e02-af11-4cc7565393b3,
+        od:921e4d5d-f59c-4a1d-8b6c-15251a8dd960,
+        od:9649cc8e-79b4-4728-8be7-163daa8640d9,
+        od:9d0cf796-112e-439c-bdf8-757d86006c84,
+        od:ab76e724-75f2-4753-8788-9c38230c55bf,
+        od:bf06fe6b-7c6e-4fd3-8af1-24ffe5b02ff5,
+        od:c365e12c-bd1b-4cd1-b061-2a1bfd1ec68f,
+        od:c65b0636-c30f-436e-9266-83ab57dbee40,
+        od:ca098094-cce2-43c9-985a-d90cc6f8db11,
+        od:d6ff08b1-ecdb-46c1-8056-bf01a72e61bc,
+        od:da8514c1-5305-455b-9a34-befb9d711cc0,
+        od:dbd84276-e24b-4a32-878c-7443746ee394,
+        od:ded11506-eba8-470f-8a1c-2197dfb33b20,
+        od:e5d6a806-63e6-4782-b72e-02b26296e382,
+        od:ea77b1a4-6c66-4396-bf46-f1f223beef75,
+        od:f7ee4eac-e1ef-466d-b274-aef072d4ce6c,
+        od:f8ce98c5-205c-4ce0-ab01-eccb9adf06de,
+        od:fa4e647f-27f7-46d6-95b9-20eb3f0277bf,
+        od:fbd51f07-c876-4d28-bbf1-37d6a192bb6c .
+
+ontoops:Paragraph a owl:Class ;
+    rdfs:subClassOf prov:Entity .
+
+od:f4389cd7-6b4c-4bab-a509-b6c9758c2d15 a ontoops:Document .
+

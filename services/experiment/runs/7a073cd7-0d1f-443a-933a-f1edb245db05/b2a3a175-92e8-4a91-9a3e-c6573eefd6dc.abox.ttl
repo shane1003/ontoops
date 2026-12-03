@@ -1,0 +1,497 @@
+@prefix od: <http://ontoops.local/ADP/r2/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+od:02b6f806-0464-4ba5-ab29-ec3ae7d2932e a owl:NamedIndividual ;
+    od:ec7a3065-ebd3-4f80-8c26-233083bd8fcb "taxonomy of Army’s tactical doctrine for four elements of decisive action and their subordinate operations or tasks" ;
+    skos:prefLabel "Figure 2-1" .
+
+od:0366ffa6-0e5e-4760-a58f-bde6e5c10ad7 a owl:NamedIndividual ;
+    od:4f634962-cf8d-43d9-82ad-6035db046954 "BCTs to integrate division aviation elements operating below the coordinating altitude in their AO" ;
+    od:5e0829f8-5add-4a53-94eb-27414ce74d1e "airspace control agency for Shadow or Gray Eagle unmanned aircraft within division-assigned airspace",
+        "airspace control agency for aircraft operating forward of one or more BCT AOs" ;
+    skos:prefLabel "JAGIC" .
+
+od:0586d7c7-7f1d-4016-b907-4181bcc2735e a owl:NamedIndividual ;
+    od:5e0829f8-5add-4a53-94eb-27414ce74d1e "basis for the organization of chapters 3 through 5" ;
+    skos:prefLabel "doctrinal taxonomy" .
+
+od:072fd1e7-1cfa-450a-9be6-aa47d05da3f6 a owl:NamedIndividual ;
+    od:a8b84c44-5364-4f8c-a913-10f38ba5a517 "applicable joint or multinational doctrine concerning the range of military operations" ;
+    skos:prefLabel "Commanders and staffs of Army headquarters serving as a joint task force or multinational headquarters" .
+
+od:082f957e-58ce-4503-8441-fdcb51afc905 a owl:NamedIndividual ;
+    skos:prefLabel "reinforcing obstacles" .
+
+od:084b79a5-5fba-4f58-abce-36038e6391d5 a owl:NamedIndividual ;
+    skos:prefLabel "enemy troop concentrations" .
+
+od:0f0a2734-5203-4a19-9c47-80f936436ef9 a owl:NamedIndividual ;
+    skos:prefLabel "enemy force’s attack" .
+
+od:1060540f-2710-45f1-ba65-2e42216fcf38 a owl:NamedIndividual ;
+    skos:prefLabel "incoming unit" .
+
+od:1630561f-0197-4a84-badf-eac5ee2ade93 a owl:NamedIndividual ;
+    skos:prefLabel "defensive obstacles" .
+
+od:1c397512-66f8-4761-a892-5c3e2a7824f2 a owl:NamedIndividual ;
+    od:5e0829f8-5add-4a53-94eb-27414ce74d1e "historical example of an area defense by the Soviets" ;
+    skos:prefLabel "Battle of Kursk in July 1943" .
+
+od:203e2741-0fc1-4d28-9d5e-8012cc6425e0 a owl:NamedIndividual ;
+    od:b66cb700-e605-4047-b03a-e9ffd4fbf44a od:5f80663d-e02d-4cd7-b78b-da3e8edad9d8 ;
+    skos:prefLabel "ATP 3-90.8" .
+
+od:2042726d-a061-4b88-86ab-e060d19d1172 a owl:NamedIndividual ;
+    skos:prefLabel "tactical positions" .
+
+od:2050519e-0dc6-406d-9ddc-5621e58d0a27 a owl:NamedIndividual ;
+    skos:prefLabel "air and missile defense brigades" .
+
+od:24798dec-d774-45b4-be7e-2c1ed77c4d22 a owl:NamedIndividual ;
+    od:c32d69ca-a840-44fc-a0af-c310a926942b od:1c15181f-a87f-4c2e-b5eb-23dc0bce5d02 ;
+    skos:prefLabel "1st Infantry Division’s breaching operation" .
+
+od:24d54c19-b6ad-4b6f-ac7c-2c44631b3a57 a owl:NamedIndividual ;
+    od:a20b1fee-e75f-4dff-a241-fbfff641022e "forward stockage of Class IV and V items",
+        "rapid evacuation of damaged systems",
+        "replacement of combat losses" ;
+    od:a498ff48-38cc-4d8b-956f-31ef3fd31cde od:4436e677-a5ac-4965-b8d8-4e6e3e6814f4,
+        od:b4b22992-5a3f-4909-b007-3e995d762caa ;
+    skos:prefLabel "sustainment effort" .
+
+od:26b4a4cc-d3b9-42d8-8d26-e9aab403b38e a owl:NamedIndividual ;
+    skos:prefLabel "functional support" .
+
+od:27fcc599-f3cd-4e1e-a3d3-3a759c2341cd a owl:NamedIndividual ;
+    skos:prefLabel "enemy counterattacking forces" .
+
+od:29236645-5b7b-4e46-9271-18e1759b5732 a owl:NamedIndividual ;
+    skos:prefLabel "sustainment activities" .
+
+od:2b75f8d7-e40c-4d73-b232-f54588000098 a owl:NamedIndividual ;
+    skos:prefLabel "barrier material" .
+
+od:2c1196f8-8438-417a-b554-c0a788c4f6ca a owl:NamedIndividual ;
+    skos:prefLabel "offensive cyberspace operations" .
+
+od:2e9ccd99-5256-48c2-b7e6-92a523c1ab7b a owl:NamedIndividual ;
+    skos:prefLabel "primary battle position" .
+
+od:2fa9999c-ce31-432f-8843-064827475b7b a owl:NamedIndividual ;
+    od:5e0829f8-5add-4a53-94eb-27414ce74d1e "Combined Arms Doctrine Directorate, U.S. Army Combined Arms Center" ;
+    skos:prefLabel "preparing agency" .
+
+od:3244a675-67c4-49f6-90de-65fcdb01d8fa a owl:NamedIndividual ;
+    od:b66cb700-e605-4047-b03a-e9ffd4fbf44a od:616e4a3f-0abe-495a-afd8-c9df7fae5f15 ;
+    skos:prefLabel "ATP 3-90.4" .
+
+od:36386b46-e24f-4a5e-8f1f-c9d192c08ffc a owl:NamedIndividual ;
+    od:9584c81d-130d-460a-874d-718c0cd07f4a od:a268be5b-8216-4339-a96e-fc24d9ce29f7 ;
+    skos:prefLabel "Joint Chiefs of Staff" .
+
+od:38f73792-961d-41bd-a756-ce26861c34ae a owl:NamedIndividual ;
+    skos:prefLabel "engineer brigades" .
+
+od:3c489df3-ae90-4cba-bcb7-2c43bb84a46a a owl:NamedIndividual ;
+    skos:prefLabel "retrograde operations" .
+
+od:404df39a-b32b-4ae0-b560-fd7790f19ea8 a owl:NamedIndividual ;
+    skos:prefLabel "Army battlefield coordination detachment’s airspace section" .
+
+od:413fb439-0f3a-4e37-957e-10602611d726 a owl:NamedIndividual ;
+    od:28b3a2f8-2d37-4e9b-bea4-a4d6b1063f24 od:885471b0-0385-4cd4-95fe-019c7f3800ff ;
+    od:4a72dff5-1006-42dc-80d6-81cee53daecc "BASIC TACTICAL CONCEPTS" ;
+    od:9d4c67f1-f948-4dbf-bd1a-7c2baa26640a "airspace coordinating measures" ;
+    od:e1dca713-8103-4780-bcc2-fba5fea889b1 od:8f330441-2f39-48ed-872a-c8f232688f61,
+        od:983c5da3-8269-4f06-aa0c-b68448c06759 ;
+    skos:prefLabel "Chapter 2" .
+
+od:42d34184-51d8-40fa-8e1a-213a57121baa a owl:NamedIndividual ;
+    od:5e0829f8-5add-4a53-94eb-27414ce74d1e "subordinate detachments instead of platoons" ;
+    skos:prefLabel "Some companies, such as special forces companies" .
+
+od:446b2ae4-05a2-4b43-9d7d-696d185ee122 a owl:NamedIndividual ;
+    skos:prefLabel "unit’s combat power" .
+
+od:45887a1c-fcf5-4675-9733-3d02b03a1082 a owl:NamedIndividual ;
+    skos:prefLabel "overwhelming combat power" .
+
+od:49ababab-0709-4d9e-8a61-8e8403c49e7a a owl:NamedIndividual ;
+    od:49399422-6b6e-43c0-b723-aeeb89d7fd61 od:5ac31274-540e-4592-abf3-f5641216751a ;
+    skos:prefLabel "Army’s modular design" .
+
+od:4bc35947-6966-4234-bacd-0ea06dfec90a a owl:NamedIndividual ;
+    skos:prefLabel "positive control methods" .
+
+od:4e063c0b-b7aa-45a9-b569-686e215e3a8e a owl:NamedIndividual ;
+    od:4102edda-d796-4d25-b8c2-d4ababf166b8 "basics of defensive operations",
+        "basics of offense",
+        "operational and mission variables" ;
+    od:414e6a6d-471f-4ea4-ad48-ca473725eada "HASTY VERSUS DELIBERATE OPERATIONS",
+        "SOLVING TACTICAL PROBLEMS" ;
+    od:4c545852-9803-401c-b46b-5fe4ef135ce4 od:06ba44ad-e4ec-4fc6-894c-b08a5351813e,
+        od:48c7ae86-7b11-47d2-9e31-d3df8a96e6cf ;
+    od:b66cb700-e605-4047-b03a-e9ffd4fbf44a od:41b10daa-bb9a-4292-9fd1-b045fd132954,
+        od:c82e47f2-e1b5-46f7-8303-6e648dac08b2 ;
+    od:ddfd5da2-a5ae-45b6-bd98-5362878304f9 "discussion of transitions to either defensive or stability operations" ;
+    od:eeb7ff9e-515b-41c5-8da6-2c84face452a "discussion of transitions to either defensive or stability operations" ;
+    skos:prefLabel "chapter" .
+
+od:4ec54f07-606c-4287-81db-3dc30c091907 a owl:NamedIndividual ;
+    skos:prefLabel "sustaining operations" .
+
+od:50754e28-145c-4308-a56d-5193f8cbd327 a owl:NamedIndividual ;
+    od:5e0829f8-5add-4a53-94eb-27414ce74d1e "all members of the profession of arms" ;
+    skos:prefLabel "principal audience for ADP 3-90" .
+
+od:5a38b393-f12c-49f7-be10-0044708f7777 a owl:NamedIndividual ;
+    skos:prefLabel "outside units" .
+
+od:5d4f0de9-5c7e-4163-9f71-d7991721a59c a owl:NamedIndividual ;
+    skos:prefLabel "fire support" .
+
+od:60d89539-c182-4c3b-9350-a1e72da85dc7 a owl:NamedIndividual ;
+    od:b66cb700-e605-4047-b03a-e9ffd4fbf44a od:98ce77b7-f279-477a-82e5-ebe64fc508db ;
+    skos:prefLabel "FM 3-13" .
+
+od:64263c4b-d7d7-485e-9fd7-8fd83f2fe02b a owl:NamedIndividual ;
+    skos:prefLabel "cross-country mobility" .
+
+od:6a6156d2-447f-4461-ab39-fe9f40c7dbff a owl:NamedIndividual ;
+    skos:prefLabel "military intelligence brigades" .
+
+od:6abb54de-ed9d-459b-9f2c-01558d6c14eb a owl:NamedIndividual ;
+    od:2ba2ebb5-998b-47b8-a134-4102f8f1ad89 od:c148cbc8-3a91-4ec5-bd1b-9174cc79f2a5 ;
+    skos:prefLabel "command and control considerations for the offense discussed in paragraphs 3-42 through 3-55" .
+
+od:6e3e02e6-6bcb-4110-a817-8354996e843e a owl:NamedIndividual ;
+    skos:prefLabel "subordinate forces" .
+
+od:702d3fd2-af0f-4db3-8e3d-a9a1e4ce200d a owl:NamedIndividual ;
+    od:4c545852-9803-401c-b46b-5fe4ef135ce4 od:baa68b06-5845-4477-8520-3b1a9d066d4a ;
+    od:e1dca713-8103-4780-bcc2-fba5fea889b1 od:6d4cc0ea-baa3-47f7-a6c6-ed229888477f,
+        od:7360ec34-a81d-40d5-a65e-366d58477d3f,
+        od:7a011f60-7f23-452d-8fcb-4d8f4309b259,
+        od:986dd765-84f7-4d0a-a625-4bb7851ae315,
+        od:ee779608-cef9-400d-aac4-a96be68fea47 ;
+    skos:prefLabel "Chapter 5" .
+
+od:70fd9afb-c89a-488b-add6-ca96b95505b4 a owl:NamedIndividual ;
+    od:a20b1fee-e75f-4dff-a241-fbfff641022e "tactics used to employ available means to prevail during large-scale ground combat (in offense and defense)" ;
+    od:cf7bb042-4fe5-4fe1-9081-3f1cfaa9bad8 "Army’s collective view of how it conducts prompt and sustained tactical offensive and defensive operations on land" ;
+    skos:prefLabel "five chapters of ADP 3-90" .
+
+od:7575f0d9-6bca-46b4-81fb-2b1bc07d8e0d a owl:NamedIndividual ;
+    skos:prefLabel "brigade engineer battalion" .
+
+od:7626ae1f-fa16-44ca-b423-c7fddcee960d a owl:NamedIndividual ;
+    od:797f3b56-3469-423a-b6ad-91b51775ea38 "how Army forces conduct offense and defense" ;
+    skos:prefLabel "ADP 3-90, Offense and Defense" .
+
+od:764e9f18-358e-4ac6-87ed-da8270bdd2ba a owl:NamedIndividual ;
+    skos:prefLabel "poor decision making" .
+
+od:7762ecf9-086a-4f8e-9c55-ac29fdbdf3b2 a owl:NamedIndividual ;
+    skos:prefLabel "civil affairs brigades" .
+
+od:77d52c24-f01c-4488-a1b4-33217c5ce3ed a owl:NamedIndividual ;
+    skos:prefLabel "Enemy unmanned aircraft systems" .
+
+od:7a27b2e8-cf10-4209-bc94-d3b50d8ebefc a owl:NamedIndividual ;
+    skos:prefLabel "Flank protection" .
+
+od:7a5654e8-6e5f-4a7f-8b29-0425b138adf1 a owl:NamedIndividual ;
+    od:5e0829f8-5add-4a53-94eb-27414ce74d1e "to legitimacy of mission" ;
+    skos:prefLabel "significant risk" .
+
+od:7a8b9aaf-0b41-43bc-be5d-e0183ec5f9c5 a owl:NamedIndividual ;
+    od:d963ff04-e4b5-4fe8-9fab-559b385e6933 od:087ebbcc-26e3-4b90-85c6-ff0d495670c7 ;
+    skos:prefLabel "proponent of ADP 3-90" .
+
+od:7ce6167d-3895-477b-8707-35e043149f47 a owl:NamedIndividual ;
+    skos:prefLabel "decisive terrain" .
+
+od:8082b972-47ad-429a-a67a-209f7ab07ee4 a owl:NamedIndividual ;
+    od:4a72dff5-1006-42dc-80d6-81cee53daecc "twelve principles of joint operations" ;
+    od:800904e6-7ba7-486c-a8ac-c1ef46b736fa "general guidance for conducting military operations" ;
+    skos:prefLabel "JP 3-0" .
+
+od:86a860df-a3b4-45e2-87db-886d13c569fe a owl:NamedIndividual ;
+    skos:prefLabel "natural and man-made obstacles" .
+
+od:88d9d5c5-3b35-490c-88b5-ed4589d467da a owl:NamedIndividual ;
+    skos:prefLabel "offensive land operations" .
+
+od:89cd6daa-58f4-4b81-a453-2eb6a8cf9ed3 a owl:NamedIndividual ;
+    od:7f9fa482-415e-451a-92aa-a0a3ae9bd2ae od:7062ef69-f007-46a3-83da-3e7d461019bf ;
+    skos:prefLabel "attacking battalion task force encountering enemy security elements just moving into position" .
+
+od:8ac8d65e-751a-4ca3-bfa3-b97b2863fa47 a owl:NamedIndividual ;
+    skos:prefLabel "rapid movement" .
+
+od:923ea247-add7-4117-bf8f-c830ca8886bd a owl:NamedIndividual ;
+    od:f2c1043a-d59b-4f77-9f28-73ede2a2e7b2 od:0342cfbc-4815-432f-898c-a68c1017046a ;
+    skos:prefLabel "Trainers and educators throughout the Army" .
+
+od:939e2e74-5be5-41d2-ba21-6632f07ac0e3 a owl:NamedIndividual ;
+    od:d963ff04-e4b5-4fe8-9fab-559b385e6933 od:2a51b4ae-7db9-4cf1-a087-a145cb1fe44d ;
+    skos:prefLabel "German General Manstein’s Donbas Operation in the Ukraine in February 1943" .
+
+od:93b4f1f5-8ff5-4f21-a8c5-907b559f8cce a owl:NamedIndividual ;
+    od:000da064-4945-432d-81d6-0b254aae9525 "dispositions of available current systems" ;
+    od:5eca64af-1d14-4701-bc01-817a968c7c31 "boundary adjustments" ;
+    od:bd163f90-f2bb-44b9-ae1d-4c4b3426ee30 od:804fd827-c493-4359-9c72-a2fefb63d2a1 ;
+    od:d94fdc80-45bb-4660-a7d0-9f6f5a5e8d29 "increased risk" ;
+    od:f2c1043a-d59b-4f77-9f28-73ede2a2e7b2 od:e8e84b9a-5a56-4b4f-bcdd-c1990072a775 ;
+    skos:prefLabel "commanders or appropriate staff officers" .
+
+od:9a4c1db0-f12f-4064-bf32-4229dc6097d0 a owl:NamedIndividual ;
+    skos:prefLabel "intermediate objectives" .
+
+od:9a9501ec-3a9d-49fe-ac54-b55562a541ab a owl:NamedIndividual ;
+    skos:prefLabel "cyberspace activities" .
+
+od:9eae3be6-9d5d-4eac-a676-549ccc8917f2 a owl:NamedIndividual ;
+    skos:prefLabel "Army doctrine" .
+
+od:9f5d8795-0ad8-491c-aa0b-d5c150d7f66e a owl:NamedIndividual ;
+    od:e1dca713-8103-4780-bcc2-fba5fea889b1 od:48c7ae86-7b11-47d2-9e31-d3df8a96e6cf ;
+    skos:prefLabel "Chapter 1" .
+
+od:9fb43d92-e6ba-494d-92db-7511bc0f9144 a owl:NamedIndividual ;
+    skos:prefLabel "obstacle plans" .
+
+od:a23ba4f3-fcc3-49c9-9647-67930a8983bf a owl:NamedIndividual ;
+    skos:prefLabel "tactical opportunities" .
+
+od:a2ec8dd5-43d0-49f6-b7bc-73afc545e455 a owl:NamedIndividual ;
+    skos:prefLabel "suppressive and destruction fires" .
+
+od:a3cd938c-e0d0-47a0-972f-9d50f0a72da7 a owl:NamedIndividual ;
+    od:800904e6-7ba7-486c-a8ac-c1ef46b736fa "doctrine for the conduct of stability operations" ;
+    skos:prefLabel "ADP 3-07" .
+
+od:a5153066-2c29-4a5e-8fc3-4fc0090ed80e a owl:NamedIndividual ;
+    skos:prefLabel "attack preparations" .
+
+od:a7e42508-a72e-41b4-b18d-f526e78d20a6 a owl:NamedIndividual ;
+    od:d963ff04-e4b5-4fe8-9fab-559b385e6933 od:7360ec34-a81d-40d5-a65e-366d58477d3f,
+        od:7a011f60-7f23-452d-8fcb-4d8f4309b259,
+        od:986dd765-84f7-4d0a-a625-4bb7851ae315,
+        od:ab3d4182-0713-4304-adf6-32f03e1c8acc,
+        od:ee779608-cef9-400d-aac4-a96be68fea47 ;
+    skos:prefLabel "enabling operations discussed in this chapter" .
+
+od:a81d8ea0-2278-419f-939a-c7351e57b922 a owl:NamedIndividual ;
+    skos:prefLabel "multi-functional brigades" .
+
+od:a93cfd9f-df0e-4ed6-a736-df77963237c6 a owl:NamedIndividual ;
+    skos:prefLabel "offensive operations" .
+
+od:ac19cc32-d712-46ad-8072-8c67d0e55875 a owl:NamedIndividual ;
+    skos:prefLabel "joint offensive and defensive counterair support" .
+
+od:ad570a22-ed3e-445d-a5c4-0dca27ced960 a owl:NamedIndividual ;
+    od:0132172e-ba8f-470a-b8bd-d21b476156e0 "both the glossary and the text" ;
+    skos:prefLabel "Selected joint and Army terms and definitions" .
+
+od:aff0e246-96f7-4027-97ea-2a04a5d3142a a owl:NamedIndividual ;
+    skos:prefLabel "Civil-military operations" .
+
+od:b10c804e-dcf1-4f20-94eb-139f38b8f362 a owl:NamedIndividual ;
+    skos:prefLabel "military police brigades" .
+
+od:b525d551-741d-4f86-88a6-a5ac40516d2a a owl:NamedIndividual ;
+    skos:prefLabel "foot mobility" .
+
+od:b7c3cb7f-5dbb-44f9-9bf6-494848969e5a a owl:NamedIndividual ;
+    skos:prefLabel "joint force air component commander" .
+
+od:bd9a1f95-00d3-428b-842e-c31b15ed83cd a owl:NamedIndividual ;
+    skos:prefLabel "theater military intelligence brigade" .
+
+od:be5b0728-c570-459e-b173-808d21635bae a owl:NamedIndividual ;
+    od:83d018cc-56e6-44dd-be70-16e0be068c28 "purpose" ;
+    od:f137daac-eabf-475d-9689-9689c096c32e od:790edf7c-e9c1-4dc8-95dc-db3cec5ce50c ;
+    skos:prefLabel "tactical mission tasks listed at bottom of figure 2-1" .
+
+od:bef27098-85dc-4612-8e13-f79af0f92174 a owl:NamedIndividual ;
+    od:4102edda-d796-4d25-b8c2-d4ababf166b8 "basic tactical concepts common to both the offense and defense" ;
+    skos:prefLabel "Paragraphs 2-13 through 2-79" .
+
+od:c0210033-4862-4bbb-b229-ba76e1e03e1b a owl:NamedIndividual ;
+    skos:prefLabel "enemy maneuver" .
+
+od:c184aedd-b037-4e68-ac77-4f8ac97f8881 a owl:NamedIndividual ;
+    od:5e0829f8-5add-4a53-94eb-27414ce74d1e "not included in the list of responsibilities associated with a unit assigned an AO in ADP 3-0" ;
+    skos:prefLabel "Responsibility for environmental issues" .
+
+od:c2683bcd-a132-4b08-be1f-8e1a28a058e6 a owl:NamedIndividual ;
+    skos:prefLabel "decoy or dummy positions" .
+
+od:c40a198c-85e7-4381-aa62-97f7a0a2734d a owl:NamedIndividual ;
+    skos:prefLabel "combat vehicle fighting positions" .
+
+od:c635b094-3403-42a2-950f-f0fca3c60e5c a owl:NamedIndividual ;
+    skos:prefLabel "enemy command and control systems" .
+
+od:c6d3b5a6-d2ad-434a-ad6e-fab3f1122eaf a owl:NamedIndividual ;
+    od:800904e6-7ba7-486c-a8ac-c1ef46b736fa "doctrine for the defense support of civil authorities tasks" ;
+    skos:prefLabel "ADP 3-28" .
+
+od:ca7e0c39-8200-42fe-b0d3-28b89e1705bf a owl:NamedIndividual ;
+    skos:prefLabel "enemy positions" .
+
+od:cd239811-1852-46f2-9c5c-8d3779fe5e21 a owl:NamedIndividual ;
+    skos:prefLabel "operational opportunities" .
+
+od:cef0ecb6-1ff3-44cb-865e-329464bd0fb7 a owl:NamedIndividual ;
+    skos:prefLabel "rapid transitions" .
+
+od:d47ad27e-2497-4eb4-b378-e61f52c46027 a owl:NamedIndividual ;
+    skos:prefLabel "headquarters detachment" .
+
+od:d84b7ec8-ad81-4276-b758-1dc09dbf684d a owl:NamedIndividual ;
+    skos:prefLabel "key terrain" .
+
+od:d99a9c83-7fe6-4040-8920-58e230f54855 a owl:NamedIndividual ;
+    skos:prefLabel "maneuver and fire support units" .
+
+od:daf0fb53-6767-4c6a-9cde-a150b60ac7e0 a owl:NamedIndividual ;
+    skos:prefLabel "armored, infantry, or Stryker BCTs" .
+
+od:dbfd67ba-6696-4b2d-a279-4a08bf00514f a owl:NamedIndividual ;
+    od:5e0829f8-5add-4a53-94eb-27414ce74d1e "example of a pursuit" ;
+    skos:prefLabel "Third U.S. Army’s actions in France between August and September 1944 during World War II" .
+
+od:dc8ff853-a518-4fbf-9ac5-8b779d3320cb a owl:NamedIndividual ;
+    skos:prefLabel "air defense situation" .
+
+od:dcd2b24b-5bd7-4f4d-abff-b5a1c5fa44b7 a owl:NamedIndividual ;
+    skos:prefLabel "terminal operations" .
+
+od:dec81a5b-17ab-4baa-b22b-15e93af3f662 a owl:NamedIndividual ;
+    skos:prefLabel "brigade support battalion" .
+
+od:df4150fe-e72c-4985-8eee-4cf3c52a76f2 a owl:NamedIndividual ;
+    skos:prefLabel "enemy attacks" .
+
+od:df7d412b-35b7-4cc4-80d7-b1f610c05c42 a owl:NamedIndividual ;
+    skos:prefLabel "harassing fires" .
+
+od:e1262d17-7ba9-4f42-a75b-cd258c8b6363 a owl:NamedIndividual ;
+    od:56b8437a-b142-499b-874e-a7dd812d94b1 od:240941c2-e8b0-43fa-beac-24d0bea76933 ;
+    od:83d018cc-56e6-44dd-be70-16e0be068c28 "last six elements" ;
+    od:b5506376-31ea-43cb-b94c-3612a331a945 "six warfighting functions that linked to the joint functions established in JP 3-0" ;
+    od:d963ff04-e4b5-4fe8-9fab-559b385e6933 od:232b942b-efe3-4bda-913c-8dbd06b5b657,
+        od:7f8f4121-e60c-4468-8496-607a3c7f92c3,
+        od:81a9cfc1-f906-48af-ae20-7a83fa828c24,
+        od:e8cc6ec3-a7ec-4df1-bc8e-682dd47cbce5,
+        od:ee0d048e-e87f-4a80-b2f3-37efa124e5a4 ;
+    od:e4c1d902-19c6-4025-b97f-8cbfd203d5ff od:09287b72-0fed-4b1f-8305-f2402b014030,
+        od:967a809c-82a3-4c6b-a93f-fc9f0cc83bc0 ;
+    skos:prefLabel "Army" .
+
+od:e251e115-7d8c-4b0a-8fb3-2c8bfbbfd5bb a owl:NamedIndividual ;
+    od:f824bcf5-07c0-43a5-9347-71ad355a56f6 "Commander, U.S. Army Combined Arms Center and Fort Leavenworth, ATTN: ATZL-MCD (ADP 3-90), 300 McPherson Avenue, Fort Leavenworth, KS 66027-2337",
+        "usarmy.leavenworth.mccoe.mbx.cadd-org-mailbox@mail.mil" ;
+    skos:prefLabel "comments and recommendations on a DA Form 2028 (Recommended Changes to Publications and Blank Forms)" .
+
+od:e57577e1-3c3b-4b5a-bf97-48974da9bb60 a owl:NamedIndividual ;
+    skos:prefLabel "technical activities" .
+
+od:e8ef3ed8-4d72-46ff-a6b8-3beab287556d a owl:NamedIndividual ;
+    skos:prefLabel "future operations" .
+
+od:eaec0762-3527-423a-b492-91a67fea72e2 a owl:NamedIndividual ;
+    od:2ba2ebb5-998b-47b8-a134-4102f8f1ad89 od:8ce35303-cdf2-4322-a1f9-ea9689953d2c,
+        od:e1d886da-385e-4faa-8908-dab636a42fb6 ;
+    od:5e0829f8-5add-4a53-94eb-27414ce74d1e "five chapters",
+        "introductory reference for all Army professionals studying art and science of tactics",
+        "primary publication for the offense and defense at the tactical level",
+        "proponent for many terms" ;
+    od:7f001c97-f012-43fd-9ecf-b8ec52acbd71 "Army National Guard/Army National Guard of the United States" ;
+    od:800904e6-7ba7-486c-a8ac-c1ef46b736fa "doctrine for the conduct of defensive operations",
+        "doctrine for the conduct of offensive operations" ;
+    od:a20b1fee-e75f-4dff-a241-fbfff641022e "general planning, preparation, and execution considerations for offensive and defensive operations",
+        "tactics used to employ current capabilities to prevail in combat" ;
+    od:a498ff48-38cc-4d8b-956f-31ef3fd31cde od:185ac170-f3b3-403d-b14e-c6ee8f4195fb,
+        od:1bb8c7bf-fe83-48d4-b0ad-f3303fc273ee ;
+    od:b7c3b25b-4476-4ca2-adbb-ff1fa9b474c8 "lexicon commanders’ use to describe conduct of offensive, defensive, and supporting enabling operations" ;
+    od:ccc56218-53fa-49e5-bf3b-8578d183c2dc "land operations doctrine established in ADP 3-0 and FM 3-0" ;
+    od:f2c1043a-d59b-4f77-9f28-73ede2a2e7b2 od:859f15f3-7431-40dd-81ba-7ebeff2da46f ;
+    skos:prefLabel "ADP 3-90" .
+
+od:eb39241a-3409-49d6-9aec-23c4e6e59cb7 a owl:NamedIndividual ;
+    skos:hiddenLabel "headquarters and headquarters company" ;
+    skos:prefLabel "headquarters company" .
+
+od:eb404944-155a-4809-8869-339be6e19316 a owl:NamedIndividual ;
+    od:800904e6-7ba7-486c-a8ac-c1ef46b736fa "basics of the defense" ;
+    skos:prefLabel "Chapter 4" .
+
+od:ed50da2d-6302-4225-9a1c-a55c64f05e59 a owl:NamedIndividual ;
+    skos:prefLabel "flexible plans" .
+
+od:eddded36-b530-4ddf-967f-c1fd810811f7 a owl:NamedIndividual ;
+    skos:prefLabel "coordination decisions" .
+
+od:eef9de53-1ba2-42dc-98ca-6d9b7b9b55c7 a owl:NamedIndividual ;
+    skos:prefLabel "artillery positions" .
+
+od:efc0086a-acee-49f8-99f7-7e25a6027aa6 a owl:NamedIndividual ;
+    skos:prefLabel "shaping operations" .
+
+od:f0d1ebef-a361-4bb9-8a7d-9378685bec11 a owl:NamedIndividual ;
+    od:800904e6-7ba7-486c-a8ac-c1ef46b736fa "basics of offense" ;
+    skos:prefLabel "Chapter 3" .
+
+od:f21ebfad-74d1-4ab5-855b-9c41e4001c60 a owl:NamedIndividual ;
+    skos:prefLabel "tactical situation" .
+
+od:f562945e-198d-4743-9374-60d1d3c0f682 a owl:NamedIndividual ;
+    skos:prefLabel "Army divisions" .
+
+od:f91c70cd-92d5-44ec-ac80-a25440faf5ac a owl:NamedIndividual ;
+    od:c32d69ca-a840-44fc-a0af-c310a926942b od:7c116558-5917-4681-8610-1ad653428b97 ;
+    skos:prefLabel "9th Armored Division’s seizure of the bridge at Remagen in March 1945" .
+
+od:fa256342-3b6e-4869-9a1f-e04bad17952e a owl:NamedIndividual ;
+    skos:prefLabel "interdiction fires" .
+
+od:fccbf22e-0c31-4fd6-acb5-edcf3236ef64 a owl:NamedIndividual ;
+    od:5e0829f8-5add-4a53-94eb-27414ce74d1e "historical example of achieving operational surprise during the offense" ;
+    skos:prefLabel "VII and XVIII Corps’ turning movement into the flank and rear of the Iraqi Republican Guard during OPERATION DESERT STORM" .
+
+od:087ebbcc-26e3-4b90-85c6-ff0d495670c7 a owl:NamedIndividual ;
+    skos:prefLabel "United States Army Combined Arms Center" .
+
+od:09287b72-0fed-4b1f-8305-f2402b014030 a owl:NamedIndividual ;
+    skos:prefLabel "75th Ranger Regiment" .
+
+od:232b942b-efe3-4bda-913c-8dbd06b5b657 a owl:NamedIndividual ;
+    skos:prefLabel "frontal assault" .
+
+od:859f15f3-7431-40dd-81ba-7ebeff2da46f a owl:NamedIndividual ;
+    skos:prefLabel "joint terms" .
+
+od:8ce35303-cdf2-4322-a1f9-ea9689953d2c a owl:NamedIndividual ;
+    skos:prefLabel "Active Army" .
+
+od:967a809c-82a3-4c6b-a93f-fc9f0cc83bc0 a owl:NamedIndividual ;
+    skos:prefLabel "160th Special Operations Aviation Regiment" .
+
+od:98ce77b7-f279-477a-82e5-ebe64fc508db a owl:NamedIndividual ;
+    skos:prefLabel "information operations" .
+
+od:b4b22992-5a3f-4909-b007-3e995d762caa a owl:NamedIndividual ;
+    skos:prefLabel "forward repair and maintenance" .
+
+od:e1d886da-385e-4faa-8908-dab636a42fb6 a owl:NamedIndividual ;
+    skos:prefLabel "United States Army Reserve" .
+
+od:ee0d048e-e87f-4a80-b2f3-37efa124e5a4 a owl:NamedIndividual ;
+    skos:prefLabel "penetration" .
+

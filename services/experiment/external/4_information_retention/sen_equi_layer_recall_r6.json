@@ -1,0 +1,326 @@
+{
+ "note": "deterministic, lower bound; item present in one element of the layer",
+ "layers": [
+  "paragraph",
+  "cq",
+  "triple",
+  "class",
+  "predicate",
+  "abox",
+  "ontology"
+ ],
+ "runs": {
+  "sen-r0": {
+   "items": 149,
+   "elements": {
+    "paragraph": 71,
+    "cq": 147,
+    "triple": 111,
+    "class": 41,
+    "predicate": 35,
+    "abox": 23,
+    "ontology": 162
+   },
+   "present": {
+    "paragraph": 124,
+    "cq": 107,
+    "triple": 91,
+    "class": 37,
+    "predicate": 0,
+    "abox": 19,
+    "ontology": 60
+   },
+   "rate": {
+    "paragraph": 0.8322147651006712,
+    "cq": 0.7181208053691275,
+    "triple": 0.610738255033557,
+    "class": 0.2483221476510067,
+    "predicate": 0.0,
+    "abox": 0.12751677852348994,
+    "ontology": 0.40268456375838924
+   },
+   "of_paragraph": {
+    "cq": 0.8629032258064516,
+    "triple": 0.7338709677419355,
+    "class": 0.29838709677419356,
+    "predicate": 0.0,
+    "abox": 0.1532258064516129,
+    "ontology": 0.4838709677419355
+   },
+   "only_in_paragraph": 13,
+   "in_triple_not_ontology": 31,
+   "in_ontology_not_triple": 0,
+   "loss_triple_to_ontology": {
+    "annotation_only": 27,
+    "not_supported": 3,
+    "reworded": 1,
+    "not_edge": 0
+   },
+   "triples": 111,
+   "annotated_triples": 66
+  },
+  "sen-r1": {
+   "items": 149,
+   "elements": {
+    "paragraph": 71,
+    "cq": 147,
+    "triple": 111,
+    "class": 38,
+    "predicate": 36,
+    "abox": 23,
+    "ontology": 159
+   },
+   "present": {
+    "paragraph": 124,
+    "cq": 107,
+    "triple": 91,
+    "class": 37,
+    "predicate": 0,
+    "abox": 19,
+    "ontology": 60
+   },
+   "rate": {
+    "paragraph": 0.8322147651006712,
+    "cq": 0.7181208053691275,
+    "triple": 0.610738255033557,
+    "class": 0.2483221476510067,
+    "predicate": 0.0,
+    "abox": 0.12751677852348994,
+    "ontology": 0.40268456375838924
+   },
+   "of_paragraph": {
+    "cq": 0.8629032258064516,
+    "triple": 0.7338709677419355,
+    "class": 0.29838709677419356,
+    "predicate": 0.0,
+    "abox": 0.1532258064516129,
+    "ontology": 0.4838709677419355
+   },
+   "only_in_paragraph": 13,
+   "in_triple_not_ontology": 31,
+   "in_ontology_not_triple": 0,
+   "loss_triple_to_ontology": {
+    "annotation_only": 27,
+    "not_supported": 3,
+    "reworded": 1,
+    "not_edge": 0
+   },
+   "triples": 111,
+   "annotated_triples": 65
+  },
+  "sen-r2": {
+   "items": 149,
+   "elements": {
+    "paragraph": 71,
+    "cq": 148,
+    "triple": 111,
+    "class": 41,
+    "predicate": 35,
+    "abox": 23,
+    "ontology": 162
+   },
+   "present": {
+    "paragraph": 124,
+    "cq": 107,
+    "triple": 91,
+    "class": 37,
+    "predicate": 0,
+    "abox": 19,
+    "ontology": 60
+   },
+   "rate": {
+    "paragraph": 0.8322147651006712,
+    "cq": 0.7181208053691275,
+    "triple": 0.610738255033557,
+    "class": 0.2483221476510067,
+    "predicate": 0.0,
+    "abox": 0.12751677852348994,
+    "ontology": 0.40268456375838924
+   },
+   "of_paragraph": {
+    "cq": 0.8629032258064516,
+    "triple": 0.7338709677419355,
+    "class": 0.29838709677419356,
+    "predicate": 0.0,
+    "abox": 0.1532258064516129,
+    "ontology": 0.4838709677419355
+   },
+   "only_in_paragraph": 13,
+   "in_triple_not_ontology": 31,
+   "in_ontology_not_triple": 0,
+   "loss_triple_to_ontology": {
+    "annotation_only": 27,
+    "not_supported": 3,
+    "reworded": 1,
+    "not_edge": 0
+   },
+   "triples": 111,
+   "annotated_triples": 64
+  },
+  "equi-r0": {
+   "items": 161,
+   "elements": {
+    "paragraph": 58,
+    "cq": 149,
+    "triple": 138,
+    "class": 48,
+    "predicate": 36,
+    "abox": 22,
+    "ontology": 185
+   },
+   "present": {
+    "paragraph": 131,
+    "cq": 122,
+    "triple": 97,
+    "class": 46,
+    "predicate": 1,
+    "abox": 21,
+    "ontology": 63
+   },
+   "rate": {
+    "paragraph": 0.8136645962732919,
+    "cq": 0.7577639751552795,
+    "triple": 0.6024844720496895,
+    "class": 0.2857142857142857,
+    "predicate": 0.006211180124223602,
+    "abox": 0.13043478260869565,
+    "ontology": 0.391304347826087
+   },
+   "of_paragraph": {
+    "cq": 0.916030534351145,
+    "triple": 0.7404580152671756,
+    "class": 0.3511450381679389,
+    "predicate": 0.007633587786259542,
+    "abox": 0.16030534351145037,
+    "ontology": 0.48091603053435117
+   },
+   "only_in_paragraph": 9,
+   "in_triple_not_ontology": 35,
+   "in_ontology_not_triple": 1,
+   "loss_triple_to_ontology": {
+    "annotation_only": 32,
+    "not_supported": 3,
+    "reworded": 0,
+    "not_edge": 0
+   },
+   "triples": 138,
+   "annotated_triples": 96
+  },
+  "equi-r1": {
+   "items": 161,
+   "elements": {
+    "paragraph": 58,
+    "cq": 150,
+    "triple": 139,
+    "class": 48,
+    "predicate": 38,
+    "abox": 21,
+    "ontology": 184
+   },
+   "present": {
+    "paragraph": 131,
+    "cq": 122,
+    "triple": 98,
+    "class": 46,
+    "predicate": 1,
+    "abox": 21,
+    "ontology": 63
+   },
+   "rate": {
+    "paragraph": 0.8136645962732919,
+    "cq": 0.7577639751552795,
+    "triple": 0.6086956521739131,
+    "class": 0.2857142857142857,
+    "predicate": 0.006211180124223602,
+    "abox": 0.13043478260869565,
+    "ontology": 0.391304347826087
+   },
+   "of_paragraph": {
+    "cq": 0.916030534351145,
+    "triple": 0.7480916030534351,
+    "class": 0.3511450381679389,
+    "predicate": 0.007633587786259542,
+    "abox": 0.16030534351145037,
+    "ontology": 0.48091603053435117
+   },
+   "only_in_paragraph": 9,
+   "in_triple_not_ontology": 35,
+   "in_ontology_not_triple": 0,
+   "loss_triple_to_ontology": {
+    "annotation_only": 32,
+    "not_supported": 3,
+    "reworded": 0,
+    "not_edge": 0
+   },
+   "triples": 139,
+   "annotated_triples": 98
+  },
+  "equi-r2": {
+   "items": 161,
+   "elements": {
+    "paragraph": 58,
+    "cq": 149,
+    "triple": 138,
+    "class": 48,
+    "predicate": 36,
+    "abox": 22,
+    "ontology": 187
+   },
+   "present": {
+    "paragraph": 131,
+    "cq": 122,
+    "triple": 97,
+    "class": 46,
+    "predicate": 1,
+    "abox": 20,
+    "ontology": 62
+   },
+   "rate": {
+    "paragraph": 0.8136645962732919,
+    "cq": 0.7577639751552795,
+    "triple": 0.6024844720496895,
+    "class": 0.2857142857142857,
+    "predicate": 0.006211180124223602,
+    "abox": 0.12422360248447205,
+    "ontology": 0.38509316770186336
+   },
+   "of_paragraph": {
+    "cq": 0.916030534351145,
+    "triple": 0.7404580152671756,
+    "class": 0.3511450381679389,
+    "predicate": 0.007633587786259542,
+    "abox": 0.15267175572519084,
+    "ontology": 0.4732824427480916
+   },
+   "only_in_paragraph": 9,
+   "in_triple_not_ontology": 35,
+   "in_ontology_not_triple": 0,
+   "loss_triple_to_ontology": {
+    "annotation_only": 32,
+    "not_supported": 3,
+    "reworded": 0,
+    "not_edge": 0
+   },
+   "triples": 138,
+   "annotated_triples": 96
+  }
+ },
+ "sen-mean": {
+  "paragraph": 0.8322147651006712,
+  "cq": 0.7181208053691275,
+  "triple": 0.610738255033557,
+  "class": 0.2483221476510067,
+  "predicate": 0.0,
+  "abox": 0.12751677852348994,
+  "ontology": 0.40268456375838924
+ },
+ "equi-mean": {
+  "paragraph": 0.8136645962732919,
+  "cq": 0.7577639751552795,
+  "triple": 0.6045548654244307,
+  "class": 0.2857142857142857,
+  "predicate": 0.006211180124223602,
+  "abox": 0.12836438923395443,
+  "ontology": 0.3892339544513458
+ }
+}

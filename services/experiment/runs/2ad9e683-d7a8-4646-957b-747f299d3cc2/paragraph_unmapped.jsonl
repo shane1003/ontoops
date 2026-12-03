@@ -1,0 +1,598 @@
+{"paragraph_id":"f469946a-295a-4698-a474-1816538bef35","position":0,"span":"5-16."}
+{"paragraph_id":"aa8a7c96-4cad-433d-bb78-d0940599149d","position":0,"span":"4-118."}
+{"paragraph_id":"baf3b40e-6334-46fe-a590-d9e9857ff28e","position":0,"span":"Chapter 1 Tactical Fundamentals"}
+{"paragraph_id":"cd489c12-f507-478f-b478-daf085fa8bf1","position":0,"span":"Preface"}
+{"paragraph_id":"0dba4482-2243-45c3-8dd3-449d19362e71","position":0,"span":"Preface"}
+{"paragraph_id":"1449a574-cabc-4cf8-9ba0-71325c4ccf48","position":0,"span":"Preface"}
+{"paragraph_id":"475a44c2-7f80-4f38-bc26-4a8a877ffaca","position":0,"span":"(See FM 27-10.)"}
+{"paragraph_id":"1961a0fe-7dee-40ca-a95f-a4ab5e3b708f","position":0,"span":"Preface"}
+{"paragraph_id":"c68505a7-3b1e-4fe5-92b0-4050314d4522","position":0,"span":"Preface"}
+{"paragraph_id":"cd97fe45-0c35-4eb3-98dc-80532f116682","position":0,"span":"Introduction"}
+{"paragraph_id":"35d92de7-fc01-4a59-8554-1127688f7cb0","position":0,"span":"Introduction"}
+{"paragraph_id":"7bd0af5b-05a4-4f8c-9440-ede6264282dd","position":0,"span":"Introduction"}
+{"paragraph_id":"7bd0af5b-05a4-4f8c-9440-ede6264282dd","position":1,"span":"—"}
+{"paragraph_id":"d1d69d32-75e6-4caa-9de1-1dccf755ca2d","position":0,"span":"Introduction"}
+{"paragraph_id":"1f3f3afc-ba36-40f3-a023-9dd9874bb7b2","position":0,"span":"1-1."}
+{"paragraph_id":"097dd9ff-2d95-4e44-9150-57705a61e2f9","position":0,"span":"1-2."}
+{"paragraph_id":"6206e4e9-d7d7-4ecd-b97b-28b60f779f4f","position":0,"span":"1-3."}
+{"paragraph_id":"6206e4e9-d7d7-4ecd-b97b-28b60f779f4f","position":1,"span":"(JP 3-0)"}
+{"paragraph_id":"6206e4e9-d7d7-4ecd-b97b-28b60f779f4f","position":2,"span":"(See JP 3-0 and ADP 3-0 for more discussions on strategic and operational levels of warfare.)"}
+{"paragraph_id":"e7e8a082-1707-490a-877d-ad95de63f8d6","position":0,"span":"1-4."}
+{"paragraph_id":"c165b24c-dc17-4d47-a419-c0a4fb2c3340","position":0,"span":"1-5."}
+{"paragraph_id":"f1b6fed9-a2c3-4a6a-8de1-f8b13e900c2a","position":0,"span":"1-6."}
+{"paragraph_id":"e9287114-f3c2-4fdd-b910-ce25dc3b4786","position":0,"span":"1-7."}
+{"paragraph_id":"659739bd-58b2-45d4-9d40-84a80db56a82","position":0,"span":"1-8."}
+{"paragraph_id":"659739bd-58b2-45d4-9d40-84a80db56a82","position":1,"span":"(See ADP 6-0 for a discussion of the mission variables.)"}
+{"paragraph_id":"e94fb905-7bb8-4bd1-99ba-8d8625061838","position":0,"span":"1-9."}
+{"paragraph_id":"ff98cc3f-f25d-4540-aa26-ef463d2fb321","position":0,"span":"1-10."}
+{"paragraph_id":"d8523409-2598-46b0-bc79-f1606df081b1","position":0,"span":"1-11."}
+{"paragraph_id":"d8523409-2598-46b0-bc79-f1606df081b1","position":1,"span":"(ADP 3-0)"}
+{"paragraph_id":"848530c1-2ea6-4c3e-96be-cc624bd18294","position":0,"span":"1-12."}
+{"paragraph_id":"e29f7bf3-d815-4471-a1f2-68c0fa1076ad","position":0,"span":"1-13."}
+{"paragraph_id":"84798f4d-bfea-43fb-b81a-e15be5241d25","position":0,"span":"1-14."}
+{"paragraph_id":"6976758d-9455-436a-a66e-8e213a03461d","position":0,"span":"1-15."}
+{"paragraph_id":"7ab62018-342a-4adf-9660-6582571ab4c6","position":0,"span":"1-16."}
+{"paragraph_id":"f03770a1-35bd-47d4-9f69-f68773f0ca68","position":0,"span":"1-17."}
+{"paragraph_id":"298062a2-e914-41ad-a61f-1e251b9a3ac9","position":0,"span":"1-18."}
+{"paragraph_id":"ad80ce42-ea7f-492a-8eca-8cc9ff8e8f24","position":0,"span":"1-19."}
+{"paragraph_id":"94dcc462-540b-4028-aea4-d98ed5b7f863","position":0,"span":"1-20."}
+{"paragraph_id":"de84ac09-4d7e-446a-83c5-719a50960ea4","position":0,"span":"(ADP 3-0)"}
+{"paragraph_id":"59489cf7-472b-4146-98f1-5fb3e43ba7b1","position":0,"span":"1-22."}
+{"paragraph_id":"7007a66e-7d19-4ded-8125-006ae37fc317","position":0,"span":"1-23."}
+{"paragraph_id":"bc8eabb4-dc6e-40fa-bf0c-cd17cbb9e052","position":0,"span":"1-24."}
+{"paragraph_id":"42c7a55f-8a68-4690-953f-ac84d33dc211","position":0,"span":"1-25."}
+{"paragraph_id":"6e4ebfc7-b098-482e-b546-7987082cb0eb","position":0,"span":"1-26."}
+{"paragraph_id":"6bd56903-0d9f-464b-8e98-85388e8c2179","position":0,"span":"1-27."}
+{"paragraph_id":"6bd56903-0d9f-464b-8e98-85388e8c2179","position":1,"span":"however,"}
+{"paragraph_id":"742e1062-08cd-44d8-9d99-d9a1258ec086","position":0,"span":"1-28."}
+{"paragraph_id":"336f9a72-7958-4446-a17d-598919b1bc59","position":0,"span":"1-29."}
+{"paragraph_id":"5207cd6d-9d2d-443a-a64e-a139ab53b915","position":0,"span":"1-30."}
+{"paragraph_id":"5207cd6d-9d2d-443a-a64e-a139ab53b915","position":1,"span":"to develop tactical solutions"}
+{"paragraph_id":"5207cd6d-9d2d-443a-a64e-a139ab53b915","position":2,"span":"(See ADP 6-0 for a description of the operations process.)"}
+{"paragraph_id":"a251bf23-8db9-4f68-bc5d-a9ff02aef2dc","position":0,"span":"1-31."}
+{"paragraph_id":"a251bf23-8db9-4f68-bc5d-a9ff02aef2dc","position":1,"span":"(See ADP 3-0 for additional information on the consolidation of gains.)"}
+{"paragraph_id":"3a575b30-3b8b-4e21-a2b2-9fda8f9fec66","position":0,"span":"1-32."}
+{"paragraph_id":"0530f1a7-5449-4b9d-87e1-8a6642320a2b","position":0,"span":"1-34."}
+{"paragraph_id":"ccab6e19-3fa1-4add-81fc-d800d03184c9","position":0,"span":"1-35."}
+{"paragraph_id":"ddc68acc-3eb2-4330-a537-246a528a6197","position":0,"span":"1-36."}
+{"paragraph_id":"6c855cc4-d9e9-4fd4-acc8-3b2752f7cc57","position":0,"span":"1-37."}
+{"paragraph_id":"ce9ba369-a85c-43fd-b247-f3ba628b3595","position":0,"span":"1-38."}
+{"paragraph_id":"be59a39e-027c-4543-91fc-2066a1346b01","position":0,"span":"1-39."}
+{"paragraph_id":"488f8765-55ad-4a9a-98d7-6ecec86757a6","position":0,"span":"1-40."}
+{"paragraph_id":"d2bae216-dd30-4118-a3bf-2b71a864aeb5","position":0,"span":"1-41."}
+{"paragraph_id":"71045df9-a9d1-40f6-a287-44a662cf35ce","position":0,"span":"1-42."}
+{"paragraph_id":"71045df9-a9d1-40f6-a287-44a662cf35ce","position":1,"span":"As shown in figure 1-1"}
+{"paragraph_id":"3111b5a5-4176-4965-a104-fb2854fd49d7","position":0,"span":"1-43."}
+{"paragraph_id":"179164a7-e904-4d02-a701-425cd4e411e1","position":0,"span":"1-44."}
+{"paragraph_id":"446d565f-6c84-4fae-bb7a-728a3f9f7635","position":0,"span":"1-45."}
+{"paragraph_id":"c21c13d5-7a95-4d66-b9d8-f888bd836e0c","position":0,"span":"1-46."}
+{"paragraph_id":"6cc7ca04-35be-47a2-aa8e-77c3c0f90e23","position":0,"span":"1-47."}
+{"paragraph_id":"6bd99e94-5b0c-4450-96df-d1334a326e95","position":0,"span":"1-48."}
+{"paragraph_id":"c9998f42-6c15-4dea-81d4-9f459429dde9","position":0,"span":"1-49."}
+{"paragraph_id":"8d6fafd4-9c73-4fcb-b2d6-085e0cf7b4d1","position":0,"span":"Chapter 2 Common Tactical Concepts and Echelons"}
+{"paragraph_id":"68867582-4d44-4a5f-84d3-b404a9a5d332","position":0,"span":"2-1."}
+{"paragraph_id":"68867582-4d44-4a5f-84d3-b404a9a5d332","position":1,"span":"(See JP-1, JP 3-0, and ADP 3-0 for additional information on joint interdependence. See JP 3-08 and FM 3-16 for information on Army interagency and multinational aspects.)"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":0,"span":"2-2."}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":1,"span":"(See JP 3-0 for further information on these principles.)"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":2,"span":"Principles of Joint Operations"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":3,"span":"Objective"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":4,"span":"Offensive"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":5,"span":"Mass"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":6,"span":"Maneuver"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":7,"span":"Economy of force"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":8,"span":"Unity of command"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":9,"span":"Security"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":10,"span":"Surprise"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":11,"span":"Simplicity"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":12,"span":"Restraint"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":13,"span":"Perseverance"}
+{"paragraph_id":"324879be-9e49-4cd3-9265-adcc4480acba","position":14,"span":"Legitimacy"}
+{"paragraph_id":"a4ba81c2-5e61-4dd5-bd2c-74cc3d7221cf","position":0,"span":"2-3."}
+{"paragraph_id":"a4ba81c2-5e61-4dd5-bd2c-74cc3d7221cf","position":1,"span":"(See ADP 3-0 for additional information on the operational variables.)"}
+{"paragraph_id":"e6622150-58bb-448a-be01-b5dd452524fd","position":0,"span":"2-4."}
+{"paragraph_id":"e583284c-c540-48a3-bb38-95238a5adcc8","position":0,"span":"2-5."}
+{"paragraph_id":"e583284c-c540-48a3-bb38-95238a5adcc8","position":1,"span":"(See ADP 3-0 for additional information on the mission variables.)"}
+{"paragraph_id":"6108ac8e-50db-44ef-a0aa-45852d411310","position":0,"span":"Mission Variables"}
+{"paragraph_id":"6108ac8e-50db-44ef-a0aa-45852d411310","position":1,"span":"Mission"}
+{"paragraph_id":"6108ac8e-50db-44ef-a0aa-45852d411310","position":2,"span":"Enemy"}
+{"paragraph_id":"6108ac8e-50db-44ef-a0aa-45852d411310","position":3,"span":"Terrain and weather"}
+{"paragraph_id":"6108ac8e-50db-44ef-a0aa-45852d411310","position":4,"span":"Troops and support available"}
+{"paragraph_id":"6108ac8e-50db-44ef-a0aa-45852d411310","position":5,"span":"Time available"}
+{"paragraph_id":"6108ac8e-50db-44ef-a0aa-45852d411310","position":6,"span":"Civil considerations"}
+{"paragraph_id":"4d82d342-05d1-4173-a767-d38a3a0d46eb","position":0,"span":"2-6."}
+{"paragraph_id":"4f875e3f-9b61-4d4a-8e71-6f8cf83babec","position":0,"span":"2-7."}
+{"paragraph_id":"12ad9f61-c45e-4adb-9f06-012aab63de4d","position":0,"span":"2-8."}
+{"paragraph_id":"12ad9f61-c45e-4adb-9f06-012aab63de4d","position":1,"span":"(See FM 3-90-1 for detailed information on individual tactical mission tasks listed in figure 2-1.)"}
+{"paragraph_id":"9f93f1c2-95b8-46e9-942d-7f0173b97cdc","position":0,"span":"2-9."}
+{"paragraph_id":"62530ff0-c38e-422e-8467-daa7494f77a2","position":0,"span":"2-10."}
+{"paragraph_id":"f5fc8a3f-dfbb-4291-b703-4a89bcd477c5","position":0,"span":"2-11."}
+{"paragraph_id":"f5fc8a3f-dfbb-4291-b703-4a89bcd477c5","position":1,"span":"(See ADP 3-0 for a discussion of both defeat and stability mechanisms.)"}
+{"paragraph_id":"ec13c25e-36ed-4c77-bb20-7c61bf97f113","position":0,"span":"2-12."}
+{"paragraph_id":"85ca1396-0878-4d92-a4e6-39e145150373","position":0,"span":"2-13."}
+{"paragraph_id":"f7fff3e1-750c-4eca-a396-43dcdc631382","position":0,"span":"2-14."}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":0,"span":"Basic Tactical Concepts"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":1,"span":"Area of influence"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":2,"span":"Area of interest"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":3,"span":"Area of operations"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":4,"span":"Avenue of approach"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":5,"span":"Combined arms"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":6,"span":"Committed force"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":7,"span":"Concept of operations"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":8,"span":"Decisive engagement"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":9,"span":"Defeat in detail"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":10,"span":"Economy of force"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":11,"span":"Encirclement"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":12,"span":"Engagement area"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":13,"span":"Flanks"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":14,"span":"Forms of contact"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":15,"span":"Local security"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":16,"span":"Maneuver"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":17,"span":"Meeting engagement"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":18,"span":"Movement"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":19,"span":"Mutual support"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":20,"span":"Operation"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":21,"span":"Operational framework"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":22,"span":"Piecemeal commitment"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":23,"span":"Reconstitution"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":24,"span":"Reserve"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":25,"span":"Rules of engagement"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":26,"span":"Supporting distance"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":27,"span":"Supporting range"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":28,"span":"Tactical mobility"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":29,"span":"Uncommitted forces"}
+{"paragraph_id":"8b986c4f-46e2-48eb-9329-daf4719e8a93","position":30,"span":"Weight the decisive operation or main effort"}
+{"paragraph_id":"a76e94e7-9242-4967-8871-3ab83dd630c8","position":0,"span":"2-15."}
+{"paragraph_id":"a76e94e7-9242-4967-8871-3ab83dd630c8","position":1,"span":"(JP 3-0)"}
+{"paragraph_id":"a76e94e7-9242-4967-8871-3ab83dd630c8","position":2,"span":"(See ADP 6-0 for more information on AO assignment.)"}
+{"paragraph_id":"93abef1e-6aef-4109-a907-b749465e048b","position":0,"span":"2-16."}
+{"paragraph_id":"72abcce9-be6d-4c62-8121-58f8df30e538","position":0,"span":"2-17."}
+{"paragraph_id":"6597a787-d765-409f-99d2-82ba9bf4d8d2","position":0,"span":"2-18."}
+{"paragraph_id":"3b5bec11-1fd4-4014-ae47-6b977a5f4a3f","position":0,"span":"2-40."}
+{"paragraph_id":"5c66bdcf-17a4-4f8a-bff1-a8b46e4f98b5","position":0,"span":"2-19."}
+{"paragraph_id":"e4280fda-e517-4381-a93c-983d8757b238","position":0,"span":"2-20."}
+{"paragraph_id":"e958b9cc-4b63-4056-8867-c705c1972ad4","position":0,"span":"2-21."}
+{"paragraph_id":"e958b9cc-4b63-4056-8867-c705c1972ad4","position":1,"span":"(See FM 2-0 for additional information on intelligence operations.)"}
+{"paragraph_id":"bd55c403-4889-425f-a888-9879645ce712","position":0,"span":"2-22."}
+{"paragraph_id":"bd55c403-4889-425f-a888-9879645ce712","position":1,"span":"(See ADP 2-0 for additional information on the intelligence process.)"}
+{"paragraph_id":"d157ad25-2126-40ae-86a4-c351fa4b4bfe","position":0,"span":"2-23."}
+{"paragraph_id":"d157ad25-2126-40ae-86a4-c351fa4b4bfe","position":1,"span":"(See chapter 5 for additional information on reconnaissance operations. See FM 3-90-2 for a detailed discussion of reconnaissance.)"}
+{"paragraph_id":"d999679d-ea86-4c00-ba8c-f0209ea0572f","position":0,"span":"2-24."}
+{"paragraph_id":"d999679d-ea86-4c00-ba8c-f0209ea0572f","position":1,"span":"Security operations and reconnaissance operations differ in that"}
+{"paragraph_id":"d999679d-ea86-4c00-ba8c-f0209ea0572f","position":2,"span":"(See chapter 5 for additional information on security operations.)"}
+{"paragraph_id":"4f438338-04ff-4729-a127-edbc58893bc9","position":0,"span":"2-25."}
+{"paragraph_id":"4f438338-04ff-4729-a127-edbc58893bc9","position":1,"span":"(JP 3-57)"}
+{"paragraph_id":"8453a1c3-b891-405a-9683-14d280fa9b93","position":0,"span":"2-26."}
+{"paragraph_id":"8453a1c3-b891-405a-9683-14d280fa9b93","position":1,"span":"(See ATP 4-16 for a discussion of movement planning and control measures.)"}
+{"paragraph_id":"116d9193-fbff-4c82-b410-5decd18b3e50","position":0,"span":"2-106."}
+{"paragraph_id":"94d946b5-0646-43b7-881b-cce664b35438","position":0,"span":"2-27."}
+{"paragraph_id":"94d946b5-0646-43b7-881b-cce664b35438","position":1,"span":"However, there are three exceptions."}
+{"paragraph_id":"24ef46b3-0f99-4ee4-ad6a-e0fa3fec24c0","position":0,"span":"2-28."}
+{"paragraph_id":"e87fcf8f-ab89-4339-8bd2-548460d7debe","position":0,"span":"2-29."}
+{"paragraph_id":"6247a261-c23e-442a-806a-fd7e2b33ccb0","position":0,"span":"2-30."}
+{"paragraph_id":"6247a261-c23e-442a-806a-fd7e2b33ccb0","position":1,"span":"(See FM 3-09 for the definition of each of these FSCMs and a discussion of each use.)"}
+{"paragraph_id":"2f78a5c8-7d18-4187-be83-f8c7f3a1d023","position":0,"span":"2-31."}
+{"paragraph_id":"d20c478b-eef1-4c06-8d64-8c4adbfecf5e","position":0,"span":"2-32."}
+{"paragraph_id":"d20c478b-eef1-4c06-8d64-8c4adbfecf5e","position":1,"span":"(FM 3-50)"}
+{"paragraph_id":"d20c478b-eef1-4c06-8d64-8c4adbfecf5e","position":2,"span":"(See FM 3-50 for additional information on Army personnel recovery and the operations process.)"}
+{"paragraph_id":"a94ce2d5-36ff-4b26-9237-df552b4f5171","position":0,"span":"2-33."}
+{"paragraph_id":"a94ce2d5-36ff-4b26-9237-df552b4f5171","position":1,"span":"(See paragraph 2-35 for more information on the division airspace element.)"}
+{"paragraph_id":"a94ce2d5-36ff-4b26-9237-df552b4f5171","position":2,"span":"(See ATP 3-92 for more information on the airspace element’s responsibilities when the division is an operational headquarters.)"}
+{"paragraph_id":"010cee44-d60f-4624-8a05-f08823092353","position":0,"span":"CONCEPT OF OPERATIONS 2-49."}
+{"paragraph_id":"010cee44-d60f-4624-8a05-f08823092353","position":1,"span":"(See ADP 5-0 for additional information.)"}
+{"paragraph_id":"cd7bd60c-a58b-4421-82ee-83e4b3f6b04d","position":0,"span":"2-34."}
+{"paragraph_id":"5ec04dc4-30a5-4288-8a78-92b69e720f8c","position":0,"span":"2-35."}
+{"paragraph_id":"151bb5b5-6623-400a-861d-936533ed284c","position":0,"span":"2-37."}
+{"paragraph_id":"16ef47ea-f83d-40af-ab1a-ad4dc5b39387","position":0,"span":"2-38."}
+{"paragraph_id":"16ef47ea-f83d-40af-ab1a-ad4dc5b39387","position":1,"span":"(See ATP 3-91.1 for a description of these functions.)"}
+{"paragraph_id":"b7e843cf-cb02-4bba-b628-f6b13b9477eb","position":0,"span":"2-39."}
+{"paragraph_id":"b7e843cf-cb02-4bba-b628-f6b13b9477eb","position":1,"span":"(See FM 6-0 for orders annexes. See paragraph 3a of appendix 10 to Annex C, Operations.)"}
+{"paragraph_id":"6bc84988-bf96-438e-ac2c-2f60b4221bb7","position":0,"span":"2-41."}
+{"paragraph_id":"2b7fedf6-1b69-4156-a5de-fde4e6cecaa3","position":0,"span":"2-42."}
+{"paragraph_id":"5b1daafd-efb3-45ed-bfac-6545b94a2059","position":0,"span":"2-43."}
+{"paragraph_id":"7a74f084-2f82-448c-85c4-b2e12b52da7f","position":0,"span":"2-44."}
+{"paragraph_id":"7a74f084-2f82-448c-85c4-b2e12b52da7f","position":1,"span":"(See ATP 3-07.5 for more information on stability tasks.)"}
+{"paragraph_id":"b82c1477-d05f-4e8f-9255-7bf88dd261ac","position":0,"span":"2-45."}
+{"paragraph_id":"b82c1477-d05f-4e8f-9255-7bf88dd261ac","position":1,"span":"(See ATP 3-34.5 for additional information on environmental considerations.)"}
+{"paragraph_id":"985b7b8a-14ee-4d0d-b6f4-12459788edf0","position":0,"span":"2-46."}
+{"paragraph_id":"ef53a3b6-eaed-43b3-9d15-7551613f2f15","position":0,"span":"2-47."}
+{"paragraph_id":"92ef6df6-e371-47aa-85fb-e0171d347fe4","position":0,"span":"COMMITTED FORCE 2-48."}
+{"paragraph_id":"2139a217-22f9-4d79-ac6b-a2579335ebd3","position":0,"span":"2-50."}
+{"paragraph_id":"4322542e-f104-46d4-98ff-8f1b9395f5e5","position":0,"span":"2-51."}
+{"paragraph_id":"4322542e-f104-46d4-98ff-8f1b9395f5e5","position":1,"span":"For example, a commander can mass overwhelming combat power effects against an enemy element outside the supporting distance of the rest of the enemy force to defeat the enemy element before it can be reinforced."}
+{"paragraph_id":"c9790f75-b233-409e-b47e-f0315485cc0c","position":0,"span":"2-52."}
+{"paragraph_id":"c9790f75-b233-409e-b47e-f0315485cc0c","position":1,"span":"(JP 3-0)."}
+{"paragraph_id":"549a5c01-b6c9-456b-88bd-fad0856286aa","position":0,"span":"2-53."}
+{"paragraph_id":"549a5c01-b6c9-456b-88bd-fad0856286aa","position":1,"span":"(For more information on encirclement operations, see FM 3-90-2.)"}
+{"paragraph_id":"c4173209-300a-4970-b604-872f7ccb01de","position":0,"span":"2-54."}
+{"paragraph_id":"856f593d-6162-4ae9-8c83-4ba1073a8235","position":0,"span":"2-55."}
+{"paragraph_id":"856f593d-6162-4ae9-8c83-4ba1073a8235","position":1,"span":"(Figures 2-3 and 2-4 depict flanks of a stationary and a moving unit.)"}
+{"paragraph_id":"adfc1def-0dda-49a1-95e3-c9d078d74d2a","position":0,"span":"2-56."}
+{"paragraph_id":"ca8efdeb-04e7-450a-aece-6cfa4ea9707c","position":0,"span":"2-57."}
+{"paragraph_id":"3d5c3de7-44f3-4fea-ab0e-fbbdb99d0bbb","position":0,"span":"2-58."}
+{"paragraph_id":"563e53bf-8254-4b9e-a494-92cd76b3a96c","position":0,"span":"2-59."}
+{"paragraph_id":"473c60af-fe1b-4f90-a115-590dcc4751d8","position":0,"span":"2-60."}
+{"paragraph_id":"f7c81e1a-6d35-43f2-938f-a0f807744a34","position":0,"span":"2-61."}
+{"paragraph_id":"f7c81e1a-6d35-43f2-938f-a0f807744a34","position":1,"span":"(JP 3-0)"}
+{"paragraph_id":"f7c81e1a-6d35-43f2-938f-a0f807744a34","position":2,"span":"(ADP 3-0)"}
+{"paragraph_id":"77ec410c-1b33-4e36-90a8-7fc58d52644d","position":0,"span":"2-62."}
+{"paragraph_id":"75331e0c-2664-4b46-a937-d3a841f10dba","position":0,"span":"2-63."}
+{"paragraph_id":"be53ff91-761b-4bec-8496-cc8252846ef6","position":0,"span":"2-64."}
+{"paragraph_id":"9c2aaf58-06e6-43f8-9d98-fcc646d9c831","position":0,"span":"2-65."}
+{"paragraph_id":"00a57a2c-daa9-4fcd-a2d3-75a372dd5675","position":0,"span":"2-66."}
+{"paragraph_id":"37df0ff7-e1a1-45e4-aec1-2bd2cf89b3b5","position":0,"span":"2-67."}
+{"paragraph_id":"8556e899-7ea5-4441-ac04-891c30436a54","position":0,"span":"2-68."}
+{"paragraph_id":"5abadb2e-cab9-4756-bd87-d7aa32e963eb","position":0,"span":"2-69."}
+{"paragraph_id":"5abadb2e-cab9-4756-bd87-d7aa32e963eb","position":1,"span":"(See ADP 3-0 for an additional discussion of the operational framework.)"}
+{"paragraph_id":"2e7b0b9d-c08a-427a-9138-052b48298500","position":0,"span":"2-70."}
+{"paragraph_id":"2e7b0b9d-c08a-427a-9138-052b48298500","position":1,"span":"(See ADP 3-0 for a discussion of the operational framework and deep, close, support, and consolidation areas.)"}
+{"paragraph_id":"9d9b99a9-e51b-4255-9d78-7cacebbca06a","position":0,"span":"2-71."}
+{"paragraph_id":"f1a4f2ab-ec11-42f6-9a1d-2491fe4bca56","position":0,"span":"2-72."}
+{"paragraph_id":"f1a4f2ab-ec11-42f6-9a1d-2491fe4bca56","position":1,"span":"(See FM 4-95 for additional information on reconstitution.)"}
+{"paragraph_id":"0cb42c57-c220-4631-b9b1-7e23bcffb783","position":0,"span":"2-73."}
+{"paragraph_id":"0da5a622-281f-40c1-acae-b809772904c1","position":0,"span":"2-74."}
+{"paragraph_id":"0da5a622-281f-40c1-acae-b809772904c1","position":1,"span":"(JP 3-84)."}
+{"paragraph_id":"0da5a622-281f-40c1-acae-b809772904c1","position":2,"span":"(See FM 1-04 for additional information on rules of engagement.)"}
+{"paragraph_id":"7c640a80-66ec-428e-9b67-1c8f22029c98","position":0,"span":"2-75."}
+{"paragraph_id":"f3776da2-9f25-4550-804c-0fb63f256b11","position":0,"span":"2-76."}
+{"paragraph_id":"f3776da2-9f25-4550-804c-0fb63f256b11","position":1,"span":"(ADP 3-0)"}
+{"paragraph_id":"e7e8bb5a-a4af-490d-970e-3aef1232fd82","position":0,"span":"2-77."}
+{"paragraph_id":"6092fedf-f312-46c3-b34d-2ecadd1aa458","position":0,"span":"UNCOMMITTED FORCES 2-78."}
+{"paragraph_id":"850f2b49-f2f7-4356-9aa5-8e9dea7fca9b","position":0,"span":"2-105."}
+{"paragraph_id":"96bf904f-598a-4fe3-b7a0-dcdda56a7aed","position":0,"span":"WEIGHTING THE DECISIVE OPERATION OR MAIN EFFORT 2-79."}
+{"paragraph_id":"bc22a7c2-4308-47a5-8ae1-56929b9e498a","position":0,"span":"2-80."}
+{"paragraph_id":"52d5356a-c856-48ee-8fe3-2539af9b5a44","position":0,"span":"2-81."}
+{"paragraph_id":"52d5356a-c856-48ee-8fe3-2539af9b5a44","position":1,"span":"(See FM 3-90-1 for a discussion of these forms of maneuver.)"}
+{"paragraph_id":"c90cb20b-bf0b-4b57-bc71-3f617d4a5445","position":0,"span":"2-82."}
+{"paragraph_id":"298249a3-21a9-4811-9d9d-287778a29a08","position":0,"span":"2-83."}
+{"paragraph_id":"fb6fde01-2e58-4d28-a8e0-4243b8e91230","position":0,"span":"2-84."}
+{"paragraph_id":"fb6fde01-2e58-4d28-a8e0-4243b8e91230","position":1,"span":"(See ADP 5-0 for a discussion of these relationships.)"}
+{"paragraph_id":"becf14b9-4299-4b17-8746-57e5953c1812","position":0,"span":"2-85."}
+{"paragraph_id":"61a0649b-f088-4001-9cba-6c957950a3c1","position":0,"span":"2-86."}
+{"paragraph_id":"b6c62526-59a1-4537-807c-6a4f321b17f6","position":0,"span":"2-87."}
+{"paragraph_id":"2284224f-afc3-427e-a6af-5827dea81a61","position":0,"span":"2-88."}
+{"paragraph_id":"4d0a37d4-d2c3-4b6b-a6c6-320b8e7d562e","position":0,"span":"2-89."}
+{"paragraph_id":"23b9ecf6-cd09-460c-a366-29ee5842b175","position":0,"span":"2-90."}
+{"paragraph_id":"09007d2b-ff40-462a-a8e0-8d225c99318e","position":0,"span":"2-91."}
+{"paragraph_id":"bd10c554-91ad-40e9-868b-e2abdce23c92","position":0,"span":"2-92."}
+{"paragraph_id":"77d13e6c-1870-44d6-ac9b-65807b651b69","position":0,"span":"2-93."}
+{"paragraph_id":"677bfd3c-fb8e-48d3-b143-09b937421bcd","position":0,"span":"2-94."}
+{"paragraph_id":"b6d6b9f4-6032-460c-b22a-55e6e1fae92c","position":0,"span":"2-95."}
+{"paragraph_id":"46e5af81-91fc-45a7-a48a-6da4c0644c1c","position":0,"span":"2-96."}
+{"paragraph_id":"8acbd0c5-b117-49e6-8b9e-074fa3ed5407","position":0,"span":"2-97."}
+{"paragraph_id":"8acbd0c5-b117-49e6-8b9e-074fa3ed5407","position":1,"span":"(See FM 3-96 for details on BCTs and their subordinate units.)"}
+{"paragraph_id":"4c3bf8a4-7a22-4bbb-b1bd-cd9e5405b92a","position":0,"span":"2-98."}
+{"paragraph_id":"671f68e5-9262-4b64-a4bc-4c22075d07ab","position":0,"span":"2-99."}
+{"paragraph_id":"e9f01402-fd79-4273-bb91-e7246887f5ca","position":0,"span":"2-100."}
+{"paragraph_id":"cbda62b3-078b-4316-92d9-fb687f846c84","position":0,"span":"2-101."}
+{"paragraph_id":"9ac3132f-12ae-4ebf-8ec5-549fecf8b10e","position":0,"span":"2-102."}
+{"paragraph_id":"4f41433f-3649-45dd-95ae-eb6a656019a3","position":0,"span":"2-103."}
+{"paragraph_id":"4f41433f-3649-45dd-95ae-eb6a656019a3","position":1,"span":"(FM 3-94)"}
+{"paragraph_id":"61ee2d37-38e6-4e42-b7b2-22af0fcd8090","position":0,"span":"2-104."}
+{"paragraph_id":"1fe1f0d8-1d20-4f3f-a6f1-8cb56e88b249","position":0,"span":"2-107."}
+{"paragraph_id":"2fc250c0-8d1e-4431-8d4c-862902e0fd53","position":0,"span":"Chapter 3 The Offense"}
+{"paragraph_id":"8d829895-65dc-49b5-bd79-657b4ab98355","position":0,"span":"3-1."}
+{"paragraph_id":"ef512383-a846-4ff7-a380-be05d9ef88f4","position":0,"span":"3-2."}
+{"paragraph_id":"9bcdfdd7-5eef-4b8a-a702-fd0a17fa4bde","position":0,"span":"3-3."}
+{"paragraph_id":"9bcdfdd7-5eef-4b8a-a702-fd0a17fa4bde","position":1,"span":"(See paragraph 2-79 for more on decisive operations.)"}
+{"paragraph_id":"4b5e0c89-38ca-47af-8e87-a7fa9e9ebe08","position":0,"span":"3-4."}
+{"paragraph_id":"2871fd03-8b72-4db2-b034-dddc40ec60d2","position":0,"span":"3-5."}
+{"paragraph_id":"2d12e77b-e4d7-487f-a1b0-bf3e200e4c70","position":0,"span":"3-6."}
+{"paragraph_id":"34fcf6e0-a86d-467c-851d-3e2f0bac34e7","position":0,"span":"3-7."}
+{"paragraph_id":"78ffd503-bdf9-4e06-93ae-3af6eb9874d7","position":0,"span":"3-8."}
+{"paragraph_id":"3dc1cb5e-bbf3-47ba-9afd-6dbfc3c7cf36","position":0,"span":"3-9."}
+{"paragraph_id":"5963e4e6-4aff-4a7b-9369-4ccdb51f1a51","position":0,"span":"3-10."}
+{"paragraph_id":"d47c9cb4-0164-4e8b-bec1-79da7003e15a","position":0,"span":"3-11."}
+{"paragraph_id":"e2fd24db-85d6-4725-9fe2-9c98591d1ae4","position":0,"span":"3-12."}
+{"paragraph_id":"dd839e8b-6d37-4d22-9fb6-30044266088b","position":0,"span":"3-13."}
+{"paragraph_id":"af9d4337-6bc3-4135-b0fe-153cfaf206b4","position":0,"span":"3-15."}
+{"paragraph_id":"5d9b15c4-9627-4290-8ebd-2d6f2ed34d91","position":0,"span":"3-17."}
+{"paragraph_id":"c96f3684-165f-4c1b-8023-7b5225fcc5b6","position":0,"span":"3-18."}
+{"paragraph_id":"72fccb87-8097-4d35-a06d-96ebbe2a01fe","position":0,"span":"3-19."}
+{"paragraph_id":"e1ea2d19-5db9-40ae-b46b-54e8e9d27add","position":0,"span":"3-20."}
+{"paragraph_id":"7c0ff015-2650-44d8-ae79-83335432a974","position":0,"span":"3-21."}
+{"paragraph_id":"655cbff2-a3e4-4f42-80f3-1c14d5139c42","position":0,"span":"3-22."}
+{"paragraph_id":"8f2e914b-c661-4383-9b84-2e774dfba08b","position":0,"span":"3-23."}
+{"paragraph_id":"8f2e914b-c661-4383-9b84-2e774dfba08b","position":1,"span":"(See paragraph 3-31 for a discussion of the LD.)"}
+{"paragraph_id":"963e77ce-2f09-455d-9b64-5d69f505395c","position":0,"span":"AXIS OF ADVANCE 3-24."}
+{"paragraph_id":"70d06c0b-ca40-436d-9b89-edac0dc7b520","position":0,"span":"3-25."}
+{"paragraph_id":"c16b2ef5-bf6a-400d-930d-fc0cd975b1d3","position":0,"span":"3-26."}
+{"paragraph_id":"c16b2ef5-bf6a-400d-930d-fc0cd975b1d3","position":1,"span":"(See paragraph 3-33 for a discussion of the point of departure.)"}
+{"paragraph_id":"fa09c83b-7ece-4a7e-9137-6a922e281425","position":0,"span":"3-27."}
+{"paragraph_id":"b2fe0307-e93a-4a2c-82bd-67311905c4ab","position":0,"span":"3-83."}
+{"paragraph_id":"5b2c2d51-1d8e-4cde-b1fc-39566f1a17ff","position":0,"span":"3-28."}
+{"paragraph_id":"5b2c2d51-1d8e-4cde-b1fc-39566f1a17ff","position":1,"span":"(JP 3-03)"}
+{"paragraph_id":"24c16144-74cd-4390-a20c-83cfd523e19e","position":0,"span":"3-29."}
+{"paragraph_id":"1227ca5f-7dec-478a-a2a6-70c12dd27c94","position":0,"span":"3-30."}
+{"paragraph_id":"e3a55147-40a5-4420-8105-2df2786bec2a","position":0,"span":"3-31"}
+{"paragraph_id":"e3a55147-40a5-4420-8105-2df2786bec2a","position":1,"span":"(JP 3-31)"}
+{"paragraph_id":"20186da5-c033-4bb5-9f96-6b8caf7e0a70","position":0,"span":"3-32."}
+{"paragraph_id":"20186da5-c033-4bb5-9f96-6b8caf7e0a70","position":1,"span":"however,"}
+{"paragraph_id":"a27395e2-7c39-4083-a026-d5ba3bfd9e1a","position":0,"span":"3-33."}
+{"paragraph_id":"6005db94-e09a-4ffe-9084-8bc860ca9093","position":0,"span":"3-34."}
+{"paragraph_id":"52c5dd14-3633-4585-8a58-855cd33fb8b9","position":0,"span":"3-35."}
+{"paragraph_id":"750c93eb-6e3b-41da-8a1e-2ca8dc089854","position":0,"span":"3-36."}
+{"paragraph_id":"75f879c8-e511-44a9-86f2-ddbc1314e439","position":0,"span":"Chapter 3 The Offense"}
+{"paragraph_id":"75f879c8-e511-44a9-86f2-ddbc1314e439","position":1,"span":"COMMON OFFENSIVE PLANNING CONSIDERATIONS"}
+{"paragraph_id":"75f879c8-e511-44a9-86f2-ddbc1314e439","position":2,"span":"FIRES"}
+{"paragraph_id":"75f879c8-e511-44a9-86f2-ddbc1314e439","position":3,"span":"Army Indirect Fires and Joint Fires in the Offense"}
+{"paragraph_id":"f6cd9106-06ac-4f38-b07f-3e84b79629b0","position":0,"span":"3-37."}
+{"paragraph_id":"d9a1e4a0-fc07-45d8-b720-26cd8ddd3ee2","position":0,"span":"3-38."}
+{"paragraph_id":"1ae598bd-73ea-441a-a075-6c5fb75726c1","position":0,"span":"3-39."}
+{"paragraph_id":"8a0f247f-ee53-48ea-8ed4-959d4f390cb8","position":0,"span":"3-40."}
+{"paragraph_id":"94a51ab6-894f-480a-8f96-1acaa6598d0e","position":0,"span":"3-41."}
+{"paragraph_id":"e112d894-0b3f-4128-a1c7-6715417dba50","position":0,"span":"3-42."}
+{"paragraph_id":"e112d894-0b3f-4128-a1c7-6715417dba50","position":1,"span":"(See ADP 6-0 for a discussion of command and control.)"}
+{"paragraph_id":"309b5c4f-dbe0-4416-8e51-3bfa324b55ce","position":0,"span":"3-43."}
+{"paragraph_id":"80894c63-41a1-46ce-9061-c915e3489fbf","position":0,"span":"3-44."}
+{"paragraph_id":"6550d6ba-acbe-4bb5-a46a-f7fc7edb959e","position":0,"span":"3-45."}
+{"paragraph_id":"e72a1310-0323-4bdc-b9b7-b22ae1e2bdf5","position":0,"span":"3-46."}
+{"paragraph_id":"e72a1310-0323-4bdc-b9b7-b22ae1e2bdf5","position":1,"span":"(See ADP 5-0 for a discussion of the military decision-making process.)"}
+{"paragraph_id":"39aef324-1de0-4f2d-a70b-b3fe6199a985","position":0,"span":"3-47."}
+{"paragraph_id":"9127312a-7568-4518-8f17-c2a0f3ec8bcd","position":0,"span":"3-48."}
+{"paragraph_id":"66937bb7-a61c-4060-a388-f8fe0eff70c1","position":0,"span":"3-49."}
+{"paragraph_id":"e4d1242c-f6c9-4263-8fe7-5c39adb678d5","position":0,"span":"3-50."}
+{"paragraph_id":"6835cb7e-e8ba-48b5-a347-e3401676ad10","position":0,"span":"3-51."}
+{"paragraph_id":"3a6b4cfd-e481-4851-b63e-b90ad6bdff3c","position":0,"span":"3-52."}
+{"paragraph_id":"7c770e8f-4eaa-460d-a720-a25330ef96c0","position":0,"span":"3-53."}
+{"paragraph_id":"7c770e8f-4eaa-460d-a720-a25330ef96c0","position":1,"span":"(See FM 6-02 for more information on how units receive signal support.)"}
+{"paragraph_id":"f72f303d-23cb-430c-b928-e55d9676ec8d","position":0,"span":"3-54."}
+{"paragraph_id":"235ee313-6ec1-4423-86f4-6511229d2f55","position":0,"span":"3-55."}
+{"paragraph_id":"fffb9c98-e34c-45b8-93d1-2d9cbb11c485","position":0,"span":"3-93."}
+{"paragraph_id":"956bbe0e-e954-414c-871f-f88993d15d07","position":0,"span":"3-56."}
+{"paragraph_id":"3991a3a5-8fc1-4bef-8ce4-499433d712cf","position":0,"span":"3-57."}
+{"paragraph_id":"15217812-bf89-4b82-beaf-fdf92286fbe4","position":0,"span":"3-58."}
+{"paragraph_id":"05b4b87b-8370-46c1-8138-026868608e2c","position":0,"span":"3-59."}
+{"paragraph_id":"48288f3e-b6a2-4482-892b-574b32f04fed","position":0,"span":"3-60."}
+{"paragraph_id":"062fde89-8c7f-49d0-852a-c90877db2f4f","position":0,"span":"3-61."}
+{"paragraph_id":"fd196ba6-78c6-4673-b680-dc281dd8cb2d","position":0,"span":"3-62."}
+{"paragraph_id":"91174235-a5fe-4421-bdf1-e0c5f264dd07","position":0,"span":"3-63."}
+{"paragraph_id":"91174235-a5fe-4421-bdf1-e0c5f264dd07","position":1,"span":"(See FM 3-04 for additional information on the employment of Army aviation in the offense.)"}
+{"paragraph_id":"22a72f85-3e4f-479b-ac19-0ccdfa7784d0","position":0,"span":"3-64."}
+{"paragraph_id":"59222d26-456c-409c-901f-cc3bf2426233","position":0,"span":"3-65."}
+{"paragraph_id":"59222d26-456c-409c-901f-cc3bf2426233","position":1,"span":"(See FM 3-90-1 for a description of the movement techniques.)"}
+{"paragraph_id":"c7fe19bd-0286-49e3-80cc-b7a7143590d6","position":0,"span":"3-66."}
+{"paragraph_id":"e9cb570d-7b68-4e23-8250-0b0333f714ec","position":0,"span":"3-67."}
+{"paragraph_id":"27d8b9aa-1ad0-4c0f-b948-893c9ea81f5c","position":0,"span":"3-68."}
+{"paragraph_id":"27d8b9aa-1ad0-4c0f-b948-893c9ea81f5c","position":1,"span":"(ATP 3-90.4)"}
+{"paragraph_id":"772669e5-9c01-49dc-ad30-c763725fa0fc","position":0,"span":"3-69."}
+{"paragraph_id":"772669e5-9c01-49dc-ad30-c763725fa0fc","position":1,"span":"(See ATP 3-90.4 for more information on combined arms mobility.)"}
+{"paragraph_id":"4522f68d-3ff9-4ee6-afde-13d03e9d8b34","position":0,"span":"3-70."}
+{"paragraph_id":"4522f68d-3ff9-4ee6-afde-13d03e9d8b34","position":1,"span":"(ATP 3-90.4)"}
+{"paragraph_id":"59e768ff-cbe2-4dc2-b14d-eda343cc034a","position":0,"span":"3-71."}
+{"paragraph_id":"860e5bca-b34c-4b13-b6e8-2439eadf5b20","position":0,"span":"3-72."}
+{"paragraph_id":"15ec8e4f-8468-45f2-965f-d427e663d50b","position":0,"span":"3-111."}
+{"paragraph_id":"f045574d-9429-4bde-af06-4a89c484328f","position":0,"span":"3-73."}
+{"paragraph_id":"d7b2c8b7-33c1-4078-8315-f74d79081759","position":0,"span":"3-74."}
+{"paragraph_id":"d7b2c8b7-33c1-4078-8315-f74d79081759","position":1,"span":"(See ATP 3-90.4 for additional information on mobility operations.)"}
+{"paragraph_id":"122f72ec-fc63-49d8-b421-3a5b8dde1b76","position":0,"span":"3-75."}
+{"paragraph_id":"122f72ec-fc63-49d8-b421-3a5b8dde1b76","position":1,"span":"(ATP 3-90.8)"}
+{"paragraph_id":"3ce87643-5760-43c6-ac72-9bcfcbd0b94a","position":0,"span":"3-76."}
+{"paragraph_id":"c279c6ac-ffaa-477c-a7f9-22ebeebd0b92","position":0,"span":"3-77."}
+{"paragraph_id":"f4abbadb-0ef9-4b8f-90a4-596f14033300","position":0,"span":"3-78."}
+{"paragraph_id":"f4abbadb-0ef9-4b8f-90a4-596f14033300","position":1,"span":"(See ATP 3-90.8 for information on obstacle integration and JP 3-15 for information on mine warfare.)"}
+{"paragraph_id":"7b0f5e2b-4b8e-4f8c-be8c-5e29dfd36eae","position":0,"span":"3-79."}
+{"paragraph_id":"7b0f5e2b-4b8e-4f8c-be8c-5e29dfd36eae","position":1,"span":"(ATP 3-37.34)"}
+{"paragraph_id":"7b0f5e2b-4b8e-4f8c-be8c-5e29dfd36eae","position":2,"span":"(See ATP 3-37.34 for additional information on survivability.)"}
+{"paragraph_id":"11f651a4-07f2-4111-92a9-6c4a75980795","position":0,"span":"3-80."}
+{"paragraph_id":"460637a8-9fb6-4b8e-830d-a5123997bcf9","position":0,"span":"3-81."}
+{"paragraph_id":"f39ce4a7-a6e0-44f4-bc56-274249abb051","position":0,"span":"3-82."}
+{"paragraph_id":"f39ce4a7-a6e0-44f4-bc56-274249abb051","position":1,"span":"(ATP 3-11.50)"}
+{"paragraph_id":"4459d7db-32a9-450b-b7ca-98ea25ac1b86","position":0,"span":"3-84."}
+{"paragraph_id":"e2e40143-ce3d-4391-a22d-3037c0ead455","position":0,"span":"3-85."}
+{"paragraph_id":"e2e40143-ce3d-4391-a22d-3037c0ead455","position":1,"span":"(See ADP 2-0 and ATP 2-01.3 for discussions of the IPB process.)"}
+{"paragraph_id":"ac67469e-9d3b-473c-984e-0d815bf5a808","position":0,"span":"3-86."}
+{"paragraph_id":"10ddfe9d-3717-4d46-8e53-0926a470537e","position":0,"span":"3-87."}
+{"paragraph_id":"9863312e-a988-4c31-8bb7-b3d98344aa68","position":0,"span":"3-88."}
+{"paragraph_id":"515be9fd-185e-4c37-969d-d5d85c2480bc","position":0,"span":"3-89."}
+{"paragraph_id":"18bbdfe9-0367-4549-85be-9189c50a5f53","position":0,"span":"3-90."}
+{"paragraph_id":"9ca3af1e-2af3-415d-b5b5-dce7df9e7ea5","position":0,"span":"3-91."}
+{"paragraph_id":"e960372f-8082-4100-ad80-c1e89665d201","position":0,"span":"3-92."}
+{"paragraph_id":"5c56428c-4925-4dc7-84d3-ae9cb8f51b9d","position":0,"span":"3-94."}
+{"paragraph_id":"329b9ea4-6870-4e12-97a1-392608a492b2","position":0,"span":"3-95."}
+{"paragraph_id":"2422c94d-0ade-4588-9c85-9ac2e2b5096a","position":0,"span":"3-96."}
+{"paragraph_id":"21ddac1b-d07c-4881-8689-b4654a6abc9a","position":0,"span":"3-97."}
+{"paragraph_id":"d9a148e7-17a8-454c-b73b-497f8ef55bdc","position":0,"span":"3-98."}
+{"paragraph_id":"b6f90a4a-fcd0-4e38-9e3b-b37562510687","position":0,"span":"3-99."}
+{"paragraph_id":"b6f90a4a-fcd0-4e38-9e3b-b37562510687","position":1,"span":"(See FM 3-01 for additional information on air defense measures.)"}
+{"paragraph_id":"7c4b78ad-a4e7-428b-a4bf-631af9730a84","position":0,"span":"3-100."}
+{"paragraph_id":"db649834-e3f8-4522-97ac-f6be6bbf9219","position":0,"span":"3-101."}
+{"paragraph_id":"efe072d4-6bfe-4268-beed-eacd7e6b4f04","position":0,"span":"3-102."}
+{"paragraph_id":"5076cd11-74c4-4be2-a333-94b718a823c4","position":0,"span":"3-103."}
+{"paragraph_id":"5ba27eac-29ec-4c7c-812a-805dec88238f","position":0,"span":"3-104."}
+{"paragraph_id":"5db8bec4-f009-47a2-8a5c-6d65ffb06e87","position":0,"span":"3-105."}
+{"paragraph_id":"d96e323f-0dbb-49b0-96ba-e49b337ae63c","position":0,"span":"3-106."}
+{"paragraph_id":"7a43a87f-7689-411d-870c-d27d91ae5ceb","position":0,"span":"3-107."}
+{"paragraph_id":"98b8e325-a539-4037-a455-9986044a2719","position":0,"span":"3-108."}
+{"paragraph_id":"98b8e325-a539-4037-a455-9986044a2719","position":1,"span":"These include—"}
+{"paragraph_id":"22adb577-85da-4652-b8da-086801d6ea3b","position":0,"span":"3-109."}
+{"paragraph_id":"f4fa00d7-6e38-4cda-ae99-8fc0683c1255","position":0,"span":"3-110."}
+{"paragraph_id":"43584b2d-4cb8-4ecb-9b4e-5390cf5be9d0","position":0,"span":"3-112."}
+{"paragraph_id":"559cf13c-6615-401b-b322-3d2bb0553864","position":0,"span":"3-113."}
+{"paragraph_id":"559cf13c-6615-401b-b322-3d2bb0553864","position":1,"span":"(See ATP 3-90.40 for more information on combined arms countering weapons of mass destruction.)"}
+{"paragraph_id":"e35ddbf4-a961-4d80-ae96-eef1ba2c4344","position":0,"span":"3-114."}
+{"paragraph_id":"e35ddbf4-a961-4d80-ae96-eef1ba2c4344","position":1,"span":"(See FM 3-63 for additional information on detainee operations.)"}
+{"paragraph_id":"2ccd1bcc-0e47-4f59-87e6-854032780580","position":0,"span":"3-115."}
+{"paragraph_id":"3aff9263-49de-42f9-acd7-a1e4f80df7ed","position":0,"span":"3-117."}
+{"paragraph_id":"5899c1fc-97c1-4eff-bea3-fb12ffadc6b5","position":0,"span":"3-118."}
+{"paragraph_id":"0605b821-9655-4bf5-acf2-46ac9d04cf34","position":0,"span":"3-119."}
+{"paragraph_id":"ad6e98bd-76f6-4fb8-8eea-debb7f26e4e4","position":0,"span":"3-120."}
+{"paragraph_id":"160b2c57-6581-4fe3-afa7-0349daaa7bf6","position":0,"span":"3-121."}
+{"paragraph_id":"73c6f8cb-d916-4278-848b-8b3f990f43a9","position":0,"span":"3-122."}
+{"paragraph_id":"12d47e5a-917c-4ecb-b968-e75ec8f1a4f7","position":0,"span":"3-123."}
+{"paragraph_id":"dd24461e-8764-4375-a473-aa0cf59ac65f","position":0,"span":"3-124."}
+{"paragraph_id":"7d49ce66-5a9c-497f-8751-13642107c3ac","position":0,"span":"3-125."}
+{"paragraph_id":"b95b0c56-c593-4110-9db8-4c84cdf1fa9e","position":0,"span":"Chapter 4 The Defense"}
+{"paragraph_id":"da2f30a2-3ea1-4f53-a410-aae27fa97d95","position":0,"span":"4-1."}
+{"paragraph_id":"e29050b1-6d28-4517-ab4d-6d9ad0afe56c","position":0,"span":"4-2."}
+{"paragraph_id":"0cdcf1e9-f780-46c6-bbdb-b30d3760022f","position":0,"span":"4-3."}
+{"paragraph_id":"0cdcf1e9-f780-46c6-bbdb-b30d3760022f","position":1,"span":"(ADP 3-0)"}
+{"paragraph_id":"f3a1e1d4-40f5-4fd2-88a1-d9aea6ab92f2","position":0,"span":"4-4."}
+{"paragraph_id":"db34378e-e812-4efa-b00a-358dff8a2f27","position":0,"span":"4-5."}
+{"paragraph_id":"2acedc0f-4603-4968-a06c-c291c8e3ec40","position":0,"span":"4-24."}
+{"paragraph_id":"0e162008-0864-4c06-9272-0321445a0037","position":0,"span":"4-6."}
+{"paragraph_id":"52d19f3d-9b4d-4357-bcb2-6086c2f0bbfd","position":0,"span":"4-7."}
+{"paragraph_id":"3bfaa601-f86a-4369-b70a-9f4b59f8990e","position":0,"span":"4-8."}
+{"paragraph_id":"3435e44c-4c15-4224-8a2d-63219d798ead","position":0,"span":"4-9."}
+{"paragraph_id":"cf8614b0-a1c2-4042-aebc-8482a8abdc50","position":0,"span":"4-10."}
+{"paragraph_id":"cb8678ac-9d5e-44dd-b2b5-d256654788a9","position":0,"span":"4-11."}
+{"paragraph_id":"4c53d09b-86dd-4049-82fb-f6bca3750674","position":0,"span":"4-12."}
+{"paragraph_id":"4c53d09b-86dd-4049-82fb-f6bca3750674","position":1,"span":"(See paragraphs 4-31 and 4-33 for more information about the FEBA and MBA respectively.)"}
+{"paragraph_id":"41656069-113d-477c-8a98-67e8e0031f03","position":0,"span":"4-13."}
+{"paragraph_id":"83c87323-fd2e-45f8-b4ad-c3699fc8d6fc","position":0,"span":"4-14."}
+{"paragraph_id":"8597710a-cd60-4768-8d5f-67c3b4bc0d16","position":0,"span":"4-15."}
+{"paragraph_id":"1cd0f639-e741-429c-9a43-5467c356c6fc","position":0,"span":"4-33."}
+{"paragraph_id":"9dce1d30-0027-4dab-9196-8bde8d24b99b","position":0,"span":"(See FM 3-90-1 for a discussion of the advantages and disadvantages of the use of a defense in depth and a forward defense during the conduct of an area defense.)"}
+{"paragraph_id":"87d098d0-abfd-4600-9fce-e58db50253c2","position":0,"span":"4-17."}
+{"paragraph_id":"bbec9e7e-dffa-43bd-9c08-9cccd4d47c03","position":0,"span":"4-18."}
+{"paragraph_id":"f804c2d0-91ce-4228-b639-d7832c7066e6","position":0,"span":"4-19."}
+{"paragraph_id":"b86ed71f-2296-4a14-b41d-bb1a1256d126","position":0,"span":"4-20."}
+{"paragraph_id":"2b908482-8740-4e14-ab5a-00dfcfebcf8f","position":0,"span":"4-21."}
+{"paragraph_id":"c7576db0-ff02-49cb-9b31-4608ed3037e3","position":0,"span":"4-22."}
+{"paragraph_id":"26baaa76-418e-4869-aa6c-e58992011788","position":0,"span":"4-23."}
+{"paragraph_id":"62ba3ec1-0dc0-4b79-8aec-c1f70265af52","position":0,"span":"4-25."}
+{"paragraph_id":"6392cc2f-8ad8-4293-8cae-b544ead1bb95","position":0,"span":"4-26."}
+{"paragraph_id":"6392cc2f-8ad8-4293-8cae-b544ead1bb95","position":1,"span":"This is because"}
+{"paragraph_id":"bf3475d2-c7d3-43be-b536-d0b4e3936cb4","position":0,"span":"4-27."}
+{"paragraph_id":"bf3475d2-c7d3-43be-b536-d0b4e3936cb4","position":1,"span":"(See FM 3-90-1 for discussions on several direct fire control measures such as target reference points and trigger lines.)"}
+{"paragraph_id":"a43723bb-22b3-4eb2-a406-2673bfe3f92f","position":0,"span":"4-28."}
+{"paragraph_id":"1b931d19-05fd-4801-9a60-6060c6e68c90","position":0,"span":"4-29."}
+{"paragraph_id":"561e2f75-ec8c-469c-8070-5e24da49c298","position":0,"span":"4-30."}
+{"paragraph_id":"561e2f75-ec8c-469c-8070-5e24da49c298","position":1,"span":"(See FM 3-90-1 and FM 3-09 for discussions on most of these FSCMs. See FM 3-52 for discussions on airspace coordination areas.)"}
+{"paragraph_id":"561e2f75-ec8c-469c-8070-5e24da49c298","position":2,"span":"(JP 3-09.3)"}
+{"paragraph_id":"bec0d199-ab99-46e7-a190-477638a21246","position":0,"span":"4-31."}
+{"paragraph_id":"bec0d199-ab99-46e7-a190-477638a21246","position":1,"span":"(See figure 4-1.)"}
+{"paragraph_id":"3172c821-6091-477d-9062-32260fb55e0b","position":0,"span":"FORWARD LINE OF OWN TROOPS 4-32."}
+{"paragraph_id":"ad25b873-5c9b-4590-b902-1ad6075cd9c0","position":0,"span":"4-34."}
+{"paragraph_id":"7f4143d9-be36-4f68-8f0d-3074c6cfc9f4","position":0,"span":"4-35."}
+{"paragraph_id":"60b6ad22-958a-4f10-a977-b962fd968a36","position":0,"span":"4-36."}
+{"paragraph_id":"528819cf-948b-4df3-86be-19b0e19b9492","position":0,"span":"4-37."}
+{"paragraph_id":"ca494da5-056a-4917-9884-902a02cf98d1","position":0,"span":"4-38."}
+{"paragraph_id":"4320d1b0-443a-42cd-a475-ebd9ac5d6755","position":0,"span":"4-39."}
+{"paragraph_id":"0e046b14-8c3a-4a38-831c-4f64e2d1ca3b","position":0,"span":"4-40."}
+{"paragraph_id":"1e5cbec3-82a7-4754-a24a-94aa4f59a6fe","position":0,"span":"4-41."}
+{"paragraph_id":"d50eb105-b525-4cc5-96b1-0485c7ad99d9","position":0,"span":"4-42."}
+{"paragraph_id":"fc95e821-b619-4ecd-a8e7-b30781343363","position":0,"span":"4-53."}
+{"paragraph_id":"fc95e821-b619-4ecd-a8e7-b30781343363","position":1,"span":"include—"}
+{"paragraph_id":"5fe4ecfb-19ef-471b-9daf-226ee9c63d3e","position":0,"span":"4-43."}
+{"paragraph_id":"9f158d09-13c0-49d9-83eb-717daed034c4","position":0,"span":"4-44."}
+{"paragraph_id":"bab157ae-3431-41e2-a8ef-9a6310e39961","position":0,"span":"4-45."}
+{"paragraph_id":"a0e7ee29-d418-4131-b9a7-566fcd3c6a28","position":0,"span":"4-46."}
+{"paragraph_id":"cb416b51-0241-473f-a3fb-3d309fea1294","position":0,"span":"4-47."}
+{"paragraph_id":"dc3f7aad-c893-48e4-903a-57c3024df001","position":0,"span":"4-48."}
+{"paragraph_id":"2205e94a-869a-46e9-bfed-74cf03fbb0f4","position":0,"span":"4-49."}
+{"paragraph_id":"8a362e49-7a67-4741-9096-a86598ffe4c9","position":0,"span":"4-50."}
+{"paragraph_id":"fcb802d7-63ed-4676-9d3c-2ba765b934b3","position":0,"span":"4-51."}
+{"paragraph_id":"8afd7ed8-df7e-46ab-b25e-32f181c2c7d6","position":0,"span":"4-52."}
+{"paragraph_id":"8afd7ed8-df7e-46ab-b25e-32f181c2c7d6","position":1,"span":"(See ATP 3-90.8 for guidance on integrating obstacles into engagement areas and defensive positions.)"}
+{"paragraph_id":"0ded85a7-8111-4529-b8e1-27e0fd60cf59","position":0,"span":"4-54."}
+{"paragraph_id":"45679f95-86c5-40b6-9a7d-d2bcfa615d34","position":0,"span":"4-55."}
+{"paragraph_id":"ad944252-006a-43ee-82ec-c203a7476d30","position":0,"span":"4-56."}
+{"paragraph_id":"3631f238-cdaa-406a-80f0-f2e3d608b93a","position":0,"span":"Armored and Stryker Forces 4-57."}
+{"paragraph_id":"333c888e-d762-4105-b66b-5d918de69a20","position":0,"span":"Dismounted Infantry Forces 4-58."}
+{"paragraph_id":"041465ca-9005-40a9-bed3-87838552d734","position":0,"span":"4-59."}
+{"paragraph_id":"041465ca-9005-40a9-bed3-87838552d734","position":1,"span":"Aviation Forces"}
+{"paragraph_id":"9eecd380-2ca4-4e64-8df0-d5d9c26d0077","position":0,"span":"4-60."}
+{"paragraph_id":"b404fe3a-0f80-402b-890b-8b2f152cddfe","position":0,"span":"4-61."}
+{"paragraph_id":"2203f8fb-7edc-4fb8-adbb-d1d8fb67b335","position":0,"span":"4-62."}
+{"paragraph_id":"64a24510-75a7-44f4-a851-10d765c63217","position":0,"span":"4-64."}
+{"paragraph_id":"4f039864-ed26-4b35-b032-1638fbae5408","position":0,"span":"4-65."}
+{"paragraph_id":"9386753a-2cf0-4205-bd35-3edf4523f91b","position":0,"span":"4-66."}
+{"paragraph_id":"e9c1cdd5-099d-4a34-92f0-d881e8c46c5c","position":0,"span":"4-67."}
+{"paragraph_id":"e9c1cdd5-099d-4a34-92f0-d881e8c46c5c","position":1,"span":"(See ATP 3-90.8 for additional information about obstacles and obstacle integration.)"}
+{"paragraph_id":"b1a9375d-dbab-4066-9853-1ff1d1ff68c0","position":0,"span":"4-68."}
+{"paragraph_id":"ec732b7d-ef75-4aa6-af06-3382ca27ff1f","position":0,"span":"4-87."}
+{"paragraph_id":"772680e1-a63e-4736-b71c-9f9ceb897f4c","position":0,"span":"4-69."}
+{"paragraph_id":"13715ef0-5117-43d6-89d4-af9de8b619f9","position":0,"span":"4-70."}
+{"paragraph_id":"0ba3f782-db52-4add-961a-4a85d7a1310a","position":0,"span":"4-71."}
+{"paragraph_id":"40bf5605-274f-47b3-ad93-700281a458f9","position":0,"span":"4-72."}
+{"paragraph_id":"db1f1c83-6132-494a-8f7c-7702d9ee9367","position":0,"span":"4-73."}
+{"paragraph_id":"d884a0fc-346a-469f-bb8e-7eea4c38155a","position":0,"span":"4-74."}
+{"paragraph_id":"492c6d77-e40f-41e0-b9cf-01981857b9f4","position":0,"span":"4-75."}
+{"paragraph_id":"492c6d77-e40f-41e0-b9cf-01981857b9f4","position":1,"span":"(See ATP 3-34.80 for a detailed discussion of observation and fields of fire, avenues of approach, key terrain, obstacles, and cover and concealment.)"}
+{"paragraph_id":"e1f5a731-cc8a-45f7-9a6f-cbaec1e39fa9","position":0,"span":"4-76."}
+{"paragraph_id":"eff66823-3d1e-4ef3-9dc6-47e99ac58787","position":0,"span":"4-77."}
+{"paragraph_id":"babc958d-8a0e-4937-9add-1812f492941f","position":0,"span":"4-78."}
+{"paragraph_id":"fb7346a8-9fb6-40b5-b692-172282fd0893","position":0,"span":"4-79."}
+{"paragraph_id":"b8b060fa-433c-4ee0-86a1-924af8ecf5d5","position":0,"span":"4-80."}
+{"paragraph_id":"debc5106-2abe-4c89-808f-6028e4bcb4fe","position":0,"span":"4-81."}
+{"paragraph_id":"02d542f4-4858-458d-963c-5b9b6b52e049","position":0,"span":"4-82."}
+{"paragraph_id":"ac23433c-ea1a-4aea-8035-ad428dc3f411","position":0,"span":"4-83."}
+{"paragraph_id":"fc36f0b6-1a6d-4893-a3a8-7b465e828846","position":0,"span":"4-84."}
+{"paragraph_id":"190ad86f-c731-405f-adce-117172059c3c","position":0,"span":"4-85."}
+{"paragraph_id":"d1982a09-16cc-48b6-b6a9-9863f7b2609c","position":0,"span":"4-86."}
+{"paragraph_id":"18694dfc-53d6-4a61-8207-06812a0ae994","position":0,"span":"4-88."}
+{"paragraph_id":"5a05f9e3-201b-4248-acd5-2d8f93a550a1","position":0,"span":"4-89."}
+{"paragraph_id":"5a05f9e3-201b-4248-acd5-2d8f93a550a1","position":1,"span":"(See ATP 3-91 for a discussion of the use of bases and base clusters within the division support area.)"}
+{"paragraph_id":"c2729cd5-7634-497a-b143-f26261797462","position":0,"span":"4-90."}
+{"paragraph_id":"4a3c38c3-7eae-418c-a816-c10dd6cc331c","position":0,"span":"4-91."}
+{"paragraph_id":"94747e29-3fc4-4bc9-a9a1-38f894072a97","position":0,"span":"4-92."}
+{"paragraph_id":"94747e29-3fc4-4bc9-a9a1-38f894072a97","position":1,"span":"(See ADP 3-37 for additional information on protection.)"}
+{"paragraph_id":"a733f266-a8ce-4d02-a00f-edb75ce8bc68","position":0,"span":"4-93."}
+{"paragraph_id":"2950deca-ce25-4d6e-8691-aa46e659b13f","position":0,"span":"4-94."}
+{"paragraph_id":"2950deca-ce25-4d6e-8691-aa46e659b13f","position":1,"span":"See ATP 3-37.10 for the strengths and weaknesses of each approach."}
+{"paragraph_id":"5be8059e-a2f7-4a5c-89b7-f5c24056195e","position":0,"span":"4-95."}
+{"paragraph_id":"b192a3c5-efdd-44e6-a552-e2f8620e4a11","position":0,"span":"4-96."}
+{"paragraph_id":"405fd875-a1f1-4109-8c95-fad53ceb0dc5","position":0,"span":"4-116."}
+{"paragraph_id":"efd32d7e-613e-4b59-8518-940e1c6c874c","position":0,"span":"4-97."}
+{"paragraph_id":"fc951d78-5897-40b7-ad8a-c0fa815eb73a","position":0,"span":"4-98."}
+{"paragraph_id":"70920842-ad23-405e-a8c4-fd641dd1b72a","position":0,"span":"4-99."}
+{"paragraph_id":"70920842-ad23-405e-a8c4-fd641dd1b72a","position":1,"span":"(See ATP 3-37.34 for additional information concerning the construction and maintenance of survivability positions.)"}
+{"paragraph_id":"2c3f52fd-fc28-44cb-a4de-5922cfa2c770","position":0,"span":"4-100."}
+{"paragraph_id":"789938f4-9b27-4ee5-87c0-c1e1217f1efa","position":0,"span":"4-101."}
+{"paragraph_id":"31728626-80ae-4958-a01f-8e9361bf4a62","position":0,"span":"4-102."}
+{"paragraph_id":"42e46f1f-f7c1-44b8-a3be-9aa3d6fe53d7","position":0,"span":"4-103."}
+{"paragraph_id":"d6bb2935-86af-49f4-98fe-64420421cf31","position":0,"span":"4-104."}
+{"paragraph_id":"ce68fcbd-dd55-4bfb-ba31-d043270b04e4","position":0,"span":"4-105."}
+{"paragraph_id":"fb23cf2d-a52c-4fb5-812c-c4cedf26fd4c","position":0,"span":"4-117."}
+{"paragraph_id":"5be8d5e6-c37e-4672-ae07-7a8d6df06416","position":0,"span":"4-106."}
+{"paragraph_id":"5be8d5e6-c37e-4672-ae07-7a8d6df06416","position":1,"span":"(For more information on CBRN vulnerability assessment, see ATP 3-11.36. For more information on CBRN protection, see ATP 3-11.32.)"}
+{"paragraph_id":"3edc9cb3-b9e2-4f6c-aa8f-3e7f6a36b8c4","position":0,"span":"4-107."}
+{"paragraph_id":"06f9da01-65a3-4553-b909-7632a2a4266a","position":0,"span":"4-108."}
+{"paragraph_id":"7b51dc19-d9b2-4a1c-b113-df1dd4cbebd6","position":0,"span":"4-109."}
+{"paragraph_id":"7b51dc19-d9b2-4a1c-b113-df1dd4cbebd6","position":1,"span":"(See ATP 3-91 for a discussion of the threat levels. See FM 3-90-2 for a discussion of security operations.)"}
+{"paragraph_id":"7b238605-3f3b-4936-8cd3-0c402054d04d","position":0,"span":"4-110."}
+{"paragraph_id":"6724221b-3b74-4d70-b12a-f7b7fe336458","position":0,"span":"4-111."}
+{"paragraph_id":"a9370bc2-6391-4352-aa97-a82fc0696837","position":0,"span":"4-112."}
+{"paragraph_id":"a9370bc2-6391-4352-aa97-a82fc0696837","position":1,"span":"(See FM 3-90-1 for a detailed description of exfiltration.)"}
+{"paragraph_id":"b2addd61-a5e5-4a26-9c39-341ad3309c0e","position":0,"span":"4-113."}
+{"paragraph_id":"2d810667-6c3e-4f1d-b868-907cbc9ed458","position":0,"span":"4-114."}
+{"paragraph_id":"24b54d15-12f6-4ea5-93ef-9a90271f0db9","position":0,"span":"4-115."}
+{"paragraph_id":"00f523c1-a762-4831-aacb-b5d957a67cbd","position":0,"span":"4-119."}
+{"paragraph_id":"85bd9b9b-0295-460a-a91a-42d5a9c43ca3","position":0,"span":"4-120."}
+{"paragraph_id":"49aff8bb-1766-40a1-9f82-6133b25c8a7e","position":0,"span":"4-121."}
+{"paragraph_id":"9a91c23b-6377-4a96-ac6f-c17c6a530c41","position":0,"span":"4-122."}
+{"paragraph_id":"75af8187-fd6f-4464-8650-5813a0504ec6","position":0,"span":"4-123."}
+{"paragraph_id":"890273d7-a18e-4703-af37-d191ac4cad16","position":0,"span":"4-124."}
+{"paragraph_id":"db62f33a-9a81-416c-a073-786c6f5c86ff","position":0,"span":"4-125."}
+{"paragraph_id":"66ec670c-993b-4e58-af26-9e8c4151cf54","position":0,"span":"4-126."}
+{"paragraph_id":"2103b335-bead-4190-85d9-fa91a312c383","position":0,"span":"4-127."}
+{"paragraph_id":"79bffae9-35b6-4e20-a6df-b85bb201ef2c","position":0,"span":"5-1."}
+{"paragraph_id":"79bffae9-35b6-4e20-a6df-b85bb201ef2c","position":1,"span":"(JP 2-0)"}
+{"paragraph_id":"406bf4a5-d088-444d-8bec-e167527eb7f1","position":0,"span":"5-2."}
+{"paragraph_id":"bb46fea5-43cd-4f43-9969-0fc1390a32fa","position":0,"span":"5-3."}
+{"paragraph_id":"0a4cb331-181d-45fe-8d7c-486aab13eec5","position":0,"span":"5-4."}
+{"paragraph_id":"8d6675e0-3462-4626-a279-3022d94cadf4","position":0,"span":"5-5."}
+{"paragraph_id":"8d6675e0-3462-4626-a279-3022d94cadf4","position":1,"span":"The five types of reconnaissance operations are—"}
+{"paragraph_id":"1a8f9027-244a-4f38-a639-05a59907d242","position":0,"span":"5-6."}
+{"paragraph_id":"4b19c74b-1728-4953-99e6-eba8ee6a1903","position":0,"span":"5-15."}
+{"paragraph_id":"f1b32ce2-b376-4aea-a14a-d2e402dae254","position":0,"span":"5-7. The four types of security operations are—"}
+{"paragraph_id":"f1b32ce2-b376-4aea-a14a-d2e402dae254","position":1,"span":"(Cover as a doctrinal term also has other definitions.)"}
+{"paragraph_id":"914daed5-0ef2-450c-8355-402d6f5da5aa","position":0,"span":"5-8."}
+{"paragraph_id":"81272c9d-2591-491f-a631-ad42f376b158","position":0,"span":"5-9."}
+{"paragraph_id":"30b71449-3c2b-4bb7-9800-23efde009963","position":0,"span":"5-10."}
+{"paragraph_id":"f57631f1-0ac1-4158-a6aa-5cc58f4a150a","position":0,"span":"(See FM 3-90-2 and FM 3-98 for additional information on the conduct of security operations.)"}
+{"paragraph_id":"0779d2b1-2911-4824-9c74-80488c278f73","position":0,"span":"5-11."}
+{"paragraph_id":"0779d2b1-2911-4824-9c74-80488c278f73","position":1,"span":"The following are types of troop movements:"}
+{"paragraph_id":"0779d2b1-2911-4824-9c74-80488c278f73","position":2,"span":"(See FM 4-01 for a discussion of Army transportation operations.)"}
+{"paragraph_id":"0779d2b1-2911-4824-9c74-80488c278f73","position":3,"span":"(See ATP 4-01.45 for a discussion of tactical convoy operations.)"}
+{"paragraph_id":"37131ce6-0f01-480a-a1a9-bb7128a22f68","position":0,"span":"5-12."}
+{"paragraph_id":"37131ce6-0f01-480a-a1a9-bb7128a22f68","position":1,"span":"(See FM 4-01 for a discussion of these various transportation modes.)"}
+{"paragraph_id":"aeca3556-fb60-4df6-ae80-a236481c00d7","position":0,"span":"5-14."}
+{"paragraph_id":"aeca3556-fb60-4df6-ae80-a236481c00d7","position":1,"span":"(JP 3-07.3)."}
+{"paragraph_id":"aeca3556-fb60-4df6-ae80-a236481c00d7","position":2,"span":"(Note. The Army uses an AO instead of a zone of operations.)"}
+{"paragraph_id":"a38c4133-0ebd-4c50-8ff1-01f2c4a7e3b1","position":0,"span":"5-17."}
+{"paragraph_id":"a38c4133-0ebd-4c50-8ff1-01f2c4a7e3b1","position":1,"span":"(See FM 3-90-2 for additional information on the conduct of a relief in place.)"}
+{"paragraph_id":"757ef371-3f92-4457-8e64-372a173bad22","position":0,"span":"5-18."}
+{"paragraph_id":"757ef371-3f92-4457-8e64-372a173bad22","position":1,"span":"(See FM 3-90-2 for additional information on passage of lines.)"}
+{"paragraph_id":"c53ece41-42cf-49af-aac9-35c2fbd9b7a0","position":0,"span":"5-19."}
+{"paragraph_id":"4a87b00d-53d2-4931-a7f5-7b1735f72fef","position":0,"span":"5-20."}

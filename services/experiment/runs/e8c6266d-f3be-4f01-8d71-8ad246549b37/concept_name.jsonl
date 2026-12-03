@@ -1,0 +1,183 @@
+{"cluster_id":"2b82d2d4-f748-4779-98be-6904075bb58a","pref":"AO and AOI effects and potentially broader effects","alter":[],"hidden":["Consider AO and AOI effects and potentially broader effects"]}
+{"cluster_id":"eb942968-ff9d-4f9f-afef-7ab35a8466ab","pref":"Allocate enemy’s resources","alter":[],"hidden":["Allocate the enemy’s resources"]}
+{"cluster_id":"d147813a-2488-4265-a74f-83e034ad81ca","pref":"military forces","alter":["Army forces"],"hidden":[]}
+{"cluster_id":"2e8b0dbb-f837-4c60-ace9-587c14e054ac","pref":"Avenues of Approach","alter":[],"hidden":["Avenue of approach"]}
+{"cluster_id":"f176436b-ccf9-41f6-9d48-e68a3aaea893","pref":"Commanders and staffs","alter":[],"hidden":["commanders and staffs"]}
+{"cluster_id":"f5a0ab3e-29fd-4e37-8017-0aa788d0da69","pref":"movement to contact","alter":[],"hidden":["Conducting movement to contact"]}
+{"cluster_id":"78723f6f-fc20-4a1b-a693-261d04e50010","pref":"Conducting this type of operation","alter":[],"hidden":["conducting this type of operation"]}
+{"cluster_id":"6a71b045-4557-43ea-a86c-cc12ac3bb0bc","pref":"Consider how the threat may use multiple capabilities to create the effects of one or more HVTs","alter":[],"hidden":["how the threat may use multiple capabilities to create the effects of one or more HVTs"]}
+{"cluster_id":"e88c4142-2010-4300-b267-77fc0109e0ae","pref":"the multi-domain nature of complex OEs and how threat forces may use assets to disrupt friendly operations at multiple echelons and locations","alter":[],"hidden":["Consider the multi-domain nature of complex OEs and how threat forces may use assets to disrupt friendly operations at multiple echelons and locations"]}
+{"cluster_id":"1f15b836-f9c7-499f-bb09-f44c2e63c15f","pref":"Continue refining enemy COA","alter":[],"hidden":["Continue refining the enemy COA"]}
+{"cluster_id":"08cfade6-1f81-462e-a2ec-638d2f9ee4e9","pref":"culture","alter":[],"hidden":["Cultural"]}
+{"cluster_id":"d07b22a7-7786-4224-b1ee-922ba060dfac","pref":"Defining the OE","alter":[],"hidden":["Define the OE"]}
+{"cluster_id":"8b4e8b0f-236f-4a7a-a27e-fbaeb34cad7f","pref":"Describe environmental effects on operations","alter":[],"hidden":["Describing environmental effects on operations"]}
+{"cluster_id":"ffc9326c-4931-42b4-8fd0-6f122e211974","pref":"Determine effect of civil considerations on friendly and enemy operations for Aid organizations located in AO","alter":[],"hidden":["Determine impact of civil considerations on friendly and enemy operations: Aid organizations located in AO"]}
+{"cluster_id":"50b49d4d-f9da-437b-82bf-38c0f8591992","pref":"Determine effect of civil considerations on friendly and enemy operations for Displaced persons","alter":[],"hidden":["Determine impact of civil considerations on friendly and enemy operations: Displaced persons"]}
+{"cluster_id":"ca2d07f9-af47-4d1d-8dda-c59c658b8425","pref":"Determine effect of civil considerations on friendly and enemy operations for Refugee movement","alter":["Determine impact of civil considerations on friendly and enemy operations: Refugee movement"],"hidden":["Determine effect of civil considerations on friendly and enemy operations for Refugee camps"]}
+{"cluster_id":"0adb2c7b-395d-42c7-9e2c-b6f9fbdc5e7e","pref":"Determine effect of civil considerations on friendly and enemy operations for Rural communities","alter":[],"hidden":["Determine impact of civil considerations on friendly and enemy operations: Rural communities"]}
+{"cluster_id":"2e7877a4-93cb-4c0d-93e9-2263cc1fa743","pref":"Determine enemy air AAs that enable the enemy’s use of close air support (CAS) to support the mission","alter":[],"hidden":["Determine enemy air AAs that enable enemy’s use of CAS to support mission"]}
+{"cluster_id":"e207a40c-b7f2-40f4-a527-f5488d84d4c9","pref":"Determine enemy commander’s decision points","alter":[],"hidden":["Determine enemy commander’s decisive point","Determine the enemy commander’s decision points"]}
+{"cluster_id":"0d28a20a-5231-40ea-946e-522f190edc86","pref":"Determine enemy commander’s intent for Battle positions","alter":[],"hidden":["Determine enemy commander’s intent for Engagement areas"]}
+{"cluster_id":"8e89a163-29d7-47e1-a228-918c2826d2cd","pref":"Determine enemy commander’s intent for denial and deception operations","alter":[],"hidden":["Determine enemy commander’s intent for Denial and deception"]}
+{"cluster_id":"811edcae-5d1e-4f35-a8bf-6a99de2ee13c","pref":"Determine enemy commander’s intent for Fires","alter":[],"hidden":["Determine enemy commander’s intent for fires"]}
+{"cluster_id":"09daf680-549a-45fd-9f66-0d020e0ad505","pref":"Determine enemy commander’s intent for reconnaissance and surveillance","alter":["Determine enemy commander’s intent for information activities"],"hidden":["Determine enemy commander’s intent for Reconnaissance and surveillance"]}
+{"cluster_id":"e4dd6504-6629-45bd-9145-e6a025032bb8","pref":"Determine enemy’s end state to make U.S. forces combat ineffective","alter":[],"hidden":["Determine the enemy’s end state to make U.S. forces combat ineffective"]}
+{"cluster_id":"0023f8f7-5806-4126-ab32-d6f3eee6cf76","pref":"how the threat might react to the loss of each identified HVT","alter":["how the threat might react to losing each identified HVT"],"hidden":["Determine how the threat might react to the loss of each identified HVT"]}
+{"cluster_id":"6924e227-d5d5-46cb-9423-7dc29494ecae","pref":"Determine location, disposition, and orientation of enemy defense: Battle positions","alter":["Determine location, disposition, and orientation of enemy defense: Engagement areas"],"hidden":[]}
+{"cluster_id":"87f0e503-3a47-46c6-a973-22e1e2700824","pref":"Determine locations of enemy reconnaissance assets needed to support defensive mission","alter":["Determine locations of enemy reconnaissance assets needed to support the offensive mission"],"hidden":[]}
+{"cluster_id":"c8854eb6-9924-4ae8-911d-e94ce5cadd3e","pref":"Determine potential locations where enemy may employ special munitions to isolate part of friendly offense","alter":["Determine potential locations where the enemy may employ special munitions to isolate part of the friendly defense"],"hidden":[]}
+{"cluster_id":"32ba1b9b-ec07-4e1b-99e3-8121e8554c63","pref":"Determine the vulnerability of this operation","alter":[],"hidden":["Determine vulnerability of this operation"]}
+{"cluster_id":"9c590c1b-1453-4e40-88c9-804301d4dd42","pref":"Determine threat COAs","alter":[],"hidden":["Determining threat COAs","determining threat COAs"]}
+{"cluster_id":"da911433-181a-425b-b2dc-0e917eaa02b1","pref":"Determine, locate, and/or track enemy’s main efforts","alter":["Determine, locate, and/or track enemy’s supporting efforts"],"hidden":[]}
+{"cluster_id":"43793ded-bd11-4ad2-8915-83823c7de2bb","pref":"Display the action form, task, and purpose for each element","alter":[],"hidden":["Display action form, task, and purpose for each element"]}
+{"cluster_id":"b49d8e49-1e84-49ec-89f0-1dddcda1ad89","pref":"Establishing civil security","alter":[],"hidden":["ESTABLISH CIVIL SECURITY"]}
+{"cluster_id":"cb59d11b-ea76-4810-8466-b8dcfce077bd","pref":"Establishing civil control","alter":[],"hidden":["Establish civil control"]}
+{"cluster_id":"62c24844-0142-439e-839e-60a33120af6d","pref":"Evaluate the threat","alter":[],"hidden":["Evaluating the threat"]}
+{"cluster_id":"d79fdacd-e403-4fd2-b348-bf80b3f52012","pref":"evaluation of AAs","alter":[],"hidden":["Evaluating AAs"]}
+{"cluster_id":"283ffd5a-fa8f-4c7a-b254-5d19faf6d255","pref":"Event templates with associated event matrices","alter":["Event template and event matrix","Event templates and associated event matrices"],"hidden":[]}
+{"cluster_id":"ec45a248-6e5c-43fa-8ddd-aa5120ddbc4a","pref":"Figure 6-5","alter":[],"hidden":["Figure 6-6"]}
+{"cluster_id":"408322c8-c023-4466-a93c-0a36860c24cf","pref":"G-2/S-2 in assessing potential threat artillery","alter":[],"hidden":["G-2/S-2 in identifying types of threat artillery and evaluating likely threat artillery and/or missile positions"]}
+{"cluster_id":"18094c2b-c9df-4edc-8a04-927787e8aec0","pref":"generate intelligence knowledge","alter":[],"hidden":["Generating intelligence knowledge","generating intelligence knowledge"]}
+{"cluster_id":"5b95926c-6c6a-40ed-8e55-45f686ceaf0a","pref":"How many enemy units are required to accomplish the mission?","alter":[],"hidden":["How many enemy units are required to accomplish mission?"]}
+{"cluster_id":"ee9ff5ab-598e-4db4-9a9f-a52e1ff9bd67","pref":"IPB products","alter":[],"hidden":["products from IPB"]}
+{"cluster_id":"284107f0-fb1d-4394-80bc-0d728c127fec","pref":"IPB results","alter":[],"hidden":["results of IPB"]}
+{"cluster_id":"c0bb7654-9801-4df2-984c-7089c8944306","pref":"IPB support to decision making","alter":[],"hidden":["how IPB supports decision making"]}
+{"cluster_id":"ba472e18-0f42-4e7d-b68f-93c13f1feaad","pref":"Identify HVTs","alter":[],"hidden":["Identifying HVTs","identified HVTs"]}
+{"cluster_id":"486ff0e8-1d46-4dd4-89ee-01732129fa00","pref":"Identify the U.S. forces’ key targets on the battlefield that the enemy commander would attack (enemy commander HPTs)","alter":[],"hidden":["Identify U.S. forces’ key targets on battlefield that enemy commander would attack (enemy commander HPTs)"]}
+{"cluster_id":"c266b303-d78a-49c8-8cd9-2f66f88b2f0d","pref":"Identify functions used by enemy to reach end state","alter":[],"hidden":["Identify the functions used by the enemy to reach the end state"]}
+{"cluster_id":"f3d7d46b-23be-46ab-b456-32fc597dd8d2","pref":"initial collection requirements for each COA","alter":[],"hidden":["Identify initial collection requirements for each COA"]}
+{"cluster_id":"707f692d-c291-4759-a0dd-455a49a7ea5a","pref":"Identify terrain and weather effects that support enemy defensive tasks: Prevailing winds, temperature inversion, humidity, precipitation, visibility, illumination, and other weather effects","alter":[],"hidden":["Identify terrain and weather effects that support enemy defensive tasks: Terrain that canalizes attacking forces"]}
+{"cluster_id":"5e7a4e54-8524-4cb8-bc11-5144dc740ce8","pref":"Infrastructure development","alter":["infrastructure development projects"],"hidden":[]}
+{"cluster_id":"810d2fd6-56a2-4b59-bf58-fe0ea5ee5b0a","pref":"Intelligence staffs at all echelons","alter":[],"hidden":["Intelligence staffs at any echelon"]}
+{"cluster_id":"3b2083a2-08bb-48f2-8b48-c8e38b705c75","pref":"It","alter":[],"hidden":["it"]}
+{"cluster_id":"f7e2708e-ab58-47d8-9737-5c30bc9cc662","pref":"MILITARY ASPECTS OF WEATHER","alter":[],"hidden":["interpretation of relevant military aspects of weather"]}
+{"cluster_id":"e38dd483-d0e6-401a-a13c-4a7d24a16126","pref":"Open-source intelligence","alter":["Open-source intelligence and information"],"hidden":[]}
+{"cluster_id":"3a264bd3-5273-47ca-b6aa-990254fbfd4f","pref":"Religious beliefs","alter":[],"hidden":["beliefs"]}
+{"cluster_id":"c82aad4c-08e6-46d6-befc-57650a92fbb3","pref":"Restricted terrain","alter":["Severely restricted terrain"],"hidden":[]}
+{"cluster_id":"e112ab7c-3852-4b31-8c32-3ee59f860e9c","pref":"Review U.S. forces’ offensive plan","alter":[],"hidden":["Review the U.S. forces’ defensive plan"]}
+{"cluster_id":"2ae174ff-789d-4985-8106-c03f34abf32c","pref":"Review enemy commander’s purpose for defense","alter":["Review the enemy commander’s purpose for the offense"],"hidden":[]}
+{"cluster_id":"8eaad933-3444-4580-ac8d-07daa0638fe4","pref":"Step 3B","alter":[],"hidden":["Step3B"]}
+{"cluster_id":"2acf0cfa-e9a7-49bb-aeac-01c110229c72","pref":"Strong winds","alter":["Strong gusts"],"hidden":[]}
+{"cluster_id":"885bdd0a-1d4d-4742-9074-a0073cf76cba","pref":"Suicide bombings","alter":[],"hidden":["suicide bombers"]}
+{"cluster_id":"44730161-b605-41e8-ab15-9ceaa70efba1","pref":"Support of the population","alter":[],"hidden":["population’s support"]}
+{"cluster_id":"384ac144-126b-4ed1-be2a-b284b3a56ad4","pref":"Synchronize enemy mission","alter":[],"hidden":["Synchronize the enemy mission"]}
+{"cluster_id":"4de462a4-2b52-4338-bd4a-d1f4c08b14e4","pref":"They","alter":[],"hidden":["they"]}
+{"cluster_id":"e6f3f6b7-82ed-4e49-8056-ea7a72751cae","pref":"this","alter":[],"hidden":["This"]}
+{"cluster_id":"c68d3fa1-6bca-438f-8d84-a472a9189d6a","pref":"Threat situation templates with associated COA statements","alter":[],"hidden":["threat situation template with the associated COA statement"]}
+{"cluster_id":"7191272d-1ef7-4ab2-9b17-ab8322d0d7e7","pref":"Threat situation templates with associated COA statements and high-value target (HVT) lists","alter":[],"hidden":["Threat situation templates with associated COA statements and HVT lists"]}
+{"cluster_id":"6bdf5340-b628-4403-930f-e80efa4ac32c","pref":"Understanding organizational structure","alter":[],"hidden":["understanding organizational structure"]}
+{"cluster_id":"93663460-6c9c-4a72-93e6-cdf4e95852f7","pref":"What types of capabilities are required to support the enemy’s mission?","alter":[],"hidden":["What types of capabilities are required to support enemy’s mission?"]}
+{"cluster_id":"052215de-0109-4d57-8b6e-d7279273ed12","pref":"accurate intelligence assessments into perceptions of the individual and groups that comprise the various social networks of the population","alter":["accurate intelligence assessments into beliefs of the individual and groups that comprise the various social networks of the population","accurate intelligence assessments into interests of the individual and groups that comprise the various social networks of the population"],"hidden":[]}
+{"cluster_id":"2c6d2ff6-0c51-4ef8-8d2d-8ed4235532fb","pref":"staff activities","alter":[],"hidden":["activities of staff"]}
+{"cluster_id":"9fb3045a-074b-4c6a-8880-953c4ec3638e","pref":"additional tools (such as riverine and coastal navigational charts)","alter":[],"hidden":["using additional tools (such as riverine and coastal navigational charts)"]}
+{"cluster_id":"670fd428-f5c1-4c36-bcf0-ba6f0b364e8b","pref":"valid threat COAs","alter":[],"hidden":["all valid threat COAs"]}
+{"cluster_id":"d37b4b92-d7b9-43ef-aa1e-973ba6d9782e","pref":"military aspects of terrain (OAKOC)","alter":["analysis of military aspects of terrain (OAKOC)","analysis of the military aspects of terrain (OAKOC)","evaluation of the military aspects of terrain (OAKOC) on operations"],"hidden":[]}
+{"cluster_id":"52cde065-b478-4043-9a4c-b202fb4b3666","pref":"governance in areas where the legitimate government fails to or is failing to govern","alter":[],"hidden":["areas where the legitimate government fails to or is failing to govern"]}
+{"cluster_id":"85f19b5b-8dab-4df6-be79-6802d5978694","pref":"aviation operations","alter":["general aviation operations"],"hidden":[]}
+{"cluster_id":"44d39487-af17-4e00-a274-7d65f6634ca8","pref":"based in part on the conclusions reached by the intelligence staff upon evaluating threat characteristics","alter":["based in part on the intelligence staff’s research and analysis of the threat characteristics"],"hidden":[]}
+{"cluster_id":"6eb3cb3a-1805-4b9e-9851-1718aca2c92c","pref":"basic how to of IPB","alter":[],"hidden":["how to of IPB"]}
+{"cluster_id":"11669c51-aeb0-4eb9-8b68-01ac60f3e5ac","pref":"resources","alter":["basic resources"],"hidden":[]}
+{"cluster_id":"81d0aee0-b6bf-4363-85c7-fc1fcfb9a256","pref":"both friendly and threat forces","alter":[],"hidden":["friendly or threat forces"]}
+{"cluster_id":"5cf1b156-9a96-4960-8950-6d199b61c4b8","pref":"identify broad options and supporting operations the threat can conduct to influence the accomplishment of friendly missions","alter":[],"hidden":["broad options and supporting operations that the threat can take to influence accomplishing friendly missions"]}
+{"cluster_id":"ba702327-0582-4316-9fc9-d575b41e105c","pref":"canalization","alter":[],"hidden":["canalizing"]}
+{"cluster_id":"4b9f63ba-67aa-4d86-909a-72986b94d94c","pref":"capability of local physical transport, distribution, and storage to deliver relief supplies (including government and relief agencies)","alter":[],"hidden":["capability of local physical transport, distribution, and storage to deliver food and water (including government and relief agencies)"]}
+{"cluster_id":"dbb8c730-4349-45e7-9a3e-581504fab1ce","pref":"civil affairs personnel","alter":["civil affairs staff"],"hidden":[]}
+{"cluster_id":"ba2818f5-15e5-4107-91f5-ec87b188ba6e","pref":"infrastructure","alter":["civil infrastructure"],"hidden":[]}
+{"cluster_id":"063bd3ed-9890-4684-b038-49a22648f9fd","pref":"military operations","alter":["combat operations"],"hidden":[]}
+{"cluster_id":"752fa5b2-7a2e-4cf5-93c7-051d194a7ad6","pref":"mixture of regular and irregular threat capabilities","alter":["combination of capabilities used by regular and irregular threats"],"hidden":[]}
+{"cluster_id":"5c5c34ee-9942-4501-b168-a13e96c48d14","pref":"commander and staff","alter":[],"hidden":["staff and commander"]}
+{"cluster_id":"f421eb0e-9100-4dfe-8739-4de7e53b98f9","pref":"tactical activities, such as a deliberate attack","alter":[],"hidden":["conduct tactical activities, such as a deliberate attack"]}
+{"cluster_id":"e8e4342d-68af-479d-94c8-9ed3a4e06a84","pref":"continuous process","alter":[],"hidden":["continual process"]}
+{"cluster_id":"e9870ed1-0f39-4dcf-ab3b-8ccb42ba7691","pref":"cover and concealment for forces in the defense","alter":[],"hidden":["cover and concealment for forces using them in the defense"]}
+{"cluster_id":"cd162635-26d9-412b-a9e3-7459cabf5c6d","pref":"criminal organizations","alter":["organized criminal organizations"],"hidden":[]}
+{"cluster_id":"353aa171-cdd5-441a-b7ec-130a9daaccaf","pref":"cultural information","alter":["information on culture"],"hidden":[]}
+{"cluster_id":"064b8b85-e7c3-4e9f-8c81-db8ec0f2d651","pref":"recent movements of threat units","alter":["current movements of threat units"],"hidden":[]}
+{"cluster_id":"283c7325-c7c9-4bd0-aef1-a54d8fee707f","pref":"current movements or locations of tactical forces","alter":["recent movements or locations of tactical forces"],"hidden":[]}
+{"cluster_id":"ac70aa0e-bae0-440c-b3cd-d020c8f0e9e2","pref":"decision making","alter":[],"hidden":["decisions"]}
+{"cluster_id":"cc11a0cf-077d-4e02-bd17-418a15944fa3","pref":"defense","alter":[],"hidden":["defend"]}
+{"cluster_id":"424b506c-c786-4985-9ab3-27b61a5a1868","pref":"developing interim mechanisms for establishing rule of law and restoring the justice system","alter":[],"hidden":["developing interim mechanisms for establishing the rule of law"]}
+{"cluster_id":"456d6149-3f2f-4017-b60d-3d00d5b41c26","pref":"difficult","alter":[],"hidden":["very difficult"]}
+{"cluster_id":"ffc25065-c7d9-4a2c-92c1-d8a63f05008c","pref":"dirt","alter":[],"hidden":["loose dirt"]}
+{"cluster_id":"91d44cc9-d66b-4fb8-85d3-3d593c011c8e","pref":"misinformation","alter":["disinformation"],"hidden":[]}
+{"cluster_id":"7e774026-a0dd-4908-9269-4a71b88e17c2","pref":"early morning hours","alter":[],"hidden":["early mornings"]}
+{"cluster_id":"b339b9ae-aa4e-4811-94c4-f1e317bab319","pref":"weather effects","alter":["effects of weather"],"hidden":[]}
+{"cluster_id":"444dc61d-404c-4464-be41-544eeca29abd","pref":"field of fire","alter":[],"hidden":["fields of fire"]}
+{"cluster_id":"52a350ca-5a68-4a92-a9f8-a7457a90f8ea","pref":"forces or elements","alter":[],"hidden":["some forces or elements"]}
+{"cluster_id":"afbfdcdb-b8fb-4e8d-a846-f306e5227fa3","pref":"groups","alter":[],"hidden":["groupings"]}
+{"cluster_id":"48a41496-506a-401e-a5d2-b33cd19490b6","pref":"high degree of risk","alter":[],"hidden":["high in risk"]}
+{"cluster_id":"141422b3-4742-4462-9835-367c839a544d","pref":"how significant characteristics of the OE can affect friendly and threat operations","alter":[],"hidden":["how the significant characteristics of the OE can affect friendly and threat operations"]}
+{"cluster_id":"a0db0ed5-35d7-4856-bdba-dc71f5fea597","pref":"how those capabilities are employed in each domain, the information environment, and the EMS","alter":[],"hidden":["when those capabilities are employed in each domain, the information environment, and the EMS"]}
+{"cluster_id":"2b029441-97c3-470e-874e-7b424664027e","pref":"how threat forces normally execute operations","alter":[],"hidden":["how threat forces typically execute operations"]}
+{"cluster_id":"6c5c608d-1501-452d-98bf-36872c0f30b5","pref":"identifying relevant characteristics of the OE","alter":["identifying significant characteristics of OE"],"hidden":[]}
+{"cluster_id":"00dca57b-8081-43f8-a744-b67e4eb0664a","pref":"windows of opportunity","alter":[],"hidden":["identifying windows of opportunity"]}
+{"cluster_id":"56059a64-2475-4a23-8175-b22e161a6225","pref":"illumination effects on friendly and threat operations","alter":["light effects on friendly and threat operations"],"hidden":[]}
+{"cluster_id":"353d42da-e737-437e-854b-d69c574fe24d","pref":"infrastructure of urban environment","alter":["infrastructure of urban area"],"hidden":[]}
+{"cluster_id":"b4cf633d-b601-4f98-a0d1-b8e7612eea6e","pref":"left half of figure D-6","alter":[],"hidden":["right half of figure D-6"]}
+{"cluster_id":"37a39062-b6c5-4346-b153-ce22710d408b","pref":"locations or activity on a network","alter":[],"hidden":["related to locations or activity on a network"]}
+{"cluster_id":"7177e9f2-16e3-440b-964b-9ffbe1e7ca55","pref":"marking the areas with green crosshatched diagonal lines","alter":[],"hidden":["marking the areas with green diagonal lines"]}
+{"cluster_id":"62099a68-6ebc-44ab-bd3c-8b842f6310e7","pref":"more data points for analysts to analyze","alter":["more data points for analysts to identify","more data points for analysts to monitor"],"hidden":[]}
+{"cluster_id":"233b100c-7424-4a14-bd27-5d1f56bf17fb","pref":"natural and man-made terrain","alter":[],"hidden":["terrain (natural and man-made)"]}
+{"cluster_id":"5da649b4-871d-4dde-89d8-1dd4d3455351","pref":"needs of the population","alter":[],"hidden":["population’s needs"]}
+{"cluster_id":"d6ba6b09-676d-4d5a-ab71-43aaca5bbe09","pref":"observation and fields of fire graphics","alter":[],"hidden":["producing observation and fields of fire graphics"]}
+{"cluster_id":"df120b9e-3a72-40ec-8963-7a8133450980","pref":"obvious and subtle differences in how they approach situations and problem solving","alter":[],"hidden":["obvious, as well as subtle, differences in how they approach situations and problem solving"]}
+{"cluster_id":"43bd37c9-0034-4c57-bbdc-8c4b8091a2db","pref":"operation plan or operation order","alter":[],"hidden":["operation plan or order"]}
+{"cluster_id":"bca590dd-ee55-4ce2-9d55-1ca0b7d6bd77","pref":"threat COAs","alter":[],"hidden":["possible threat COAs","potential threat COAs"]}
+{"cluster_id":"41ec55be-6a23-46b7-87cd-d652d3cd7d0c","pref":"power lines","alter":["power distribution lines"],"hidden":[]}
+{"cluster_id":"dc0c7f60-1cc5-4669-8725-4556c844ec58","pref":"probability that if threat refrains from using resource, resource will still be useable in future","alter":["probability that if threat uses resource, resource will still be available for use in future"],"hidden":[]}
+{"cluster_id":"d57da04d-13f7-4223-9416-21120e96c3e2","pref":"protective measures","alter":["protection measures"],"hidden":[]}
+{"cluster_id":"75c7759f-6f44-445e-89c8-b39a3ff74631","pref":"range of military operations","alter":["range of Army operations"],"hidden":[]}
+{"cluster_id":"1f735130-7607-46d4-93ec-7157b93a17f0","pref":"relevant aspect of the OE","alter":[],"hidden":["relevant aspects of the OE"]}
+{"cluster_id":"57583f82-d1db-4c46-a4d9-9aba51f69f4b","pref":"situational awareness","alter":["situational understanding"],"hidden":[]}
+{"cluster_id":"de5f9707-d928-4159-81d7-9076c2abcf19","pref":"some of fundamental principles of warfare that guide Army operations","alter":[],"hidden":["some of the fundamental principles of warfare that guide Army operations"]}
+{"cluster_id":"e07a9df1-3d1e-40d6-a48f-97e93d4f6dc6","pref":"staff","alter":["staff members"],"hidden":[]}
+{"cluster_id":"3d5551db-13d4-4d5d-aa46-7767813655ba","pref":"step 4 of the IPB process","alter":[],"hidden":["step 4 of IPB"]}
+{"cluster_id":"95519968-1c9c-449f-9b5b-2048fe89629e","pref":"terrain effects matrix","alter":[],"hidden":["terrain effects matrices"]}
+{"cluster_id":"38ce20f1-f89a-43ad-8cf5-129b25fda05d","pref":"terrorism","alter":[],"hidden":["terrorists"]}
+{"cluster_id":"5d7759e8-b463-4b45-91cf-03a811b3fea0","pref":"threat capabilities","alter":["threat force capabilities"],"hidden":[]}
+{"cluster_id":"0102277d-eb0d-4d23-9a03-7e41bb5ca383","pref":"throughout the operation","alter":[],"hidden":["throughout an operation"]}
+{"cluster_id":"940daa42-933c-4205-acd2-d0c54e8e6dbf","pref":"transportation tunnels","alter":["tunnels"],"hidden":[]}
+{"cluster_id":"b6384333-3878-46c6-be25-858797ab4832","pref":"various threat considerations potentially detrimental to the success of friendly missions","alter":[],"hidden":["various threat considerations that can be detrimental to the friendly mission’s success"]}
+{"cluster_id":"f7013511-21fe-46fc-b5c2-e155a3148c75","pref":"weather effects matrix","alter":[],"hidden":["weather effects matrices"]}
+{"cluster_id":"b0981c63-77dd-4e34-930d-1db5b7c1be56","pref":"“so what” of step 1","alter":[],"hidden":["“so what” of step 2"]}
+{"cluster_id":"c60a69c9-a1ec-4ff7-bdea-f6014ec514f0","pref":"list","alter":[],"hidden":["Enter"]}
+{"cluster_id":"ac8fd232-1e08-458c-8dcd-6ef4f3e8fa73","pref":"leverage","alter":["Use"],"hidden":[]}
+{"cluster_id":"924241ed-6bc8-4e0a-bd86-71e0cd1f0971","pref":"perform","alter":["act"],"hidden":[]}
+{"cluster_id":"3401b2f3-54d2-4a7b-9247-b41b56a53465","pref":"influence","alter":["affect","impact"],"hidden":[]}
+{"cluster_id":"42de06d9-0ad8-471f-b9ff-9c4fae27fe62","pref":"assist","alter":["support","aid"],"hidden":["assist in"]}
+{"cluster_id":"b58a00df-450e-4cb7-a3ee-488ea8795c70","pref":"allow","alter":["allow for","enable","permit"],"hidden":[]}
+{"cluster_id":"76eb5b2d-53ac-4f00-9f32-e2fdeb5af4b6","pref":"live","alter":["appear"],"hidden":[]}
+{"cluster_id":"c30a643e-6141-45f8-a87a-65034eae7051","pref":"evaluate","alter":["assess"],"hidden":[]}
+{"cluster_id":"96bca653-55ed-4396-b0f2-1bf501620a0e","pref":"assist in identifying","alter":["assist in determining"],"hidden":[]}
+{"cluster_id":"a628d94a-a1c6-4dd7-b34d-3b40cca6b4dd","pref":"attempt","alter":[],"hidden":["attempt to"]}
+{"cluster_id":"a5af7d29-62fd-4c2f-9573-e72cf8cf1362","pref":"exploit","alter":["attempt to capitalize on"],"hidden":[]}
+{"cluster_id":"d9b71406-7e1e-441d-b2bc-bd9affc21b99","pref":"be","alter":["include","involve"],"hidden":[]}
+{"cluster_id":"4a716a7f-b436-4de1-b13c-a37d96d8260e","pref":"stem from","alter":["be base on"],"hidden":[]}
+{"cluster_id":"3a8330c9-5d82-48e5-8cc9-a61af9a8069b","pref":"start","alter":["be root in"],"hidden":[]}
+{"cluster_id":"29b25e61-7c01-4dd7-9803-94e8c2d910e7","pref":"be use","alter":[],"hidden":["use to"]}
+{"cluster_id":"a91c8029-1fca-41cf-b3a2-58cd93d9d91b","pref":"begin","alter":["begin with"],"hidden":[]}
+{"cluster_id":"35f01137-f129-430d-8c79-a4aa7ef1d7b9","pref":"favor","alter":["benefit"],"hidden":[]}
+{"cluster_id":"1fa62433-2adf-4658-8642-3916df231f1f","pref":"blend in with","alter":["blend into"],"hidden":[]}
+{"cluster_id":"d9b063e1-ce7c-411f-9cae-7d01e5916f60","pref":"coordinate with","alter":["collaborate with"],"hidden":[]}
+{"cluster_id":"192894bc-0dfc-4c30-89b8-2c0526893bd3","pref":"consist of","alter":["comprise"],"hidden":[]}
+{"cluster_id":"163362d3-3386-43bb-9a8f-9efb479f5869","pref":"mask","alter":["conceal"],"hidden":[]}
+{"cluster_id":"821ead22-5f05-4c91-b30d-6db029e3bba1","pref":"contain","alter":["encompass"],"hidden":[]}
+{"cluster_id":"40b8dde9-9d19-4ada-8984-2df5443b0a65","pref":"contribute to","alter":["promote"],"hidden":[]}
+{"cluster_id":"925d4f19-7064-4bd8-b50b-a2e2d2dc95c8","pref":"create","alter":["result from","create on"],"hidden":[]}
+{"cluster_id":"53ba9a76-218d-45fb-aebd-4de16070f5f3","pref":"reduce","alter":["degrade","decrease"],"hidden":[]}
+{"cluster_id":"8638c0bb-79f3-432d-9c1b-8277a7bd8ae7","pref":"depict","alter":["portray","show","illustrate"],"hidden":[]}
+{"cluster_id":"23aa9277-40f2-457e-9cb7-bac8120d7b46","pref":"design","alter":[],"hidden":["direct"]}
+{"cluster_id":"2f2f4ba4-ad16-43a2-9be7-8648477ad289","pref":"identify","alter":["determine"],"hidden":[]}
+{"cluster_id":"a75f30eb-544a-4644-b756-642f832d6303","pref":"develop","alter":["generate"],"hidden":[]}
+{"cluster_id":"460fc5e4-e1ca-456c-9ec1-50d1b4996b21","pref":"use","alter":["employ","take advantage of"],"hidden":[]}
+{"cluster_id":"cb163a59-0a5d-4185-a7bc-fb23fb4071e2","pref":"enhance","alter":["improve"],"hidden":[]}
+{"cluster_id":"018ed76e-4f41-4830-b76c-ca89f8fa1c44","pref":"establish","alter":["present"],"hidden":[]}
+{"cluster_id":"b194b71b-48c4-492e-91d0-9f4f113fd930","pref":"focus","alter":[],"hidden":["focus on"]}
+{"cluster_id":"d387dfb8-4687-4c79-b1c7-ce90c7a11e88","pref":"provide","alter":["offer","give"],"hidden":[]}
+{"cluster_id":"6b9c7ef4-ab2a-49a4-94d2-6c2284b27c95","pref":"have","alter":["possess"],"hidden":[]}
+{"cluster_id":"1ba3f5e0-190e-4403-874c-ce3731332598","pref":"result in","alter":["lead to"],"hidden":[]}
+{"cluster_id":"cc0463f9-dda6-43e2-bb03-6e61b4c2ebcd","pref":"limit","alter":["restrict"],"hidden":[]}
+{"cluster_id":"b4c69db8-3333-48e2-bd7e-db6f4f55c125","pref":"mitigate","alter":["minimize"],"hidden":[]}
+{"cluster_id":"9081b34b-40a3-47f0-ac16-88778a5a8591","pref":"require","alter":["need"],"hidden":[]}
+{"cluster_id":"57737749-3b48-4416-9a09-332a15dd910d","pref":"refer to","alter":[],"hidden":["refer"]}
+{"cluster_id":"4cb9342e-fc66-446c-9222-8962faf8fe2d","pref":"seek","alter":["seek to achieve"],"hidden":[]}
+{"cluster_id":"151cb85a-6041-49d3-a999-6741e2d45645","pref":"serve as","alter":[],"hidden":["serve"]}

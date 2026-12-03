@@ -1,0 +1,46 @@
+round 6: {'IPB-r0': 'e8c6266d-f3be-4f01-8d71-8ad246549b37', 'sen-r0': 'bb9ac645-5cc6-4112-a64f-325b5a0c973f'} -> runs/internal/6_ragas_faithfulness/r6/judgments.jsonl
+to judge 8692 (done 0)
+200/8692 18s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 558017, 'output_tokens': 43470}
+400/8692 36s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 1097734, 'output_tokens': 88749}
+600/8692 53s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 1629390, 'output_tokens': 134208}
+800/8692 70s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 2166028, 'output_tokens': 178594}
+1000/8692 87s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 2693604, 'output_tokens': 223234}
+1200/8692 105s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 3227302, 'output_tokens': 268572}
+1400/8692 122s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 3778604, 'output_tokens': 312896}
+1600/8692 139s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 4317868, 'output_tokens': 356033}
+1800/8692 157s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 4854371, 'output_tokens': 401239}
+2000/8692 174s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 5396505, 'output_tokens': 444791}
+2200/8692 193s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 5931420, 'output_tokens': 494217}
+2400/8692 216s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 6505321, 'output_tokens': 566117}
+2600/8692 239s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 7097149, 'output_tokens': 643418}
+2800/8692 258s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 7632545, 'output_tokens': 703430}
+3000/8692 278s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 8161288, 'output_tokens': 764079}
+3200/8692 299s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 8863841, 'output_tokens': 837691}
+3400/8692 320s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 9420297, 'output_tokens': 911402}
+3600/8692 340s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 9941342, 'output_tokens': 978724}
+3800/8692 360s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 10464503, 'output_tokens': 1043246}
+4000/8692 379s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 10964334, 'output_tokens': 1096688}
+4200/8692 399s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 11486230, 'output_tokens': 1156475}
+4400/8692 419s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 12027095, 'output_tokens': 1212207}
+4600/8692 438s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 12536918, 'output_tokens': 1270180}
+4800/8692 459s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 13050561, 'output_tokens': 1336618}
+5000/8692 479s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 13564225, 'output_tokens': 1398255}
+5200/8692 498s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 14075170, 'output_tokens': 1457224}
+5400/8692 519s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 14597993, 'output_tokens': 1514871}
+5600/8692 540s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 15114528, 'output_tokens': 1580122}
+5800/8692 560s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 15712833, 'output_tokens': 1640182}
+6000/8692 581s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 16267463, 'output_tokens': 1709089}
+6200/8692 601s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 16811959, 'output_tokens': 1767037}
+6400/8692 623s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 17375386, 'output_tokens': 1845942}
+6600/8692 643s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 17890502, 'output_tokens': 1909387}
+6800/8692 663s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 18402223, 'output_tokens': 1971649}
+7000/8692 683s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 18910506, 'output_tokens': 2032311}
+7200/8692 702s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 19422034, 'output_tokens': 2087478}
+7400/8692 722s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 19933433, 'output_tokens': 2147189}
+7600/8692 741s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 20461374, 'output_tokens': 2203906}
+7800/8692 760s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 20986324, 'output_tokens': 2259030}
+8000/8692 781s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 21507920, 'output_tokens': 2321910}
+8200/8692 804s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 22041344, 'output_tokens': 2395817}
+8400/8692 825s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 22573481, 'output_tokens': 2464842}
+8600/8692 843s usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 23065102, 'output_tokens': 2519424}
+judged 8692, failed 0 {}, usage {'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 0, 'input_tokens': 23272001, 'output_tokens': 2543481}

@@ -1,0 +1,931 @@
+run	key	paragraph	cq	triple	class	predicate	abox	ontology	item	question
+sen-r0	1-0-0	True	True	True	False	False	False	True	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+sen-r0	1-1-1	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+sen-r0	1-2-2	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+sen-r0	1-3-3	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+sen-r0	1-4-4	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit?
+sen-r0	1-5-5	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit?
+sen-r0	1-6-6	True	True	True	False	False	False	True	5 years	What is the duration of the reinstatement period?
+sen-r0	1-7-7	False	False	False	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+sen-r0	1-8-8	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+sen-r0	1-9-9	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+sen-r0	1-10-10	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+sen-r0	2-0-11	False	False	False	False	False	False	False	Coverage Termination	What is the name of the event when a policy's coverage is terminated at the end of the term?
+sen-r0	2-1-12	True	True	True	True	False	True	True	the Policy	Who is the agent participant in a 'Coverage Termination' event?
+sen-r0	2-2-13	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Coverage Termination' event?
+sen-r0	2-3-14	True	True	True	False	False	False	True	end of the term	What is the required manner for initiating a 'Coverage Termination' event?
+sen-r0	2-4-15	False	False	False	False	False	False	False	500000	What is the numeric value of the Face Amount?
+sen-r0	2-5-16	False	False	False	False	False	False	False	USD	What is the currency unit of the Face Amount?
+sen-r0	2-6-17	True	True	True	False	False	True	True	20 years	What is the duration of the Coverage Term?
+sen-r0	2-7-18	True	True	True	False	False	True	True	August 7, 2025	What event marks the beginning of the Coverage Term interval?
+sen-r0	2-8-19	True	True	True	False	False	True	True	August 7, 2045	What event marks the end of the Coverage Term interval?
+sen-r0	2-9-20	True	True	True	False	False	False	True	5 Years	What is the maximum duration of the Reinstatement Period?
+sen-r0	2-10-21	False	False	False	False	False	False	False	the date of lapse	What event marks the beginning of the Reinstatement Period interval?
+sen-r0	2-11-22	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+sen-r0	3-0-23	True	True	True	False	False	False	True	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+sen-r0	3-1-24	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+sen-r0	3-2-25	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+sen-r0	3-3-26	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+sen-r0	3-4-27	False	False	False	False	False	False	False	500000	What is the numeric value of the Death Benefit?
+sen-r0	3-5-28	False	False	False	False	False	False	False	USD	What is the currency unit of the Death Benefit?
+sen-r0	3-6-29	True	True	True	False	False	False	True	31-day	What is the duration of the Grace Period?
+sen-r0	3-7-30	True	True	True	False	False	False	True	a missed premium	What event marks the beginning of the Grace Period interval?
+sen-r0	3-8-31	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+sen-r0	3-9-32	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+sen-r0	3-10-33	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+sen-r0	3-11-34	True	True	True	True	False	False	True	two-year	What is the duration of the Incontestability Period?
+sen-r0	3-12-35	True	True	True	False	False	False	False	material misrepresentations	What event allows the Company to contest the validity of the policy?
+sen-r0	4-0-36	True	True	True	False	False	False	True	Cancellation	What is the name of the event when the policy is terminated by the Policy Owner's request?
+sen-r0	4-1-37	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+sen-r0	4-2-38	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+sen-r0	4-3-39	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+sen-r0	4-4-40	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit?
+sen-r0	4-5-41	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit?
+sen-r0	4-6-42	True	True	True	False	False	False	True	5 years	What is the duration of the reinstatement period?
+sen-r0	4-7-43	False	False	False	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+sen-r0	4-8-44	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+sen-r0	4-9-45	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+sen-r0	4-10-46	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+sen-r0	4-11-47	True	False	False	False	False	False	False	Right to Examine Policy	What is the name of the event when the policy is examined by the Owner?
+sen-r0	4-12-48	True	True	True	False	False	False	False	20 days	What is the duration of the examination period?
+sen-r0	4-13-49	True	True	True	False	False	False	False	full refund of any premium paid	What is the consequence of returning the policy within the examination period?
+sen-r0	4-14-50	True	True	False	False	False	False	False	the policy shall be void from inception and treated as if never issued	What is the effect of returning the policy within the examination period?
+sen-r0	4-15-51	True	True	False	False	False	False	False	in writing and signed by an authorized officer of the Company	What is the required manner for a valid contract modification?
+sen-r0	4-16-52	True	True	False	False	False	False	False	an authorized officer of the Company	Who is authorized to make a contract modification?
+sen-r0	5-0-53	True	True	True	True	False	False	True	Incontestability	What is the name of the event when the policy becomes incontestable after two years?
+sen-r0	5-1-54	True	True	True	False	False	False	False	two years	What is the duration of the incontestability period?
+sen-r0	5-2-55	True	False	True	False	False	False	False	after it has been in force during the lifetime of the Insured	What is the condition for the policy to become incontestable?
+sen-r0	5-3-56	True	True	True	False	False	False	False	the Insured dies by suicide	What is the event that triggers the suicide exclusion?
+sen-r0	5-4-57	True	True	True	False	False	False	False	two years from the Effective Date	What is the duration of the suicide exclusion period?
+sen-r0	5-5-58	True	False	False	False	False	False	False	limited to a refund of premiums paid, without interest, less any indebtedness	What is the company's liability during the suicide exclusion period?
+sen-r0	5-6-59	True	True	False	False	False	False	False	the age or gender of the Insured has been misstated	What is the event that triggers the misstatement of age or gender provision?
+sen-r0	5-7-60	True	True	False	False	False	False	False	the amount of insurance shall be adjusted to the amount that the premium paid would have purchased at the correct age or gender	What is the adjustment rule for the amount of insurance due to misstatement of age or gender?
+sen-r0	5-8-61	True	True	True	True	False	False	True	31 days	What is the duration of the grace period for premium payment?
+sen-r0	5-9-62	False	False	False	False	False	False	False	after the first premium	What is the condition for the grace period to be granted?
+sen-r0	5-10-63	True	True	True	False	False	False	True	the policy remains in force	What is the state of the policy during the grace period?
+sen-r0	5-11-64	True	True	True	False	False	False	False	a premium is not paid before the end of the grace period	What is the event that triggers the lapse of the policy?
+sen-r0	5-12-65	True	True	False	False	False	False	False	as of the due date of the unpaid premium	What is the effective date of the lapse?
+sen-r0	5-13-66	True	True	False	False	False	False	False	coverage shall terminate with no further benefits payable	What is the state of the policy after lapse?
+sen-r0	6-0-67	True	True	True	False	False	False	False	five (5) years	What is the duration of the reinstatement period for a lapsed policy?
+sen-r0	6-1-68	True	True	True	False	False	False	False	evidence of insurability satisfactory to the Company	What is the required evidence for reinstating a lapsed policy?
+sen-r0	6-2-69	True	True	True	False	False	False	False	all past due premiums with interest	What must be paid to reinstate a lapsed policy?
+sen-r0	6-3-70	True	False	True	False	False	False	False	the Company at the time of reinstatement	What determines the interest amount for reinstating a lapsed policy?
+sen-r0	6-4-71	True	True	False	False	False	False	False	the Effective Date of the policy	What is the due date for the first premium payment?
+sen-r0	6-5-72	True	True	True	False	False	False	True	monthly, quarterly, semi-annual, or annual	What payment modes are available for premiums?
+sen-r0	6-6-73	True	True	True	True	False	True	True	the Company	Who must approve a change in premium payment mode?
+sen-r0	6-7-74	True	False	True	True	False	False	True	Failure to pay the premium by the end of the grace period	What triggers the lapse of a policy due to non-payment of premium?
+sen-r0	6-8-75	True	True	False	False	False	False	False	coverage will terminate without value except as provided under the Reinstatement provision	What happens to coverage if a policy lapses due to non-payment?
+sen-r0	6-9-76	True	True	False	False	False	False	False	This policy does not include an Automatic Premium Loan provision unless endorsed or added by rider	Does this policy include an Automatic Premium Loan provision by default?
+sen-r0	6-10-77	True	True	True	False	False	False	False	provided there is sufficient loan value available	Under what condition will an Automatic Premium Loan pay unpaid premiums at the end of the grace period?
+sen-r0	7-0-78	True	False	False	False	False	False	False	Death Benefit Payment	What is the name of the event when the Death Benefit is paid to the Beneficiary?
+sen-r0	7-1-79	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Death Benefit Payment' event?
+sen-r0	7-2-80	True	True	True	True	False	False	True	the Death Benefit	What is the object participant in a 'Death Benefit Payment' event?
+sen-r0	7-3-81	True	True	True	False	False	False	False	the designated Beneficiary	Who is the recipient participant in a 'Death Benefit Payment' event?
+sen-r0	7-4-82	True	True	True	False	False	False	False	receipt of due proof of the Insured’s death while this policy is in force	What is the required condition for initiating a 'Death Benefit Payment' event?
+sen-r0	7-5-83	False	False	False	False	False	False	False	N/A	What is the numeric value of the Death Benefit?
+sen-r0	7-6-84	False	False	False	False	False	False	False	N/A	What is the currency unit of the Death Benefit?
+sen-r0	7-7-85	True	True	True	False	False	False	False	promptly upon receipt of satisfactory proof of death	What is the duration of the time period for payment of the Death Benefit?
+sen-r0	7-8-86	True	True	True	False	False	False	False	receipt of satisfactory proof of death	What event marks the beginning of the time period for Death Benefit payment?
+sen-r0	7-9-87	True	True	False	False	False	False	False	a certified copy of the death certificate and any other documentation the Company may reasonably require	What is the required form of proof for the Insured's death?
+sen-r0	7-10-88	True	True	True	False	False	False	False	Proof of Death	What is the name of the event when proof of death is provided?
+sen-r0	7-11-89	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Proof of Death' event?
+sen-r0	7-12-90	True	True	True	True	False	False	True	the Insured’s death	What is the object participant in a 'Proof of Death' event?
+sen-r0	7-13-91	True	False	False	False	False	False	False	in a form satisfactory to the Company	What is the required manner for providing proof of death?
+sen-r0	7-14-92	True	False	False	False	False	False	False	Death Benefit Payment	What is the name of the event when the Death Benefit is paid to the Policy Owner or estate?
+sen-r0	7-15-93	True	False	False	False	False	False	False	the Policy Owner, if living, or to the Owner’s estate	Who is the recipient participant in a 'Death Benefit Payment' event when no Beneficiary survives the Insured?
+sen-r0	7-16-94	False	False	False	False	False	False	False	Interest Accrual	What is the name of the event when interest accrues on the Death Benefit?
+sen-r0	7-17-95	True	False	False	False	False	False	False	from the date of death until the date of payment	What is the time period for interest accrual on the Death Benefit?
+sen-r0	7-18-96	True	True	True	False	False	False	False	Beneficiary Designation	What is the name of the event when the Beneficiary is designated?
+sen-r0	7-19-97	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Beneficiary Designation' event?
+sen-r0	7-20-98	True	True	True	True	False	True	True	the Beneficiary	What is the object participant in a 'Beneficiary Designation' event?
+sen-r0	7-21-99	True	True	False	False	False	False	False	the person or entity named in the application or most recent written designation on file with the Company	What is the required form of Beneficiary designation?
+sen-r0	8-0-100	True	True	False	False	False	False	False	Change of Beneficiary	What is the name of the event when a policy's beneficiary designation is altered by the Policy Owner?
+sen-r0	8-1-101	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Change of Beneficiary' event?
+sen-r0	8-2-102	True	True	True	False	False	False	False	the Beneficiary designation	What is the object participant in a 'Change of Beneficiary' event?
+sen-r0	8-3-103	True	True	True	True	False	False	True	written request	What is the required manner for initiating a 'Change of Beneficiary' event?
+sen-r0	8-4-104	True	True	True	False	False	False	False	the date the request is signed	What is the time instant when a 'Change of Beneficiary' event takes effect?
+sen-r0	8-5-105	True	False	True	False	False	False	False	regardless of whether the Insured is living at the time of the Company’s receipt	What is the condition regarding the Insured's living status for a 'Change of Beneficiary' event to take effect?
+sen-r0	8-6-106	True	True	True	False	False	False	True	Cancellation	What is the name of the event when a policy's coverage is terminated by the Policy Owner?
+sen-r0	8-7-107	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in a 'Cancellation' event?
+sen-r0	8-8-108	True	True	True	False	False	True	True	this policy	What is the object participant in a 'Cancellation' event?
+sen-r0	8-9-109	True	True	True	True	False	False	True	written request	What is the required manner for initiating a 'Cancellation' event?
+sen-r0	8-10-110	True	False	False	False	False	False	False	insurance coverage will terminate and no further benefits will be payable	What happens to insurance coverage upon a 'Cancellation' event?
+sen-r0	8-11-111	True	True	False	False	False	False	False	they will be refunded as specified under applicable law	What happens to unearned premiums upon a 'Cancellation' event?
+sen-r0	8-12-112	True	True	True	False	False	False	True	Assignment	What is the name of the event when a policy is transferred to another party by the Policy Owner?
+sen-r0	8-13-113	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in an 'Assignment' event?
+sen-r0	8-14-114	True	False	False	False	False	False	False	this policy or any interest in it	What is the object participant in an 'Assignment' event?
+sen-r0	8-15-115	True	True	True	False	False	False	False	written assignment acceptable to the Company	What is the required manner for initiating an 'Assignment' event?
+sen-r0	8-16-116	True	True	False	False	False	False	False	The Company shall not be responsible for the validity or tax consequences of any assignment	What is the Company's responsibility regarding the validity of an 'Assignment' event?
+sen-r0	8-17-117	True	False	False	False	False	False	False	the rights of the Owner and Beneficiary will be subject to the terms of the assignment	What is the condition regarding the rights of the Owner and Beneficiary after an 'Assignment' event?
+sen-r0	9-0-118	False	False	False	False	False	False	False	Request for Information	What is the name of the event when the Policyowner requests a copy of the policy, premium payment history, beneficiary designations, or applicable riders or endorsements?
+sen-r0	9-1-119	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in a 'Request for Information' event?
+sen-r0	9-2-120	False	False	False	False	False	False	False	the policy, premium payment history, beneficiary designations, and applicable riders or endorsements	What is the object participant in a 'Request for Information' event?
+sen-r0	9-3-121	True	True	True	True	False	False	True	written request	What is the required manner for initiating a 'Request for Information' event?
+sen-r0	9-4-122	False	False	False	False	False	False	False	Election of Settlement Options	What is the name of the event when the Policyowner elects or changes the method by which the Death Benefit is paid to the Beneficiary?
+sen-r0	9-5-123	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in an 'Election of Settlement Options' event?
+sen-r0	9-6-124	True	True	True	True	False	False	True	the Death Benefit	What is the object participant in an 'Election of Settlement Options' event?
+sen-r0	9-7-125	True	True	False	False	False	False	False	subject to approval by the Company and the terms of the settlement options offered	What is the required manner for initiating an 'Election of Settlement Options' event?
+sen-r0	9-8-126	True	True	True	True	False	False	True	Accelerated Death Benefit	What is the name of the event when the Insured is diagnosed with a terminal illness with a life expectancy of 12 months or less, as certified by a licensed physician?
+sen-r0	9-9-127	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in an 'Accelerated Death Benefit' event?
+sen-r0	9-10-128	True	True	True	True	False	False	True	the Death Benefit	What is the object participant in an 'Accelerated Death Benefit' event?
+sen-r0	9-11-129	True	True	False	False	False	False	False	50	What is the numeric value of the maximum percentage of the policy’s Face Amount that can be paid under the Accelerated Death Benefit Rider?
+sen-r0	9-12-130	False	False	False	False	False	False	False	percent	What is the currency unit of the maximum percentage of the policy’s Face Amount that can be paid under the Accelerated Death Benefit Rider?
+sen-r0	9-13-131	True	False	False	False	False	False	False	submit a written request and provide medical documentation acceptable to the Company	What is the required manner for initiating an 'Accelerated Death Benefit' event?
+sen-r0	9-14-132	False	False	False	False	False	False	False	Reduction of Death Benefit	What is the name of the event when the Death Benefit is reduced by the amount paid, including any applicable administrative charges and interest?
+sen-r0	9-15-133	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Reduction of Death Benefit' event?
+sen-r0	9-16-134	True	True	True	True	False	False	True	the Death Benefit	What is the object participant in a 'Reduction of Death Benefit' event?
+sen-r0	9-17-135	True	True	True	False	False	False	False	Upon payment of an accelerated benefit	What is the required manner for initiating a 'Reduction of Death Benefit' event?
+sen-r0	10-0-136	False	False	False	False	False	False	False	Revocation	What is the name of the event when a policyholder's request for accelerated benefits is terminated by the policyholder?
+sen-r0	10-1-137	True	True	True	True	False	False	True	The Policyowner	Who is the agent participant in a 'Revocation' event?
+sen-r0	10-2-138	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Revocation' event?
+sen-r0	10-3-139	True	False	False	False	False	False	False	Execution of Policy	What is the name of the event when a policy is executed by the company?
+sen-r0	10-4-140	True	True	True	False	False	False	True	at its Home Office in Hartford, Connecticut	Where does the 'Execution of Policy' event occur?
+sen-r0	10-5-141	True	True	True	False	False	False	False	provided the first premium has been paid and the Insured is living on that date	What is the condition for the 'Execution of Policy' event to become effective?
+sen-r0	10-6-142	True	True	False	False	False	False	False	SLAC-TL2025-20YR	What is the policy form number associated with this policy?
+sen-r0	10-7-143	True	True	True	False	False	False	True	Exclusions	What is the name of the exclusion event when a terminal illness is the result of intentional self-inflicted injury?
+sen-r0	10-8-144	True	True	False	False	False	False	False	No accelerated benefit	What is the object participant in an 'Exclusions' event?
+sen-r0	10-9-145	True	True	False	False	False	False	False	intentional self-inflicted injury, the participation in a felony, or war-related activities	What are the causes that prevent accelerated benefit payment in an 'Exclusions' event?
+sen-r0	10-10-146	True	False	False	False	False	False	False	Fraud Warning	What is the name of the warning event related to fraudulent activity?
+sen-r0	10-11-147	True	True	True	False	False	False	False	knowingly and with intent to defraud any insurance company or other person files an application for insurance or statement of claim containing any materially false information or conceals, for the purpose of misleading, information concerning any fact	What is the condition for a person to be considered in violation of the 'Fraud Warning' event?
+sen-r0	11-0-148	True	True	True	False	False	False	False	fraudulent insurance act	What is the name of the event when a policyholder commits a fraudulent insurance act?
+sen-r1	1-0-0	True	True	True	False	False	False	True	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+sen-r1	1-1-1	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+sen-r1	1-2-2	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+sen-r1	1-3-3	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+sen-r1	1-4-4	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit?
+sen-r1	1-5-5	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit?
+sen-r1	1-6-6	True	True	True	False	False	False	True	5 years	What is the duration of the reinstatement period?
+sen-r1	1-7-7	False	False	False	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+sen-r1	1-8-8	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+sen-r1	1-9-9	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+sen-r1	1-10-10	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+sen-r1	2-0-11	False	False	False	False	False	False	False	Coverage Termination	What is the name of the event when a policy's coverage is terminated at the end of the term?
+sen-r1	2-1-12	True	True	True	True	False	True	True	the Policy	Who is the agent participant in a 'Coverage Termination' event?
+sen-r1	2-2-13	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Coverage Termination' event?
+sen-r1	2-3-14	True	True	True	False	False	False	True	end of the term	What is the required manner for initiating a 'Coverage Termination' event?
+sen-r1	2-4-15	False	False	False	False	False	False	False	500000	What is the numeric value of the Face Amount?
+sen-r1	2-5-16	False	False	False	False	False	False	False	USD	What is the currency unit of the Face Amount?
+sen-r1	2-6-17	True	True	True	False	False	True	True	20 years	What is the duration of the Coverage Term?
+sen-r1	2-7-18	True	True	True	False	False	True	True	August 7, 2025	What event marks the beginning of the Coverage Term interval?
+sen-r1	2-8-19	True	True	True	False	False	True	True	August 7, 2045	What event marks the end of the Coverage Term interval?
+sen-r1	2-9-20	True	True	True	False	False	False	True	5 Years	What is the maximum duration of the Reinstatement Period?
+sen-r1	2-10-21	False	False	False	False	False	False	False	the date of lapse	What event marks the beginning of the Reinstatement Period interval?
+sen-r1	2-11-22	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+sen-r1	3-0-23	True	True	True	False	False	False	True	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+sen-r1	3-1-24	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+sen-r1	3-2-25	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+sen-r1	3-3-26	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+sen-r1	3-4-27	False	False	False	False	False	False	False	500000	What is the numeric value of the Death Benefit?
+sen-r1	3-5-28	False	False	False	False	False	False	False	USD	What is the currency unit of the Death Benefit?
+sen-r1	3-6-29	True	True	True	False	False	False	True	31-day	What is the duration of the Grace Period?
+sen-r1	3-7-30	True	True	True	False	False	False	True	a missed premium	What event marks the beginning of the Grace Period interval?
+sen-r1	3-8-31	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+sen-r1	3-9-32	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+sen-r1	3-10-33	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+sen-r1	3-11-34	True	True	True	True	False	False	True	two-year	What is the duration of the Incontestability Period?
+sen-r1	3-12-35	True	True	True	False	False	False	False	material misrepresentations	What event allows the Company to contest the validity of the policy?
+sen-r1	4-0-36	True	True	True	False	False	False	True	Cancellation	What is the name of the event when the policy is terminated by the Policy Owner's request?
+sen-r1	4-1-37	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+sen-r1	4-2-38	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+sen-r1	4-3-39	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+sen-r1	4-4-40	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit?
+sen-r1	4-5-41	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit?
+sen-r1	4-6-42	True	True	True	False	False	False	True	5 years	What is the duration of the reinstatement period?
+sen-r1	4-7-43	False	False	False	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+sen-r1	4-8-44	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+sen-r1	4-9-45	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+sen-r1	4-10-46	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+sen-r1	4-11-47	True	False	False	False	False	False	False	Right to Examine Policy	What is the name of the event when the policy is examined by the Owner?
+sen-r1	4-12-48	True	True	True	False	False	False	False	20 days	What is the duration of the examination period?
+sen-r1	4-13-49	True	True	True	False	False	False	False	full refund of any premium paid	What is the consequence of returning the policy within the examination period?
+sen-r1	4-14-50	True	True	False	False	False	False	False	the policy shall be void from inception and treated as if never issued	What is the effect of returning the policy within the examination period?
+sen-r1	4-15-51	True	True	False	False	False	False	False	in writing and signed by an authorized officer of the Company	What is the required manner for a valid contract modification?
+sen-r1	4-16-52	True	True	False	False	False	False	False	an authorized officer of the Company	Who is authorized to make a contract modification?
+sen-r1	5-0-53	True	True	True	True	False	False	True	Incontestability	What is the name of the event when the policy becomes incontestable after two years?
+sen-r1	5-1-54	True	True	True	False	False	False	False	two years	What is the duration of the incontestability period?
+sen-r1	5-2-55	True	False	True	False	False	False	False	after it has been in force during the lifetime of the Insured	What is the condition for the policy to become incontestable?
+sen-r1	5-3-56	True	True	True	False	False	False	False	the Insured dies by suicide	What is the event that triggers the suicide exclusion?
+sen-r1	5-4-57	True	True	True	False	False	False	False	two years from the Effective Date	What is the duration of the suicide exclusion period?
+sen-r1	5-5-58	True	False	False	False	False	False	False	limited to a refund of premiums paid, without interest, less any indebtedness	What is the company's liability during the suicide exclusion period?
+sen-r1	5-6-59	True	True	False	False	False	False	False	the age or gender of the Insured has been misstated	What is the event that triggers the misstatement of age or gender provision?
+sen-r1	5-7-60	True	True	False	False	False	False	False	the amount of insurance shall be adjusted to the amount that the premium paid would have purchased at the correct age or gender	What is the adjustment rule for the amount of insurance due to misstatement of age or gender?
+sen-r1	5-8-61	True	True	True	True	False	False	True	31 days	What is the duration of the grace period for premium payment?
+sen-r1	5-9-62	False	False	False	False	False	False	False	after the first premium	What is the condition for the grace period to be granted?
+sen-r1	5-10-63	True	True	True	False	False	False	True	the policy remains in force	What is the state of the policy during the grace period?
+sen-r1	5-11-64	True	True	True	False	False	False	False	a premium is not paid before the end of the grace period	What is the event that triggers the lapse of the policy?
+sen-r1	5-12-65	True	True	False	False	False	False	False	as of the due date of the unpaid premium	What is the effective date of the lapse?
+sen-r1	5-13-66	True	True	False	False	False	False	False	coverage shall terminate with no further benefits payable	What is the state of the policy after lapse?
+sen-r1	6-0-67	True	True	True	False	False	False	False	five (5) years	What is the duration of the reinstatement period for a lapsed policy?
+sen-r1	6-1-68	True	True	True	False	False	False	False	evidence of insurability satisfactory to the Company	What is the required evidence for reinstating a lapsed policy?
+sen-r1	6-2-69	True	True	True	False	False	False	False	all past due premiums with interest	What must be paid to reinstate a lapsed policy?
+sen-r1	6-3-70	True	False	True	False	False	False	False	the Company at the time of reinstatement	What determines the interest amount for reinstating a lapsed policy?
+sen-r1	6-4-71	True	True	False	False	False	False	False	the Effective Date of the policy	What is the due date for the first premium payment?
+sen-r1	6-5-72	True	True	True	False	False	False	True	monthly, quarterly, semi-annual, or annual	What payment modes are available for premiums?
+sen-r1	6-6-73	True	True	True	True	False	True	True	the Company	Who must approve a change in premium payment mode?
+sen-r1	6-7-74	True	False	True	True	False	False	True	Failure to pay the premium by the end of the grace period	What triggers the lapse of a policy due to non-payment of premium?
+sen-r1	6-8-75	True	True	False	False	False	False	False	coverage will terminate without value except as provided under the Reinstatement provision	What happens to coverage if a policy lapses due to non-payment?
+sen-r1	6-9-76	True	True	False	False	False	False	False	This policy does not include an Automatic Premium Loan provision unless endorsed or added by rider	Does this policy include an Automatic Premium Loan provision by default?
+sen-r1	6-10-77	True	True	True	False	False	False	False	provided there is sufficient loan value available	Under what condition will an Automatic Premium Loan pay unpaid premiums at the end of the grace period?
+sen-r1	7-0-78	True	False	False	False	False	False	False	Death Benefit Payment	What is the name of the event when the Death Benefit is paid to the Beneficiary?
+sen-r1	7-1-79	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Death Benefit Payment' event?
+sen-r1	7-2-80	True	True	True	True	False	False	True	the Death Benefit	What is the object participant in a 'Death Benefit Payment' event?
+sen-r1	7-3-81	True	True	True	False	False	False	False	the designated Beneficiary	Who is the recipient participant in a 'Death Benefit Payment' event?
+sen-r1	7-4-82	True	True	True	False	False	False	False	receipt of due proof of the Insured’s death while this policy is in force	What is the required condition for initiating a 'Death Benefit Payment' event?
+sen-r1	7-5-83	False	False	False	False	False	False	False	N/A	What is the numeric value of the Death Benefit?
+sen-r1	7-6-84	False	False	False	False	False	False	False	N/A	What is the currency unit of the Death Benefit?
+sen-r1	7-7-85	True	True	True	False	False	False	False	promptly upon receipt of satisfactory proof of death	What is the duration of the time period for payment of the Death Benefit?
+sen-r1	7-8-86	True	True	True	False	False	False	False	receipt of satisfactory proof of death	What event marks the beginning of the time period for Death Benefit payment?
+sen-r1	7-9-87	True	True	False	False	False	False	False	a certified copy of the death certificate and any other documentation the Company may reasonably require	What is the required form of proof for the Insured's death?
+sen-r1	7-10-88	True	True	True	False	False	False	False	Proof of Death	What is the name of the event when proof of death is provided?
+sen-r1	7-11-89	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Proof of Death' event?
+sen-r1	7-12-90	True	True	True	True	False	False	True	the Insured’s death	What is the object participant in a 'Proof of Death' event?
+sen-r1	7-13-91	True	False	False	False	False	False	False	in a form satisfactory to the Company	What is the required manner for providing proof of death?
+sen-r1	7-14-92	True	False	False	False	False	False	False	Death Benefit Payment	What is the name of the event when the Death Benefit is paid to the Policy Owner or estate?
+sen-r1	7-15-93	True	False	False	False	False	False	False	the Policy Owner, if living, or to the Owner’s estate	Who is the recipient participant in a 'Death Benefit Payment' event when no Beneficiary survives the Insured?
+sen-r1	7-16-94	False	False	False	False	False	False	False	Interest Accrual	What is the name of the event when interest accrues on the Death Benefit?
+sen-r1	7-17-95	True	False	False	False	False	False	False	from the date of death until the date of payment	What is the time period for interest accrual on the Death Benefit?
+sen-r1	7-18-96	True	True	True	False	False	False	False	Beneficiary Designation	What is the name of the event when the Beneficiary is designated?
+sen-r1	7-19-97	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Beneficiary Designation' event?
+sen-r1	7-20-98	True	True	True	True	False	True	True	the Beneficiary	What is the object participant in a 'Beneficiary Designation' event?
+sen-r1	7-21-99	True	True	False	False	False	False	False	the person or entity named in the application or most recent written designation on file with the Company	What is the required form of Beneficiary designation?
+sen-r1	8-0-100	True	True	False	False	False	False	False	Change of Beneficiary	What is the name of the event when a policy's beneficiary designation is altered by the Policy Owner?
+sen-r1	8-1-101	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Change of Beneficiary' event?
+sen-r1	8-2-102	True	True	True	False	False	False	False	the Beneficiary designation	What is the object participant in a 'Change of Beneficiary' event?
+sen-r1	8-3-103	True	True	True	True	False	False	True	written request	What is the required manner for initiating a 'Change of Beneficiary' event?
+sen-r1	8-4-104	True	True	True	False	False	False	False	the date the request is signed	What is the time instant when a 'Change of Beneficiary' event takes effect?
+sen-r1	8-5-105	True	False	True	False	False	False	False	regardless of whether the Insured is living at the time of the Company’s receipt	What is the condition regarding the Insured's living status for a 'Change of Beneficiary' event to take effect?
+sen-r1	8-6-106	True	True	True	False	False	False	True	Cancellation	What is the name of the event when a policy's coverage is terminated by the Policy Owner?
+sen-r1	8-7-107	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in a 'Cancellation' event?
+sen-r1	8-8-108	True	True	True	False	False	True	True	this policy	What is the object participant in a 'Cancellation' event?
+sen-r1	8-9-109	True	True	True	True	False	False	True	written request	What is the required manner for initiating a 'Cancellation' event?
+sen-r1	8-10-110	True	False	False	False	False	False	False	insurance coverage will terminate and no further benefits will be payable	What happens to insurance coverage upon a 'Cancellation' event?
+sen-r1	8-11-111	True	True	False	False	False	False	False	they will be refunded as specified under applicable law	What happens to unearned premiums upon a 'Cancellation' event?
+sen-r1	8-12-112	True	True	True	False	False	False	True	Assignment	What is the name of the event when a policy is transferred to another party by the Policy Owner?
+sen-r1	8-13-113	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in an 'Assignment' event?
+sen-r1	8-14-114	True	False	False	False	False	False	False	this policy or any interest in it	What is the object participant in an 'Assignment' event?
+sen-r1	8-15-115	True	True	True	False	False	False	False	written assignment acceptable to the Company	What is the required manner for initiating an 'Assignment' event?
+sen-r1	8-16-116	True	True	False	False	False	False	False	The Company shall not be responsible for the validity or tax consequences of any assignment	What is the Company's responsibility regarding the validity of an 'Assignment' event?
+sen-r1	8-17-117	True	False	False	False	False	False	False	the rights of the Owner and Beneficiary will be subject to the terms of the assignment	What is the condition regarding the rights of the Owner and Beneficiary after an 'Assignment' event?
+sen-r1	9-0-118	False	False	False	False	False	False	False	Request for Information	What is the name of the event when the Policyowner requests a copy of the policy, premium payment history, beneficiary designations, or applicable riders or endorsements?
+sen-r1	9-1-119	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in a 'Request for Information' event?
+sen-r1	9-2-120	False	False	False	False	False	False	False	the policy, premium payment history, beneficiary designations, and applicable riders or endorsements	What is the object participant in a 'Request for Information' event?
+sen-r1	9-3-121	True	True	True	True	False	False	True	written request	What is the required manner for initiating a 'Request for Information' event?
+sen-r1	9-4-122	False	False	False	False	False	False	False	Election of Settlement Options	What is the name of the event when the Policyowner elects or changes the method by which the Death Benefit is paid to the Beneficiary?
+sen-r1	9-5-123	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in an 'Election of Settlement Options' event?
+sen-r1	9-6-124	True	True	True	True	False	False	True	the Death Benefit	What is the object participant in an 'Election of Settlement Options' event?
+sen-r1	9-7-125	True	True	False	False	False	False	False	subject to approval by the Company and the terms of the settlement options offered	What is the required manner for initiating an 'Election of Settlement Options' event?
+sen-r1	9-8-126	True	True	True	True	False	False	True	Accelerated Death Benefit	What is the name of the event when the Insured is diagnosed with a terminal illness with a life expectancy of 12 months or less, as certified by a licensed physician?
+sen-r1	9-9-127	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in an 'Accelerated Death Benefit' event?
+sen-r1	9-10-128	True	True	True	True	False	False	True	the Death Benefit	What is the object participant in an 'Accelerated Death Benefit' event?
+sen-r1	9-11-129	True	True	False	False	False	False	False	50	What is the numeric value of the maximum percentage of the policy’s Face Amount that can be paid under the Accelerated Death Benefit Rider?
+sen-r1	9-12-130	False	False	False	False	False	False	False	percent	What is the currency unit of the maximum percentage of the policy’s Face Amount that can be paid under the Accelerated Death Benefit Rider?
+sen-r1	9-13-131	True	False	False	False	False	False	False	submit a written request and provide medical documentation acceptable to the Company	What is the required manner for initiating an 'Accelerated Death Benefit' event?
+sen-r1	9-14-132	False	False	False	False	False	False	False	Reduction of Death Benefit	What is the name of the event when the Death Benefit is reduced by the amount paid, including any applicable administrative charges and interest?
+sen-r1	9-15-133	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Reduction of Death Benefit' event?
+sen-r1	9-16-134	True	True	True	True	False	False	True	the Death Benefit	What is the object participant in a 'Reduction of Death Benefit' event?
+sen-r1	9-17-135	True	True	True	False	False	False	False	Upon payment of an accelerated benefit	What is the required manner for initiating a 'Reduction of Death Benefit' event?
+sen-r1	10-0-136	False	False	False	False	False	False	False	Revocation	What is the name of the event when a policyholder's request for accelerated benefits is terminated by the policyholder?
+sen-r1	10-1-137	True	True	True	True	False	False	True	The Policyowner	Who is the agent participant in a 'Revocation' event?
+sen-r1	10-2-138	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Revocation' event?
+sen-r1	10-3-139	True	False	False	False	False	False	False	Execution of Policy	What is the name of the event when a policy is executed by the company?
+sen-r1	10-4-140	True	True	True	False	False	False	True	at its Home Office in Hartford, Connecticut	Where does the 'Execution of Policy' event occur?
+sen-r1	10-5-141	True	True	True	False	False	False	False	provided the first premium has been paid and the Insured is living on that date	What is the condition for the 'Execution of Policy' event to become effective?
+sen-r1	10-6-142	True	True	False	False	False	False	False	SLAC-TL2025-20YR	What is the policy form number associated with this policy?
+sen-r1	10-7-143	True	True	True	False	False	False	True	Exclusions	What is the name of the exclusion event when a terminal illness is the result of intentional self-inflicted injury?
+sen-r1	10-8-144	True	True	False	False	False	False	False	No accelerated benefit	What is the object participant in an 'Exclusions' event?
+sen-r1	10-9-145	True	True	False	False	False	False	False	intentional self-inflicted injury, the participation in a felony, or war-related activities	What are the causes that prevent accelerated benefit payment in an 'Exclusions' event?
+sen-r1	10-10-146	True	False	False	False	False	False	False	Fraud Warning	What is the name of the warning event related to fraudulent activity?
+sen-r1	10-11-147	True	True	True	False	False	False	False	knowingly and with intent to defraud any insurance company or other person files an application for insurance or statement of claim containing any materially false information or conceals, for the purpose of misleading, information concerning any fact	What is the condition for a person to be considered in violation of the 'Fraud Warning' event?
+sen-r1	11-0-148	True	True	True	False	False	False	False	fraudulent insurance act	What is the name of the event when a policyholder commits a fraudulent insurance act?
+sen-r2	1-0-0	True	True	True	False	False	False	True	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+sen-r2	1-1-1	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+sen-r2	1-2-2	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+sen-r2	1-3-3	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+sen-r2	1-4-4	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit?
+sen-r2	1-5-5	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit?
+sen-r2	1-6-6	True	True	True	False	False	False	True	5 years	What is the duration of the reinstatement period?
+sen-r2	1-7-7	False	False	False	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+sen-r2	1-8-8	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+sen-r2	1-9-9	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+sen-r2	1-10-10	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+sen-r2	2-0-11	False	False	False	False	False	False	False	Coverage Termination	What is the name of the event when a policy's coverage is terminated at the end of the term?
+sen-r2	2-1-12	True	True	True	True	False	True	True	the Policy	Who is the agent participant in a 'Coverage Termination' event?
+sen-r2	2-2-13	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Coverage Termination' event?
+sen-r2	2-3-14	True	True	True	False	False	False	True	end of the term	What is the required manner for initiating a 'Coverage Termination' event?
+sen-r2	2-4-15	False	False	False	False	False	False	False	500000	What is the numeric value of the Face Amount?
+sen-r2	2-5-16	False	False	False	False	False	False	False	USD	What is the currency unit of the Face Amount?
+sen-r2	2-6-17	True	True	True	False	False	True	True	20 years	What is the duration of the Coverage Term?
+sen-r2	2-7-18	True	True	True	False	False	True	True	August 7, 2025	What event marks the beginning of the Coverage Term interval?
+sen-r2	2-8-19	True	True	True	False	False	True	True	August 7, 2045	What event marks the end of the Coverage Term interval?
+sen-r2	2-9-20	True	True	True	False	False	False	True	5 Years	What is the maximum duration of the Reinstatement Period?
+sen-r2	2-10-21	False	False	False	False	False	False	False	the date of lapse	What event marks the beginning of the Reinstatement Period interval?
+sen-r2	2-11-22	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+sen-r2	3-0-23	True	True	True	False	False	False	True	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+sen-r2	3-1-24	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+sen-r2	3-2-25	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+sen-r2	3-3-26	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+sen-r2	3-4-27	False	False	False	False	False	False	False	500000	What is the numeric value of the Death Benefit?
+sen-r2	3-5-28	False	False	False	False	False	False	False	USD	What is the currency unit of the Death Benefit?
+sen-r2	3-6-29	True	True	True	False	False	False	True	31-day	What is the duration of the Grace Period?
+sen-r2	3-7-30	True	True	True	False	False	False	True	a missed premium	What event marks the beginning of the Grace Period interval?
+sen-r2	3-8-31	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+sen-r2	3-9-32	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+sen-r2	3-10-33	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+sen-r2	3-11-34	True	True	True	True	False	False	True	two-year	What is the duration of the Incontestability Period?
+sen-r2	3-12-35	True	True	True	False	False	False	False	material misrepresentations	What event allows the Company to contest the validity of the policy?
+sen-r2	4-0-36	True	True	True	False	False	False	True	Cancellation	What is the name of the event when the policy is terminated by the Policy Owner's request?
+sen-r2	4-1-37	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+sen-r2	4-2-38	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+sen-r2	4-3-39	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+sen-r2	4-4-40	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit?
+sen-r2	4-5-41	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit?
+sen-r2	4-6-42	True	True	True	False	False	False	True	5 years	What is the duration of the reinstatement period?
+sen-r2	4-7-43	False	False	False	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+sen-r2	4-8-44	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+sen-r2	4-9-45	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+sen-r2	4-10-46	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+sen-r2	4-11-47	True	False	False	False	False	False	False	Right to Examine Policy	What is the name of the event when the policy is examined by the Owner?
+sen-r2	4-12-48	True	True	True	False	False	False	False	20 days	What is the duration of the examination period?
+sen-r2	4-13-49	True	True	True	False	False	False	False	full refund of any premium paid	What is the consequence of returning the policy within the examination period?
+sen-r2	4-14-50	True	True	False	False	False	False	False	the policy shall be void from inception and treated as if never issued	What is the effect of returning the policy within the examination period?
+sen-r2	4-15-51	True	True	False	False	False	False	False	in writing and signed by an authorized officer of the Company	What is the required manner for a valid contract modification?
+sen-r2	4-16-52	True	True	False	False	False	False	False	an authorized officer of the Company	Who is authorized to make a contract modification?
+sen-r2	5-0-53	True	True	True	True	False	False	True	Incontestability	What is the name of the event when the policy becomes incontestable after two years?
+sen-r2	5-1-54	True	True	True	False	False	False	False	two years	What is the duration of the incontestability period?
+sen-r2	5-2-55	True	False	True	False	False	False	False	after it has been in force during the lifetime of the Insured	What is the condition for the policy to become incontestable?
+sen-r2	5-3-56	True	True	True	False	False	False	False	the Insured dies by suicide	What is the event that triggers the suicide exclusion?
+sen-r2	5-4-57	True	True	True	False	False	False	False	two years from the Effective Date	What is the duration of the suicide exclusion period?
+sen-r2	5-5-58	True	False	False	False	False	False	False	limited to a refund of premiums paid, without interest, less any indebtedness	What is the company's liability during the suicide exclusion period?
+sen-r2	5-6-59	True	True	False	False	False	False	False	the age or gender of the Insured has been misstated	What is the event that triggers the misstatement of age or gender provision?
+sen-r2	5-7-60	True	True	False	False	False	False	False	the amount of insurance shall be adjusted to the amount that the premium paid would have purchased at the correct age or gender	What is the adjustment rule for the amount of insurance due to misstatement of age or gender?
+sen-r2	5-8-61	True	True	True	True	False	False	True	31 days	What is the duration of the grace period for premium payment?
+sen-r2	5-9-62	False	False	False	False	False	False	False	after the first premium	What is the condition for the grace period to be granted?
+sen-r2	5-10-63	True	True	True	False	False	False	True	the policy remains in force	What is the state of the policy during the grace period?
+sen-r2	5-11-64	True	True	True	False	False	False	False	a premium is not paid before the end of the grace period	What is the event that triggers the lapse of the policy?
+sen-r2	5-12-65	True	True	False	False	False	False	False	as of the due date of the unpaid premium	What is the effective date of the lapse?
+sen-r2	5-13-66	True	True	False	False	False	False	False	coverage shall terminate with no further benefits payable	What is the state of the policy after lapse?
+sen-r2	6-0-67	True	True	True	False	False	False	False	five (5) years	What is the duration of the reinstatement period for a lapsed policy?
+sen-r2	6-1-68	True	True	True	False	False	False	False	evidence of insurability satisfactory to the Company	What is the required evidence for reinstating a lapsed policy?
+sen-r2	6-2-69	True	True	True	False	False	False	False	all past due premiums with interest	What must be paid to reinstate a lapsed policy?
+sen-r2	6-3-70	True	False	True	False	False	False	False	the Company at the time of reinstatement	What determines the interest amount for reinstating a lapsed policy?
+sen-r2	6-4-71	True	True	False	False	False	False	False	the Effective Date of the policy	What is the due date for the first premium payment?
+sen-r2	6-5-72	True	True	True	False	False	False	True	monthly, quarterly, semi-annual, or annual	What payment modes are available for premiums?
+sen-r2	6-6-73	True	True	True	True	False	True	True	the Company	Who must approve a change in premium payment mode?
+sen-r2	6-7-74	True	False	True	True	False	False	True	Failure to pay the premium by the end of the grace period	What triggers the lapse of a policy due to non-payment of premium?
+sen-r2	6-8-75	True	True	False	False	False	False	False	coverage will terminate without value except as provided under the Reinstatement provision	What happens to coverage if a policy lapses due to non-payment?
+sen-r2	6-9-76	True	True	False	False	False	False	False	This policy does not include an Automatic Premium Loan provision unless endorsed or added by rider	Does this policy include an Automatic Premium Loan provision by default?
+sen-r2	6-10-77	True	True	True	False	False	False	False	provided there is sufficient loan value available	Under what condition will an Automatic Premium Loan pay unpaid premiums at the end of the grace period?
+sen-r2	7-0-78	True	False	False	False	False	False	False	Death Benefit Payment	What is the name of the event when the Death Benefit is paid to the Beneficiary?
+sen-r2	7-1-79	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Death Benefit Payment' event?
+sen-r2	7-2-80	True	True	True	True	False	False	True	the Death Benefit	What is the object participant in a 'Death Benefit Payment' event?
+sen-r2	7-3-81	True	True	True	False	False	False	False	the designated Beneficiary	Who is the recipient participant in a 'Death Benefit Payment' event?
+sen-r2	7-4-82	True	True	True	False	False	False	False	receipt of due proof of the Insured’s death while this policy is in force	What is the required condition for initiating a 'Death Benefit Payment' event?
+sen-r2	7-5-83	False	False	False	False	False	False	False	N/A	What is the numeric value of the Death Benefit?
+sen-r2	7-6-84	False	False	False	False	False	False	False	N/A	What is the currency unit of the Death Benefit?
+sen-r2	7-7-85	True	True	True	False	False	False	False	promptly upon receipt of satisfactory proof of death	What is the duration of the time period for payment of the Death Benefit?
+sen-r2	7-8-86	True	True	True	False	False	False	False	receipt of satisfactory proof of death	What event marks the beginning of the time period for Death Benefit payment?
+sen-r2	7-9-87	True	True	False	False	False	False	False	a certified copy of the death certificate and any other documentation the Company may reasonably require	What is the required form of proof for the Insured's death?
+sen-r2	7-10-88	True	True	True	False	False	False	False	Proof of Death	What is the name of the event when proof of death is provided?
+sen-r2	7-11-89	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Proof of Death' event?
+sen-r2	7-12-90	True	True	True	True	False	False	True	the Insured’s death	What is the object participant in a 'Proof of Death' event?
+sen-r2	7-13-91	True	False	False	False	False	False	False	in a form satisfactory to the Company	What is the required manner for providing proof of death?
+sen-r2	7-14-92	True	False	False	False	False	False	False	Death Benefit Payment	What is the name of the event when the Death Benefit is paid to the Policy Owner or estate?
+sen-r2	7-15-93	True	False	False	False	False	False	False	the Policy Owner, if living, or to the Owner’s estate	Who is the recipient participant in a 'Death Benefit Payment' event when no Beneficiary survives the Insured?
+sen-r2	7-16-94	False	False	False	False	False	False	False	Interest Accrual	What is the name of the event when interest accrues on the Death Benefit?
+sen-r2	7-17-95	True	False	False	False	False	False	False	from the date of death until the date of payment	What is the time period for interest accrual on the Death Benefit?
+sen-r2	7-18-96	True	True	True	False	False	False	False	Beneficiary Designation	What is the name of the event when the Beneficiary is designated?
+sen-r2	7-19-97	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Beneficiary Designation' event?
+sen-r2	7-20-98	True	True	True	True	False	True	True	the Beneficiary	What is the object participant in a 'Beneficiary Designation' event?
+sen-r2	7-21-99	True	True	False	False	False	False	False	the person or entity named in the application or most recent written designation on file with the Company	What is the required form of Beneficiary designation?
+sen-r2	8-0-100	True	True	False	False	False	False	False	Change of Beneficiary	What is the name of the event when a policy's beneficiary designation is altered by the Policy Owner?
+sen-r2	8-1-101	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Change of Beneficiary' event?
+sen-r2	8-2-102	True	True	True	False	False	False	False	the Beneficiary designation	What is the object participant in a 'Change of Beneficiary' event?
+sen-r2	8-3-103	True	True	True	True	False	False	True	written request	What is the required manner for initiating a 'Change of Beneficiary' event?
+sen-r2	8-4-104	True	True	True	False	False	False	False	the date the request is signed	What is the time instant when a 'Change of Beneficiary' event takes effect?
+sen-r2	8-5-105	True	False	True	False	False	False	False	regardless of whether the Insured is living at the time of the Company’s receipt	What is the condition regarding the Insured's living status for a 'Change of Beneficiary' event to take effect?
+sen-r2	8-6-106	True	True	True	False	False	False	True	Cancellation	What is the name of the event when a policy's coverage is terminated by the Policy Owner?
+sen-r2	8-7-107	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in a 'Cancellation' event?
+sen-r2	8-8-108	True	True	True	False	False	True	True	this policy	What is the object participant in a 'Cancellation' event?
+sen-r2	8-9-109	True	True	True	True	False	False	True	written request	What is the required manner for initiating a 'Cancellation' event?
+sen-r2	8-10-110	True	False	False	False	False	False	False	insurance coverage will terminate and no further benefits will be payable	What happens to insurance coverage upon a 'Cancellation' event?
+sen-r2	8-11-111	True	True	False	False	False	False	False	they will be refunded as specified under applicable law	What happens to unearned premiums upon a 'Cancellation' event?
+sen-r2	8-12-112	True	True	True	False	False	False	True	Assignment	What is the name of the event when a policy is transferred to another party by the Policy Owner?
+sen-r2	8-13-113	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in an 'Assignment' event?
+sen-r2	8-14-114	True	False	False	False	False	False	False	this policy or any interest in it	What is the object participant in an 'Assignment' event?
+sen-r2	8-15-115	True	True	True	False	False	False	False	written assignment acceptable to the Company	What is the required manner for initiating an 'Assignment' event?
+sen-r2	8-16-116	True	True	False	False	False	False	False	The Company shall not be responsible for the validity or tax consequences of any assignment	What is the Company's responsibility regarding the validity of an 'Assignment' event?
+sen-r2	8-17-117	True	False	False	False	False	False	False	the rights of the Owner and Beneficiary will be subject to the terms of the assignment	What is the condition regarding the rights of the Owner and Beneficiary after an 'Assignment' event?
+sen-r2	9-0-118	False	False	False	False	False	False	False	Request for Information	What is the name of the event when the Policyowner requests a copy of the policy, premium payment history, beneficiary designations, or applicable riders or endorsements?
+sen-r2	9-1-119	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in a 'Request for Information' event?
+sen-r2	9-2-120	False	False	False	False	False	False	False	the policy, premium payment history, beneficiary designations, and applicable riders or endorsements	What is the object participant in a 'Request for Information' event?
+sen-r2	9-3-121	True	True	True	True	False	False	True	written request	What is the required manner for initiating a 'Request for Information' event?
+sen-r2	9-4-122	False	False	False	False	False	False	False	Election of Settlement Options	What is the name of the event when the Policyowner elects or changes the method by which the Death Benefit is paid to the Beneficiary?
+sen-r2	9-5-123	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in an 'Election of Settlement Options' event?
+sen-r2	9-6-124	True	True	True	True	False	False	True	the Death Benefit	What is the object participant in an 'Election of Settlement Options' event?
+sen-r2	9-7-125	True	True	False	False	False	False	False	subject to approval by the Company and the terms of the settlement options offered	What is the required manner for initiating an 'Election of Settlement Options' event?
+sen-r2	9-8-126	True	True	True	True	False	False	True	Accelerated Death Benefit	What is the name of the event when the Insured is diagnosed with a terminal illness with a life expectancy of 12 months or less, as certified by a licensed physician?
+sen-r2	9-9-127	True	True	True	True	False	False	True	the Policyowner	Who is the agent participant in an 'Accelerated Death Benefit' event?
+sen-r2	9-10-128	True	True	True	True	False	False	True	the Death Benefit	What is the object participant in an 'Accelerated Death Benefit' event?
+sen-r2	9-11-129	True	True	False	False	False	False	False	50	What is the numeric value of the maximum percentage of the policy’s Face Amount that can be paid under the Accelerated Death Benefit Rider?
+sen-r2	9-12-130	False	False	False	False	False	False	False	percent	What is the currency unit of the maximum percentage of the policy’s Face Amount that can be paid under the Accelerated Death Benefit Rider?
+sen-r2	9-13-131	True	False	False	False	False	False	False	submit a written request and provide medical documentation acceptable to the Company	What is the required manner for initiating an 'Accelerated Death Benefit' event?
+sen-r2	9-14-132	False	False	False	False	False	False	False	Reduction of Death Benefit	What is the name of the event when the Death Benefit is reduced by the amount paid, including any applicable administrative charges and interest?
+sen-r2	9-15-133	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Reduction of Death Benefit' event?
+sen-r2	9-16-134	True	True	True	True	False	False	True	the Death Benefit	What is the object participant in a 'Reduction of Death Benefit' event?
+sen-r2	9-17-135	True	True	True	False	False	False	False	Upon payment of an accelerated benefit	What is the required manner for initiating a 'Reduction of Death Benefit' event?
+sen-r2	10-0-136	False	False	False	False	False	False	False	Revocation	What is the name of the event when a policyholder's request for accelerated benefits is terminated by the policyholder?
+sen-r2	10-1-137	True	True	True	True	False	False	True	The Policyowner	Who is the agent participant in a 'Revocation' event?
+sen-r2	10-2-138	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Revocation' event?
+sen-r2	10-3-139	True	False	False	False	False	False	False	Execution of Policy	What is the name of the event when a policy is executed by the company?
+sen-r2	10-4-140	True	True	True	False	False	False	True	at its Home Office in Hartford, Connecticut	Where does the 'Execution of Policy' event occur?
+sen-r2	10-5-141	True	True	True	False	False	False	False	provided the first premium has been paid and the Insured is living on that date	What is the condition for the 'Execution of Policy' event to become effective?
+sen-r2	10-6-142	True	True	False	False	False	False	False	SLAC-TL2025-20YR	What is the policy form number associated with this policy?
+sen-r2	10-7-143	True	True	True	False	False	False	True	Exclusions	What is the name of the exclusion event when a terminal illness is the result of intentional self-inflicted injury?
+sen-r2	10-8-144	True	True	False	False	False	False	False	No accelerated benefit	What is the object participant in an 'Exclusions' event?
+sen-r2	10-9-145	True	True	False	False	False	False	False	intentional self-inflicted injury, the participation in a felony, or war-related activities	What are the causes that prevent accelerated benefit payment in an 'Exclusions' event?
+sen-r2	10-10-146	True	False	False	False	False	False	False	Fraud Warning	What is the name of the warning event related to fraudulent activity?
+sen-r2	10-11-147	True	True	True	False	False	False	False	knowingly and with intent to defraud any insurance company or other person files an application for insurance or statement of claim containing any materially false information or conceals, for the purpose of misleading, information concerning any fact	What is the condition for a person to be considered in violation of the 'Fraud Warning' event?
+sen-r2	11-0-148	True	True	True	False	False	False	False	fraudulent insurance act	What is the name of the event when a policyholder commits a fraudulent insurance act?
+equi-r0	1-0-0	False	False	False	False	False	False	False	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+equi-r0	1-1-1	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+equi-r0	1-2-2	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+equi-r0	1-3-3	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+equi-r0	1-4-4	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit?
+equi-r0	1-5-5	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit?
+equi-r0	1-6-6	True	True	True	False	False	False	False	5 years	What is the duration of the reinstatement period?
+equi-r0	1-7-7	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r0	1-8-8	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+equi-r0	1-9-9	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+equi-r0	1-10-10	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+equi-r0	2-0-11	False	False	False	False	False	False	False	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+equi-r0	2-1-12	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+equi-r0	2-2-13	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+equi-r0	2-3-14	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+equi-r0	2-4-15	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit?
+equi-r0	2-5-16	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit?
+equi-r0	2-6-17	True	True	True	False	False	False	False	5 years	What is the duration of the reinstatement period?
+equi-r0	2-7-18	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r0	2-8-19	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+equi-r0	2-9-20	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+equi-r0	2-10-21	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+equi-r0	3-0-22	True	True	True	True	True	False	True	Lapse	What is the name of the event when a policy's coverage is terminated due to nonpayment of premiums after the grace period?
+equi-r0	3-1-23	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Lapse' event?
+equi-r0	3-2-24	True	True	True	False	False	False	True	nonpayment of premiums after the grace period	What is the cause of a 'Lapse' event?
+equi-r0	3-3-25	True	True	True	True	False	False	True	Reinstatement	What is the name of the event when a lapsed policy is restored to active status?
+equi-r0	3-4-26	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Reinstatement' event?
+equi-r0	3-5-27	True	True	True	False	False	False	False	Incontestability Period	What is the name of the event when the company may contest the validity of the policy?
+equi-r0	3-6-28	True	True	True	True	False	False	True	two-year	What is the duration of the 'Incontestability Period' event?
+equi-r0	3-7-29	True	True	True	True	False	False	True	Suicide Exclusion Period	What is the name of the event when the death benefit is limited due to suicide?
+equi-r0	3-8-30	True	True	True	True	False	False	True	two-year	What is the duration of the 'Suicide Exclusion Period' event?
+equi-r0	3-9-31	True	True	True	True	False	False	True	Grace Period	What is the name of the event when a policy remains in force after a premium due date during which the policy remains in force?
+equi-r0	3-10-32	True	True	True	False	False	False	True	31-day	What is the duration of the 'Grace Period' event?
+equi-r0	3-11-33	True	True	True	True	False	False	True	Policy Anniversary	What is the name of the event when the policy is issued?
+equi-r0	3-12-34	True	True	True	False	False	False	True	yearly	What is the frequency of the 'Policy Anniversary' event?
+equi-r0	3-13-35	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Policy Anniversary' event?
+equi-r0	4-0-36	True	True	True	True	False	False	True	Assignment	What is the name of the event when the Policy Owner assigns the Policy?
+equi-r0	4-1-37	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in an 'Assignment' event?
+equi-r0	4-2-38	True	False	False	False	False	False	False	this Policy or any rights under it	What is the object participant in an 'Assignment' event?
+equi-r0	4-3-39	True	True	True	False	False	False	False	written notice satisfactory to the Company	What is the required manner for initiating an 'Assignment' event?
+equi-r0	4-4-40	True	True	True	False	False	False	False	5 years	What is the duration of the reinstatement period?
+equi-r0	4-5-41	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r0	4-6-42	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit in the case of misstatement of age or sex?
+equi-r0	4-7-43	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit in the case of misstatement of age or sex?
+equi-r0	4-8-44	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+equi-r0	4-9-45	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+equi-r0	4-10-46	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+equi-r0	4-11-47	False	True	False	False	False	False	False	Policy Owner Rights	What is the name of the event when the Policy Owner exercises the right to change the Beneficiary?
+equi-r0	4-12-48	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Policy Owner Rights' event?
+equi-r0	4-13-49	True	True	False	False	False	False	False	changing the Beneficiary, assigning the Policy, electing optional forms of benefits, and requesting policy information	What are the object participants in a 'Policy Owner Rights' event?
+equi-r0	4-14-50	False	False	False	False	False	False	False	Modifications	What is the name of the event when the Policy is modified by the Company?
+equi-r0	4-15-51	True	True	False	False	False	False	False	an executive officer of the Company	Who is the agent participant in a 'Modifications' event?
+equi-r0	4-16-52	True	True	False	False	False	False	False	approved in writing	What is the required manner for initiating a 'Modifications' event?
+equi-r0	4-17-53	False	False	False	False	False	False	False	Misstatement of Age or Sex	What is the name of the event when the age or sex of the Insured is misstated?
+equi-r0	4-18-54	True	True	False	False	False	False	False	the age or sex of the Insured	What is the object participant in a 'Misstatement of Age or Sex' event?
+equi-r0	4-19-55	True	True	False	False	False	False	False	the amount the premium paid would have purchased at the correct age and sex	What is the effect on the death benefit in a 'Misstatement of Age or Sex' event?
+equi-r0	4-20-56	False	False	False	False	False	False	False	Misstatement of Age or Sex	What is the name of the event when the Policy is void ab initio due to the Insured being outside of an insurable age range?
+equi-r0	4-21-57	True	True	False	False	False	False	False	all premiums shall be refunded	What is the effect on premiums in a 'Misstatement of Age or Sex' event when the Insured is found to be outside of an insurable age range?
+equi-r0	5-0-58	True	True	True	True	False	False	True	Grace Period	What is the name of the event when a policy's premium payment is delayed beyond the due date?
+equi-r0	5-1-59	True	True	True	True	False	False	True	31 days	What is the duration of the grace period for premium payments after the first premium?
+equi-r0	5-2-60	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can remain in the Grace Period state?
+equi-r0	5-3-61	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'Grace Period' state?
+equi-r0	5-4-62	False	False	False	False	False	False	False	Lapse for Nonpayment	What is the name of the event when a policy lapses due to nonpayment of premium?
+equi-r0	5-5-63	True	True	True	False	False	False	False	five years	What is the duration of the reinstatement period for a lapsed policy?
+equi-r0	5-6-64	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r0	5-7-65	True	True	True	True	False	False	True	Reinstatement	What is the name of the event when a lapsed policy is restored to active status?
+equi-r0	5-8-66	True	True	False	False	False	False	False	1) written request for reinstatement is received, 2) evidence of insurability is submitted and accepted, and 3) all overdue premiums are paid with interest at the rate specified by the Company at the time of reinstatement	What are the required conditions for reinstating a lapsed policy?
+equi-r0	5-9-67	True	True	False	False	False	False	False	written request for reinstatement is received	What is the required manner for initiating a 'Reinstatement' event?
+equi-r0	5-10-68	True	True	False	False	False	False	False	evidence of insurability is submitted and accepted	What is the required manner for providing evidence of insurability in a 'Reinstatement' event?
+equi-r0	5-11-69	True	True	False	False	False	False	False	all overdue premiums are paid with interest at the rate specified by the Company at the time of reinstatement	What is the required manner for paying overdue premiums in a 'Reinstatement' event?
+equi-r0	5-12-70	False	False	False	False	False	False	False	Lapse for Nonpayment	What is the name of the event when a policy is terminated due to nonpayment of premium?
+equi-r0	5-13-71	True	True	True	False	False	False	True	Lapsed	What is the state of a policy after it has lapsed due to nonpayment of premium?
+equi-r0	5-14-72	True	True	True	True	False	False	True	Grace Period	What is the state of a policy during the grace period after a premium payment is missed?
+equi-r0	5-15-73	True	True	True	False	False	False	True	Active	What is the state of a policy after it has been successfully reinstated?
+equi-r0	5-16-74	False	False	False	False	False	False	False	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+equi-r0	5-17-75	True	True	True	True	False	False	True	Reinstatement	What is the name of the event when a policy's coverage is restored after lapsing?
+equi-r0	6-0-76	True	True	True	True	False	False	True	Death Benefit	What is the name of the event when the death benefit is paid to the designated Beneficiary?
+equi-r0	6-1-77	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Death Benefit' event?
+equi-r0	6-2-78	True	True	True	False	False	False	False	the designated Beneficiary	What is the object participant in a 'Death Benefit' event?
+equi-r0	6-3-79	True	True	True	False	False	False	False	the Insured dies while this Policy is in force and before the Expiry Date	What is the condition for the 'Death Benefit' event to occur?
+equi-r0	6-4-80	True	True	True	False	False	False	True	the Face Amount shown in the Policy Specifications	What is the numeric value of the death benefit?
+equi-r0	6-5-81	True	True	True	False	False	False	True	any unpaid premiums or indebtedness	What is the deduction applied to the death benefit?
+equi-r0	6-6-82	False	False	False	False	False	False	False	Proof of Death	What is the name of the event when proof of death is required?
+equi-r0	6-7-83	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Proof of Death' event?
+equi-r0	6-8-84	True	True	True	False	False	False	True	the Insured’s death	What is the object participant in a 'Proof of Death' event?
+equi-r0	6-9-85	True	True	False	False	False	False	False	a certified death certificate and any additional documentation the Company reasonably requires	What documentation is required for the 'Proof of Death' event?
+equi-r0	6-10-86	False	False	False	False	False	False	False	Payment of Proceeds	What is the name of the event when death benefit proceeds are paid?
+equi-r0	6-11-87	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Payment of Proceeds' event?
+equi-r0	6-12-88	True	True	True	True	False	False	True	the death benefit proceeds	What is the object participant in a 'Payment of Proceeds' event?
+equi-r0	6-13-89	True	True	True	False	False	False	True	a lump sum	What is the default payment method for death benefit proceeds?
+equi-r0	6-14-90	True	False	False	False	False	False	False	an alternative payment option is elected by the Policy Owner during the Insured's lifetime or by the Beneficiary after the Insured’s death	What is the condition for an alternative payment option in 'Payment of Proceeds'?
+equi-r0	6-15-91	False	False	False	False	False	False	False	Interest on Death Benefit	What is the name of the event when interest accrues on the death benefit?
+equi-r0	6-16-92	True	True	True	False	False	False	False	a rate not less than required by applicable state law	What is the numeric value of the interest rate for the 'Interest on Death Benefit' event?
+equi-r0	6-17-93	True	False	False	False	False	False	False	from the date of death to the date of payment	What is the time interval for interest accrual in the 'Interest on Death Benefit' event?
+equi-r0	6-18-94	False	False	False	False	False	False	False	Contingent Beneficiaries and Simultaneous Death	What is the name of the event when contingent beneficiaries are considered?
+equi-r0	6-19-95	True	True	True	False	False	False	False	no designated Beneficiary survives the Insured	What is the condition for proceeds to be paid to the Contingent Beneficiary?
+equi-r0	6-20-96	True	True	True	False	False	False	False	no Contingent Beneficiary survives	What is the condition for proceeds to be paid to the Policy Owner’s estate?
+equi-r0	6-21-97	True	False	False	False	False	False	False	the Company shall assume the Beneficiary predeceased the Insured unless otherwise governed by state law	What is the assumption made in the event of simultaneous death?
+equi-r0	7-0-98	False	False	False	False	False	False	False	Designation of Beneficiary	What is the name of the event when a policy owner designates a beneficiary?
+equi-r0	7-1-99	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Designation of Beneficiary' event?
+equi-r0	7-2-100	True	True	True	True	False	False	True	the Beneficiary	What is the object participant in a 'Designation of Beneficiary' event?
+equi-r0	7-3-101	True	False	False	False	False	False	False	in writing and filed with the Company	What is the required manner for initiating a 'Designation of Beneficiary' event?
+equi-r0	7-4-102	False	True	False	False	False	False	False	Change of Beneficiary	What is the name of the event when a policy owner changes a beneficiary?
+equi-r0	7-5-103	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Change of Beneficiary' event?
+equi-r0	7-6-104	True	True	True	True	False	False	True	the Beneficiary	What is the object participant in a 'Change of Beneficiary' event?
+equi-r0	7-7-105	True	True	False	False	False	False	False	written request satisfactory to the Company	What is the required manner for initiating a 'Change of Beneficiary' event?
+equi-r0	7-8-106	True	True	True	False	False	False	False	Irrevocable Beneficiary	What is the name of the event when a beneficiary is designated as irrevocable?
+equi-r0	7-9-107	True	False	False	False	False	False	False	the Policy Owner may not exercise certain rights under the Policy—including changing the Beneficiary or assigning the Policy—without the written consent of the irrevocable Beneficiary	What is the effect of designating an irrevocable beneficiary on the policy owner's rights?
+equi-r0	7-10-108	False	False	False	False	False	False	False	Simultaneous Death and Disclaimer	What is the name of the event when the insured and beneficiary die under circumstances making the order of death uncertain?
+equi-r0	7-11-109	True	True	False	False	False	False	False	the Beneficiary shall be presumed to have predeceased the Insured	What is the presumption regarding the beneficiary's death in a 'Simultaneous Death and Disclaimer' event?
+equi-r0	7-12-110	False	False	False	False	False	False	False	Facility of Payment	What is the name of the event when no beneficiary survives the insured or cannot be located within 90 days?
+equi-r0	7-13-111	True	True	True	False	False	False	False	90 days	What is the duration of the period within which a beneficiary must be located for payment?
+equi-r0	7-14-112	False	False	False	False	False	False	False	the Insured’s estate or any person deemed by the Company to be equitably entitled	What is the object participant in a 'Facility of Payment' event?
+equi-r0	7-15-113	True	True	False	False	False	False	False	Such payment shall discharge the Company’s liability to the extent of the amount paid	What is the effect of payment under a 'Facility of Payment' event?
+equi-r0	8-0-114	True	True	True	False	False	False	False	Incontestability	What is the name of the event when a policy becomes incontestable after the initial two-year period?
+equi-r0	8-1-115	True	True	True	False	False	False	False	two (2) years	What is the duration of the initial contestability period for a policy?
+equi-r0	8-2-116	True	True	True	False	False	False	True	the Issue Date	What event triggers the start of the initial contestability period?
+equi-r0	8-3-117	True	True	True	False	False	False	True	nonpayment of premiums	What is the condition under which the company may rescind the policy during the contestability period?
+equi-r0	8-4-118	True	True	True	False	False	False	False	material misrepresentation in the application	What is the condition under which the company may deny a claim during the contestability period?
+equi-r0	8-5-119	True	True	True	False	False	False	False	even in the event of misstatement, unless such misstatement constitutes fraud as defined by applicable state law	What is the condition under which the company may not contest the validity of the policy after the contestability period expires?
+equi-r0	8-6-120	False	False	False	False	False	False	False	Contestability After Reinstatement	What is the name of the event when a policy is reinstated and a new contestability period begins?
+equi-r0	8-7-121	True	True	True	False	False	False	False	two (2) years	What is the duration of the contestability period that applies after a policy is reinstated?
+equi-r0	8-8-122	True	True	True	False	False	False	False	only with respect to statements made in the reinstatement application	What is the condition under which the new contestability period after reinstatement applies?
+equi-r0	8-9-123	True	True	True	True	False	False	True	Suicide Exclusion	What is the name of the event when the insured dies by suicide within two years of the issue date?
+equi-r0	8-10-124	True	True	True	False	False	False	False	two (2) years	What is the duration of the suicide exclusion period from the Issue Date?
+equi-r0	8-11-125	True	False	False	False	False	False	False	if the Insured dies by suicide, while sane or insane, within two (2) years from the Issue Date (or from the date of reinstatement, if applicable)	What is the condition under which the company's liability is limited to total premiums paid without interest?
+equi-r0	8-12-126	True	True	False	False	False	False	False	the total premiums paid, without interest	What is the amount payable if the insured dies by suicide within the exclusion period?
+equi-r0	8-13-127	True	True	True	False	False	False	False	two (2) years	What is the duration of the suicide exclusion period from the date of reinstatement, if applicable?
+equi-r0	8-14-128	True	True	True	False	False	False	False	the full death benefit	What is the amount payable after the suicide exclusion period expires?
+equi-r0	9-0-129	True	True	True	False	False	False	False	five (5) years	What is the duration of the reinstatement period for a lapsed policy?
+equi-r0	9-1-130	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r0	9-2-131	True	True	True	True	False	False	True	Reinstatement	What is the name of the event when a lapsed policy is restored to active status?
+equi-r0	9-3-132	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Reinstatement' event?
+equi-r0	9-4-133	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Reinstatement' event?
+equi-r0	9-5-134	True	True	True	True	False	False	True	written application for reinstatement	What is the required manner for initiating a 'Reinstatement' event?
+equi-r0	9-6-135	True	True	False	False	False	True	True	satisfactory evidence of the Insured’s insurability	What is the required evidence for a 'Reinstatement' event?
+equi-r0	9-7-136	True	True	False	False	False	False	False	all overdue premiums are paid with interest at a rate determined by the Company, compounded annually	What is the required payment for a 'Reinstatement' event?
+equi-r0	9-8-137	True	True	True	True	False	False	True	two-year	What is the new contestability period duration after reinstatement?
+equi-r0	9-9-138	True	True	True	False	False	False	True	the date of reinstatement	What event marks the beginning of the new contestability period after reinstatement?
+equi-r0	9-10-139	False	False	False	False	False	False	False	applies anew from the date of reinstatement	What is the new suicide exclusion period after reinstatement?
+equi-r0	9-11-140	True	True	False	False	False	False	False	the period in which the Policy was lapsed	What is the maximum duration a policy can be in the 'Lapsed' state?
+equi-r0	9-12-141	True	True	True	True	False	False	True	reinstatement	What event causes a transition from the 'Lapsed' state to the 'Reinstated' state?
+equi-r0	9-13-142	True	True	True	False	False	False	False	Conversion	What is the name of the event when a policy is converted to a permanent life insurance policy?
+equi-r0	9-14-143	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Conversion' event?
+equi-r0	9-15-144	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Conversion' event?
+equi-r0	9-16-145	True	False	True	False	False	False	False	request is made during the conversion period specified in the Policy Specifications	What is the required condition for initiating a 'Conversion' event?
+equi-r0	9-17-146	True	True	True	False	False	False	False	the maximum conversion age established by the Company at the time of request	What is the maximum age for a 'Conversion' event?
+equi-r0	9-18-147	True	False	True	False	False	False	False	premiums for the new policy are paid in accordance with the terms of the selected product	What is the required payment for a 'Conversion' event?
+equi-r0	10-0-148	True	False	False	False	False	False	False	the laws of the State of New York	What is the governing law for this Policy?
+equi-r0	10-1-149	True	True	False	False	False	False	False	a court of competent jurisdiction located in the State of New York	Where shall disputes arising under this Policy be resolved?
+equi-r0	10-2-150	True	True	False	False	False	False	False	its Administrative Office as shown in the Policy Specifications	What is the address for sending notices to the Company?
+equi-r0	10-3-151	True	True	True	False	False	False	True	the last known address of the Policy Owner as reflected in its records	What address will the Company use for sending notices?
+equi-r0	10-4-152	True	True	True	True	False	True	True	the Policy Owner	Who is responsible for notifying the Company of an address change?
+equi-r0	10-5-153	True	True	False	False	False	False	False	coverage, premium payment status, or other relevant information	What types of information may the Company provide in periodic statements?
+equi-r0	10-6-154	True	True	False	False	False	False	False	unless accompanied by a properly authorized amendment or rider	Under what condition do periodic statements modify the Policy terms?
+equi-r0	10-7-155	True	True	False	False	False	False	False	underwriting, claims, and administrative purposes	What is the purpose for which the Company uses personal information collected under this Policy?
+equi-r0	10-8-156	True	True	True	False	False	False	False	applicable privacy laws and regulations	What law governs the confidentiality of personal information under this Policy?
+equi-r0	10-9-157	True	True	False	False	False	False	False	the remaining provisions shall remain in full force and effect to the extent permitted by law	What happens if a provision of this Policy is held invalid or unenforceable?
+equi-r0	10-10-158	True	True	True	True	False	True	True	this Policy	What constitutes the complete agreement between the parties?
+equi-r0	10-11-159	True	False	False	False	False	False	False	unless made in writing and signed by an authorized officer of the Company	Under what condition is a waiver of any term valid?
+equi-r0	10-12-160	True	True	False	False	False	False	False	a waiver of future enforcement of that or any other provision	What does failure to enforce a provision constitute?
+equi-r1	1-0-0	False	False	False	False	False	False	False	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+equi-r1	1-1-1	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+equi-r1	1-2-2	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+equi-r1	1-3-3	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+equi-r1	1-4-4	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit?
+equi-r1	1-5-5	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit?
+equi-r1	1-6-6	True	True	True	False	False	False	False	5 years	What is the duration of the reinstatement period?
+equi-r1	1-7-7	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r1	1-8-8	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+equi-r1	1-9-9	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+equi-r1	1-10-10	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+equi-r1	2-0-11	False	False	False	False	False	False	False	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+equi-r1	2-1-12	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+equi-r1	2-2-13	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+equi-r1	2-3-14	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+equi-r1	2-4-15	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit?
+equi-r1	2-5-16	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit?
+equi-r1	2-6-17	True	True	True	False	False	False	False	5 years	What is the duration of the reinstatement period?
+equi-r1	2-7-18	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r1	2-8-19	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+equi-r1	2-9-20	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+equi-r1	2-10-21	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+equi-r1	3-0-22	True	True	True	True	True	False	True	Lapse	What is the name of the event when a policy's coverage is terminated due to nonpayment of premiums after the grace period?
+equi-r1	3-1-23	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Lapse' event?
+equi-r1	3-2-24	True	True	True	False	False	False	True	nonpayment of premiums after the grace period	What is the cause of a 'Lapse' event?
+equi-r1	3-3-25	True	True	True	True	False	False	True	Reinstatement	What is the name of the event when a lapsed policy is restored to active status?
+equi-r1	3-4-26	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Reinstatement' event?
+equi-r1	3-5-27	True	True	True	False	False	False	False	Incontestability Period	What is the name of the event when the company may contest the validity of the policy?
+equi-r1	3-6-28	True	True	True	True	False	False	True	two-year	What is the duration of the 'Incontestability Period' event?
+equi-r1	3-7-29	True	True	True	True	False	False	True	Suicide Exclusion Period	What is the name of the event when the death benefit is limited due to suicide?
+equi-r1	3-8-30	True	True	True	True	False	False	True	two-year	What is the duration of the 'Suicide Exclusion Period' event?
+equi-r1	3-9-31	True	True	True	True	False	False	True	Grace Period	What is the name of the event when a policy remains in force after a premium due date during which the policy remains in force?
+equi-r1	3-10-32	True	True	True	False	False	False	True	31-day	What is the duration of the 'Grace Period' event?
+equi-r1	3-11-33	True	True	True	True	False	False	True	Policy Anniversary	What is the name of the event when the policy is issued?
+equi-r1	3-12-34	True	True	True	False	False	False	True	yearly	What is the frequency of the 'Policy Anniversary' event?
+equi-r1	3-13-35	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Policy Anniversary' event?
+equi-r1	4-0-36	True	True	True	True	False	False	True	Assignment	What is the name of the event when the Policy Owner assigns the Policy?
+equi-r1	4-1-37	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in an 'Assignment' event?
+equi-r1	4-2-38	True	False	False	False	False	False	False	this Policy or any rights under it	What is the object participant in an 'Assignment' event?
+equi-r1	4-3-39	True	True	True	False	False	False	False	written notice satisfactory to the Company	What is the required manner for initiating an 'Assignment' event?
+equi-r1	4-4-40	True	True	True	False	False	False	False	5 years	What is the duration of the reinstatement period?
+equi-r1	4-5-41	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r1	4-6-42	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit in the case of misstatement of age or sex?
+equi-r1	4-7-43	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit in the case of misstatement of age or sex?
+equi-r1	4-8-44	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+equi-r1	4-9-45	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+equi-r1	4-10-46	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+equi-r1	4-11-47	False	True	False	False	False	False	False	Policy Owner Rights	What is the name of the event when the Policy Owner exercises the right to change the Beneficiary?
+equi-r1	4-12-48	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Policy Owner Rights' event?
+equi-r1	4-13-49	True	True	False	False	False	False	False	changing the Beneficiary, assigning the Policy, electing optional forms of benefits, and requesting policy information	What are the object participants in a 'Policy Owner Rights' event?
+equi-r1	4-14-50	False	False	False	False	False	False	False	Modifications	What is the name of the event when the Policy is modified by the Company?
+equi-r1	4-15-51	True	True	False	False	False	False	False	an executive officer of the Company	Who is the agent participant in a 'Modifications' event?
+equi-r1	4-16-52	True	True	False	False	False	False	False	approved in writing	What is the required manner for initiating a 'Modifications' event?
+equi-r1	4-17-53	False	False	False	False	False	False	False	Misstatement of Age or Sex	What is the name of the event when the age or sex of the Insured is misstated?
+equi-r1	4-18-54	True	True	False	False	False	False	False	the age or sex of the Insured	What is the object participant in a 'Misstatement of Age or Sex' event?
+equi-r1	4-19-55	True	True	False	False	False	False	False	the amount the premium paid would have purchased at the correct age and sex	What is the effect on the death benefit in a 'Misstatement of Age or Sex' event?
+equi-r1	4-20-56	False	False	False	False	False	False	False	Misstatement of Age or Sex	What is the name of the event when the Policy is void ab initio due to the Insured being outside of an insurable age range?
+equi-r1	4-21-57	True	True	False	False	False	False	False	all premiums shall be refunded	What is the effect on premiums in a 'Misstatement of Age or Sex' event when the Insured is found to be outside of an insurable age range?
+equi-r1	5-0-58	True	True	True	True	False	False	True	Grace Period	What is the name of the event when a policy's premium payment is delayed beyond the due date?
+equi-r1	5-1-59	True	True	True	True	False	False	True	31 days	What is the duration of the grace period for premium payments after the first premium?
+equi-r1	5-2-60	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can remain in the Grace Period state?
+equi-r1	5-3-61	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'Grace Period' state?
+equi-r1	5-4-62	False	False	False	False	False	False	False	Lapse for Nonpayment	What is the name of the event when a policy lapses due to nonpayment of premium?
+equi-r1	5-5-63	True	True	True	False	False	False	False	five years	What is the duration of the reinstatement period for a lapsed policy?
+equi-r1	5-6-64	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r1	5-7-65	True	True	True	True	False	False	True	Reinstatement	What is the name of the event when a lapsed policy is restored to active status?
+equi-r1	5-8-66	True	True	False	False	False	False	False	1) written request for reinstatement is received, 2) evidence of insurability is submitted and accepted, and 3) all overdue premiums are paid with interest at the rate specified by the Company at the time of reinstatement	What are the required conditions for reinstating a lapsed policy?
+equi-r1	5-9-67	True	True	False	False	False	False	False	written request for reinstatement is received	What is the required manner for initiating a 'Reinstatement' event?
+equi-r1	5-10-68	True	True	False	False	False	False	False	evidence of insurability is submitted and accepted	What is the required manner for providing evidence of insurability in a 'Reinstatement' event?
+equi-r1	5-11-69	True	True	False	False	False	False	False	all overdue premiums are paid with interest at the rate specified by the Company at the time of reinstatement	What is the required manner for paying overdue premiums in a 'Reinstatement' event?
+equi-r1	5-12-70	False	False	False	False	False	False	False	Lapse for Nonpayment	What is the name of the event when a policy is terminated due to nonpayment of premium?
+equi-r1	5-13-71	True	True	True	False	False	False	True	Lapsed	What is the state of a policy after it has lapsed due to nonpayment of premium?
+equi-r1	5-14-72	True	True	True	True	False	False	True	Grace Period	What is the state of a policy during the grace period after a premium payment is missed?
+equi-r1	5-15-73	True	True	True	False	False	False	True	Active	What is the state of a policy after it has been successfully reinstated?
+equi-r1	5-16-74	False	False	False	False	False	False	False	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+equi-r1	5-17-75	True	True	True	True	False	False	True	Reinstatement	What is the name of the event when a policy's coverage is restored after lapsing?
+equi-r1	6-0-76	True	True	True	True	False	False	True	Death Benefit	What is the name of the event when the death benefit is paid to the designated Beneficiary?
+equi-r1	6-1-77	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Death Benefit' event?
+equi-r1	6-2-78	True	True	True	False	False	False	False	the designated Beneficiary	What is the object participant in a 'Death Benefit' event?
+equi-r1	6-3-79	True	True	True	False	False	False	False	the Insured dies while this Policy is in force and before the Expiry Date	What is the condition for the 'Death Benefit' event to occur?
+equi-r1	6-4-80	True	True	True	False	False	False	True	the Face Amount shown in the Policy Specifications	What is the numeric value of the death benefit?
+equi-r1	6-5-81	True	True	True	False	False	False	True	any unpaid premiums or indebtedness	What is the deduction applied to the death benefit?
+equi-r1	6-6-82	False	False	False	False	False	False	False	Proof of Death	What is the name of the event when proof of death is required?
+equi-r1	6-7-83	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Proof of Death' event?
+equi-r1	6-8-84	True	True	True	False	False	False	True	the Insured’s death	What is the object participant in a 'Proof of Death' event?
+equi-r1	6-9-85	True	True	False	False	False	False	False	a certified death certificate and any additional documentation the Company reasonably requires	What documentation is required for the 'Proof of Death' event?
+equi-r1	6-10-86	False	False	False	False	False	False	False	Payment of Proceeds	What is the name of the event when death benefit proceeds are paid?
+equi-r1	6-11-87	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Payment of Proceeds' event?
+equi-r1	6-12-88	True	True	True	True	False	False	True	the death benefit proceeds	What is the object participant in a 'Payment of Proceeds' event?
+equi-r1	6-13-89	True	True	True	False	False	False	True	a lump sum	What is the default payment method for death benefit proceeds?
+equi-r1	6-14-90	True	False	False	False	False	False	False	an alternative payment option is elected by the Policy Owner during the Insured's lifetime or by the Beneficiary after the Insured’s death	What is the condition for an alternative payment option in 'Payment of Proceeds'?
+equi-r1	6-15-91	False	False	False	False	False	False	False	Interest on Death Benefit	What is the name of the event when interest accrues on the death benefit?
+equi-r1	6-16-92	True	True	True	False	False	False	False	a rate not less than required by applicable state law	What is the numeric value of the interest rate for the 'Interest on Death Benefit' event?
+equi-r1	6-17-93	True	False	False	False	False	False	False	from the date of death to the date of payment	What is the time interval for interest accrual in the 'Interest on Death Benefit' event?
+equi-r1	6-18-94	False	False	False	False	False	False	False	Contingent Beneficiaries and Simultaneous Death	What is the name of the event when contingent beneficiaries are considered?
+equi-r1	6-19-95	True	True	True	False	False	False	False	no designated Beneficiary survives the Insured	What is the condition for proceeds to be paid to the Contingent Beneficiary?
+equi-r1	6-20-96	True	True	True	False	False	False	False	no Contingent Beneficiary survives	What is the condition for proceeds to be paid to the Policy Owner’s estate?
+equi-r1	6-21-97	True	False	False	False	False	False	False	the Company shall assume the Beneficiary predeceased the Insured unless otherwise governed by state law	What is the assumption made in the event of simultaneous death?
+equi-r1	7-0-98	False	False	False	False	False	False	False	Designation of Beneficiary	What is the name of the event when a policy owner designates a beneficiary?
+equi-r1	7-1-99	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Designation of Beneficiary' event?
+equi-r1	7-2-100	True	True	True	True	False	False	True	the Beneficiary	What is the object participant in a 'Designation of Beneficiary' event?
+equi-r1	7-3-101	True	False	False	False	False	False	False	in writing and filed with the Company	What is the required manner for initiating a 'Designation of Beneficiary' event?
+equi-r1	7-4-102	False	True	False	False	False	False	False	Change of Beneficiary	What is the name of the event when a policy owner changes a beneficiary?
+equi-r1	7-5-103	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Change of Beneficiary' event?
+equi-r1	7-6-104	True	True	True	True	False	False	True	the Beneficiary	What is the object participant in a 'Change of Beneficiary' event?
+equi-r1	7-7-105	True	True	False	False	False	False	False	written request satisfactory to the Company	What is the required manner for initiating a 'Change of Beneficiary' event?
+equi-r1	7-8-106	True	True	True	False	False	False	False	Irrevocable Beneficiary	What is the name of the event when a beneficiary is designated as irrevocable?
+equi-r1	7-9-107	True	False	False	False	False	False	False	the Policy Owner may not exercise certain rights under the Policy—including changing the Beneficiary or assigning the Policy—without the written consent of the irrevocable Beneficiary	What is the effect of designating an irrevocable beneficiary on the policy owner's rights?
+equi-r1	7-10-108	False	False	False	False	False	False	False	Simultaneous Death and Disclaimer	What is the name of the event when the insured and beneficiary die under circumstances making the order of death uncertain?
+equi-r1	7-11-109	True	True	False	False	False	False	False	the Beneficiary shall be presumed to have predeceased the Insured	What is the presumption regarding the beneficiary's death in a 'Simultaneous Death and Disclaimer' event?
+equi-r1	7-12-110	False	False	False	False	False	False	False	Facility of Payment	What is the name of the event when no beneficiary survives the insured or cannot be located within 90 days?
+equi-r1	7-13-111	True	True	True	False	False	False	False	90 days	What is the duration of the period within which a beneficiary must be located for payment?
+equi-r1	7-14-112	False	False	False	False	False	False	False	the Insured’s estate or any person deemed by the Company to be equitably entitled	What is the object participant in a 'Facility of Payment' event?
+equi-r1	7-15-113	True	True	False	False	False	False	False	Such payment shall discharge the Company’s liability to the extent of the amount paid	What is the effect of payment under a 'Facility of Payment' event?
+equi-r1	8-0-114	True	True	True	False	False	False	False	Incontestability	What is the name of the event when a policy becomes incontestable after the initial two-year period?
+equi-r1	8-1-115	True	True	True	False	False	False	False	two (2) years	What is the duration of the initial contestability period for a policy?
+equi-r1	8-2-116	True	True	True	False	False	False	True	the Issue Date	What event triggers the start of the initial contestability period?
+equi-r1	8-3-117	True	True	True	False	False	False	True	nonpayment of premiums	What is the condition under which the company may rescind the policy during the contestability period?
+equi-r1	8-4-118	True	True	True	False	False	False	False	material misrepresentation in the application	What is the condition under which the company may deny a claim during the contestability period?
+equi-r1	8-5-119	True	True	True	False	False	False	False	even in the event of misstatement, unless such misstatement constitutes fraud as defined by applicable state law	What is the condition under which the company may not contest the validity of the policy after the contestability period expires?
+equi-r1	8-6-120	False	False	False	False	False	False	False	Contestability After Reinstatement	What is the name of the event when a policy is reinstated and a new contestability period begins?
+equi-r1	8-7-121	True	True	True	False	False	False	False	two (2) years	What is the duration of the contestability period that applies after a policy is reinstated?
+equi-r1	8-8-122	True	True	True	False	False	False	False	only with respect to statements made in the reinstatement application	What is the condition under which the new contestability period after reinstatement applies?
+equi-r1	8-9-123	True	True	True	True	False	False	True	Suicide Exclusion	What is the name of the event when the insured dies by suicide within two years of the issue date?
+equi-r1	8-10-124	True	True	True	False	False	False	False	two (2) years	What is the duration of the suicide exclusion period from the Issue Date?
+equi-r1	8-11-125	True	False	False	False	False	False	False	if the Insured dies by suicide, while sane or insane, within two (2) years from the Issue Date (or from the date of reinstatement, if applicable)	What is the condition under which the company's liability is limited to total premiums paid without interest?
+equi-r1	8-12-126	True	True	False	False	False	False	False	the total premiums paid, without interest	What is the amount payable if the insured dies by suicide within the exclusion period?
+equi-r1	8-13-127	True	True	True	False	False	False	False	two (2) years	What is the duration of the suicide exclusion period from the date of reinstatement, if applicable?
+equi-r1	8-14-128	True	True	True	False	False	False	False	the full death benefit	What is the amount payable after the suicide exclusion period expires?
+equi-r1	9-0-129	True	True	True	False	False	False	False	five (5) years	What is the duration of the reinstatement period for a lapsed policy?
+equi-r1	9-1-130	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r1	9-2-131	True	True	True	True	False	False	True	Reinstatement	What is the name of the event when a lapsed policy is restored to active status?
+equi-r1	9-3-132	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Reinstatement' event?
+equi-r1	9-4-133	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Reinstatement' event?
+equi-r1	9-5-134	True	True	True	True	False	False	True	written application for reinstatement	What is the required manner for initiating a 'Reinstatement' event?
+equi-r1	9-6-135	True	True	True	False	False	True	True	satisfactory evidence of the Insured’s insurability	What is the required evidence for a 'Reinstatement' event?
+equi-r1	9-7-136	True	True	False	False	False	False	False	all overdue premiums are paid with interest at a rate determined by the Company, compounded annually	What is the required payment for a 'Reinstatement' event?
+equi-r1	9-8-137	True	True	True	True	False	False	True	two-year	What is the new contestability period duration after reinstatement?
+equi-r1	9-9-138	True	True	True	False	False	False	True	the date of reinstatement	What event marks the beginning of the new contestability period after reinstatement?
+equi-r1	9-10-139	False	False	False	False	False	False	False	applies anew from the date of reinstatement	What is the new suicide exclusion period after reinstatement?
+equi-r1	9-11-140	True	True	False	False	False	False	False	the period in which the Policy was lapsed	What is the maximum duration a policy can be in the 'Lapsed' state?
+equi-r1	9-12-141	True	True	True	True	False	False	True	reinstatement	What event causes a transition from the 'Lapsed' state to the 'Reinstated' state?
+equi-r1	9-13-142	True	True	True	False	False	False	False	Conversion	What is the name of the event when a policy is converted to a permanent life insurance policy?
+equi-r1	9-14-143	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Conversion' event?
+equi-r1	9-15-144	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Conversion' event?
+equi-r1	9-16-145	True	False	True	False	False	False	False	request is made during the conversion period specified in the Policy Specifications	What is the required condition for initiating a 'Conversion' event?
+equi-r1	9-17-146	True	True	True	False	False	False	False	the maximum conversion age established by the Company at the time of request	What is the maximum age for a 'Conversion' event?
+equi-r1	9-18-147	True	False	True	False	False	False	False	premiums for the new policy are paid in accordance with the terms of the selected product	What is the required payment for a 'Conversion' event?
+equi-r1	10-0-148	True	False	False	False	False	False	False	the laws of the State of New York	What is the governing law for this Policy?
+equi-r1	10-1-149	True	True	False	False	False	False	False	a court of competent jurisdiction located in the State of New York	Where shall disputes arising under this Policy be resolved?
+equi-r1	10-2-150	True	True	False	False	False	False	False	its Administrative Office as shown in the Policy Specifications	What is the address for sending notices to the Company?
+equi-r1	10-3-151	True	True	True	False	False	False	True	the last known address of the Policy Owner as reflected in its records	What address will the Company use for sending notices?
+equi-r1	10-4-152	True	True	True	True	False	True	True	the Policy Owner	Who is responsible for notifying the Company of an address change?
+equi-r1	10-5-153	True	True	False	False	False	False	False	coverage, premium payment status, or other relevant information	What types of information may the Company provide in periodic statements?
+equi-r1	10-6-154	True	True	False	False	False	False	False	unless accompanied by a properly authorized amendment or rider	Under what condition do periodic statements modify the Policy terms?
+equi-r1	10-7-155	True	True	False	False	False	False	False	underwriting, claims, and administrative purposes	What is the purpose for which the Company uses personal information collected under this Policy?
+equi-r1	10-8-156	True	True	True	False	False	False	False	applicable privacy laws and regulations	What law governs the confidentiality of personal information under this Policy?
+equi-r1	10-9-157	True	True	False	False	False	False	False	the remaining provisions shall remain in full force and effect to the extent permitted by law	What happens if a provision of this Policy is held invalid or unenforceable?
+equi-r1	10-10-158	True	True	True	True	False	True	True	this Policy	What constitutes the complete agreement between the parties?
+equi-r1	10-11-159	True	False	False	False	False	False	False	unless made in writing and signed by an authorized officer of the Company	Under what condition is a waiver of any term valid?
+equi-r1	10-12-160	True	True	False	False	False	False	False	a waiver of future enforcement of that or any other provision	What does failure to enforce a provision constitute?
+equi-r2	1-0-0	False	False	False	False	False	False	False	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+equi-r2	1-1-1	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+equi-r2	1-2-2	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+equi-r2	1-3-3	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+equi-r2	1-4-4	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit?
+equi-r2	1-5-5	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit?
+equi-r2	1-6-6	True	True	True	False	False	False	False	5 years	What is the duration of the reinstatement period?
+equi-r2	1-7-7	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r2	1-8-8	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+equi-r2	1-9-9	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+equi-r2	1-10-10	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+equi-r2	2-0-11	False	False	False	False	False	False	False	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+equi-r2	2-1-12	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Cancellation' event?
+equi-r2	2-2-13	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Cancellation' event?
+equi-r2	2-3-14	True	True	True	False	False	False	False	written notice	What is the required manner for initiating a 'Cancellation' event?
+equi-r2	2-4-15	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit?
+equi-r2	2-5-16	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit?
+equi-r2	2-6-17	True	True	True	False	False	False	False	5 years	What is the duration of the reinstatement period?
+equi-r2	2-7-18	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r2	2-8-19	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+equi-r2	2-9-20	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+equi-r2	2-10-21	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+equi-r2	3-0-22	True	True	True	True	True	False	True	Lapse	What is the name of the event when a policy's coverage is terminated due to nonpayment of premiums after the grace period?
+equi-r2	3-1-23	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Lapse' event?
+equi-r2	3-2-24	True	True	True	False	False	False	True	nonpayment of premiums after the grace period	What is the cause of a 'Lapse' event?
+equi-r2	3-3-25	True	True	True	True	False	False	True	Reinstatement	What is the name of the event when a lapsed policy is restored to active status?
+equi-r2	3-4-26	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Reinstatement' event?
+equi-r2	3-5-27	True	True	True	False	False	False	False	Incontestability Period	What is the name of the event when the company may contest the validity of the policy?
+equi-r2	3-6-28	True	True	True	True	False	False	True	two-year	What is the duration of the 'Incontestability Period' event?
+equi-r2	3-7-29	True	True	True	True	False	False	True	Suicide Exclusion Period	What is the name of the event when the death benefit is limited due to suicide?
+equi-r2	3-8-30	True	True	True	True	False	False	True	two-year	What is the duration of the 'Suicide Exclusion Period' event?
+equi-r2	3-9-31	True	True	True	True	False	False	True	Grace Period	What is the name of the event when a policy remains in force after a premium due date during which the policy remains in force?
+equi-r2	3-10-32	True	True	True	False	False	False	True	31-day	What is the duration of the 'Grace Period' event?
+equi-r2	3-11-33	True	True	True	True	False	False	True	Policy Anniversary	What is the name of the event when the policy is issued?
+equi-r2	3-12-34	True	True	True	False	False	False	True	yearly	What is the frequency of the 'Policy Anniversary' event?
+equi-r2	3-13-35	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Policy Anniversary' event?
+equi-r2	4-0-36	True	True	True	True	False	False	True	Assignment	What is the name of the event when the Policy Owner assigns the Policy?
+equi-r2	4-1-37	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in an 'Assignment' event?
+equi-r2	4-2-38	True	False	False	False	False	False	False	this Policy or any rights under it	What is the object participant in an 'Assignment' event?
+equi-r2	4-3-39	True	True	True	False	False	False	False	written notice satisfactory to the Company	What is the required manner for initiating an 'Assignment' event?
+equi-r2	4-4-40	True	True	True	False	False	False	False	5 years	What is the duration of the reinstatement period?
+equi-r2	4-5-41	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r2	4-6-42	False	False	False	False	False	False	False	500000	What is the numeric value of the death benefit in the case of misstatement of age or sex?
+equi-r2	4-7-43	False	False	False	False	False	False	False	USD	What is the currency unit of the death benefit in the case of misstatement of age or sex?
+equi-r2	4-8-44	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'In Grace Period' state?
+equi-r2	4-9-45	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can be in the 'In Grace Period' state?
+equi-r2	4-10-46	True	True	True	False	False	False	True	Lapsed	What state does the policy enter if a premium is not paid by the end of the Grace Period?
+equi-r2	4-11-47	False	True	False	False	False	False	False	Policy Owner Rights	What is the name of the event when the Policy Owner exercises the right to change the Beneficiary?
+equi-r2	4-12-48	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Policy Owner Rights' event?
+equi-r2	4-13-49	True	True	False	False	False	False	False	changing the Beneficiary, assigning the Policy, electing optional forms of benefits, and requesting policy information	What are the object participants in a 'Policy Owner Rights' event?
+equi-r2	4-14-50	False	False	False	False	False	False	False	Modifications	What is the name of the event when the Policy is modified by the Company?
+equi-r2	4-15-51	True	True	False	False	False	False	False	an executive officer of the Company	Who is the agent participant in a 'Modifications' event?
+equi-r2	4-16-52	True	True	False	False	False	False	False	approved in writing	What is the required manner for initiating a 'Modifications' event?
+equi-r2	4-17-53	False	False	False	False	False	False	False	Misstatement of Age or Sex	What is the name of the event when the age or sex of the Insured is misstated?
+equi-r2	4-18-54	True	True	False	False	False	False	False	the age or sex of the Insured	What is the object participant in a 'Misstatement of Age or Sex' event?
+equi-r2	4-19-55	True	True	False	False	False	False	False	the amount the premium paid would have purchased at the correct age and sex	What is the effect on the death benefit in a 'Misstatement of Age or Sex' event?
+equi-r2	4-20-56	False	False	False	False	False	False	False	Misstatement of Age or Sex	What is the name of the event when the Policy is void ab initio due to the Insured being outside of an insurable age range?
+equi-r2	4-21-57	True	True	False	False	False	False	False	all premiums shall be refunded	What is the effect on premiums in a 'Misstatement of Age or Sex' event when the Insured is found to be outside of an insurable age range?
+equi-r2	5-0-58	True	True	True	True	False	False	True	Grace Period	What is the name of the event when a policy's premium payment is delayed beyond the due date?
+equi-r2	5-1-59	True	True	True	True	False	False	True	31 days	What is the duration of the grace period for premium payments after the first premium?
+equi-r2	5-2-60	True	True	True	True	False	False	True	31 days	What is the maximum duration a policy can remain in the Grace Period state?
+equi-r2	5-3-61	False	False	False	False	False	False	False	a missed premium payment	What event causes a transition from the 'Active' state to the 'Grace Period' state?
+equi-r2	5-4-62	False	False	False	False	False	False	False	Lapse for Nonpayment	What is the name of the event when a policy lapses due to nonpayment of premium?
+equi-r2	5-5-63	True	True	True	False	False	False	False	five years	What is the duration of the reinstatement period for a lapsed policy?
+equi-r2	5-6-64	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r2	5-7-65	True	True	True	True	False	False	True	Reinstatement	What is the name of the event when a lapsed policy is restored to active status?
+equi-r2	5-8-66	True	True	False	False	False	False	False	1) written request for reinstatement is received, 2) evidence of insurability is submitted and accepted, and 3) all overdue premiums are paid with interest at the rate specified by the Company at the time of reinstatement	What are the required conditions for reinstating a lapsed policy?
+equi-r2	5-9-67	True	True	False	False	False	False	False	written request for reinstatement is received	What is the required manner for initiating a 'Reinstatement' event?
+equi-r2	5-10-68	True	True	False	False	False	False	False	evidence of insurability is submitted and accepted	What is the required manner for providing evidence of insurability in a 'Reinstatement' event?
+equi-r2	5-11-69	True	True	False	False	False	False	False	all overdue premiums are paid with interest at the rate specified by the Company at the time of reinstatement	What is the required manner for paying overdue premiums in a 'Reinstatement' event?
+equi-r2	5-12-70	False	False	False	False	False	False	False	Lapse for Nonpayment	What is the name of the event when a policy is terminated due to nonpayment of premium?
+equi-r2	5-13-71	True	True	True	False	False	False	True	Lapsed	What is the state of a policy after it has lapsed due to nonpayment of premium?
+equi-r2	5-14-72	True	True	True	True	False	False	True	Grace Period	What is the state of a policy during the grace period after a premium payment is missed?
+equi-r2	5-15-73	True	True	True	False	False	False	True	Active	What is the state of a policy after it has been successfully reinstated?
+equi-r2	5-16-74	False	False	False	False	False	False	False	Cancellation	What is the name of the event when a policy's coverage is terminated at the owner's request?
+equi-r2	5-17-75	True	True	True	True	False	False	True	Reinstatement	What is the name of the event when a policy's coverage is restored after lapsing?
+equi-r2	6-0-76	True	True	True	True	False	False	True	Death Benefit	What is the name of the event when the death benefit is paid to the designated Beneficiary?
+equi-r2	6-1-77	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Death Benefit' event?
+equi-r2	6-2-78	True	True	True	False	False	False	False	the designated Beneficiary	What is the object participant in a 'Death Benefit' event?
+equi-r2	6-3-79	True	True	True	False	False	False	False	the Insured dies while this Policy is in force and before the Expiry Date	What is the condition for the 'Death Benefit' event to occur?
+equi-r2	6-4-80	True	True	True	False	False	False	True	the Face Amount shown in the Policy Specifications	What is the numeric value of the death benefit?
+equi-r2	6-5-81	True	True	True	False	False	False	True	any unpaid premiums or indebtedness	What is the deduction applied to the death benefit?
+equi-r2	6-6-82	False	False	False	False	False	False	False	Proof of Death	What is the name of the event when proof of death is required?
+equi-r2	6-7-83	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Proof of Death' event?
+equi-r2	6-8-84	True	True	True	False	False	False	True	the Insured’s death	What is the object participant in a 'Proof of Death' event?
+equi-r2	6-9-85	True	True	False	False	False	False	False	a certified death certificate and any additional documentation the Company reasonably requires	What documentation is required for the 'Proof of Death' event?
+equi-r2	6-10-86	False	False	False	False	False	False	False	Payment of Proceeds	What is the name of the event when death benefit proceeds are paid?
+equi-r2	6-11-87	True	True	True	True	False	True	True	the Company	Who is the agent participant in a 'Payment of Proceeds' event?
+equi-r2	6-12-88	True	True	True	True	False	False	True	the death benefit proceeds	What is the object participant in a 'Payment of Proceeds' event?
+equi-r2	6-13-89	True	True	True	False	False	False	True	a lump sum	What is the default payment method for death benefit proceeds?
+equi-r2	6-14-90	True	False	False	False	False	False	False	an alternative payment option is elected by the Policy Owner during the Insured's lifetime or by the Beneficiary after the Insured’s death	What is the condition for an alternative payment option in 'Payment of Proceeds'?
+equi-r2	6-15-91	False	False	False	False	False	False	False	Interest on Death Benefit	What is the name of the event when interest accrues on the death benefit?
+equi-r2	6-16-92	True	True	True	False	False	False	False	a rate not less than required by applicable state law	What is the numeric value of the interest rate for the 'Interest on Death Benefit' event?
+equi-r2	6-17-93	True	False	False	False	False	False	False	from the date of death to the date of payment	What is the time interval for interest accrual in the 'Interest on Death Benefit' event?
+equi-r2	6-18-94	False	False	False	False	False	False	False	Contingent Beneficiaries and Simultaneous Death	What is the name of the event when contingent beneficiaries are considered?
+equi-r2	6-19-95	True	True	True	False	False	False	False	no designated Beneficiary survives the Insured	What is the condition for proceeds to be paid to the Contingent Beneficiary?
+equi-r2	6-20-96	True	True	True	False	False	False	False	no Contingent Beneficiary survives	What is the condition for proceeds to be paid to the Policy Owner’s estate?
+equi-r2	6-21-97	True	False	False	False	False	False	False	the Company shall assume the Beneficiary predeceased the Insured unless otherwise governed by state law	What is the assumption made in the event of simultaneous death?
+equi-r2	7-0-98	False	False	False	False	False	False	False	Designation of Beneficiary	What is the name of the event when a policy owner designates a beneficiary?
+equi-r2	7-1-99	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Designation of Beneficiary' event?
+equi-r2	7-2-100	True	True	True	True	False	False	True	the Beneficiary	What is the object participant in a 'Designation of Beneficiary' event?
+equi-r2	7-3-101	True	False	False	False	False	False	False	in writing and filed with the Company	What is the required manner for initiating a 'Designation of Beneficiary' event?
+equi-r2	7-4-102	False	True	False	False	False	False	False	Change of Beneficiary	What is the name of the event when a policy owner changes a beneficiary?
+equi-r2	7-5-103	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Change of Beneficiary' event?
+equi-r2	7-6-104	True	True	True	True	False	False	True	the Beneficiary	What is the object participant in a 'Change of Beneficiary' event?
+equi-r2	7-7-105	True	True	False	False	False	False	False	written request satisfactory to the Company	What is the required manner for initiating a 'Change of Beneficiary' event?
+equi-r2	7-8-106	True	True	True	False	False	False	False	Irrevocable Beneficiary	What is the name of the event when a beneficiary is designated as irrevocable?
+equi-r2	7-9-107	True	False	False	False	False	False	False	the Policy Owner may not exercise certain rights under the Policy—including changing the Beneficiary or assigning the Policy—without the written consent of the irrevocable Beneficiary	What is the effect of designating an irrevocable beneficiary on the policy owner's rights?
+equi-r2	7-10-108	False	False	False	False	False	False	False	Simultaneous Death and Disclaimer	What is the name of the event when the insured and beneficiary die under circumstances making the order of death uncertain?
+equi-r2	7-11-109	True	True	False	False	False	False	False	the Beneficiary shall be presumed to have predeceased the Insured	What is the presumption regarding the beneficiary's death in a 'Simultaneous Death and Disclaimer' event?
+equi-r2	7-12-110	False	False	False	False	False	False	False	Facility of Payment	What is the name of the event when no beneficiary survives the insured or cannot be located within 90 days?
+equi-r2	7-13-111	True	True	True	False	False	False	False	90 days	What is the duration of the period within which a beneficiary must be located for payment?
+equi-r2	7-14-112	False	False	False	False	False	False	False	the Insured’s estate or any person deemed by the Company to be equitably entitled	What is the object participant in a 'Facility of Payment' event?
+equi-r2	7-15-113	True	True	False	False	False	False	False	Such payment shall discharge the Company’s liability to the extent of the amount paid	What is the effect of payment under a 'Facility of Payment' event?
+equi-r2	8-0-114	True	True	True	False	False	False	False	Incontestability	What is the name of the event when a policy becomes incontestable after the initial two-year period?
+equi-r2	8-1-115	True	True	True	False	False	False	False	two (2) years	What is the duration of the initial contestability period for a policy?
+equi-r2	8-2-116	True	True	True	False	False	False	True	the Issue Date	What event triggers the start of the initial contestability period?
+equi-r2	8-3-117	True	True	True	False	False	False	True	nonpayment of premiums	What is the condition under which the company may rescind the policy during the contestability period?
+equi-r2	8-4-118	True	True	True	False	False	False	False	material misrepresentation in the application	What is the condition under which the company may deny a claim during the contestability period?
+equi-r2	8-5-119	True	True	True	False	False	False	False	even in the event of misstatement, unless such misstatement constitutes fraud as defined by applicable state law	What is the condition under which the company may not contest the validity of the policy after the contestability period expires?
+equi-r2	8-6-120	False	False	False	False	False	False	False	Contestability After Reinstatement	What is the name of the event when a policy is reinstated and a new contestability period begins?
+equi-r2	8-7-121	True	True	True	False	False	False	False	two (2) years	What is the duration of the contestability period that applies after a policy is reinstated?
+equi-r2	8-8-122	True	True	True	False	False	False	False	only with respect to statements made in the reinstatement application	What is the condition under which the new contestability period after reinstatement applies?
+equi-r2	8-9-123	True	True	True	True	False	False	True	Suicide Exclusion	What is the name of the event when the insured dies by suicide within two years of the issue date?
+equi-r2	8-10-124	True	True	True	False	False	False	False	two (2) years	What is the duration of the suicide exclusion period from the Issue Date?
+equi-r2	8-11-125	True	False	False	False	False	False	False	if the Insured dies by suicide, while sane or insane, within two (2) years from the Issue Date (or from the date of reinstatement, if applicable)	What is the condition under which the company's liability is limited to total premiums paid without interest?
+equi-r2	8-12-126	True	True	False	False	False	False	False	the total premiums paid, without interest	What is the amount payable if the insured dies by suicide within the exclusion period?
+equi-r2	8-13-127	True	True	True	False	False	False	False	two (2) years	What is the duration of the suicide exclusion period from the date of reinstatement, if applicable?
+equi-r2	8-14-128	True	True	True	False	False	False	False	the full death benefit	What is the amount payable after the suicide exclusion period expires?
+equi-r2	9-0-129	True	True	True	False	False	False	False	five (5) years	What is the duration of the reinstatement period for a lapsed policy?
+equi-r2	9-1-130	True	True	True	False	False	False	False	the date of lapse	What event marks the beginning of the reinstatement period interval?
+equi-r2	9-2-131	True	True	True	True	False	False	True	Reinstatement	What is the name of the event when a lapsed policy is restored to active status?
+equi-r2	9-3-132	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Reinstatement' event?
+equi-r2	9-4-133	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Reinstatement' event?
+equi-r2	9-5-134	True	True	True	True	False	False	True	written application for reinstatement	What is the required manner for initiating a 'Reinstatement' event?
+equi-r2	9-6-135	True	True	False	False	False	False	False	satisfactory evidence of the Insured’s insurability	What is the required evidence for a 'Reinstatement' event?
+equi-r2	9-7-136	True	True	False	False	False	False	False	all overdue premiums are paid with interest at a rate determined by the Company, compounded annually	What is the required payment for a 'Reinstatement' event?
+equi-r2	9-8-137	True	True	True	True	False	False	True	two-year	What is the new contestability period duration after reinstatement?
+equi-r2	9-9-138	True	True	True	False	False	False	True	the date of reinstatement	What event marks the beginning of the new contestability period after reinstatement?
+equi-r2	9-10-139	False	False	False	False	False	False	False	applies anew from the date of reinstatement	What is the new suicide exclusion period after reinstatement?
+equi-r2	9-11-140	True	True	False	False	False	False	False	the period in which the Policy was lapsed	What is the maximum duration a policy can be in the 'Lapsed' state?
+equi-r2	9-12-141	True	True	True	True	False	False	True	reinstatement	What event causes a transition from the 'Lapsed' state to the 'Reinstated' state?
+equi-r2	9-13-142	True	True	True	False	False	False	False	Conversion	What is the name of the event when a policy is converted to a permanent life insurance policy?
+equi-r2	9-14-143	True	True	True	True	False	True	True	the Policy Owner	Who is the agent participant in a 'Conversion' event?
+equi-r2	9-15-144	True	True	True	True	False	True	True	the Policy	What is the object participant in a 'Conversion' event?
+equi-r2	9-16-145	True	False	True	False	False	False	False	request is made during the conversion period specified in the Policy Specifications	What is the required condition for initiating a 'Conversion' event?
+equi-r2	9-17-146	True	True	True	False	False	False	False	the maximum conversion age established by the Company at the time of request	What is the maximum age for a 'Conversion' event?
+equi-r2	9-18-147	True	False	True	False	False	False	False	premiums for the new policy are paid in accordance with the terms of the selected product	What is the required payment for a 'Conversion' event?
+equi-r2	10-0-148	True	False	False	False	False	False	False	the laws of the State of New York	What is the governing law for this Policy?
+equi-r2	10-1-149	True	True	False	False	False	False	False	a court of competent jurisdiction located in the State of New York	Where shall disputes arising under this Policy be resolved?
+equi-r2	10-2-150	True	True	False	False	False	False	False	its Administrative Office as shown in the Policy Specifications	What is the address for sending notices to the Company?
+equi-r2	10-3-151	True	True	True	False	False	False	True	the last known address of the Policy Owner as reflected in its records	What address will the Company use for sending notices?
+equi-r2	10-4-152	True	True	True	True	False	True	True	the Policy Owner	Who is responsible for notifying the Company of an address change?
+equi-r2	10-5-153	True	True	False	False	False	False	False	coverage, premium payment status, or other relevant information	What types of information may the Company provide in periodic statements?
+equi-r2	10-6-154	True	True	False	False	False	False	False	unless accompanied by a properly authorized amendment or rider	Under what condition do periodic statements modify the Policy terms?
+equi-r2	10-7-155	True	True	False	False	False	False	False	underwriting, claims, and administrative purposes	What is the purpose for which the Company uses personal information collected under this Policy?
+equi-r2	10-8-156	True	True	True	False	False	False	False	applicable privacy laws and regulations	What law governs the confidentiality of personal information under this Policy?
+equi-r2	10-9-157	True	True	False	False	False	False	False	the remaining provisions shall remain in full force and effect to the extent permitted by law	What happens if a provision of this Policy is held invalid or unenforceable?
+equi-r2	10-10-158	True	True	True	True	False	True	True	this Policy	What constitutes the complete agreement between the parties?
+equi-r2	10-11-159	True	False	False	False	False	False	False	unless made in writing and signed by an authorized officer of the Company	Under what condition is a waiver of any term valid?
+equi-r2	10-12-160	True	True	False	False	False	False	False	a waiver of future enforcement of that or any other provision	What does failure to enforce a provision constitute?

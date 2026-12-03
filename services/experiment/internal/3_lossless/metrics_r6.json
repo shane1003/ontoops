@@ -1,0 +1,6656 @@
+{
+ "IPB-r0": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 753,
+   "right": 753,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 3206,
+   "right": 3206,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 753,
+   "right": 753,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 17"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 10059,
+   "right": 10059,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 10059,
+   "right": 10059,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    8370,
+    136,
+    1553
+   ],
+   "right": [
+    8370,
+    136,
+    1553
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 212,
+   "right": 212,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 136,
+   "right": 136,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 129, 하위 CQ 수 212"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 212,
+   "right": 212,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 3359,
+   "right": 3359,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 3282,
+   "right": 3282,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 3418,
+   "right": 3418,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 3282,
+   "right": 3282,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 6000,
+   "right": 6000,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 753,
+   "right": 753,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 10, 둘 다 없음 0, unmapped 구간 1048"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 6000,
+   "right": 6000,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    5832,
+    168
+   ],
+   "right": [
+    5832,
+    168
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 5832,
+   "right": 5832,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 5832,
+   "right": 5832,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 4111,
+   "right": 4111,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 5832,
+   "right": 5832,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 1721"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 3253,
+   "right": 3253,
+   "ok": true,
+   "kind": "cross",
+   "note": "판정 실패로 빈 행이 된 CQ 2"
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 3197,
+   "right": 3197,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 702,
+   "right": 702,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 702,
+   "right": 702,
+   "ok": true,
+   "kind": "cross",
+   "note": "단어 추출 실패로 어휘에서 빠진 문단 5"
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 4111,
+   "right": 4111,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 4111,
+   "right": 4111,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    3476,
+    225,
+    410
+   ],
+   "right": [
+    3476,
+    225,
+    410
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 4061,
+   "right": 4061,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 4061,
+   "right": 4061,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 4111개가 이름 통일 후 4061개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    4664,
+    383
+   ],
+   "right": [
+    4664,
+    383
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 3080,
+   "right": 3080,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 4664,
+   "right": 4664,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    1801,
+    359,
+    2504
+   ],
+   "right": [
+    1801,
+    359,
+    2504
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 2160,
+   "right": 2160,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 4061,
+   "right": 4061,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 219개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    2160,
+    502,
+    4275
+   ],
+   "right": [
+    2160,
+    502,
+    4275
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 2160,
+   "right": 2160,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 502,
+   "right": 502,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 4275,
+   "right": 4275,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    2160,
+    502,
+    4275
+   ],
+   "right": [
+    2160,
+    502,
+    4275
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "cq-generate": {
+     "failed": 1,
+     "units": 753
+    },
+    "triple-map": {
+     "failed": 3,
+     "units": 753
+    },
+    "concept-support": {
+     "failed": 2,
+     "units": 3253
+    },
+    "concept-lexicon": {
+     "failed": 5,
+     "units": 702
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "IPB-r1": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 730,
+   "right": 730,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 3193,
+   "right": 3193,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 730,
+   "right": 730,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 15"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 9980,
+   "right": 9980,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 9980,
+   "right": 9980,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    8308,
+    128,
+    1544
+   ],
+   "right": [
+    8308,
+    128,
+    1544
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 196,
+   "right": 196,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 128,
+   "right": 128,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 121, 하위 CQ 수 196"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 196,
+   "right": 196,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 3330,
+   "right": 3330,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 3261,
+   "right": 3261,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 3389,
+   "right": 3389,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 3261,
+   "right": 3261,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 6001,
+   "right": 6001,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 730,
+   "right": 730,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 8, 둘 다 없음 0, unmapped 구간 1030"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 6001,
+   "right": 6001,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    5829,
+    172
+   ],
+   "right": [
+    5829,
+    172
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 5829,
+   "right": 5829,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 5829,
+   "right": 5829,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 4108,
+   "right": 4108,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 5829,
+   "right": 5829,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 1721"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 3232,
+   "right": 3232,
+   "ok": true,
+   "kind": "cross",
+   "note": "판정 실패로 빈 행이 된 CQ 1"
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 3166,
+   "right": 3166,
+   "ok": true,
+   "kind": "cross",
+   "note": "판정 실패로 빈 행이 된 CQ 1"
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 680,
+   "right": 680,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 680,
+   "right": 680,
+   "ok": true,
+   "kind": "cross",
+   "note": "단어 추출 실패로 어휘에서 빠진 문단 5"
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 4108,
+   "right": 4108,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 4108,
+   "right": 4108,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    3471,
+    222,
+    415
+   ],
+   "right": [
+    3471,
+    222,
+    415
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 4057,
+   "right": 4057,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 4057,
+   "right": 4057,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 4108개가 이름 통일 후 4057개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    4676,
+    385
+   ],
+   "right": [
+    4676,
+    385
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 3095,
+   "right": 3095,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 4676,
+   "right": 4676,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    1804,
+    366,
+    2506
+   ],
+   "right": [
+    1804,
+    366,
+    2506
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 2170,
+   "right": 2170,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 4057,
+   "right": 4057,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 215개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    2170,
+    502,
+    4267
+   ],
+   "right": [
+    2170,
+    502,
+    4267
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 2170,
+   "right": 2170,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 502,
+   "right": 502,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 4267,
+   "right": 4267,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    2170,
+    502,
+    4267
+   ],
+   "right": [
+    2170,
+    502,
+    4267
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "cq-generate": {
+     "failed": 1,
+     "units": 730
+    },
+    "triple-map": {
+     "failed": 3,
+     "units": 730
+    },
+    "concept-support": {
+     "failed": 1,
+     "units": 3232
+    },
+    "concept-lexicon": {
+     "failed": 5,
+     "units": 680
+    },
+    "concept-verify": {
+     "failed": 1,
+     "units": 3166
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "IPB-r2": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 767,
+   "right": 767,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 3244,
+   "right": 3244,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 767,
+   "right": 767,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 20"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 10163,
+   "right": 10163,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 10163,
+   "right": 10163,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    8469,
+    134,
+    1560
+   ],
+   "right": [
+    8469,
+    134,
+    1560
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 208,
+   "right": 208,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 134,
+   "right": 134,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 128, 하위 CQ 수 208"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 208,
+   "right": 208,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 3393,
+   "right": 3393,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 3318,
+   "right": 3318,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 3452,
+   "right": 3452,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 3318,
+   "right": 3318,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 6033,
+   "right": 6033,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 767,
+   "right": 767,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 13, 둘 다 없음 0, unmapped 구간 1057"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 6033,
+   "right": 6033,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    5854,
+    179
+   ],
+   "right": [
+    5854,
+    179
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 5854,
+   "right": 5854,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 5854,
+   "right": 5854,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 4159,
+   "right": 4159,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 5854,
+   "right": 5854,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 1695"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 3289,
+   "right": 3289,
+   "ok": true,
+   "kind": "cross",
+   "note": "판정 실패로 빈 행이 된 CQ 2"
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 3237,
+   "right": 3237,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 716,
+   "right": 716,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 716,
+   "right": 716,
+   "ok": true,
+   "kind": "cross",
+   "note": "단어 추출 실패로 어휘에서 빠진 문단 8"
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 4159,
+   "right": 4159,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 4159,
+   "right": 4159,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    3530,
+    224,
+    405
+   ],
+   "right": [
+    3530,
+    224,
+    405
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 4103,
+   "right": 4103,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 4103,
+   "right": 4103,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 4159개가 이름 통일 후 4103개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    4713,
+    386
+   ],
+   "right": [
+    4713,
+    386
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 3182,
+   "right": 3182,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 4713,
+   "right": 4713,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    1801,
+    365,
+    2547
+   ],
+   "right": [
+    1801,
+    365,
+    2547
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 2166,
+   "right": 2166,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 4103,
+   "right": 4103,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 217개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    2166,
+    500,
+    4312
+   ],
+   "right": [
+    2166,
+    500,
+    4312
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 2166,
+   "right": 2166,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 500,
+   "right": 500,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 4312,
+   "right": 4312,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    2166,
+    500,
+    4312
+   ],
+   "right": [
+    2166,
+    500,
+    4312
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "triple-map": {
+     "failed": 3,
+     "units": 767
+    },
+    "concept-support": {
+     "failed": 2,
+     "units": 3289
+    },
+    "concept-lexicon": {
+     "failed": 8,
+     "units": 716
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "ADRP-r0": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 333,
+   "right": 333,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 1557,
+   "right": 1557,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 333,
+   "right": 333,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 7"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 4859,
+   "right": 4859,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 4859,
+   "right": 4859,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    4071,
+    62,
+    726
+   ],
+   "right": [
+    4071,
+    62,
+    726
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 93,
+   "right": 93,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 62,
+   "right": 62,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 58, 하위 CQ 수 93"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 93,
+   "right": 93,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 1621,
+   "right": 1621,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 1588,
+   "right": 1588,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 1650,
+   "right": 1650,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 1588,
+   "right": 1588,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 2803,
+   "right": 2803,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 333,
+   "right": 333,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 6, 둘 다 없음 0, unmapped 구간 441"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 2803,
+   "right": 2803,
+   "ok": true,
+   "kind": "cross",
+   "note": "검토 실패로 최종 트리플에서 빠진 초안 1"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    2722,
+    80
+   ],
+   "right": [
+    2722,
+    80
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 2722,
+   "right": 2722,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 2722,
+   "right": 2722,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 1880,
+   "right": 1880,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 2722,
+   "right": 2722,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 842"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 1579,
+   "right": 1579,
+   "ok": true,
+   "kind": "cross",
+   "note": "판정 실패로 빈 행이 된 CQ 1"
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 1550,
+   "right": 1550,
+   "ok": true,
+   "kind": "cross",
+   "note": "판정 실패로 빈 행이 된 CQ 1"
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 311,
+   "right": 311,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 311,
+   "right": 311,
+   "ok": true,
+   "kind": "cross",
+   "note": "단어 추출 실패로 어휘에서 빠진 문단 16"
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 1880,
+   "right": 1880,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 1880,
+   "right": 1880,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    1759,
+    78,
+    43
+   ],
+   "right": [
+    1759,
+    78,
+    43
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 1855,
+   "right": 1855,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 1855,
+   "right": 1855,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 1880개가 이름 통일 후 1855개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    2035,
+    272
+   ],
+   "right": [
+    2035,
+    272
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 1472,
+   "right": 1472,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 2035,
+   "right": 2035,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    821,
+    109,
+    1105
+   ],
+   "right": [
+    821,
+    109,
+    1105
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 930,
+   "right": 930,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 1855,
+   "right": 1855,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 95개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    930,
+    357,
+    1949
+   ],
+   "right": [
+    930,
+    357,
+    1949
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 930,
+   "right": 930,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 357,
+   "right": 357,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 1949,
+   "right": 1949,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    930,
+    357,
+    1949
+   ],
+   "right": [
+    930,
+    357,
+    1949
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "triple-map": {
+     "failed": 1,
+     "units": 333
+    },
+    "triple-review": {
+     "failed": 1,
+     "units": 2803
+    },
+    "concept-support": {
+     "failed": 1,
+     "units": 1579
+    },
+    "concept-lexicon": {
+     "failed": 16,
+     "units": 311
+    },
+    "concept-verify": {
+     "failed": 1,
+     "units": 1550
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "ADRP-r1": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 335,
+   "right": 335,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 1568,
+   "right": 1568,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 335,
+   "right": 335,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 8"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 4890,
+   "right": 4890,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 4890,
+   "right": 4890,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    4103,
+    60,
+    727
+   ],
+   "right": [
+    4103,
+    60,
+    727
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 91,
+   "right": 91,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 60,
+   "right": 60,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 56, 하위 CQ 수 91"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 91,
+   "right": 91,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 1632,
+   "right": 1632,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 1599,
+   "right": 1599,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 1659,
+   "right": 1659,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 1599,
+   "right": 1599,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 2799,
+   "right": 2799,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 335,
+   "right": 335,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 7, 둘 다 없음 0, unmapped 구간 443"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 2799,
+   "right": 2799,
+   "ok": true,
+   "kind": "cross",
+   "note": "검토 실패로 최종 트리플에서 빠진 초안 1"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    2705,
+    93
+   ],
+   "right": [
+    2705,
+    93
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 2705,
+   "right": 2705,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 2705,
+   "right": 2705,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 1895,
+   "right": 1895,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 2705,
+   "right": 2705,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 810"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 1590,
+   "right": 1590,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 1566,
+   "right": 1566,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 314,
+   "right": 314,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 314,
+   "right": 314,
+   "ok": true,
+   "kind": "cross",
+   "note": "단어 추출 실패로 어휘에서 빠진 문단 21"
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 1895,
+   "right": 1895,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 1895,
+   "right": 1895,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    1769,
+    81,
+    45
+   ],
+   "right": [
+    1769,
+    81,
+    45
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 1873,
+   "right": 1873,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 1873,
+   "right": 1873,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 1895개가 이름 통일 후 1873개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    2051,
+    282
+   ],
+   "right": [
+    2051,
+    282
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 1441,
+   "right": 1441,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 2051,
+   "right": 2051,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    816,
+    107,
+    1128
+   ],
+   "right": [
+    816,
+    107,
+    1128
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 923,
+   "right": 923,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 1873,
+   "right": 1873,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 98개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    923,
+    364,
+    1964
+   ],
+   "right": [
+    923,
+    364,
+    1964
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 923,
+   "right": 923,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 364,
+   "right": 364,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 1964,
+   "right": 1964,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    923,
+    364,
+    1964
+   ],
+   "right": [
+    923,
+    364,
+    1964
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "triple-map": {
+     "failed": 1,
+     "units": 335
+    },
+    "triple-review": {
+     "failed": 1,
+     "units": 2799
+    },
+    "concept-lexicon": {
+     "failed": 21,
+     "units": 314
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "ADRP-r2": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 333,
+   "right": 333,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 1563,
+   "right": 1563,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 333,
+   "right": 333,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 7"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 4874,
+   "right": 4874,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 4874,
+   "right": 4874,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    4087,
+    60,
+    727
+   ],
+   "right": [
+    4087,
+    60,
+    727
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 91,
+   "right": 91,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 60,
+   "right": 60,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 57, 하위 CQ 수 91"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 91,
+   "right": 91,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 1626,
+   "right": 1626,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 1594,
+   "right": 1594,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 1654,
+   "right": 1654,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 1594,
+   "right": 1594,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 2812,
+   "right": 2812,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 333,
+   "right": 333,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 6, 둘 다 없음 0, unmapped 구간 444"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 2812,
+   "right": 2812,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    2729,
+    83
+   ],
+   "right": [
+    2729,
+    83
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 2729,
+   "right": 2729,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 2729,
+   "right": 2729,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 1887,
+   "right": 1887,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 2729,
+   "right": 2729,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 842"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 1594,
+   "right": 1594,
+   "ok": true,
+   "kind": "cross",
+   "note": "판정 실패로 빈 행이 된 CQ 1"
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 1564,
+   "right": 1564,
+   "ok": true,
+   "kind": "cross",
+   "note": "판정 실패로 빈 행이 된 CQ 1"
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 313,
+   "right": 313,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 313,
+   "right": 313,
+   "ok": true,
+   "kind": "cross",
+   "note": "단어 추출 실패로 어휘에서 빠진 문단 17"
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 1887,
+   "right": 1887,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 1887,
+   "right": 1887,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    1757,
+    85,
+    45
+   ],
+   "right": [
+    1757,
+    85,
+    45
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 1862,
+   "right": 1862,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 1862,
+   "right": 1862,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 1887개가 이름 통일 후 1862개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    2042,
+    274
+   ],
+   "right": [
+    2042,
+    274
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 1423,
+   "right": 1423,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 2042,
+   "right": 2042,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    817,
+    107,
+    1118
+   ],
+   "right": [
+    817,
+    107,
+    1118
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 924,
+   "right": 924,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 1862,
+   "right": 1862,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 98개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    924,
+    361,
+    1954
+   ],
+   "right": [
+    924,
+    361,
+    1954
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 924,
+   "right": 924,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 361,
+   "right": 361,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 1954,
+   "right": 1954,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    924,
+    361,
+    1954
+   ],
+   "right": [
+    924,
+    361,
+    1954
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "concept-support": {
+     "failed": 1,
+     "units": 1594
+    },
+    "concept-lexicon": {
+     "failed": 17,
+     "units": 313
+    },
+    "concept-verify": {
+     "failed": 1,
+     "units": 1564
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "ADP-r0": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 457,
+   "right": 457,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 2233,
+   "right": 2233,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 457,
+   "right": 457,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 2"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 7035,
+   "right": 7035,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 7035,
+   "right": 7035,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    5998,
+    97,
+    940
+   ],
+   "right": [
+    5998,
+    97,
+    940
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 158,
+   "right": 158,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 97,
+   "right": 97,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 96, 하위 CQ 수 158"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 158,
+   "right": 158,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 2350,
+   "right": 2350,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 2294,
+   "right": 2294,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 2391,
+   "right": 2391,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 2294,
+   "right": 2294,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 3617,
+   "right": 3617,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 457,
+   "right": 457,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 3, 둘 다 없음 0, unmapped 구간 598"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 3617,
+   "right": 3617,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    3498,
+    119
+   ],
+   "right": [
+    3498,
+    119
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 3498,
+   "right": 3498,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 3498,
+   "right": 3498,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 2413,
+   "right": 2413,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 3498,
+   "right": 3498,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 1085"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 2284,
+   "right": 2284,
+   "ok": true,
+   "kind": "cross",
+   "note": "판정 실패로 빈 행이 된 CQ 1"
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 2236,
+   "right": 2236,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 434,
+   "right": 434,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 434,
+   "right": 434,
+   "ok": true,
+   "kind": "cross",
+   "note": "단어 추출 실패로 어휘에서 빠진 문단 9"
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 2413,
+   "right": 2413,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 2413,
+   "right": 2413,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    2273,
+    68,
+    72
+   ],
+   "right": [
+    2273,
+    68,
+    72
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 2383,
+   "right": 2383,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 2383,
+   "right": 2383,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 2413개가 이름 통일 후 2383개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    2748,
+    340
+   ],
+   "right": [
+    2748,
+    340
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 1967,
+   "right": 1967,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 2748,
+   "right": 2748,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    1162,
+    132,
+    1454
+   ],
+   "right": [
+    1162,
+    132,
+    1454
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 1294,
+   "right": 1294,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 2383,
+   "right": 2383,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 165개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    1294,
+    447,
+    2535
+   ],
+   "right": [
+    1294,
+    447,
+    2535
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 1294,
+   "right": 1294,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 447,
+   "right": 447,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 2535,
+   "right": 2535,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    1294,
+    447,
+    2535
+   ],
+   "right": [
+    1294,
+    447,
+    2535
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "triple-map": {
+     "failed": 2,
+     "units": 457
+    },
+    "concept-support": {
+     "failed": 1,
+     "units": 2284
+    },
+    "concept-lexicon": {
+     "failed": 9,
+     "units": 434
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "ADP-r1": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 457,
+   "right": 457,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 2240,
+   "right": 2240,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 457,
+   "right": 457,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 2"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 7046,
+   "right": 7046,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 7046,
+   "right": 7046,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    6011,
+    95,
+    940
+   ],
+   "right": [
+    6011,
+    95,
+    940
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 154,
+   "right": 154,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 95,
+   "right": 95,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 94, 하위 CQ 수 154"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 154,
+   "right": 154,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 2353,
+   "right": 2353,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 2299,
+   "right": 2299,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 2394,
+   "right": 2394,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 2299,
+   "right": 2299,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 3639,
+   "right": 3639,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 457,
+   "right": 457,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 3, 둘 다 없음 0, unmapped 구간 599"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 3639,
+   "right": 3639,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    3516,
+    123
+   ],
+   "right": [
+    3516,
+    123
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 3516,
+   "right": 3516,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 3516,
+   "right": 3516,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 2415,
+   "right": 2415,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 3516,
+   "right": 3516,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 1101"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 2289,
+   "right": 2289,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 2241,
+   "right": 2241,
+   "ok": true,
+   "kind": "cross",
+   "note": "판정 실패로 빈 행이 된 CQ 1"
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 434,
+   "right": 434,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 434,
+   "right": 434,
+   "ok": true,
+   "kind": "cross",
+   "note": "단어 추출 실패로 어휘에서 빠진 문단 19"
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 2415,
+   "right": 2415,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 2415,
+   "right": 2415,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    2272,
+    70,
+    73
+   ],
+   "right": [
+    2272,
+    70,
+    73
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 2384,
+   "right": 2384,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 2384,
+   "right": 2384,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 2415개가 이름 통일 후 2384개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    2755,
+    339
+   ],
+   "right": [
+    2755,
+    339
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 1993,
+   "right": 1993,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 2755,
+   "right": 2755,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    1169,
+    128,
+    1458
+   ],
+   "right": [
+    1169,
+    128,
+    1458
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 1297,
+   "right": 1297,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 2384,
+   "right": 2384,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 162개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    1297,
+    446,
+    2534
+   ],
+   "right": [
+    1297,
+    446,
+    2534
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 1297,
+   "right": 1297,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 446,
+   "right": 446,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 2534,
+   "right": 2534,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    1297,
+    446,
+    2534
+   ],
+   "right": [
+    1297,
+    446,
+    2534
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "triple-map": {
+     "failed": 2,
+     "units": 457
+    },
+    "concept-lexicon": {
+     "failed": 19,
+     "units": 434
+    },
+    "concept-verify": {
+     "failed": 1,
+     "units": 2241
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "ADP-r2": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 457,
+   "right": 457,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 2219,
+   "right": 2219,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 457,
+   "right": 457,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 2"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 6991,
+   "right": 6991,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 6991,
+   "right": 6991,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    5965,
+    96,
+    930
+   ],
+   "right": [
+    5965,
+    96,
+    930
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 157,
+   "right": 157,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 96,
+   "right": 96,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 95, 하위 CQ 수 157"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 157,
+   "right": 157,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 2335,
+   "right": 2335,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 2280,
+   "right": 2280,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 2376,
+   "right": 2376,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 2280,
+   "right": 2280,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 3622,
+   "right": 3622,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 457,
+   "right": 457,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 3, 둘 다 없음 0, unmapped 구간 608"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 3622,
+   "right": 3622,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    3500,
+    122
+   ],
+   "right": [
+    3500,
+    122
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 3500,
+   "right": 3500,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 3500,
+   "right": 3500,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 2396,
+   "right": 2396,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 3500,
+   "right": 3500,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 1104"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 2270,
+   "right": 2270,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 2222,
+   "right": 2222,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 433,
+   "right": 433,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 433,
+   "right": 433,
+   "ok": true,
+   "kind": "cross",
+   "note": "단어 추출 실패로 어휘에서 빠진 문단 12"
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 2396,
+   "right": 2396,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 2396,
+   "right": 2396,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    2258,
+    67,
+    71
+   ],
+   "right": [
+    2258,
+    67,
+    71
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 2366,
+   "right": 2366,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 2366,
+   "right": 2366,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 2396개가 이름 통일 후 2366개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    2732,
+    341
+   ],
+   "right": [
+    2732,
+    341
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 1946,
+   "right": 1946,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 2732,
+   "right": 2732,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    1158,
+    129,
+    1445
+   ],
+   "right": [
+    1158,
+    129,
+    1445
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 1287,
+   "right": 1287,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 2366,
+   "right": 2366,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 159개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    1287,
+    447,
+    2519
+   ],
+   "right": [
+    1287,
+    447,
+    2519
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 1287,
+   "right": 1287,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 447,
+   "right": 447,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 2519,
+   "right": 2519,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    1287,
+    447,
+    2519
+   ],
+   "right": [
+    1287,
+    447,
+    2519
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "cq-generate": {
+     "failed": 1,
+     "units": 457
+    },
+    "triple-map": {
+     "failed": 2,
+     "units": 457
+    },
+    "concept-lexicon": {
+     "failed": 12,
+     "units": 433
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "sen-r0": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 71,
+   "right": 71,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 146,
+   "right": 146,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 71,
+   "right": 71,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 3"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 445,
+   "right": 445,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 445,
+   "right": 445,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    412,
+    3,
+    30
+   ],
+   "right": [
+    412,
+    3,
+    30
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 4,
+   "right": 4,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 3,
+   "right": 3,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 3, 하위 CQ 수 4"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 4,
+   "right": 4,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 148,
+   "right": 148,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 147,
+   "right": 147,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 150,
+   "right": 150,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 147,
+   "right": 147,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 122,
+   "right": 122,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 71,
+   "right": 71,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 7, 둘 다 없음 0, unmapped 구간 87"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 122,
+   "right": 122,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    111,
+    11
+   ],
+   "right": [
+    111,
+    11
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 111,
+   "right": 111,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 111,
+   "right": 111,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 85,
+   "right": 85,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 111,
+   "right": 111,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 26"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 134,
+   "right": 134,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 121,
+   "right": 121,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 55,
+   "right": 55,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 55,
+   "right": 55,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 85,
+   "right": 85,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 85,
+   "right": 85,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    59,
+    26,
+    0
+   ],
+   "right": [
+    59,
+    26,
+    0
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 83,
+   "right": 83,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 83,
+   "right": 83,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 85개가 이름 통일 후 83개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    122,
+    29
+   ],
+   "right": [
+    122,
+    29
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 12,
+   "right": 12,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 122,
+   "right": 122,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    40,
+    14,
+    68
+   ],
+   "right": [
+    40,
+    14,
+    68
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 54,
+   "right": 54,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 83,
+   "right": 83,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 1개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    54,
+    33,
+    80
+   ],
+   "right": [
+    54,
+    33,
+    80
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 54,
+   "right": 54,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 33,
+   "right": 33,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 80,
+   "right": 80,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    54,
+    33,
+    80
+   ],
+   "right": [
+    54,
+    33,
+    80
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "cq-generate": {
+     "failed": 1,
+     "units": 71
+    },
+    "triple-map": {
+     "failed": 1,
+     "units": 71
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "sen-r1": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 71,
+   "right": 71,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 146,
+   "right": 146,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 71,
+   "right": 71,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 3"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 445,
+   "right": 445,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 445,
+   "right": 445,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    412,
+    3,
+    30
+   ],
+   "right": [
+    412,
+    3,
+    30
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 4,
+   "right": 4,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 3,
+   "right": 3,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 3, 하위 CQ 수 4"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 4,
+   "right": 4,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 148,
+   "right": 148,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 147,
+   "right": 147,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 150,
+   "right": 150,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 147,
+   "right": 147,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 122,
+   "right": 122,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 71,
+   "right": 71,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 7, 둘 다 없음 0, unmapped 구간 86"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 122,
+   "right": 122,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    111,
+    11
+   ],
+   "right": [
+    111,
+    11
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 111,
+   "right": 111,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 111,
+   "right": 111,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 84,
+   "right": 84,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 111,
+   "right": 111,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 27"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 134,
+   "right": 134,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 119,
+   "right": 119,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 54,
+   "right": 54,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 54,
+   "right": 54,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 84,
+   "right": 84,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 84,
+   "right": 84,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    58,
+    26,
+    0
+   ],
+   "right": [
+    58,
+    26,
+    0
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 82,
+   "right": 82,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 82,
+   "right": 82,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 84개가 이름 통일 후 82개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    120,
+    29
+   ],
+   "right": [
+    120,
+    29
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 15,
+   "right": 15,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 120,
+   "right": 120,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    37,
+    14,
+    69
+   ],
+   "right": [
+    37,
+    14,
+    69
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 51,
+   "right": 51,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 82,
+   "right": 82,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 0개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    51,
+    34,
+    77
+   ],
+   "right": [
+    51,
+    34,
+    77
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 51,
+   "right": 51,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 34,
+   "right": 34,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 77,
+   "right": 77,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    51,
+    34,
+    77
+   ],
+   "right": [
+    51,
+    34,
+    77
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "cq-generate": {
+     "failed": 1,
+     "units": 71
+    },
+    "triple-map": {
+     "failed": 1,
+     "units": 71
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "sen-r2": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 71,
+   "right": 71,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 147,
+   "right": 147,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 71,
+   "right": 71,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 3"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 448,
+   "right": 448,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 448,
+   "right": 448,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    415,
+    3,
+    30
+   ],
+   "right": [
+    415,
+    3,
+    30
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 4,
+   "right": 4,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 3,
+   "right": 3,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 3, 하위 CQ 수 4"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 4,
+   "right": 4,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 149,
+   "right": 149,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 148,
+   "right": 148,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 151,
+   "right": 151,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 148,
+   "right": 148,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 122,
+   "right": 122,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 71,
+   "right": 71,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 7, 둘 다 없음 0, unmapped 구간 89"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 122,
+   "right": 122,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    111,
+    11
+   ],
+   "right": [
+    111,
+    11
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 111,
+   "right": 111,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 111,
+   "right": 111,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 85,
+   "right": 85,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 111,
+   "right": 111,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 26"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 135,
+   "right": 135,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 122,
+   "right": 122,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 55,
+   "right": 55,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 55,
+   "right": 55,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 85,
+   "right": 85,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 85,
+   "right": 85,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    59,
+    26,
+    0
+   ],
+   "right": [
+    59,
+    26,
+    0
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 83,
+   "right": 83,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 83,
+   "right": 83,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 85개가 이름 통일 후 83개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    122,
+    29
+   ],
+   "right": [
+    122,
+    29
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 14,
+   "right": 14,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 122,
+   "right": 122,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    40,
+    14,
+    68
+   ],
+   "right": [
+    40,
+    14,
+    68
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 54,
+   "right": 54,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 83,
+   "right": 83,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 1개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    54,
+    33,
+    80
+   ],
+   "right": [
+    54,
+    33,
+    80
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 54,
+   "right": 54,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 33,
+   "right": 33,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 80,
+   "right": 80,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    54,
+    33,
+    80
+   ],
+   "right": [
+    54,
+    33,
+    80
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "cq-generate": {
+     "failed": 1,
+     "units": 71
+    },
+    "triple-map": {
+     "failed": 1,
+     "units": 71
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "equi-r0": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 149,
+   "right": 149,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 0"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 447,
+   "right": 447,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 447,
+   "right": 447,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    421,
+    0,
+    26
+   ],
+   "right": [
+    421,
+    0,
+    26
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 0,
+   "right": 0,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 0,
+   "right": 0,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 0, 하위 CQ 수 0"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 0,
+   "right": 0,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 149,
+   "right": 149,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 149,
+   "right": 149,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 149,
+   "right": 149,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 149,
+   "right": 149,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 154,
+   "right": 154,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 2, 둘 다 없음 0, unmapped 구간 121"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 154,
+   "right": 154,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    138,
+    16
+   ],
+   "right": [
+    138,
+    16
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 138,
+   "right": 138,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 138,
+   "right": 138,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 104,
+   "right": 104,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 138,
+   "right": 138,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 34"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 146,
+   "right": 146,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 140,
+   "right": 140,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 52,
+   "right": 52,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 52,
+   "right": 52,
+   "ok": true,
+   "kind": "cross",
+   "note": "단어 추출 실패로 어휘에서 빠진 문단 1"
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 104,
+   "right": 104,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 104,
+   "right": 104,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    73,
+    25,
+    6
+   ],
+   "right": [
+    73,
+    25,
+    6
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 100,
+   "right": 100,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 100,
+   "right": 100,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 104개가 이름 통일 후 100개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    144,
+    35
+   ],
+   "right": [
+    144,
+    35
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 23,
+   "right": 23,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 144,
+   "right": 144,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    47,
+    11,
+    86
+   ],
+   "right": [
+    47,
+    11,
+    86
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 100,
+   "right": 100,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 2개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    58,
+    36,
+    97
+   ],
+   "right": [
+    58,
+    36,
+    97
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 36,
+   "right": 36,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 97,
+   "right": 97,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    58,
+    36,
+    97
+   ],
+   "right": [
+    58,
+    36,
+    97
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "concept-lexicon": {
+     "failed": 1,
+     "units": 52
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "equi-r1": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 150,
+   "right": 150,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 0"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 450,
+   "right": 450,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 450,
+   "right": 450,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    424,
+    0,
+    26
+   ],
+   "right": [
+    424,
+    0,
+    26
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 0,
+   "right": 0,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 0,
+   "right": 0,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 0, 하위 CQ 수 0"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 0,
+   "right": 0,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = check_ill_posed 검사 수 − check_ill_posed reject",
+   "left": 150,
+   "right": 150,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_composite_answer 검사 수 − check_composite_answer reject",
+   "left": 150,
+   "right": 150,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = 전체 초안",
+   "left": 150,
+   "right": 150,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 150,
+   "right": 150,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 155,
+   "right": 155,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 2, 둘 다 없음 0, unmapped 구간 124"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 155,
+   "right": 155,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    139,
+    16
+   ],
+   "right": [
+    139,
+    16
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 139,
+   "right": 139,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 139,
+   "right": 139,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 103,
+   "right": 103,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 139,
+   "right": 139,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 36"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 146,
+   "right": 146,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 139,
+   "right": 139,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 51,
+   "right": 51,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 51,
+   "right": 51,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 103,
+   "right": 103,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 103,
+   "right": 103,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    73,
+    24,
+    6
+   ],
+   "right": [
+    73,
+    24,
+    6
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 99,
+   "right": 99,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 99,
+   "right": 99,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 103개가 이름 통일 후 99개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    142,
+    36
+   ],
+   "right": [
+    142,
+    36
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 23,
+   "right": 23,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 142,
+   "right": 142,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    47,
+    11,
+    84
+   ],
+   "right": [
+    47,
+    11,
+    84
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 99,
+   "right": 99,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 2개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    58,
+    38,
+    96
+   ],
+   "right": [
+    58,
+    38,
+    96
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 38,
+   "right": 38,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 96,
+   "right": 96,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    58,
+    38,
+    96
+   ],
+   "right": [
+    58,
+    38,
+    96
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {},
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ],
+ "equi-r2": [
+  {
+   "stage": "paragraph-extract",
+   "identity": "응답 paragraphs = paragraph 행",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "응답 drafts = 첫 초안 행",
+   "left": 149,
+   "right": 149,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-generate",
+   "identity": "문단 = 초안 문단 + 실패 + 초안 0개 문단",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": "초안 0개로 끝난 문단 0"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = accept + reject + note (응답)",
+   "left": 447,
+   "right": 447,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 checks = cq_review 행",
+   "left": 447,
+   "right": 447,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 accept/reject/note = 행 action별",
+   "left": [
+    420,
+    0,
+    27
+   ],
+   "right": [
+    420,
+    0,
+    27
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "응답 children = 하위 초안 행",
+   "left": 0,
+   "right": 0,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "rejected = 하위 CQ가 있는 rejected + dropped",
+   "left": 0,
+   "right": 0,
+   "ok": true,
+   "kind": "cross",
+   "note": "하위 CQ가 있는 거절 0, 하위 CQ 수 0"
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "하위 초안의 부모는 모두 reject 검토",
+   "left": 0,
+   "right": 0,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_question 검사 수 = check_composite_answer 검사 수 − check_composite_answer reject",
+   "left": 149,
+   "right": 149,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_ill_posed 검사 수 = check_composite_question 검사 수 − check_composite_question reject",
+   "left": 149,
+   "right": 149,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-refine",
+   "identity": "check_composite_answer 검사 수 = 전체 초안",
+   "left": 149,
+   "right": 149,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "cq-promote",
+   "identity": "cq_product = 전체 초안 − 거절된 초안",
+   "left": 149,
+   "right": 149,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "응답 triples = triple_draft 행",
+   "left": 154,
+   "right": 154,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-map",
+   "identity": "문단 = 트리플 문단 + unmapped만 있는 문단 + 실패 + 빈 문단",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": "unmapped만 2, 둘 다 없음 0, unmapped 구간 121"
+  },
+  {
+   "stage": "triple-review",
+   "identity": "triple_draft = accept + reject (행) + 실패 (응답)",
+   "left": 154,
+   "right": 154,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-review",
+   "identity": "응답 accept/reject = 행",
+   "left": [
+    138,
+    16
+   ],
+   "right": [
+    138,
+    16
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "triple_product = accept 검토",
+   "left": 138,
+   "right": 138,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "triple-promote",
+   "identity": "응답 triples = triple_product 행",
+   "left": 138,
+   "right": 138,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "응답 triples = 지지된 트리플(concept_triple_source의 triple)",
+   "left": 106,
+   "right": 106,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-support",
+   "identity": "triple_product = 지지된 트리플 + 지지 없음",
+   "left": 138,
+   "right": 138,
+   "ok": true,
+   "kind": "struct",
+   "note": "지지 없음으로 개념 단계에 안 간 트리플 32"
+  },
+  {
+   "stage": "concept-support",
+   "identity": "concept_selection(source) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 146,
+   "right": 146,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-verify",
+   "identity": "concept_selection(concept) 행 = 응답 calls (실패한 CQ는 빈 행)",
+   "left": 140,
+   "right": 140,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "응답 calls = 지지된 트리플이 나온 문단",
+   "left": 52,
+   "right": 52,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-lexicon",
+   "identity": "지지된 트리플 문단 = 단어가 나온 문단 + 실패 + 빈 결과",
+   "left": 52,
+   "right": 52,
+   "ok": true,
+   "kind": "cross",
+   "note": "단어 추출 실패로 어휘에서 빠진 문단 2"
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 labeled = concept_triple_kind 행",
+   "left": 106,
+   "right": 106,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "labeled = intensional + extensional + other",
+   "left": 106,
+   "right": 106,
+   "ok": true,
+   "kind": "struct",
+   "note": ""
+  },
+  {
+   "stage": "concept-kind",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    76,
+    24,
+    6
+   ],
+   "right": [
+    76,
+    24,
+    6
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "응답 concept_triples = concept_triple 행",
+   "left": 102,
+   "right": 102,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-prefer",
+   "identity": "출처 링크의 concept triple은 모두 concept_triple에 있음",
+   "left": 102,
+   "right": 102,
+   "ok": true,
+   "kind": "cross",
+   "note": "출처 106개가 이름 통일 후 102개로 합쳐짐"
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 terms/predicates = 클러스터 행",
+   "left": [
+    146,
+    35
+   ],
+   "right": [
+    146,
+    35
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-cluster",
+   "identity": "응답 gray_pairs = concept_gray_pair 행",
+   "left": 23,
+   "right": 23,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "term 클러스터 = class + individual + value (행)",
+   "left": 146,
+   "right": 146,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "concept-classify",
+   "identity": "응답 종류별 = 행 종류별",
+   "left": [
+    47,
+    11,
+    88
+   ],
+   "right": [
+    47,
+    11,
+    88
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "class + individual 클러스터 = onto_entity_draft",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "concept_triple = asserts 엣지 + 값 주어 트리플",
+   "left": 102,
+   "right": 102,
+   "ok": true,
+   "kind": "cross",
+   "note": "subclass_of 엣지 2개는 kind 쌍에서 따로 나옴"
+  },
+  {
+   "stage": "tbox-draft",
+   "identity": "응답 entities/properties/edges = 초안 행",
+   "left": [
+    58,
+    36,
+    99
+   ],
+   "right": [
+    58,
+    36,
+    99
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_entity_draft = onto_entity",
+   "left": 58,
+   "right": 58,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_property_draft = onto_property",
+   "left": 36,
+   "right": 36,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "onto_edge_draft = onto_edge",
+   "left": 99,
+   "right": 99,
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "tbox-promote",
+   "identity": "응답 = 스냅샷 행",
+   "left": [
+    58,
+    36,
+    99
+   ],
+   "right": [
+    58,
+    36,
+    99
+   ],
+   "ok": true,
+   "kind": "cross",
+   "note": ""
+  },
+  {
+   "stage": "_failures",
+   "identity": "단계별 단위 실패",
+   "left": {
+    "concept-lexicon": {
+     "failed": 2,
+     "units": 52
+    }
+   },
+   "right": null,
+   "ok": null,
+   "kind": "info",
+   "note": ""
+  }
+ ]
+}

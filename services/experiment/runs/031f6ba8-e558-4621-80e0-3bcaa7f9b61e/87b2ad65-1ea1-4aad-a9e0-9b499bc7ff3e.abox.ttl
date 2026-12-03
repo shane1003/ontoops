@@ -1,0 +1,62 @@
+@prefix od: <http://ontoops.local/sen/r2/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+od:19359c6d-fe68-43ca-ab82-30149a202da1 a owl:NamedIndividual ;
+    od:c7407e7d-0f79-4fe9-9507-445f6de32d0b od:62f8af28-c482-4961-b339-55940099a281,
+        od:6acb6eec-6055-44be-a6b8-9e986c332c80 ;
+    skos:prefLabel "Elaine M. Hughes" .
+
+od:1dd1ec34-de1a-4406-894b-9dcd076edd33 a owl:NamedIndividual ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "20 Years" ;
+    skos:prefLabel "Premium Guaranteed Period" .
+
+od:2554f9ed-e015-4551-be28-61de4f1b9dfa a owl:NamedIndividual ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "August 7, 2025 – August 7, 2045" ;
+    skos:prefLabel "Coverage Term" .
+
+od:3673e9b7-0ae4-4341-8236-f10df80d0a59 a owl:NamedIndividual ;
+    skos:prefLabel "Level Term Life Insurance – 20 Years" .
+
+od:577a0ab4-1935-4593-96e5-50bffae7136e a owl:NamedIndividual ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "Standard Non-Smoker" ;
+    skos:prefLabel "Risk Classification" .
+
+od:81836f2a-ef22-49f2-93c7-8b3b2d1c81f1 a owl:NamedIndividual ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "Morgan L. Hughes (Daughter)" ;
+    skos:prefLabel "Contingent Beneficiary" .
+
+od:ad7e57c1-b2d4-461c-b488-87d798095608 a owl:NamedIndividual ;
+    od:eefee973-adde-4f24-8f54-48919707e5e7 "laws of State of Colorado" ;
+    skos:prefLabel "contract" .
+
+od:caedd19b-7182-44c1-a3ae-0948eea12e5d a owl:NamedIndividual ;
+    skos:prefLabel "Jordan Everett Hughes" .
+
+od:cea65b14-cfcb-45df-9aee-02de1adb37fc a owl:NamedIndividual ;
+    od:c7407e7d-0f79-4fe9-9507-445f6de32d0b od:49739ff5-4756-42aa-8c2c-959b5cf29513 ;
+    od:e970bf9f-de82-42a1-ad1e-a31247e45f2e od:630a73ca-1f29-486c-91f5-4fc6bc2569d0 ;
+    skos:prefLabel "Eleanor B. Raynor" .
+
+od:ea383733-ef01-4997-b0f1-a773991ca549 a owl:NamedIndividual ;
+    od:072039f1-e862-4dd4-b4f3-fdc99ad76285 od:24ac51c6-aff6-4b18-a8b7-31574c51aa6f ;
+    od:0d54a6bc-2918-404c-9f41-c3dba48bd675 "right to obtain a second medical opinion at its own expense" ;
+    od:b9561110-65d1-4faa-9c27-d80a37bd9cc2 "validity of policy" ;
+    od:c7407e7d-0f79-4fe9-9507-445f6de32d0b od:630a73ca-1f29-486c-91f5-4fc6bc2569d0 ;
+    skos:prefLabel "Company" .
+
+od:ed760e11-ba1f-4e8e-bb86-4f614e3e9131 a owl:NamedIndividual ;
+    od:8fd2ac3d-21ef-4a58-bdff-3124c8a3265c "entire contract between Policy Owner and Company" ;
+    od:e1d58bc6-2995-4bcf-af1a-4e2e04c7755f od:1e5d0441-f850-43b0-95e6-e69d55998620 ;
+    skos:prefLabel "policy, together with application and any attached riders or endorsements" .
+
+od:f4834cec-bf27-4ffc-a03e-13b2c3f8828c a owl:NamedIndividual ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "shown in the Schedule of Benefits" ;
+    skos:prefLabel "Effective Date of this policy" .
+
+od:1e5d0441-f850-43b0-95e6-e69d55998620 a owl:NamedIndividual ;
+    skos:prefLabel "entire contract" .
+
+od:630a73ca-1f29-486c-91f5-4fc6bc2569d0 a owl:NamedIndividual ;
+    skos:prefLabel "Sentinel Life Assurance Company" .
+

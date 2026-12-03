@@ -1,0 +1,4 @@
+{"cluster_id":"c644858b-556c-4241-b8c9-8574a606f20d","pref":"Policy Owner","alter":[],"hidden":["Policyowner"]}
+{"cluster_id":"8ae5bece-5d40-4e29-b95a-e7f4b7baaeb6","pref":"date request is signed","alter":[],"hidden":["as of the date the request is signed"]}
+{"cluster_id":"41ea5be5-14f3-4df1-acd4-41e320e5ffc7","pref":"shown in the Schedule of Benefits","alter":[],"hidden":["shown on the Schedule of Benefits"]}
+{"cluster_id":"6029fd47-7504-4e75-80dd-79a4b664e693","pref":"provide","alter":["submit"],"hidden":[]}

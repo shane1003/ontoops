@@ -1,0 +1,2020 @@
+{
+ "documents": {
+  "IPB": {
+   "gold_sizes": {
+    "glossary_term": 77,
+    "abbreviation": 54,
+    "index": 225
+   },
+   "gold_code_items": {
+    "glossary_term": 0,
+    "abbreviation": 22,
+    "index": 0
+   },
+   "runs": {
+    "r0": {
+     "document_id": "e8c6266d-f3be-4f01-8d71-8ad246549b37",
+     "paragraphs": 753,
+     "cq_paragraph_ratio": 0.9760956175298805,
+     "triple_paragraph_ratio": 0.9827357237715804,
+     "tbox_paragraph_ratio": 0.9309428950863213,
+     "glossary_term.pref.coverage": 0.8051948051948052,
+     "glossary_term.pref.covered": 62,
+     "glossary_term.pref.miss_code": 0,
+     "glossary_term.pref.miss_spelling": 11,
+     "glossary_term.pref.miss_missing": 4,
+     "glossary_term.pref.coverage_loose": 0.948051948051948,
+     "glossary_term.all.coverage": 0.8311688311688312,
+     "glossary_term.all.covered": 64,
+     "glossary_term.all.miss_code": 0,
+     "glossary_term.all.miss_spelling": 10,
+     "glossary_term.all.miss_missing": 3,
+     "glossary_term.all.coverage_loose": 0.961038961038961,
+     "abbreviation.pref.coverage": 0.37037037037037035,
+     "abbreviation.pref.covered": 20,
+     "abbreviation.pref.miss_code": 18,
+     "abbreviation.pref.miss_spelling": 7,
+     "abbreviation.pref.miss_missing": 9,
+     "abbreviation.pref.coverage_loose": 0.5,
+     "abbreviation.all.coverage": 0.3888888888888889,
+     "abbreviation.all.covered": 21,
+     "abbreviation.all.miss_code": 18,
+     "abbreviation.all.miss_spelling": 6,
+     "abbreviation.all.miss_missing": 9,
+     "abbreviation.all.coverage_loose": 0.5,
+     "index.pref.coverage": 0.7511111111111111,
+     "index.pref.covered": 169,
+     "index.pref.miss_code": 0,
+     "index.pref.miss_spelling": 26,
+     "index.pref.miss_missing": 30,
+     "index.pref.coverage_loose": 0.8666666666666667,
+     "index.all.coverage": 0.7555555555555555,
+     "index.all.covered": 170,
+     "index.all.miss_code": 0,
+     "index.all.miss_spelling": 26,
+     "index.all.miss_missing": 29,
+     "index.all.coverage_loose": 0.8711111111111111,
+     "entities": 2160,
+     "properties": 502
+    },
+    "r1": {
+     "document_id": "3956572b-abdd-4b24-af75-d449f21f1d7f",
+     "paragraphs": 730,
+     "cq_paragraph_ratio": 0.9780821917808219,
+     "triple_paragraph_ratio": 0.9849315068493151,
+     "tbox_paragraph_ratio": 0.9315068493150684,
+     "glossary_term.pref.coverage": 0.8051948051948052,
+     "glossary_term.pref.covered": 62,
+     "glossary_term.pref.miss_code": 0,
+     "glossary_term.pref.miss_spelling": 11,
+     "glossary_term.pref.miss_missing": 4,
+     "glossary_term.pref.coverage_loose": 0.948051948051948,
+     "glossary_term.all.coverage": 0.8311688311688312,
+     "glossary_term.all.covered": 64,
+     "glossary_term.all.miss_code": 0,
+     "glossary_term.all.miss_spelling": 10,
+     "glossary_term.all.miss_missing": 3,
+     "glossary_term.all.coverage_loose": 0.961038961038961,
+     "abbreviation.pref.coverage": 0.37037037037037035,
+     "abbreviation.pref.covered": 20,
+     "abbreviation.pref.miss_code": 18,
+     "abbreviation.pref.miss_spelling": 7,
+     "abbreviation.pref.miss_missing": 9,
+     "abbreviation.pref.coverage_loose": 0.5,
+     "abbreviation.all.coverage": 0.3888888888888889,
+     "abbreviation.all.covered": 21,
+     "abbreviation.all.miss_code": 18,
+     "abbreviation.all.miss_spelling": 6,
+     "abbreviation.all.miss_missing": 9,
+     "abbreviation.all.coverage_loose": 0.5,
+     "index.pref.coverage": 0.7511111111111111,
+     "index.pref.covered": 169,
+     "index.pref.miss_code": 0,
+     "index.pref.miss_spelling": 27,
+     "index.pref.miss_missing": 29,
+     "index.pref.coverage_loose": 0.8711111111111111,
+     "index.all.coverage": 0.7555555555555555,
+     "index.all.covered": 170,
+     "index.all.miss_code": 0,
+     "index.all.miss_spelling": 27,
+     "index.all.miss_missing": 28,
+     "index.all.coverage_loose": 0.8755555555555555,
+     "entities": 2170,
+     "properties": 502
+    },
+    "r2": {
+     "document_id": "71617cdc-6f3c-49e7-b886-6c59c0ca0611",
+     "paragraphs": 767,
+     "cq_paragraph_ratio": 0.9726205997392438,
+     "triple_paragraph_ratio": 0.9791395045632334,
+     "tbox_paragraph_ratio": 0.9322033898305084,
+     "glossary_term.pref.coverage": 0.8051948051948052,
+     "glossary_term.pref.covered": 62,
+     "glossary_term.pref.miss_code": 0,
+     "glossary_term.pref.miss_spelling": 11,
+     "glossary_term.pref.miss_missing": 4,
+     "glossary_term.pref.coverage_loose": 0.948051948051948,
+     "glossary_term.all.coverage": 0.8311688311688312,
+     "glossary_term.all.covered": 64,
+     "glossary_term.all.miss_code": 0,
+     "glossary_term.all.miss_spelling": 10,
+     "glossary_term.all.miss_missing": 3,
+     "glossary_term.all.coverage_loose": 0.961038961038961,
+     "abbreviation.pref.coverage": 0.37037037037037035,
+     "abbreviation.pref.covered": 20,
+     "abbreviation.pref.miss_code": 18,
+     "abbreviation.pref.miss_spelling": 7,
+     "abbreviation.pref.miss_missing": 9,
+     "abbreviation.pref.coverage_loose": 0.5,
+     "abbreviation.all.coverage": 0.3888888888888889,
+     "abbreviation.all.covered": 21,
+     "abbreviation.all.miss_code": 18,
+     "abbreviation.all.miss_spelling": 6,
+     "abbreviation.all.miss_missing": 9,
+     "abbreviation.all.coverage_loose": 0.5,
+     "index.pref.coverage": 0.7422222222222222,
+     "index.pref.covered": 167,
+     "index.pref.miss_code": 0,
+     "index.pref.miss_spelling": 26,
+     "index.pref.miss_missing": 32,
+     "index.pref.coverage_loose": 0.8577777777777778,
+     "index.all.coverage": 0.7466666666666667,
+     "index.all.covered": 168,
+     "index.all.miss_code": 0,
+     "index.all.miss_spelling": 26,
+     "index.all.miss_missing": 31,
+     "index.all.coverage_loose": 0.8622222222222222,
+     "entities": 2166,
+     "properties": 500
+    }
+   },
+   "summary": {
+    "paragraphs": {
+     "mean": 750,
+     "sd": 18.681541692269406,
+     "min": 730,
+     "max": 767
+    },
+    "cq_paragraph_ratio": {
+     "mean": 0.9755994696833153,
+     "sd": 0.0027643930475595964,
+     "min": 0.9726205997392438,
+     "max": 0.9780821917808219
+    },
+    "triple_paragraph_ratio": {
+     "mean": 0.982268911728043,
+     "sd": 0.0029240823746070365,
+     "min": 0.9791395045632334,
+     "max": 0.9849315068493151
+    },
+    "tbox_paragraph_ratio": {
+     "mean": 0.9315510447439661,
+     "sd": 0.0006314084866252675,
+     "min": 0.9309428950863213,
+     "max": 0.9322033898305084
+    },
+    "glossary_term.pref.coverage": {
+     "mean": 0.8051948051948052,
+     "sd": 0.0,
+     "min": 0.8051948051948052,
+     "max": 0.8051948051948052
+    },
+    "glossary_term.pref.covered": {
+     "mean": 62,
+     "sd": 0.0,
+     "min": 62,
+     "max": 62
+    },
+    "glossary_term.pref.miss_code": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "glossary_term.pref.miss_spelling": {
+     "mean": 11,
+     "sd": 0.0,
+     "min": 11,
+     "max": 11
+    },
+    "glossary_term.pref.miss_missing": {
+     "mean": 4,
+     "sd": 0.0,
+     "min": 4,
+     "max": 4
+    },
+    "glossary_term.pref.coverage_loose": {
+     "mean": 0.948051948051948,
+     "sd": 0.0,
+     "min": 0.948051948051948,
+     "max": 0.948051948051948
+    },
+    "glossary_term.all.coverage": {
+     "mean": 0.8311688311688312,
+     "sd": 0.0,
+     "min": 0.8311688311688312,
+     "max": 0.8311688311688312
+    },
+    "glossary_term.all.covered": {
+     "mean": 64,
+     "sd": 0.0,
+     "min": 64,
+     "max": 64
+    },
+    "glossary_term.all.miss_code": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "glossary_term.all.miss_spelling": {
+     "mean": 10,
+     "sd": 0.0,
+     "min": 10,
+     "max": 10
+    },
+    "glossary_term.all.miss_missing": {
+     "mean": 3,
+     "sd": 0.0,
+     "min": 3,
+     "max": 3
+    },
+    "glossary_term.all.coverage_loose": {
+     "mean": 0.961038961038961,
+     "sd": 0.0,
+     "min": 0.961038961038961,
+     "max": 0.961038961038961
+    },
+    "abbreviation.pref.coverage": {
+     "mean": 0.37037037037037035,
+     "sd": 0.0,
+     "min": 0.37037037037037035,
+     "max": 0.37037037037037035
+    },
+    "abbreviation.pref.covered": {
+     "mean": 20,
+     "sd": 0.0,
+     "min": 20,
+     "max": 20
+    },
+    "abbreviation.pref.miss_code": {
+     "mean": 18,
+     "sd": 0.0,
+     "min": 18,
+     "max": 18
+    },
+    "abbreviation.pref.miss_spelling": {
+     "mean": 7,
+     "sd": 0.0,
+     "min": 7,
+     "max": 7
+    },
+    "abbreviation.pref.miss_missing": {
+     "mean": 9,
+     "sd": 0.0,
+     "min": 9,
+     "max": 9
+    },
+    "abbreviation.pref.coverage_loose": {
+     "mean": 0.5,
+     "sd": 0.0,
+     "min": 0.5,
+     "max": 0.5
+    },
+    "abbreviation.all.coverage": {
+     "mean": 0.3888888888888889,
+     "sd": 0.0,
+     "min": 0.3888888888888889,
+     "max": 0.3888888888888889
+    },
+    "abbreviation.all.covered": {
+     "mean": 21,
+     "sd": 0.0,
+     "min": 21,
+     "max": 21
+    },
+    "abbreviation.all.miss_code": {
+     "mean": 18,
+     "sd": 0.0,
+     "min": 18,
+     "max": 18
+    },
+    "abbreviation.all.miss_spelling": {
+     "mean": 6,
+     "sd": 0.0,
+     "min": 6,
+     "max": 6
+    },
+    "abbreviation.all.miss_missing": {
+     "mean": 9,
+     "sd": 0.0,
+     "min": 9,
+     "max": 9
+    },
+    "abbreviation.all.coverage_loose": {
+     "mean": 0.5,
+     "sd": 0.0,
+     "min": 0.5,
+     "max": 0.5
+    },
+    "index.pref.coverage": {
+     "mean": 0.7481481481481481,
+     "sd": 0.0051320023927966425,
+     "min": 0.7422222222222222,
+     "max": 0.7511111111111111
+    },
+    "index.pref.covered": {
+     "mean": 168.33333333333334,
+     "sd": 1.1547005383792515,
+     "min": 167,
+     "max": 169
+    },
+    "index.pref.miss_code": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "index.pref.miss_spelling": {
+     "mean": 26.333333333333332,
+     "sd": 0.5773502691896257,
+     "min": 26,
+     "max": 27
+    },
+    "index.pref.miss_missing": {
+     "mean": 30.333333333333332,
+     "sd": 1.5275252316519468,
+     "min": 29,
+     "max": 32
+    },
+    "index.pref.coverage_loose": {
+     "mean": 0.8651851851851852,
+     "sd": 0.006789001029564203,
+     "min": 0.8577777777777778,
+     "max": 0.8711111111111111
+    },
+    "index.all.coverage": {
+     "mean": 0.7525925925925926,
+     "sd": 0.0051320023927966425,
+     "min": 0.7466666666666667,
+     "max": 0.7555555555555555
+    },
+    "index.all.covered": {
+     "mean": 169.33333333333334,
+     "sd": 1.1547005383792515,
+     "min": 168,
+     "max": 170
+    },
+    "index.all.miss_code": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "index.all.miss_spelling": {
+     "mean": 26.333333333333332,
+     "sd": 0.5773502691896257,
+     "min": 26,
+     "max": 27
+    },
+    "index.all.miss_missing": {
+     "mean": 29.333333333333332,
+     "sd": 1.5275252316519468,
+     "min": 28,
+     "max": 31
+    },
+    "index.all.coverage_loose": {
+     "mean": 0.8696296296296296,
+     "sd": 0.006789001029564191,
+     "min": 0.8622222222222222,
+     "max": 0.8755555555555555
+    },
+    "entities": {
+     "mean": 2165.3333333333335,
+     "sd": 5.033222956847166,
+     "min": 2160,
+     "max": 2170
+    },
+    "properties": {
+     "mean": 501.3333333333333,
+     "sd": 1.1547005383792515,
+     "min": 500,
+     "max": 502
+    }
+   },
+   "r0_misses": {
+    "glossary_term.pref": {
+     "spelling": [
+      "avenue of approach",
+      "decision point",
+      "defensive task",
+      "high-payoff target",
+      "high-value target",
+      "indicator",
+      "littoral",
+      "mobility corridor",
+      "objective",
+      "obstacle",
+      "offensive task"
+     ],
+     "missing": [
+      "operational environment",
+      "operational framework",
+      "position of relative advantage",
+      "situational understanding"
+     ],
+     "code": []
+    },
+    "glossary_term.all": {
+     "spelling": [
+      "decision point",
+      "defensive task",
+      "high-payoff target",
+      "high-value target",
+      "indicator",
+      "littoral",
+      "mobility corridor",
+      "objective",
+      "obstacle",
+      "offensive task"
+     ],
+     "missing": [
+      "operational environment",
+      "operational framework",
+      "position of relative advantage"
+     ],
+     "code": []
+    },
+    "abbreviation.pref": {
+     "spelling": [
+      "AA = avenue of approach",
+      "COA = course of action",
+      "HPT = high-payoff target",
+      "HVT = high-value target",
+      "IED = improvised explosive device",
+      "LOC = line of communications",
+      "PIR = priority intelligence requirement"
+     ],
+     "code": [
+      "ADP = Army doctrine publication",
+      "ADRP = Army doctrine reference publication",
+      "ATP = Army techniques publication",
+      "FM = field manual",
+      "G-1 = assistant chief of staff, personnel",
+      "G-3 = assistant chief of staff, operations",
+      "G-4 = assitant chief of staff, logistics",
+      "G-5 = assistant chief of staff, plans",
+      "G-6 = assistant chief of staff, signal",
+      "G-9 = assistant chief of staff, civil affairs operations",
+      "J-2 = intelligence directorate of a joint staff",
+      "JP = joint publication",
+      "S-1 = battalion or brigade personnel staff officer",
+      "S-3 = battalion or brigade operations staff officer",
+      "S-4 = battalion or brigade logistics staff officer",
+      "S-5 = battalion or brigade plans staff officer",
+      "S-9 = battalion or brigade civil affairs operations staff officer",
+      "TC = training circular"
+     ],
+     "missing": [
+      "ASCOPE = areas, structures, capabilities, organizations, people, and events (civil considerations)",
+      "CAS = close air support",
+      "CBRN = chemical, biological, radiological, and nuclear",
+      "METT-TC = mission, enemy, terrain and weather, troops and support available, time available, and civil considerations (mission variables)",
+      "OAKOC = observation and fields of fire, avenues of approach, key terrain, obstacles, and cover and concealment (military aspects of terrain)",
+      "PMESII-PT = political, military, economic, social, information, infrastructure, physical environment, and time (operational variables)",
+      "U.S. = United States",
+      "UAS = unmanned aircraft system",
+      "WMD = weapons of mass destruction"
+     ]
+    },
+    "abbreviation.all": {
+     "code": [
+      "ADP = Army doctrine publication",
+      "ADRP = Army doctrine reference publication",
+      "ATP = Army techniques publication",
+      "FM = field manual",
+      "G-1 = assistant chief of staff, personnel",
+      "G-3 = assistant chief of staff, operations",
+      "G-4 = assitant chief of staff, logistics",
+      "G-5 = assistant chief of staff, plans",
+      "G-6 = assistant chief of staff, signal",
+      "G-9 = assistant chief of staff, civil affairs operations",
+      "J-2 = intelligence directorate of a joint staff",
+      "JP = joint publication",
+      "S-1 = battalion or brigade personnel staff officer",
+      "S-3 = battalion or brigade operations staff officer",
+      "S-4 = battalion or brigade logistics staff officer",
+      "S-5 = battalion or brigade plans staff officer",
+      "S-9 = battalion or brigade civil affairs operations staff officer",
+      "TC = training circular"
+     ],
+     "missing": [
+      "ASCOPE = areas, structures, capabilities, organizations, people, and events (civil considerations)",
+      "CAS = close air support",
+      "CBRN = chemical, biological, radiological, and nuclear",
+      "METT-TC = mission, enemy, terrain and weather, troops and support available, time available, and civil considerations (mission variables)",
+      "OAKOC = observation and fields of fire, avenues of approach, key terrain, obstacles, and cover and concealment (military aspects of terrain)",
+      "PMESII-PT = political, military, economic, social, information, infrastructure, physical environment, and time (operational variables)",
+      "U.S. = United States",
+      "UAS = unmanned aircraft system",
+      "WMD = weapons of mass destruction"
+     ],
+     "spelling": [
+      "COA = course of action",
+      "HPT = high-payoff target",
+      "HVT = high-value target",
+      "IED = improvised explosive device",
+      "LOC = line of communications",
+      "PIR = priority intelligence requirement"
+     ]
+    },
+    "index.pref": {
+     "spelling": [
+      "COA",
+      "HPT",
+      "HVT",
+      "battlefield function",
+      "course of action",
+      "decision point",
+      "high-payoff target",
+      "high-value target",
+      "indicator",
+      "information requirement",
+      "irregular threat",
+      "language",
+      "large-scale combat operations",
+      "littoral environment",
+      "military aspects of terrain",
+      "mobility corridor",
+      "objective",
+      "peer threat",
+      "priority intelligence requirement (PIR)",
+      "proxy force",
+      "regular threat",
+      "subterranean environment",
+      "threat COA",
+      "threat model",
+      "time event chart",
+      "urban environment"
+     ],
+     "missing": [
+      "HPT list",
+      "chemical, biological, radiological, and nuclear (CBRN)",
+      "chief of staff",
+      "civil affairs",
+      "disintegrate (as a defeat mechanism)",
+      "dislocate (as a defeat mechanism)",
+      "disruption function",
+      "engineer coordination",
+      "fighting for intelligence",
+      "fires, support",
+      "geospatial intelligence",
+      "information collection plan",
+      "intelligence analysis",
+      "intelligence holdings",
+      "intelligence requirement",
+      "intervisibility line",
+      "isolate (as a defeat mechanism)",
+      "medical materiel",
+      "metric conversion chart",
+      "multi-domain extended battlefield",
+      "operation order",
+      "operation plan",
+      "operations security",
+      "planning",
+      "position of relative advantage",
+      "security function",
+      "signals intelligence",
+      "situational understanding",
+      "terrain effects",
+      "weather effects"
+     ],
+     "code": []
+    },
+    "index.all": {
+     "spelling": [
+      "COA",
+      "HPT",
+      "HVT",
+      "battlefield function",
+      "course of action",
+      "decision point",
+      "high-payoff target",
+      "high-value target",
+      "indicator",
+      "information requirement",
+      "irregular threat",
+      "language",
+      "large-scale combat operations",
+      "littoral environment",
+      "military aspects of terrain",
+      "mobility corridor",
+      "objective",
+      "peer threat",
+      "priority intelligence requirement (PIR)",
+      "proxy force",
+      "regular threat",
+      "subterranean environment",
+      "threat COA",
+      "threat model",
+      "time event chart",
+      "urban environment"
+     ],
+     "missing": [
+      "HPT list",
+      "chemical, biological, radiological, and nuclear (CBRN)",
+      "chief of staff",
+      "civil affairs",
+      "disintegrate (as a defeat mechanism)",
+      "dislocate (as a defeat mechanism)",
+      "disruption function",
+      "engineer coordination",
+      "fighting for intelligence",
+      "fires, support",
+      "geospatial intelligence",
+      "information collection plan",
+      "intelligence analysis",
+      "intelligence holdings",
+      "intelligence requirement",
+      "intervisibility line",
+      "isolate (as a defeat mechanism)",
+      "medical materiel",
+      "metric conversion chart",
+      "multi-domain extended battlefield",
+      "operation order",
+      "operation plan",
+      "operations security",
+      "planning",
+      "position of relative advantage",
+      "security function",
+      "signals intelligence",
+      "terrain effects",
+      "weather effects"
+     ],
+     "code": []
+    }
+   }
+  },
+  "ADRP": {
+   "gold_sizes": {
+    "glossary_term": 110,
+    "abbreviation": 11,
+    "index": 193
+   },
+   "gold_code_items": {
+    "glossary_term": 0,
+    "abbreviation": 8,
+    "index": 0
+   },
+   "runs": {
+    "r0": {
+     "document_id": "9bce50a1-3d15-46e4-a93a-ce28dc2f8123",
+     "paragraphs": 333,
+     "cq_paragraph_ratio": 0.978978978978979,
+     "triple_paragraph_ratio": 0.978978978978979,
+     "tbox_paragraph_ratio": 0.933933933933934,
+     "glossary_term.pref.coverage": 0.7363636363636363,
+     "glossary_term.pref.covered": 81,
+     "glossary_term.pref.miss_code": 0,
+     "glossary_term.pref.miss_spelling": 20,
+     "glossary_term.pref.miss_missing": 9,
+     "glossary_term.pref.coverage_loose": 0.9181818181818182,
+     "glossary_term.all.coverage": 0.7545454545454545,
+     "glossary_term.all.covered": 83,
+     "glossary_term.all.miss_code": 0,
+     "glossary_term.all.miss_spelling": 19,
+     "glossary_term.all.miss_missing": 8,
+     "glossary_term.all.coverage_loose": 0.9272727272727272,
+     "abbreviation.pref.coverage": 0.0,
+     "abbreviation.pref.covered": 0,
+     "abbreviation.pref.miss_code": 8,
+     "abbreviation.pref.miss_spelling": 0,
+     "abbreviation.pref.miss_missing": 3,
+     "abbreviation.pref.coverage_loose": 0.0,
+     "abbreviation.all.coverage": 0.0,
+     "abbreviation.all.covered": 0,
+     "abbreviation.all.miss_code": 8,
+     "abbreviation.all.miss_spelling": 0,
+     "abbreviation.all.miss_missing": 3,
+     "abbreviation.all.coverage_loose": 0.0,
+     "index.pref.coverage": 0.6580310880829016,
+     "index.pref.covered": 127,
+     "index.pref.miss_code": 0,
+     "index.pref.miss_spelling": 22,
+     "index.pref.miss_missing": 44,
+     "index.pref.coverage_loose": 0.772020725388601,
+     "index.all.coverage": 0.6735751295336787,
+     "index.all.covered": 130,
+     "index.all.miss_code": 0,
+     "index.all.miss_spelling": 21,
+     "index.all.miss_missing": 42,
+     "index.all.coverage_loose": 0.7823834196891192,
+     "entities": 930,
+     "properties": 357
+    },
+    "r1": {
+     "document_id": "3fa802f4-2e85-4b0d-8768-28b2026a3332",
+     "paragraphs": 335,
+     "cq_paragraph_ratio": 0.9761194029850746,
+     "triple_paragraph_ratio": 0.9761194029850746,
+     "tbox_paragraph_ratio": 0.9373134328358209,
+     "glossary_term.pref.coverage": 0.7363636363636363,
+     "glossary_term.pref.covered": 81,
+     "glossary_term.pref.miss_code": 0,
+     "glossary_term.pref.miss_spelling": 20,
+     "glossary_term.pref.miss_missing": 9,
+     "glossary_term.pref.coverage_loose": 0.9181818181818182,
+     "glossary_term.all.coverage": 0.7545454545454545,
+     "glossary_term.all.covered": 83,
+     "glossary_term.all.miss_code": 0,
+     "glossary_term.all.miss_spelling": 19,
+     "glossary_term.all.miss_missing": 8,
+     "glossary_term.all.coverage_loose": 0.9272727272727272,
+     "abbreviation.pref.coverage": 0.0,
+     "abbreviation.pref.covered": 0,
+     "abbreviation.pref.miss_code": 8,
+     "abbreviation.pref.miss_spelling": 0,
+     "abbreviation.pref.miss_missing": 3,
+     "abbreviation.pref.coverage_loose": 0.0,
+     "abbreviation.all.coverage": 0.0,
+     "abbreviation.all.covered": 0,
+     "abbreviation.all.miss_code": 8,
+     "abbreviation.all.miss_spelling": 0,
+     "abbreviation.all.miss_missing": 3,
+     "abbreviation.all.coverage_loose": 0.0,
+     "index.pref.coverage": 0.6528497409326425,
+     "index.pref.covered": 126,
+     "index.pref.miss_code": 0,
+     "index.pref.miss_spelling": 24,
+     "index.pref.miss_missing": 43,
+     "index.pref.coverage_loose": 0.7772020725388601,
+     "index.all.coverage": 0.6683937823834197,
+     "index.all.covered": 129,
+     "index.all.miss_code": 0,
+     "index.all.miss_spelling": 23,
+     "index.all.miss_missing": 41,
+     "index.all.coverage_loose": 0.7875647668393783,
+     "entities": 923,
+     "properties": 364
+    },
+    "r2": {
+     "document_id": "1e5310ee-37a7-4e89-801d-57e7326bcb35",
+     "paragraphs": 333,
+     "cq_paragraph_ratio": 0.978978978978979,
+     "triple_paragraph_ratio": 0.9819819819819819,
+     "tbox_paragraph_ratio": 0.93993993993994,
+     "glossary_term.pref.coverage": 0.7363636363636363,
+     "glossary_term.pref.covered": 81,
+     "glossary_term.pref.miss_code": 0,
+     "glossary_term.pref.miss_spelling": 20,
+     "glossary_term.pref.miss_missing": 9,
+     "glossary_term.pref.coverage_loose": 0.9181818181818182,
+     "glossary_term.all.coverage": 0.7545454545454545,
+     "glossary_term.all.covered": 83,
+     "glossary_term.all.miss_code": 0,
+     "glossary_term.all.miss_spelling": 19,
+     "glossary_term.all.miss_missing": 8,
+     "glossary_term.all.coverage_loose": 0.9272727272727272,
+     "abbreviation.pref.coverage": 0.0,
+     "abbreviation.pref.covered": 0,
+     "abbreviation.pref.miss_code": 8,
+     "abbreviation.pref.miss_spelling": 0,
+     "abbreviation.pref.miss_missing": 3,
+     "abbreviation.pref.coverage_loose": 0.0,
+     "abbreviation.all.coverage": 0.0,
+     "abbreviation.all.covered": 0,
+     "abbreviation.all.miss_code": 8,
+     "abbreviation.all.miss_spelling": 0,
+     "abbreviation.all.miss_missing": 3,
+     "abbreviation.all.coverage_loose": 0.0,
+     "index.pref.coverage": 0.6424870466321243,
+     "index.pref.covered": 124,
+     "index.pref.miss_code": 0,
+     "index.pref.miss_spelling": 25,
+     "index.pref.miss_missing": 44,
+     "index.pref.coverage_loose": 0.772020725388601,
+     "index.all.coverage": 0.6580310880829016,
+     "index.all.covered": 127,
+     "index.all.miss_code": 0,
+     "index.all.miss_spelling": 24,
+     "index.all.miss_missing": 42,
+     "index.all.coverage_loose": 0.7823834196891192,
+     "entities": 924,
+     "properties": 361
+    }
+   },
+   "summary": {
+    "paragraphs": {
+     "mean": 333.6666666666667,
+     "sd": 1.1547005383792515,
+     "min": 333,
+     "max": 335
+    },
+    "cq_paragraph_ratio": {
+     "mean": 0.9780257869810108,
+     "sd": 0.0016509769698489006,
+     "min": 0.9761194029850746,
+     "max": 0.978978978978979
+    },
+    "triple_paragraph_ratio": {
+     "mean": 0.9790267879820118,
+     "sd": 0.0029315818936749864,
+     "min": 0.9761194029850746,
+     "max": 0.9819819819819819
+    },
+    "tbox_paragraph_ratio": {
+     "mean": 0.9370624355698983,
+     "sd": 0.0030108598035561963,
+     "min": 0.933933933933934,
+     "max": 0.93993993993994
+    },
+    "glossary_term.pref.coverage": {
+     "mean": 0.7363636363636363,
+     "sd": 0.0,
+     "min": 0.7363636363636363,
+     "max": 0.7363636363636363
+    },
+    "glossary_term.pref.covered": {
+     "mean": 81,
+     "sd": 0.0,
+     "min": 81,
+     "max": 81
+    },
+    "glossary_term.pref.miss_code": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "glossary_term.pref.miss_spelling": {
+     "mean": 20,
+     "sd": 0.0,
+     "min": 20,
+     "max": 20
+    },
+    "glossary_term.pref.miss_missing": {
+     "mean": 9,
+     "sd": 0.0,
+     "min": 9,
+     "max": 9
+    },
+    "glossary_term.pref.coverage_loose": {
+     "mean": 0.9181818181818182,
+     "sd": 0.0,
+     "min": 0.9181818181818182,
+     "max": 0.9181818181818182
+    },
+    "glossary_term.all.coverage": {
+     "mean": 0.7545454545454545,
+     "sd": 0.0,
+     "min": 0.7545454545454545,
+     "max": 0.7545454545454545
+    },
+    "glossary_term.all.covered": {
+     "mean": 83,
+     "sd": 0.0,
+     "min": 83,
+     "max": 83
+    },
+    "glossary_term.all.miss_code": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "glossary_term.all.miss_spelling": {
+     "mean": 19,
+     "sd": 0.0,
+     "min": 19,
+     "max": 19
+    },
+    "glossary_term.all.miss_missing": {
+     "mean": 8,
+     "sd": 0.0,
+     "min": 8,
+     "max": 8
+    },
+    "glossary_term.all.coverage_loose": {
+     "mean": 0.9272727272727272,
+     "sd": 0.0,
+     "min": 0.9272727272727272,
+     "max": 0.9272727272727272
+    },
+    "abbreviation.pref.coverage": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "abbreviation.pref.covered": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "abbreviation.pref.miss_code": {
+     "mean": 8,
+     "sd": 0.0,
+     "min": 8,
+     "max": 8
+    },
+    "abbreviation.pref.miss_spelling": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "abbreviation.pref.miss_missing": {
+     "mean": 3,
+     "sd": 0.0,
+     "min": 3,
+     "max": 3
+    },
+    "abbreviation.pref.coverage_loose": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "abbreviation.all.coverage": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "abbreviation.all.covered": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "abbreviation.all.miss_code": {
+     "mean": 8,
+     "sd": 0.0,
+     "min": 8,
+     "max": 8
+    },
+    "abbreviation.all.miss_spelling": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "abbreviation.all.miss_missing": {
+     "mean": 3,
+     "sd": 0.0,
+     "min": 3,
+     "max": 3
+    },
+    "abbreviation.all.coverage_loose": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "index.pref.coverage": {
+     "mean": 0.6511226252158895,
+     "sd": 0.007914638505968664,
+     "min": 0.6424870466321243,
+     "max": 0.6580310880829016
+    },
+    "index.pref.covered": {
+     "mean": 125.66666666666667,
+     "sd": 1.5275252316519468,
+     "min": 124,
+     "max": 127
+    },
+    "index.pref.miss_code": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "index.pref.miss_spelling": {
+     "mean": 23.666666666666668,
+     "sd": 1.5275252316519468,
+     "min": 22,
+     "max": 25
+    },
+    "index.pref.miss_missing": {
+     "mean": 43.666666666666664,
+     "sd": 0.5773502691896257,
+     "min": 43,
+     "max": 44
+    },
+    "index.pref.coverage_loose": {
+     "mean": 0.773747841105354,
+     "sd": 0.0029914521719669835,
+     "min": 0.772020725388601,
+     "max": 0.7772020725388601
+    },
+    "index.all.coverage": {
+     "mean": 0.6666666666666666,
+     "sd": 0.007914638505968616,
+     "min": 0.6580310880829016,
+     "max": 0.6735751295336787
+    },
+    "index.all.covered": {
+     "mean": 128.66666666666666,
+     "sd": 1.5275252316519468,
+     "min": 127,
+     "max": 130
+    },
+    "index.all.miss_code": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "index.all.miss_spelling": {
+     "mean": 22.666666666666668,
+     "sd": 1.5275252316519468,
+     "min": 21,
+     "max": 24
+    },
+    "index.all.miss_missing": {
+     "mean": 41.666666666666664,
+     "sd": 0.5773502691896257,
+     "min": 41,
+     "max": 42
+    },
+    "index.all.coverage_loose": {
+     "mean": 0.7841105354058722,
+     "sd": 0.0029914521719669835,
+     "min": 0.7823834196891192,
+     "max": 0.7875647668393783
+    },
+    "entities": {
+     "mean": 925.6666666666666,
+     "sd": 3.7859388972001824,
+     "min": 923,
+     "max": 930
+    },
+    "properties": {
+     "mean": 360.6666666666667,
+     "sd": 3.511884584284246,
+     "min": 357,
+     "max": 364
+    }
+   },
+   "r0_misses": {
+    "glossary_term.pref": {
+     "spelling": [
+      "*defeat mechanism",
+      "*defensive task",
+      "*line of effort",
+      "*line of operations",
+      "*offensive task",
+      "*position of relative advantage",
+      "*shaping operation",
+      "*stability mechanism",
+      "*sustaining operation",
+      "*threat",
+      "*warfighting function",
+      "adversary",
+      "campaign",
+      "control measure",
+      "decisive point",
+      "hazard",
+      "lodgment",
+      "nongovernmental organization",
+      "operation",
+      "principle"
+     ],
+     "missing": [
+      "*consolidate gains",
+      "*mission command warfighting function",
+      "*task-organizing",
+      "alliance",
+      "defense support of civil authorities",
+      "forward operating base",
+      "isolate",
+      "major operation",
+      "operational concept"
+     ],
+     "code": []
+    },
+    "glossary_term.all": {
+     "spelling": [
+      "*defeat mechanism",
+      "*defensive task",
+      "*line of effort",
+      "*offensive task",
+      "*position of relative advantage",
+      "*shaping operation",
+      "*stability mechanism",
+      "*sustaining operation",
+      "*threat",
+      "*warfighting function",
+      "adversary",
+      "campaign",
+      "control measure",
+      "decisive point",
+      "hazard",
+      "lodgment",
+      "nongovernmental organization",
+      "operation",
+      "principle"
+     ],
+     "missing": [
+      "*consolidate gains",
+      "*mission command warfighting function",
+      "alliance",
+      "defense support of civil authorities",
+      "forward operating base",
+      "isolate",
+      "major operation",
+      "operational concept"
+     ],
+     "code": []
+    },
+    "abbreviation.pref": {
+     "code": [
+      "ADP = Army doctrine publication",
+      "ADRP = Army doctrine reference publication",
+      "AR = Army regulation",
+      "ATP = Army techniques publication",
+      "DA = Department of the Army",
+      "DODD = Department of Defense directive",
+      "FM = field manual",
+      "JP = joint publication"
+     ],
+     "missing": [
+      "DSCA = defense support of civil authorities",
+      "METT-TC = mission, enemy, terrain and weather, troops and support available, time available, and civil considerations",
+      "U.S. = United States"
+     ],
+     "spelling": []
+    },
+    "abbreviation.all": {
+     "code": [
+      "ADP = Army doctrine publication",
+      "ADRP = Army doctrine reference publication",
+      "AR = Army regulation",
+      "ATP = Army techniques publication",
+      "DA = Department of the Army",
+      "DODD = Department of Defense directive",
+      "FM = field manual",
+      "JP = joint publication"
+     ],
+     "missing": [
+      "DSCA = defense support of civil authorities",
+      "METT-TC = mission, enemy, terrain and weather, troops and support available, time available, and civil considerations",
+      "U.S. = United States"
+     ],
+     "spelling": []
+    },
+    "index.pref": {
+     "missing": [
+      "Sustainable Readiness Model",
+      "action, developing",
+      "alliance",
+      "campaign plan",
+      "campaign quality, expeditionary capability and",
+      "conditions, end state and",
+      "consolidate gains",
+      "continuity",
+      "cooperation",
+      "coordination, commanders and",
+      "decisions, timely",
+      "defense support of civil authorities",
+      "domains, multi",
+      "expeditionary capability, campaign quality and",
+      "force health protection, health service support and",
+      "forcible entry operations",
+      "forward operating base",
+      "homeland defense, decisive action and",
+      "host nation",
+      "human endeavor",
+      "information networks",
+      "information themes and messages",
+      "initiative",
+      "interactions",
+      "interorganizational organization",
+      "isolate",
+      "law of war, adherence to",
+      "leaders, characteristics",
+      "lethality",
+      "major operations",
+      "minimum-essential tasks",
+      "mission command warfighting function",
+      "operations structure, construct",
+      "special operations forces, synchronization",
+      "staff, primary tasks",
+      "strategic role",
+      "sustainment",
+      "task-organizing",
+      "tasks, changes of",
+      "technology",
+      "theater of operations",
+      "time, use of",
+      "trends, effects of",
+      "variables"
+     ],
+     "spelling": [
+      "adversary",
+      "base camps",
+      "campaign",
+      "civilian",
+      "control measure",
+      "decisive point",
+      "defeat mechanism",
+      "defensive task",
+      "hazard",
+      "line of effort",
+      "line of operations",
+      "lodgment",
+      "nongovernmental organization",
+      "operation",
+      "position of relative advantage",
+      "principle",
+      "security operation",
+      "shaping operation",
+      "stability mechanism",
+      "stability task",
+      "sustaining operation",
+      "warfighting function"
+     ],
+     "code": []
+    },
+    "index.all": {
+     "missing": [
+      "Sustainable Readiness Model",
+      "action, developing",
+      "alliance",
+      "campaign plan",
+      "campaign quality, expeditionary capability and",
+      "conditions, end state and",
+      "consolidate gains",
+      "continuity",
+      "cooperation",
+      "coordination, commanders and",
+      "decisions, timely",
+      "defense support of civil authorities",
+      "domains, multi",
+      "expeditionary capability, campaign quality and",
+      "force health protection, health service support and",
+      "forcible entry operations",
+      "forward operating base",
+      "homeland defense, decisive action and",
+      "host nation",
+      "human endeavor",
+      "information networks",
+      "information themes and messages",
+      "initiative",
+      "interactions",
+      "interorganizational organization",
+      "isolate",
+      "law of war, adherence to",
+      "leaders, characteristics",
+      "lethality",
+      "major operations",
+      "minimum-essential tasks",
+      "mission command warfighting function",
+      "operations structure, construct",
+      "special operations forces, synchronization",
+      "staff, primary tasks",
+      "strategic role",
+      "tasks, changes of",
+      "technology",
+      "theater of operations",
+      "time, use of",
+      "trends, effects of",
+      "variables"
+     ],
+     "spelling": [
+      "adversary",
+      "base camps",
+      "campaign",
+      "civilian",
+      "control measure",
+      "decisive point",
+      "defeat mechanism",
+      "defensive task",
+      "hazard",
+      "line of effort",
+      "lodgment",
+      "nongovernmental organization",
+      "operation",
+      "position of relative advantage",
+      "principle",
+      "security operation",
+      "shaping operation",
+      "stability mechanism",
+      "stability task",
+      "sustaining operation",
+      "warfighting function"
+     ],
+     "code": []
+    }
+   }
+  },
+  "ADP": {
+   "gold_sizes": {
+    "glossary_term": 167,
+    "abbreviation": 20,
+    "index": 253
+   },
+   "gold_code_items": {
+    "glossary_term": 0,
+    "abbreviation": 5,
+    "index": 0
+   },
+   "runs": {
+    "r0": {
+     "document_id": "2ad9e683-d7a8-4646-957b-747f299d3cc2",
+     "paragraphs": 457,
+     "cq_paragraph_ratio": 0.9956236323851203,
+     "triple_paragraph_ratio": 0.9890590809628009,
+     "tbox_paragraph_ratio": 0.949671772428884,
+     "glossary_term.pref.coverage": 0.8023952095808383,
+     "glossary_term.pref.covered": 134,
+     "glossary_term.pref.miss_code": 0,
+     "glossary_term.pref.miss_spelling": 19,
+     "glossary_term.pref.miss_missing": 14,
+     "glossary_term.pref.coverage_loose": 0.9161676646706587,
+     "glossary_term.all.coverage": 0.8263473053892215,
+     "glossary_term.all.covered": 138,
+     "glossary_term.all.miss_code": 0,
+     "glossary_term.all.miss_spelling": 18,
+     "glossary_term.all.miss_missing": 11,
+     "glossary_term.all.coverage_loose": 0.9341317365269461,
+     "abbreviation.pref.coverage": 0.5,
+     "abbreviation.pref.covered": 10,
+     "abbreviation.pref.miss_code": 5,
+     "abbreviation.pref.miss_spelling": 1,
+     "abbreviation.pref.miss_missing": 4,
+     "abbreviation.pref.coverage_loose": 0.55,
+     "abbreviation.all.coverage": 0.5,
+     "abbreviation.all.covered": 10,
+     "abbreviation.all.miss_code": 5,
+     "abbreviation.all.miss_spelling": 1,
+     "abbreviation.all.miss_missing": 4,
+     "abbreviation.all.coverage_loose": 0.55,
+     "index.pref.coverage": 0.6403162055335968,
+     "index.pref.covered": 162,
+     "index.pref.miss_code": 0,
+     "index.pref.miss_spelling": 21,
+     "index.pref.miss_missing": 70,
+     "index.pref.coverage_loose": 0.7233201581027668,
+     "index.all.coverage": 0.6640316205533597,
+     "index.all.covered": 168,
+     "index.all.miss_code": 0,
+     "index.all.miss_spelling": 21,
+     "index.all.miss_missing": 64,
+     "index.all.coverage_loose": 0.7470355731225297,
+     "entities": 1294,
+     "properties": 447
+    },
+    "r1": {
+     "document_id": "64b5e379-43f5-4ba9-91d1-a2a124976076",
+     "paragraphs": 457,
+     "cq_paragraph_ratio": 0.9956236323851203,
+     "triple_paragraph_ratio": 0.9890590809628009,
+     "tbox_paragraph_ratio": 0.949671772428884,
+     "glossary_term.pref.coverage": 0.8323353293413174,
+     "glossary_term.pref.covered": 139,
+     "glossary_term.pref.miss_code": 0,
+     "glossary_term.pref.miss_spelling": 15,
+     "glossary_term.pref.miss_missing": 13,
+     "glossary_term.pref.coverage_loose": 0.9221556886227545,
+     "glossary_term.all.coverage": 0.8562874251497006,
+     "glossary_term.all.covered": 143,
+     "glossary_term.all.miss_code": 0,
+     "glossary_term.all.miss_spelling": 14,
+     "glossary_term.all.miss_missing": 10,
+     "glossary_term.all.coverage_loose": 0.9401197604790419,
+     "abbreviation.pref.coverage": 0.5,
+     "abbreviation.pref.covered": 10,
+     "abbreviation.pref.miss_code": 5,
+     "abbreviation.pref.miss_spelling": 1,
+     "abbreviation.pref.miss_missing": 4,
+     "abbreviation.pref.coverage_loose": 0.55,
+     "abbreviation.all.coverage": 0.5,
+     "abbreviation.all.covered": 10,
+     "abbreviation.all.miss_code": 5,
+     "abbreviation.all.miss_spelling": 1,
+     "abbreviation.all.miss_missing": 4,
+     "abbreviation.all.coverage_loose": 0.55,
+     "index.pref.coverage": 0.6521739130434783,
+     "index.pref.covered": 165,
+     "index.pref.miss_code": 0,
+     "index.pref.miss_spelling": 20,
+     "index.pref.miss_missing": 68,
+     "index.pref.coverage_loose": 0.7312252964426877,
+     "index.all.coverage": 0.6758893280632411,
+     "index.all.covered": 171,
+     "index.all.miss_code": 0,
+     "index.all.miss_spelling": 20,
+     "index.all.miss_missing": 62,
+     "index.all.coverage_loose": 0.7549407114624506,
+     "entities": 1297,
+     "properties": 446
+    },
+    "r2": {
+     "document_id": "7a073cd7-0d1f-443a-933a-f1edb245db05",
+     "paragraphs": 457,
+     "cq_paragraph_ratio": 0.9934354485776805,
+     "triple_paragraph_ratio": 0.9890590809628009,
+     "tbox_paragraph_ratio": 0.9474835886214442,
+     "glossary_term.pref.coverage": 0.8083832335329342,
+     "glossary_term.pref.covered": 135,
+     "glossary_term.pref.miss_code": 0,
+     "glossary_term.pref.miss_spelling": 19,
+     "glossary_term.pref.miss_missing": 13,
+     "glossary_term.pref.coverage_loose": 0.9221556886227545,
+     "glossary_term.all.coverage": 0.8323353293413174,
+     "glossary_term.all.covered": 139,
+     "glossary_term.all.miss_code": 0,
+     "glossary_term.all.miss_spelling": 18,
+     "glossary_term.all.miss_missing": 10,
+     "glossary_term.all.coverage_loose": 0.9401197604790419,
+     "abbreviation.pref.coverage": 0.5,
+     "abbreviation.pref.covered": 10,
+     "abbreviation.pref.miss_code": 5,
+     "abbreviation.pref.miss_spelling": 1,
+     "abbreviation.pref.miss_missing": 4,
+     "abbreviation.pref.coverage_loose": 0.55,
+     "abbreviation.all.coverage": 0.5,
+     "abbreviation.all.covered": 10,
+     "abbreviation.all.miss_code": 5,
+     "abbreviation.all.miss_spelling": 1,
+     "abbreviation.all.miss_missing": 4,
+     "abbreviation.all.coverage_loose": 0.55,
+     "index.pref.coverage": 0.6442687747035574,
+     "index.pref.covered": 163,
+     "index.pref.miss_code": 0,
+     "index.pref.miss_spelling": 22,
+     "index.pref.miss_missing": 68,
+     "index.pref.coverage_loose": 0.7312252964426877,
+     "index.all.coverage": 0.6679841897233202,
+     "index.all.covered": 169,
+     "index.all.miss_code": 0,
+     "index.all.miss_spelling": 22,
+     "index.all.miss_missing": 62,
+     "index.all.coverage_loose": 0.7549407114624506,
+     "entities": 1287,
+     "properties": 447
+    }
+   },
+   "summary": {
+    "paragraphs": {
+     "mean": 457,
+     "sd": 0.0,
+     "min": 457,
+     "max": 457
+    },
+    "cq_paragraph_ratio": {
+     "mean": 0.9948942377826404,
+     "sd": 0.0012633485102617442,
+     "min": 0.9934354485776805,
+     "max": 0.9956236323851203
+    },
+    "triple_paragraph_ratio": {
+     "mean": 0.9890590809628009,
+     "sd": 0.0,
+     "min": 0.9890590809628009,
+     "max": 0.9890590809628009
+    },
+    "tbox_paragraph_ratio": {
+     "mean": 0.9489423778264041,
+     "sd": 0.0012633485102617442,
+     "min": 0.9474835886214442,
+     "max": 0.949671772428884
+    },
+    "glossary_term.pref.coverage": {
+     "mean": 0.8143712574850299,
+     "sd": 0.015842822221943654,
+     "min": 0.8023952095808383,
+     "max": 0.8323353293413174
+    },
+    "glossary_term.pref.covered": {
+     "mean": 136,
+     "sd": 2.6457513110645907,
+     "min": 134,
+     "max": 139
+    },
+    "glossary_term.pref.miss_code": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "glossary_term.pref.miss_spelling": {
+     "mean": 17.666666666666668,
+     "sd": 2.309401076758503,
+     "min": 15,
+     "max": 19
+    },
+    "glossary_term.pref.miss_missing": {
+     "mean": 13.333333333333334,
+     "sd": 0.5773502691896257,
+     "min": 13,
+     "max": 14
+    },
+    "glossary_term.pref.coverage_loose": {
+     "mean": 0.9201596806387226,
+     "sd": 0.003457187240656469,
+     "min": 0.9161676646706587,
+     "max": 0.9221556886227545
+    },
+    "glossary_term.all.coverage": {
+     "mean": 0.8383233532934131,
+     "sd": 0.015842822221943654,
+     "min": 0.8263473053892215,
+     "max": 0.8562874251497006
+    },
+    "glossary_term.all.covered": {
+     "mean": 140,
+     "sd": 2.6457513110645907,
+     "min": 138,
+     "max": 143
+    },
+    "glossary_term.all.miss_code": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "glossary_term.all.miss_spelling": {
+     "mean": 16.666666666666668,
+     "sd": 2.309401076758503,
+     "min": 14,
+     "max": 18
+    },
+    "glossary_term.all.miss_missing": {
+     "mean": 10.333333333333334,
+     "sd": 0.5773502691896257,
+     "min": 10,
+     "max": 11
+    },
+    "glossary_term.all.coverage_loose": {
+     "mean": 0.93812375249501,
+     "sd": 0.003457187240656405,
+     "min": 0.9341317365269461,
+     "max": 0.9401197604790419
+    },
+    "abbreviation.pref.coverage": {
+     "mean": 0.5,
+     "sd": 0.0,
+     "min": 0.5,
+     "max": 0.5
+    },
+    "abbreviation.pref.covered": {
+     "mean": 10,
+     "sd": 0.0,
+     "min": 10,
+     "max": 10
+    },
+    "abbreviation.pref.miss_code": {
+     "mean": 5,
+     "sd": 0.0,
+     "min": 5,
+     "max": 5
+    },
+    "abbreviation.pref.miss_spelling": {
+     "mean": 1,
+     "sd": 0.0,
+     "min": 1,
+     "max": 1
+    },
+    "abbreviation.pref.miss_missing": {
+     "mean": 4,
+     "sd": 0.0,
+     "min": 4,
+     "max": 4
+    },
+    "abbreviation.pref.coverage_loose": {
+     "mean": 0.55,
+     "sd": 0.0,
+     "min": 0.55,
+     "max": 0.55
+    },
+    "abbreviation.all.coverage": {
+     "mean": 0.5,
+     "sd": 0.0,
+     "min": 0.5,
+     "max": 0.5
+    },
+    "abbreviation.all.covered": {
+     "mean": 10,
+     "sd": 0.0,
+     "min": 10,
+     "max": 10
+    },
+    "abbreviation.all.miss_code": {
+     "mean": 5,
+     "sd": 0.0,
+     "min": 5,
+     "max": 5
+    },
+    "abbreviation.all.miss_spelling": {
+     "mean": 1,
+     "sd": 0.0,
+     "min": 1,
+     "max": 1
+    },
+    "abbreviation.all.miss_missing": {
+     "mean": 4,
+     "sd": 0.0,
+     "min": 4,
+     "max": 4
+    },
+    "abbreviation.all.coverage_loose": {
+     "mean": 0.55,
+     "sd": 0.0,
+     "min": 0.55,
+     "max": 0.55
+    },
+    "index.pref.coverage": {
+     "mean": 0.6455862977602108,
+     "sd": 0.00603764913696423,
+     "min": 0.6403162055335968,
+     "max": 0.6521739130434783
+    },
+    "index.pref.covered": {
+     "mean": 163.33333333333334,
+     "sd": 1.5275252316519468,
+     "min": 162,
+     "max": 165
+    },
+    "index.pref.miss_code": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "index.pref.miss_spelling": {
+     "mean": 21,
+     "sd": 1.0,
+     "min": 20,
+     "max": 22
+    },
+    "index.pref.miss_missing": {
+     "mean": 68.66666666666667,
+     "sd": 1.1547005383792515,
+     "min": 68,
+     "max": 70
+    },
+    "index.pref.coverage_loose": {
+     "mean": 0.7285902503293807,
+     "sd": 0.0045640337485345645,
+     "min": 0.7233201581027668,
+     "max": 0.7312252964426877
+    },
+    "index.all.coverage": {
+     "mean": 0.6693017127799736,
+     "sd": 0.006037649136964181,
+     "min": 0.6640316205533597,
+     "max": 0.6758893280632411
+    },
+    "index.all.covered": {
+     "mean": 169.33333333333334,
+     "sd": 1.5275252316519468,
+     "min": 168,
+     "max": 171
+    },
+    "index.all.miss_code": {
+     "mean": 0,
+     "sd": 0.0,
+     "min": 0,
+     "max": 0
+    },
+    "index.all.miss_spelling": {
+     "mean": 21,
+     "sd": 1.0,
+     "min": 20,
+     "max": 22
+    },
+    "index.all.miss_missing": {
+     "mean": 62.666666666666664,
+     "sd": 1.1547005383792515,
+     "min": 62,
+     "max": 64
+    },
+    "index.all.coverage_loose": {
+     "mean": 0.7523056653491436,
+     "sd": 0.0045640337485345645,
+     "min": 0.7470355731225297,
+     "max": 0.7549407114624506
+    },
+    "entities": {
+     "mean": 1292.6666666666667,
+     "sd": 5.131601439446884,
+     "min": 1287,
+     "max": 1297
+    },
+    "properties": {
+     "mean": 446.6666666666667,
+     "sd": 0.5773502691896257,
+     "min": 446,
+     "max": 447
+    }
+   },
+   "r0_misses": {
+    "glossary_term.pref": {
+     "spelling": [
+      "*area security",
+      "*battalion",
+      "*battery",
+      "*battle drill",
+      "*battle position",
+      "*brigade",
+      "*brigade combat team",
+      "*company",
+      "*engagement area",
+      "*flank",
+      "*movement formation",
+      "*objective",
+      "*supplementary position",
+      "*survivability move",
+      "area of operations",
+      "defeat mechanism",
+      "defensive operation",
+      "obscurant",
+      "operation"
+     ],
+     "missing": [
+      "*battalion task force",
+      "*decisive engagement",
+      "*disengagement line",
+      "*encirclement operations",
+      "*fixing force",
+      "*limit of advance",
+      "*local security",
+      "*main battle area",
+      "*probable line of deployment",
+      "*withdraw",
+      "coordinating altitude",
+      "forward edge of the battle area",
+      "rules of engagement",
+      "warfighting function"
+     ],
+     "code": []
+    },
+    "glossary_term.all": {
+     "spelling": [
+      "*battalion",
+      "*battery",
+      "*battle drill",
+      "*battle position",
+      "*brigade",
+      "*brigade combat team",
+      "*company",
+      "*engagement area",
+      "*flank",
+      "*movement formation",
+      "*objective",
+      "*supplementary position",
+      "*survivability move",
+      "area of operations",
+      "defeat mechanism",
+      "defensive operation",
+      "obscurant",
+      "operation"
+     ],
+     "missing": [
+      "*battalion task force",
+      "*decisive engagement",
+      "*disengagement line",
+      "*encirclement operations",
+      "*fixing force",
+      "*limit of advance",
+      "*main battle area",
+      "*probable line of deployment",
+      "coordinating altitude",
+      "forward edge of the battle area",
+      "rules of engagement"
+     ],
+     "code": []
+    },
+    "abbreviation.pref": {
+     "code": [
+      "ADP = Army doctrine publication",
+      "ATP = Army techniques publication",
+      "DA = Department of the Army",
+      "FM = field manual",
+      "JP = joint publication"
+     ],
+     "spelling": [
+      "BCT = brigade combat team"
+     ],
+     "missing": [
+      "LOA = limit of advance",
+      "LOC = line of communications",
+      "TTP = tactics, techniques, and procedures",
+      "U.S. = United States"
+     ]
+    },
+    "abbreviation.all": {
+     "code": [
+      "ADP = Army doctrine publication",
+      "ATP = Army techniques publication",
+      "DA = Department of the Army",
+      "FM = field manual",
+      "JP = joint publication"
+     ],
+     "spelling": [
+      "BCT = brigade combat team"
+     ],
+     "missing": [
+      "LOA = limit of advance",
+      "LOC = line of communications",
+      "TTP = tactics, techniques, and procedures",
+      "U.S. = United States"
+     ]
+    },
+    "index.pref": {
+     "missing": [
+      "Soldiers’ load",
+      "basic tactical concepts",
+      "battalion task force",
+      "battalions and squadrons",
+      "brigade, airspace management",
+      "brigades, regiments, and groups",
+      "characteristics, of the defense",
+      "chemical, biological, radiological, and nuclear defense",
+      "choices and tradeoffs",
+      "combat, effects on Soldiers",
+      "common, defensive planning considerations",
+      "communications, degraded",
+      "concepts and echelons, common tactical",
+      "concepts, basic tactical",
+      "conditions of uncertainty, decision making under",
+      "conduct, population and resource control",
+      "coordinating altitude",
+      "creative and flexible, application of means",
+      "decision making, under conditions of uncertainty",
+      "decisive engagement",
+      "defensive planning considerations, common",
+      "degraded communications",
+      "deliberate, versus hasty operations",
+      "direct fire control measures",
+      "disengagement line",
+      "disrupt the enemy attack",
+      "division, airspace management",
+      "echelons and concepts, common tactical",
+      "effects of combat on Soldiers",
+      "encirclement operations",
+      "enemy airborne and air assault attacks",
+      "enemy attack, disrupt",
+      "ensure mutual support",
+      "exfiltration",
+      "exploit the advantages of terrain",
+      "fixing force",
+      "forward edge of the battle area",
+      "fundamentals, tactical",
+      "hasty versus deliberate operations",
+      "health service support",
+      "indirect fires, Army in the defense",
+      "joint fires, in the defense",
+      "limit of advance",
+      "local security",
+      "main battle area",
+      "main effort, weighting",
+      "mass the effects of combat power",
+      "methods of troop movement",
+      "missile defense",
+      "obscuration",
+      "offensive operations, types",
+      "operations, hasty versus deliberate",
+      "physical security and antiterrorism",
+      "planning considerations, common defensive",
+      "population and resource control, conduct",
+      "probable line of deployment",
+      "problems, solving tactical",
+      "resource control, conduct",
+      "rotary-wing aviation",
+      "rules of engagement",
+      "security tasks",
+      "solving tactical problems",
+      "tactical, concepts, basic",
+      "taxonomy, tactical doctrinal",
+      "team development between commanders",
+      "terrain, exploit the advantages of",
+      "tradeoff and choices",
+      "unmanned aircraft systems",
+      "warfighting function",
+      "withdraw"
+     ],
+     "spelling": [
+      "battalion",
+      "battery",
+      "battle position",
+      "brigade combat team",
+      "company",
+      "coordination measures, fire support",
+      "defeat mechanism",
+      "detachments",
+      "divisions",
+      "engagement area",
+      "field armies",
+      "fire support coordination measures",
+      "flank",
+      "movement formation",
+      "objective",
+      "obscurant",
+      "operation",
+      "squadrons",
+      "supplementary position",
+      "survivability move",
+      "target"
+     ],
+     "code": []
+    },
+    "index.all": {
+     "missing": [
+      "Soldiers’ load",
+      "basic tactical concepts",
+      "battalion task force",
+      "battalions and squadrons",
+      "brigade, airspace management",
+      "brigades, regiments, and groups",
+      "characteristics, of the defense",
+      "chemical, biological, radiological, and nuclear defense",
+      "choices and tradeoffs",
+      "combat, effects on Soldiers",
+      "communications, degraded",
+      "concepts and echelons, common tactical",
+      "concepts, basic tactical",
+      "conditions of uncertainty, decision making under",
+      "conduct, population and resource control",
+      "coordinating altitude",
+      "creative and flexible, application of means",
+      "decision making, under conditions of uncertainty",
+      "decisive engagement",
+      "degraded communications",
+      "deliberate, versus hasty operations",
+      "direct fire control measures",
+      "disengagement line",
+      "disrupt the enemy attack",
+      "division, airspace management",
+      "echelons and concepts, common tactical",
+      "effects of combat on Soldiers",
+      "encirclement operations",
+      "enemy airborne and air assault attacks",
+      "enemy attack, disrupt",
+      "ensure mutual support",
+      "exfiltration",
+      "exploit the advantages of terrain",
+      "fixing force",
+      "forward edge of the battle area",
+      "fundamentals, tactical",
+      "hasty versus deliberate operations",
+      "health service support",
+      "indirect fires, Army in the defense",
+      "joint fires, in the defense",
+      "limit of advance",
+      "main battle area",
+      "main effort, weighting",
+      "mass the effects of combat power",
+      "methods of troop movement",
+      "missile defense",
+      "obscuration",
+      "offensive operations, types",
+      "operations, hasty versus deliberate",
+      "physical security and antiterrorism",
+      "population and resource control, conduct",
+      "probable line of deployment",
+      "problems, solving tactical",
+      "resource control, conduct",
+      "rotary-wing aviation",
+      "rules of engagement",
+      "security tasks",
+      "solving tactical problems",
+      "tactical, concepts, basic",
+      "taxonomy, tactical doctrinal",
+      "team development between commanders",
+      "terrain, exploit the advantages of",
+      "tradeoff and choices",
+      "unmanned aircraft systems"
+     ],
+     "spelling": [
+      "battalion",
+      "battery",
+      "battle position",
+      "brigade combat team",
+      "company",
+      "coordination measures, fire support",
+      "defeat mechanism",
+      "detachments",
+      "divisions",
+      "engagement area",
+      "field armies",
+      "fire support coordination measures",
+      "flank",
+      "movement formation",
+      "objective",
+      "obscurant",
+      "operation",
+      "squadrons",
+      "supplementary position",
+      "survivability move",
+      "target"
+     ],
+     "code": []
+    }
+   }
+  }
+ }
+}

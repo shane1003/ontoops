@@ -1,0 +1,17 @@
+2026-12-02T06:41:57+09:00 start gold-sen-r0__ontoops
+2026-12-02T06:41:57+09:00 start ourcq-sen-r0__ontoops
+2026-12-02T06:41:57+09:00 start gold-sen-tr-cqr__ontoops
+2026-12-02T06:41:57+09:00 start ourcq-sen-tr-cqr__ontoops
+2026-12-02T06:41:57+09:00 start ourcq-equi-r0__ontoops
+2026-12-02T06:41:57+09:00 start gold-equi-r0__ontoops
+2026-12-02T06:41:57+09:00 start ourcq-equi-tr-cqr__ontoops
+2026-12-02T06:41:57+09:00 start gold-equi-tr-cqr__ontoops
+2026-12-02T10:52:02+09:00 end ourcq-sen-tr-cqr__ontoops exit 0
+2026-12-02T11:07:56+09:00 end ourcq-sen-r0__ontoops exit 0
+2026-12-02T11:16:11+09:00 end ourcq-equi-tr-cqr__ontoops exit 0
+2026-12-02T11:17:58+09:00 end ourcq-equi-r0__ontoops exit 0
+2026-12-02T11:41:38+09:00 end gold-sen-tr-cqr__ontoops exit 0
+2026-12-02T11:53:23+09:00 end gold-sen-r0__ontoops exit 0
+2026-12-02T12:12:51+09:00 end gold-equi-tr-cqr__ontoops exit 0
+2026-12-02T12:16:06+09:00 end gold-equi-r0__ontoops exit 0
+2026-12-02T12:16:06+09:00 all done

@@ -1,0 +1,1096 @@
+{
+ "graphs": {
+  "sen": {
+   "T_c": {
+    "cq_product": 147,
+    "triple_product": 111,
+    "source_round_cqs": 134,
+    "source_round_correct": 85,
+    "supported_triples": 85,
+    "concept_triples": 83,
+    "entities": 54,
+    "properties": 33,
+    "edges": 80
+   },
+   "T_r": {
+    "cq_product": 147,
+    "triple_product": 111,
+    "source_round_cqs": 134,
+    "source_round_correct": 108,
+    "supported_triples": 100,
+    "concept_triples": 98,
+    "entities": 61,
+    "properties": 42,
+    "edges": 95
+   }
+  },
+  "equi": {
+   "T_c": {
+    "cq_product": 149,
+    "triple_product": 138,
+    "source_round_cqs": 146,
+    "source_round_correct": 97,
+    "supported_triples": 104,
+    "concept_triples": 100,
+    "entities": 58,
+    "properties": 36,
+    "edges": 97
+   },
+   "T_r": {
+    "cq_product": 149,
+    "triple_product": 138,
+    "source_round_cqs": 146,
+    "source_round_correct": 118,
+    "supported_triples": 118,
+    "concept_triples": 111,
+    "entities": 65,
+    "properties": 42,
+    "edges": 106
+   }
+  }
+ },
+ "runs": {
+  "eval_mt": {
+   "sen": {
+    "CQ_r": {
+     "n": 147,
+     "answered_T_c": 117,
+     "answered_T_r": 123,
+     "both": 110,
+     "neither": 17,
+     "only_T_r": 13,
+     "only_T_c": 7,
+     "mcnemar_p": 0.263,
+     "score_T_c": 0.659,
+     "score_T_r": 0.702,
+     "score_diff": 0.044,
+     "score_diff_ci95": [
+      -0.003,
+      0.093
+     ],
+     "rounds_T_c": 1.75,
+     "rounds_T_r": 1.97
+    },
+    "CQ_c": {
+     "n": 85,
+     "answered_T_c": 79,
+     "answered_T_r": 81,
+     "both": 78,
+     "neither": 3,
+     "only_T_r": 3,
+     "only_T_c": 1,
+     "mcnemar_p": 0.625,
+     "score_T_c": 0.856,
+     "score_T_r": 0.892,
+     "score_diff": 0.036,
+     "score_diff_ci95": [
+      -0.02,
+      0.095
+     ],
+     "rounds_T_c": 1.52,
+     "rounds_T_r": 1.57
+    },
+    "gold": {
+     "n": 128,
+     "answered_T_c": 91,
+     "answered_T_r": 92,
+     "both": 82,
+     "neither": 27,
+     "only_T_r": 10,
+     "only_T_c": 9,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.519,
+     "score_T_r": 0.541,
+     "score_diff": 0.022,
+     "score_diff_ci95": [
+      -0.039,
+      0.084
+     ],
+     "rounds_T_c": 2.64,
+     "rounds_T_r": 2.54
+    },
+    "gold:doc": {
+     "n": 106,
+     "answered_T_c": 79,
+     "answered_T_r": 81,
+     "both": 73,
+     "neither": 19,
+     "only_T_r": 8,
+     "only_T_c": 6,
+     "mcnemar_p": 0.791,
+     "score_T_c": 0.538,
+     "score_T_r": 0.58,
+     "score_diff": 0.041,
+     "score_diff_ci95": [
+      -0.023,
+      0.105
+     ],
+     "rounds_T_c": 2.59,
+     "rounds_T_r": 2.44
+    },
+    "gold:no_term": {
+     "n": 20,
+     "answered_T_c": 11,
+     "answered_T_r": 10,
+     "both": 8,
+     "neither": 7,
+     "only_T_r": 2,
+     "only_T_c": 3,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.417,
+     "score_T_r": 0.375,
+     "score_diff": -0.043,
+     "score_diff_ci95": [
+      -0.23,
+      0.14
+     ],
+     "rounds_T_c": 3.09,
+     "rounds_T_r": 2.9
+    },
+    "gold:no_concept": {
+     "n": 2,
+     "answered_T_c": 1,
+     "answered_T_r": 1,
+     "both": 1,
+     "neither": 1,
+     "only_T_r": 0,
+     "only_T_c": 0,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.5,
+     "score_T_r": 0.15,
+     "score_diff": -0.35,
+     "score_diff_ci95": [
+      -0.7,
+      0.0
+     ],
+     "rounds_T_c": 1.0,
+     "rounds_T_r": 7.0
+    },
+    "gold:no_answer": {
+     "n": 15,
+     "answered_T_c": 12,
+     "answered_T_r": 10,
+     "both": 9,
+     "neither": 2,
+     "only_T_r": 1,
+     "only_T_c": 3,
+     "mcnemar_p": 0.625,
+     "score_T_c": 0.497,
+     "score_T_r": 0.45,
+     "score_diff": -0.047,
+     "score_diff_ci95": [
+      -0.297,
+      0.197
+     ],
+     "rounds_T_c": 3.17,
+     "rounds_T_r": 3.5
+    },
+    "gold:fewshot": {
+     "n": 11,
+     "answered_T_c": 8,
+     "answered_T_r": 8,
+     "both": 7,
+     "neither": 2,
+     "only_T_r": 1,
+     "only_T_c": 1,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.682,
+     "score_T_r": 0.691,
+     "score_diff": 0.009,
+     "score_diff_ci95": [
+      -0.264,
+      0.273
+     ],
+     "rounds_T_c": 2.5,
+     "rounds_T_r": 1.75
+    },
+    "gold:other": {
+     "n": 102,
+     "answered_T_c": 71,
+     "answered_T_r": 74,
+     "both": 66,
+     "neither": 23,
+     "only_T_r": 8,
+     "only_T_c": 5,
+     "mcnemar_p": 0.581,
+     "score_T_c": 0.505,
+     "score_T_r": 0.538,
+     "score_diff": 0.033,
+     "score_diff_ci95": [
+      -0.028,
+      0.097
+     ],
+     "rounds_T_c": 2.56,
+     "rounds_T_r": 2.5
+    }
+   },
+   "equi": {
+    "CQ_r": {
+     "n": 149,
+     "answered_T_c": 113,
+     "answered_T_r": 116,
+     "both": 107,
+     "neither": 27,
+     "only_T_r": 9,
+     "only_T_c": 6,
+     "mcnemar_p": 0.607,
+     "score_T_c": 0.641,
+     "score_T_r": 0.66,
+     "score_diff": 0.019,
+     "score_diff_ci95": [
+      -0.029,
+      0.066
+     ],
+     "rounds_T_c": 1.92,
+     "rounds_T_r": 1.86
+    },
+    "CQ_c": {
+     "n": 97,
+     "answered_T_c": 88,
+     "answered_T_r": 91,
+     "both": 87,
+     "neither": 5,
+     "only_T_r": 4,
+     "only_T_c": 1,
+     "mcnemar_p": 0.375,
+     "score_T_c": 0.818,
+     "score_T_r": 0.832,
+     "score_diff": 0.014,
+     "score_diff_ci95": [
+      -0.04,
+      0.069
+     ],
+     "rounds_T_c": 1.76,
+     "rounds_T_r": 1.71
+    },
+    "gold": {
+     "n": 139,
+     "answered_T_c": 88,
+     "answered_T_r": 95,
+     "both": 76,
+     "neither": 32,
+     "only_T_r": 19,
+     "only_T_c": 12,
+     "mcnemar_p": 0.281,
+     "score_T_c": 0.471,
+     "score_T_r": 0.495,
+     "score_diff": 0.024,
+     "score_diff_ci95": [
+      -0.037,
+      0.085
+     ],
+     "rounds_T_c": 2.4,
+     "rounds_T_r": 2.31
+    },
+    "gold:doc": {
+     "n": 117,
+     "answered_T_c": 77,
+     "answered_T_r": 82,
+     "both": 68,
+     "neither": 26,
+     "only_T_r": 14,
+     "only_T_c": 9,
+     "mcnemar_p": 0.405,
+     "score_T_c": 0.491,
+     "score_T_r": 0.528,
+     "score_diff": 0.037,
+     "score_diff_ci95": [
+      -0.023,
+      0.096
+     ],
+     "rounds_T_c": 2.26,
+     "rounds_T_r": 2.23
+    },
+    "gold:no_term": {
+     "n": 16,
+     "answered_T_c": 10,
+     "answered_T_r": 10,
+     "both": 8,
+     "neither": 4,
+     "only_T_r": 2,
+     "only_T_c": 2,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.444,
+     "score_T_r": 0.388,
+     "score_diff": -0.056,
+     "score_diff_ci95": [
+      -0.325,
+      0.206
+     ],
+     "rounds_T_c": 3.3,
+     "rounds_T_r": 2.4
+    },
+    "gold:no_concept": {
+     "n": 6,
+     "answered_T_c": 1,
+     "answered_T_r": 3,
+     "both": 0,
+     "neither": 2,
+     "only_T_r": 3,
+     "only_T_c": 1,
+     "mcnemar_p": 0.625,
+     "score_T_c": 0.167,
+     "score_T_r": 0.15,
+     "score_diff": -0.017,
+     "score_diff_ci95": [
+      -0.433,
+      0.283
+     ],
+     "rounds_T_c": 4.0,
+     "rounds_T_r": 4.0
+    },
+    "gold:no_answer": {
+     "n": 7,
+     "answered_T_c": 3,
+     "answered_T_r": 4,
+     "both": 2,
+     "neither": 2,
+     "only_T_r": 2,
+     "only_T_c": 1,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.429,
+     "score_T_r": 0.257,
+     "score_diff": -0.171,
+     "score_diff_ci95": [
+      -0.629,
+      0.329
+     ],
+     "rounds_T_c": 5.67,
+     "rounds_T_r": 4.75
+    },
+    "gold:fewshot": {
+     "n": 9,
+     "answered_T_c": 4,
+     "answered_T_r": 4,
+     "both": 2,
+     "neither": 3,
+     "only_T_r": 2,
+     "only_T_c": 2,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.444,
+     "score_T_r": 0.289,
+     "score_diff": -0.156,
+     "score_diff_ci95": [
+      -0.489,
+      0.122
+     ],
+     "rounds_T_c": 3.0,
+     "rounds_T_r": 3.5
+    },
+    "gold:other": {
+     "n": 123,
+     "answered_T_c": 81,
+     "answered_T_r": 87,
+     "both": 72,
+     "neither": 27,
+     "only_T_r": 15,
+     "only_T_c": 9,
+     "mcnemar_p": 0.307,
+     "score_T_c": 0.476,
+     "score_T_r": 0.524,
+     "score_diff": 0.048,
+     "score_diff_ci95": [
+      -0.009,
+      0.106
+     ],
+     "rounds_T_c": 2.25,
+     "rounds_T_r": 2.14
+    }
+   },
+   "pooled": {
+    "CQ_r": {
+     "n": 296,
+     "answered_T_c": 230,
+     "answered_T_r": 239,
+     "both": 217,
+     "neither": 44,
+     "only_T_r": 22,
+     "only_T_c": 13,
+     "mcnemar_p": 0.175,
+     "score_T_c": 0.65,
+     "score_T_r": 0.681,
+     "score_diff": 0.031,
+     "score_diff_ci95": [
+      -0.002,
+      0.064
+     ],
+     "rounds_T_c": 1.83,
+     "rounds_T_r": 1.92
+    },
+    "CQ_c": {
+     "n": 182,
+     "answered_T_c": 167,
+     "answered_T_r": 172,
+     "both": 165,
+     "neither": 8,
+     "only_T_r": 7,
+     "only_T_c": 2,
+     "mcnemar_p": 0.18,
+     "score_T_c": 0.836,
+     "score_T_r": 0.86,
+     "score_diff": 0.024,
+     "score_diff_ci95": [
+      -0.014,
+      0.064
+     ],
+     "rounds_T_c": 1.65,
+     "rounds_T_r": 1.65
+    },
+    "gold": {
+     "n": 267,
+     "answered_T_c": 179,
+     "answered_T_r": 187,
+     "both": 158,
+     "neither": 59,
+     "only_T_r": 29,
+     "only_T_c": 21,
+     "mcnemar_p": 0.322,
+     "score_T_c": 0.494,
+     "score_T_r": 0.517,
+     "score_diff": 0.023,
+     "score_diff_ci95": [
+      -0.021,
+      0.066
+     ],
+     "rounds_T_c": 2.52,
+     "rounds_T_r": 2.42
+    },
+    "gold:doc": {
+     "n": 223,
+     "answered_T_c": 156,
+     "answered_T_r": 163,
+     "both": 141,
+     "neither": 45,
+     "only_T_r": 22,
+     "only_T_c": 15,
+     "mcnemar_p": 0.324,
+     "score_T_c": 0.513,
+     "score_T_r": 0.552,
+     "score_diff": 0.039,
+     "score_diff_ci95": [
+      -0.004,
+      0.082
+     ],
+     "rounds_T_c": 2.43,
+     "rounds_T_r": 2.34
+    },
+    "gold:no_term": {
+     "n": 36,
+     "answered_T_c": 21,
+     "answered_T_r": 20,
+     "both": 16,
+     "neither": 11,
+     "only_T_r": 4,
+     "only_T_c": 5,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.429,
+     "score_T_r": 0.381,
+     "score_diff": -0.049,
+     "score_diff_ci95": [
+      -0.203,
+      0.108
+     ],
+     "rounds_T_c": 3.19,
+     "rounds_T_r": 2.65
+    },
+    "gold:no_concept": {
+     "n": 8,
+     "answered_T_c": 2,
+     "answered_T_r": 4,
+     "both": 1,
+     "neither": 3,
+     "only_T_r": 3,
+     "only_T_c": 1,
+     "mcnemar_p": 0.625,
+     "score_T_c": 0.25,
+     "score_T_r": 0.15,
+     "score_diff": -0.1,
+     "score_diff_ci95": [
+      -0.438,
+      0.2
+     ],
+     "rounds_T_c": 2.5,
+     "rounds_T_r": 4.75
+    },
+    "gold:no_answer": {
+     "n": 22,
+     "answered_T_c": 15,
+     "answered_T_r": 14,
+     "both": 11,
+     "neither": 4,
+     "only_T_r": 3,
+     "only_T_c": 4,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.475,
+     "score_T_r": 0.389,
+     "score_diff": -0.086,
+     "score_diff_ci95": [
+      -0.309,
+      0.141
+     ],
+     "rounds_T_c": 3.67,
+     "rounds_T_r": 3.86
+    },
+    "gold:fewshot": {
+     "n": 20,
+     "answered_T_c": 12,
+     "answered_T_r": 12,
+     "both": 9,
+     "neither": 5,
+     "only_T_r": 3,
+     "only_T_c": 3,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.575,
+     "score_T_r": 0.51,
+     "score_diff": -0.065,
+     "score_diff_ci95": [
+      -0.27,
+      0.13
+     ],
+     "rounds_T_c": 2.67,
+     "rounds_T_r": 2.33
+    },
+    "gold:other": {
+     "n": 225,
+     "answered_T_c": 152,
+     "answered_T_r": 161,
+     "both": 138,
+     "neither": 50,
+     "only_T_r": 23,
+     "only_T_c": 14,
+     "mcnemar_p": 0.188,
+     "score_T_c": 0.489,
+     "score_T_r": 0.53,
+     "score_diff": 0.041,
+     "score_diff_ci95": [
+      0.0,
+      0.085
+     ],
+     "rounds_T_c": 2.39,
+     "rounds_T_r": 2.3
+    }
+   }
+  },
+  "eval": {
+   "sen": {
+    "CQ_r": {
+     "n": 147,
+     "answered_T_c": 100,
+     "answered_T_r": 99,
+     "both": 89,
+     "neither": 37,
+     "only_T_r": 10,
+     "only_T_c": 11,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.56,
+     "score_T_r": 0.534,
+     "score_diff": -0.027,
+     "score_diff_ci95": [
+      -0.08,
+      0.026
+     ],
+     "rounds_T_c": 2.11,
+     "rounds_T_r": 1.9
+    },
+    "CQ_c": {
+     "n": 85,
+     "answered_T_c": 73,
+     "answered_T_r": 68,
+     "both": 66,
+     "neither": 10,
+     "only_T_r": 2,
+     "only_T_c": 7,
+     "mcnemar_p": 0.18,
+     "score_T_c": 0.766,
+     "score_T_r": 0.718,
+     "score_diff": -0.048,
+     "score_diff_ci95": [
+      -0.117,
+      0.018
+     ],
+     "rounds_T_c": 1.81,
+     "rounds_T_r": 1.6
+    },
+    "gold": {
+     "n": 131,
+     "answered_T_c": 67,
+     "answered_T_r": 73,
+     "both": 57,
+     "neither": 48,
+     "only_T_r": 16,
+     "only_T_c": 10,
+     "mcnemar_p": 0.327,
+     "score_T_c": 0.368,
+     "score_T_r": 0.439,
+     "score_diff": 0.071,
+     "score_diff_ci95": [
+      0.012,
+      0.134
+     ],
+     "rounds_T_c": 2.45,
+     "rounds_T_r": 2.05
+    },
+    "gold:doc": {
+     "n": 108,
+     "answered_T_c": 61,
+     "answered_T_r": 62,
+     "both": 51,
+     "neither": 36,
+     "only_T_r": 11,
+     "only_T_c": 10,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.4,
+     "score_T_r": 0.449,
+     "score_diff": 0.049,
+     "score_diff_ci95": [
+      -0.017,
+      0.113
+     ],
+     "rounds_T_c": 2.48,
+     "rounds_T_r": 1.94
+    },
+    "gold:no_term": {
+     "n": 21,
+     "answered_T_c": 5,
+     "answered_T_r": 10,
+     "both": 5,
+     "neither": 11,
+     "only_T_r": 5,
+     "only_T_c": 0,
+     "mcnemar_p": 0.062,
+     "score_T_c": 0.186,
+     "score_T_r": 0.381,
+     "score_diff": 0.195,
+     "score_diff_ci95": [
+      0.048,
+      0.367
+     ],
+     "rounds_T_c": 2.0,
+     "rounds_T_r": 2.6
+    },
+    "gold:no_concept": {
+     "n": 2,
+     "answered_T_c": 1,
+     "answered_T_r": 1,
+     "both": 1,
+     "neither": 1,
+     "only_T_r": 0,
+     "only_T_c": 0,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.5,
+     "score_T_r": 0.5,
+     "score_diff": 0.0,
+     "score_diff_ci95": [
+      0.0,
+      0.0
+     ],
+     "rounds_T_c": 3.0,
+     "rounds_T_r": 4.0
+    },
+    "gold:no_answer": {
+     "n": 17,
+     "answered_T_c": 7,
+     "answered_T_r": 9,
+     "both": 6,
+     "neither": 7,
+     "only_T_r": 3,
+     "only_T_c": 1,
+     "mcnemar_p": 0.625,
+     "score_T_c": 0.288,
+     "score_T_r": 0.324,
+     "score_diff": 0.035,
+     "score_diff_ci95": [
+      -0.171,
+      0.247
+     ],
+     "rounds_T_c": 1.71,
+     "rounds_T_r": 1.89
+    },
+    "gold:fewshot": {
+     "n": 12,
+     "answered_T_c": 7,
+     "answered_T_r": 7,
+     "both": 7,
+     "neither": 5,
+     "only_T_r": 0,
+     "only_T_c": 0,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.525,
+     "score_T_r": 0.55,
+     "score_diff": 0.025,
+     "score_diff_ci95": [
+      0.0,
+      0.075
+     ],
+     "rounds_T_c": 1.71,
+     "rounds_T_r": 1.71
+    },
+    "gold:other": {
+     "n": 102,
+     "answered_T_c": 53,
+     "answered_T_r": 57,
+     "both": 44,
+     "neither": 36,
+     "only_T_r": 13,
+     "only_T_c": 9,
+     "mcnemar_p": 0.523,
+     "score_T_c": 0.362,
+     "score_T_r": 0.445,
+     "score_diff": 0.083,
+     "score_diff_ci95": [
+      0.014,
+      0.154
+     ],
+     "rounds_T_c": 2.64,
+     "rounds_T_r": 2.12
+    }
+   },
+   "equi": {
+    "CQ_r": {
+     "n": 149,
+     "answered_T_c": 91,
+     "answered_T_r": 97,
+     "both": 83,
+     "neither": 44,
+     "only_T_r": 14,
+     "only_T_c": 8,
+     "mcnemar_p": 0.286,
+     "score_T_c": 0.532,
+     "score_T_r": 0.573,
+     "score_diff": 0.042,
+     "score_diff_ci95": [
+      -0.011,
+      0.094
+     ],
+     "rounds_T_c": 1.56,
+     "rounds_T_r": 1.77
+    },
+    "CQ_c": {
+     "n": 97,
+     "answered_T_c": 72,
+     "answered_T_r": 76,
+     "both": 69,
+     "neither": 18,
+     "only_T_r": 7,
+     "only_T_c": 3,
+     "mcnemar_p": 0.344,
+     "score_T_c": 0.679,
+     "score_T_r": 0.713,
+     "score_diff": 0.035,
+     "score_diff_ci95": [
+      -0.024,
+      0.095
+     ],
+     "rounds_T_c": 1.25,
+     "rounds_T_r": 1.51
+    },
+    "gold": {
+     "n": 139,
+     "answered_T_c": 66,
+     "answered_T_r": 79,
+     "both": 59,
+     "neither": 53,
+     "only_T_r": 20,
+     "only_T_c": 7,
+     "mcnemar_p": 0.019,
+     "score_T_c": 0.356,
+     "score_T_r": 0.425,
+     "score_diff": 0.069,
+     "score_diff_ci95": [
+      0.01,
+      0.127
+     ],
+     "rounds_T_c": 1.92,
+     "rounds_T_r": 2.43
+    },
+    "gold:doc": {
+     "n": 117,
+     "answered_T_c": 58,
+     "answered_T_r": 71,
+     "both": 53,
+     "neither": 41,
+     "only_T_r": 18,
+     "only_T_c": 5,
+     "mcnemar_p": 0.011,
+     "score_T_c": 0.384,
+     "score_T_r": 0.455,
+     "score_diff": 0.071,
+     "score_diff_ci95": [
+      0.009,
+      0.134
+     ],
+     "rounds_T_c": 1.84,
+     "rounds_T_r": 2.49
+    },
+    "gold:no_term": {
+     "n": 16,
+     "answered_T_c": 7,
+     "answered_T_r": 7,
+     "both": 6,
+     "neither": 8,
+     "only_T_r": 1,
+     "only_T_c": 1,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.263,
+     "score_T_r": 0.35,
+     "score_diff": 0.088,
+     "score_diff_ci95": [
+      -0.138,
+      0.312
+     ],
+     "rounds_T_c": 2.14,
+     "rounds_T_r": 1.29
+    },
+    "gold:no_concept": {
+     "n": 6,
+     "answered_T_c": 1,
+     "answered_T_r": 1,
+     "both": 0,
+     "neither": 4,
+     "only_T_r": 1,
+     "only_T_c": 1,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.067,
+     "score_T_r": 0.042,
+     "score_diff": -0.025,
+     "score_diff_ci95": [
+      -0.2,
+      0.125
+     ],
+     "rounds_T_c": 5.0,
+     "rounds_T_r": 6.0
+    },
+    "gold:no_answer": {
+     "n": 7,
+     "answered_T_c": 2,
+     "answered_T_r": 2,
+     "both": 2,
+     "neither": 5,
+     "only_T_r": 0,
+     "only_T_c": 0,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.071,
+     "score_T_r": 0.286,
+     "score_diff": 0.214,
+     "score_diff_ci95": [
+      0.0,
+      0.457
+     ],
+     "rounds_T_c": 2.0,
+     "rounds_T_r": 2.0
+    },
+    "gold:fewshot": {
+     "n": 9,
+     "answered_T_c": 3,
+     "answered_T_r": 2,
+     "both": 2,
+     "neither": 6,
+     "only_T_r": 0,
+     "only_T_c": 1,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.267,
+     "score_T_r": 0.222,
+     "score_diff": -0.044,
+     "score_diff_ci95": [
+      -0.133,
+      0.0
+     ],
+     "rounds_T_c": 2.33,
+     "rounds_T_r": 1.0
+    },
+    "gold:other": {
+     "n": 123,
+     "answered_T_c": 61,
+     "answered_T_r": 75,
+     "both": 55,
+     "neither": 42,
+     "only_T_r": 20,
+     "only_T_c": 6,
+     "mcnemar_p": 0.009,
+     "score_T_c": 0.379,
+     "score_T_r": 0.448,
+     "score_diff": 0.069,
+     "score_diff_ci95": [
+      0.006,
+      0.133
+     ],
+     "rounds_T_c": 1.9,
+     "rounds_T_r": 2.48
+    }
+   },
+   "pooled": {
+    "CQ_r": {
+     "n": 296,
+     "answered_T_c": 191,
+     "answered_T_r": 196,
+     "both": 172,
+     "neither": 81,
+     "only_T_r": 24,
+     "only_T_c": 19,
+     "mcnemar_p": 0.542,
+     "score_T_c": 0.546,
+     "score_T_r": 0.554,
+     "score_diff": 0.008,
+     "score_diff_ci95": [
+      -0.029,
+      0.045
+     ],
+     "rounds_T_c": 1.85,
+     "rounds_T_r": 1.84
+    },
+    "CQ_c": {
+     "n": 182,
+     "answered_T_c": 145,
+     "answered_T_r": 144,
+     "both": 135,
+     "neither": 28,
+     "only_T_r": 9,
+     "only_T_c": 10,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.72,
+     "score_T_r": 0.716,
+     "score_diff": -0.004,
+     "score_diff_ci95": [
+      -0.05,
+      0.042
+     ],
+     "rounds_T_c": 1.53,
+     "rounds_T_r": 1.56
+    },
+    "gold": {
+     "n": 270,
+     "answered_T_c": 133,
+     "answered_T_r": 152,
+     "both": 116,
+     "neither": 101,
+     "only_T_r": 36,
+     "only_T_c": 17,
+     "mcnemar_p": 0.013,
+     "score_T_c": 0.362,
+     "score_T_r": 0.432,
+     "score_diff": 0.07,
+     "score_diff_ci95": [
+      0.028,
+      0.112
+     ],
+     "rounds_T_c": 2.19,
+     "rounds_T_r": 2.25
+    },
+    "gold:doc": {
+     "n": 225,
+     "answered_T_c": 119,
+     "answered_T_r": 133,
+     "both": 104,
+     "neither": 77,
+     "only_T_r": 29,
+     "only_T_c": 15,
+     "mcnemar_p": 0.049,
+     "score_T_c": 0.392,
+     "score_T_r": 0.452,
+     "score_diff": 0.06,
+     "score_diff_ci95": [
+      0.015,
+      0.106
+     ],
+     "rounds_T_c": 2.17,
+     "rounds_T_r": 2.23
+    },
+    "gold:no_term": {
+     "n": 37,
+     "answered_T_c": 12,
+     "answered_T_r": 17,
+     "both": 11,
+     "neither": 19,
+     "only_T_r": 6,
+     "only_T_c": 1,
+     "mcnemar_p": 0.125,
+     "score_T_c": 0.219,
+     "score_T_r": 0.368,
+     "score_diff": 0.149,
+     "score_diff_ci95": [
+      0.016,
+      0.284
+     ],
+     "rounds_T_c": 2.08,
+     "rounds_T_r": 2.06
+    },
+    "gold:no_concept": {
+     "n": 8,
+     "answered_T_c": 2,
+     "answered_T_r": 2,
+     "both": 1,
+     "neither": 5,
+     "only_T_r": 1,
+     "only_T_c": 1,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.175,
+     "score_T_r": 0.156,
+     "score_diff": -0.019,
+     "score_diff_ci95": [
+      -0.15,
+      0.094
+     ],
+     "rounds_T_c": 4.0,
+     "rounds_T_r": 5.0
+    },
+    "gold:no_answer": {
+     "n": 24,
+     "answered_T_c": 9,
+     "answered_T_r": 11,
+     "both": 8,
+     "neither": 12,
+     "only_T_r": 3,
+     "only_T_c": 1,
+     "mcnemar_p": 0.625,
+     "score_T_c": 0.225,
+     "score_T_r": 0.312,
+     "score_diff": 0.088,
+     "score_diff_ci95": [
+      -0.075,
+      0.254
+     ],
+     "rounds_T_c": 1.78,
+     "rounds_T_r": 1.91
+    },
+    "gold:fewshot": {
+     "n": 21,
+     "answered_T_c": 10,
+     "answered_T_r": 9,
+     "both": 9,
+     "neither": 11,
+     "only_T_r": 0,
+     "only_T_c": 1,
+     "mcnemar_p": 1.0,
+     "score_T_c": 0.414,
+     "score_T_r": 0.41,
+     "score_diff": -0.005,
+     "score_diff_ci95": [
+      -0.057,
+      0.043
+     ],
+     "rounds_T_c": 1.9,
+     "rounds_T_r": 1.56
+    },
+    "gold:other": {
+     "n": 225,
+     "answered_T_c": 114,
+     "answered_T_r": 132,
+     "both": 99,
+     "neither": 78,
+     "only_T_r": 33,
+     "only_T_c": 15,
+     "mcnemar_p": 0.013,
+     "score_T_c": 0.372,
+     "score_T_r": 0.447,
+     "score_diff": 0.075,
+     "score_diff_ci95": [
+      0.027,
+      0.122
+     ],
+     "rounds_T_c": 2.25,
+     "rounds_T_r": 2.33
+    }
+   }
+  }
+ }
+}

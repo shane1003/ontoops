@@ -1,0 +1,29 @@
+2026-12-03T06:27:39+09:00 [r5-incremental-20261203-062739] 외부-6 R5 점진 부착 시작: {IPB} → {IPB, ADRP} → {IPB, ADRP, ADP}, 6차 r0~r2 (모델 호출 없음)
+r0 S1 ['IPB']: keys 2667  IPB pointers changed 0.0
+r0 S2 ['IPB', 'ADRP']: keys 3613  IPB pointers changed 0.0
+r0 S3 ['IPB', 'ADRP', 'ADP']: keys 4858  IPB pointers changed 0.0
+r1 S1 ['IPB']: keys 2675  IPB pointers changed 0.0
+r1 S2 ['IPB', 'ADRP']: keys 3627  IPB pointers changed 0.0
+r1 S3 ['IPB', 'ADRP', 'ADP']: keys 4878  IPB pointers changed 0.0
+r2 S1 ['IPB']: keys 2679  IPB pointers changed 0.0
+r2 S2 ['IPB', 'ADRP']: keys 3630  IPB pointers changed 0.0
+r2 S3 ['IPB', 'ADRP', 'ADP']: keys 4874  IPB pointers changed 0.0
+2026-12-03T06:35:21+09:00 [r5-incremental-20261203-063521] 외부-6 R5 점진 부착 완료 (S3 = 6차 풀 수치와 일치)
+r0 S1: IPB 포인터 변화 0%, IPB 용어(용어집) 0.961, IPB CQ top1 lexical4 1.0 / lexical4_idf None
+r0 S2: IPB 포인터 변화 0%, ADRP 용어(용어집) 0.9364, IPB CQ top1 lexical4 0.9415 / lexical4_idf 0.9415
+r0 S3: IPB 포인터 변화 0%, ADP 용어(용어집) 0.9341, IPB CQ top1 lexical4 0.8748 / lexical4_idf 0.8836
+r1 S1: IPB 포인터 변화 0%, IPB 용어(용어집) 0.961, IPB CQ top1 lexical4 1.0 / lexical4_idf None
+r1 S2: IPB 포인터 변화 0%, ADRP 용어(용어집) 0.9364, IPB CQ top1 lexical4 0.9396 / lexical4_idf 0.9396
+r1 S3: IPB 포인터 변화 0%, ADP 용어(용어집) 0.9401, IPB CQ top1 lexical4 0.8758 / lexical4_idf 0.8868
+r2 S1: IPB 포인터 변화 0%, IPB 용어(용어집) 0.961, IPB CQ top1 lexical4 1.0 / lexical4_idf None
+r2 S2: IPB 포인터 변화 0%, ADRP 용어(용어집) 0.9364, IPB CQ top1 lexical4 0.9376 / lexical4_idf 0.9376
+r2 S3: IPB 포인터 변화 0%, ADP 용어(용어집) 0.9401, IPB CQ top1 lexical4 0.877 / lexical4_idf 0.8837
+r0 S1: IPB 포인터 변화 0%, IPB 용어(용어집) 0.961, IPB CQ top1 lexical4 1.0 / lexical4_idf None
+r0 S2: IPB 포인터 변화 0%, ADRP 용어(용어집) 0.9364, IPB CQ top1 lexical4 0.9415 / lexical4_idf 0.9415
+r0 S3: IPB 포인터 변화 0%, ADP 용어(용어집) 0.9341, IPB CQ top1 lexical4 0.8748 / lexical4_idf 0.8836
+r1 S1: IPB 포인터 변화 0%, IPB 용어(용어집) 0.961, IPB CQ top1 lexical4 1.0 / lexical4_idf None
+r1 S2: IPB 포인터 변화 0%, ADRP 용어(용어집) 0.9364, IPB CQ top1 lexical4 0.9396 / lexical4_idf 0.9396
+r1 S3: IPB 포인터 변화 0%, ADP 용어(용어집) 0.9401, IPB CQ top1 lexical4 0.8758 / lexical4_idf 0.8868
+r2 S1: IPB 포인터 변화 0%, IPB 용어(용어집) 0.961, IPB CQ top1 lexical4 1.0 / lexical4_idf None
+r2 S2: IPB 포인터 변화 0%, ADRP 용어(용어집) 0.9364, IPB CQ top1 lexical4 0.9376 / lexical4_idf 0.9376
+r2 S3: IPB 포인터 변화 0%, ADP 용어(용어집) 0.9401, IPB CQ top1 lexical4 0.877 / lexical4_idf 0.8837

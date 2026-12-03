@@ -1,0 +1,324 @@
+@prefix od: <http://ontoops.local/sen/r2/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+od:00f36031-3b6b-4627-bea9-9b7a208dfcd9 a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "provided in form satisfactory to Company" ;
+    skos:prefLabel "Proof of Insured’s death" .
+
+od:03aa8a37-380b-40a3-bec6-dffd3bbd68a8 a owl:Class ;
+    od:86810161-60ec-4722-8b09-f9b11e51e19e "amount that premium paid would have purchased at correct age or gender" ;
+    skos:prefLabel "amount of insurance" .
+
+od:0460fb9b-eb74-42b7-9803-4a66941e5b52 a owl:DatatypeProperty ;
+    skos:definition "the subject continues to be valid and active in the state of the object." ;
+    skos:prefLabel "remain" .
+
+od:06f646f9-843f-4da6-a076-c6dcc07202d2 a owl:DatatypeProperty ;
+    skos:definition "the subject becomes legally valid or operational starting from the object" ;
+    skos:prefLabel "take effect" .
+
+od:072039f1-e862-4dd4-b4f3-fdc99ad76285 a owl:ObjectProperty ;
+    skos:definition "the subject commits to providing the object to a designated party under specific conditions" ;
+    skos:prefLabel "promise to pay" .
+
+od:0d54a6bc-2918-404c-9f41-c3dba48bd675 a owl:DatatypeProperty ;
+    skos:definition "the subject maintains the legal authority to perform the action described by the object." ;
+    skos:prefLabel "reserve" .
+
+od:14833439-a02d-416f-9d83-34794b7f33a7 a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "subject to the terms and exclusions outlined in the policy" ;
+    skos:prefLabel "benefits" .
+
+od:15de4084-53f9-46cf-bf1f-92dd719c8163 a owl:Class ;
+    od:0460fb9b-eb74-42b7-9803-4a66941e5b52 "in force" ;
+    od:438ad046-3a16-40ea-8b24-863548c0de8b "as if never issued" ;
+    od:c88d7376-4170-44e4-9d1a-0ab130b24779 "additional state-specific notices or provisions" ;
+    od:d198f89c-c7e9-4d4b-aeca-acb678293898 "due date of unpaid premium" ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "Individual Term Life Insurance contract, including application, policy schedule, riders, and endorsements",
+        "executed by Sentinel Life Assurance Company at its Home Office in Hartford, Connecticut",
+        "legal contract between Policy Owner and Sentinel Life Assurance Company",
+        "void from inception" ;
+    od:f365953c-feb6-4302-beea-eecadd5aa874 od:3eb9bf36-1f1d-4b82-a85a-a6ae7000cfad,
+        od:ecad07eb-608d-4c74-9957-4927e49ba3d7 ;
+    skos:prefLabel "policy" .
+
+od:1a918c5d-acd3-4ef3-a032-475e6f472682 a owl:DatatypeProperty ;
+    skos:definition "the subject has the authority to choose or modify the object" ;
+    skos:prefLabel "elect or change" .
+
+od:1cf9a129-40d9-443a-b843-dce487a3caa6 a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "due on each premium due date" ;
+    skos:prefLabel "subsequent premiums" .
+
+od:214b4e65-b87e-4338-9d38-d692a46e731b a owl:Class ;
+    od:6f52d3a0-3999-4292-a454-53fa128d54a5 "early payment of a portion of the Death Benefit" ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "Riders Attached" ;
+    skos:prefLabel "Accelerated Death Benefit Rider" .
+
+od:24ac51c6-aff6-4b18-a8b7-31574c51aa6f a owl:Class ;
+    od:a0fe6bae-91a4-42d0-8343-a0a2978b2e71 od:4ac9127d-05d9-4210-89b9-626e1b720cd5,
+        od:593603d8-9497-4ccb-ba86-29a222fd0cde ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "amount payable to the Beneficiary upon the Insured’s death",
+        "reduced by amount paid" ;
+    skos:prefLabel "Death Benefit" .
+
+od:25be7769-d3c2-4e94-809e-580bcfe978e6 a owl:Class ;
+    od:e970245f-bd96-4bb9-a21f-aeb30f0f75d9 "date of payment" ;
+    skos:prefLabel "interest" .
+
+od:30bf98f1-eb4e-43fb-b0e7-21868b96590d a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "due on Effective Date of policy" ;
+    rdfs:subClassOf od:6f25f46f-903b-4266-9958-15ed2c6dd1fb ;
+    skos:prefLabel "first premium" .
+
+od:438ad046-3a16-40ea-8b24-863548c0de8b a owl:DatatypeProperty ;
+    skos:definition "the subject is regarded as having never existed or been enacted when the object occurs." ;
+    skos:prefLabel "be treat" .
+
+od:43c2fac9-aea0-433e-99d7-c48408ddb951 a owl:DatatypeProperty ;
+    skos:definition "the subject ceases to be in effect at the time or event specified by the object" ;
+    skos:prefLabel "terminate" .
+
+od:49210066-365b-48da-ab9f-377a608404a4 a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "subject to the terms of the assignment" ;
+    skos:prefLabel "rights of the Owner and Beneficiary" .
+
+od:49739ff5-4756-42aa-8c2c-959b5cf29513 a owl:Class ;
+    skos:prefLabel "Chief Executive Officer" .
+
+od:4ba62fde-f7f8-41d9-8d13-69fecfca3647 a owl:Class ;
+    od:43c2fac9-aea0-433e-99d7-c48408ddb951 "end of the term" ;
+    od:bfef26c6-2cc5-4a3f-aea2-0bb76e01b0e0 "at 12:01 A.M. Standard Time at the Owner’s address on that date" ;
+    skos:prefLabel "coverage" .
+
+od:4bce655b-3464-4c73-9886-ba74d71956cd a owl:Class ;
+    od:c88d7376-4170-44e4-9d1a-0ab130b24779 "any other documentation Company may reasonably require",
+        "certified copy of death certificate" ;
+    skos:prefLabel "Acceptable proof" .
+
+od:4de3a522-9762-42f2-8e11-e4b522ddf5be a owl:DatatypeProperty ;
+    skos:definition "the subject results in the occurrence of the object" ;
+    skos:prefLabel "cause" .
+
+od:5241aca5-1c96-4873-9f67-668154d027a3 a owl:Class ;
+    od:06f646f9-843f-4da6-a076-c6dcc07202d2 "date request is signed" ;
+    skos:prefLabel "change" .
+
+od:551d4c81-ee05-4171-8b96-52f86c36efbd a owl:DatatypeProperty ;
+    skos:definition "the subject is settled according to the frequency specified by the object" ;
+    skos:prefLabel "pay" .
+
+od:58c84d5a-8722-4ebf-b538-d6fed8506560 a owl:DatatypeProperty ;
+    skos:definition "the subject has the potential to make the object legally invalid." ;
+    skos:prefLabel "render" .
+
+od:5a8db815-df46-4ec5-8f1c-7fe8bfd8c948 a owl:DatatypeProperty ;
+    skos:definition "the subject is entitled to ask for the object from the company." ;
+    skos:prefLabel "have" .
+
+od:62f8af28-c482-4961-b339-55940099a281 a owl:Class ;
+    skos:prefLabel "Primary" .
+
+od:6e4101ea-217a-495a-ab4d-649e705c6d01 a owl:ObjectProperty ;
+    skos:altLabel "submit" ;
+    skos:definition "the subject is required to deliver the object to the company to qualify for a benefit." ;
+    skos:prefLabel "provide" .
+
+od:6f52d3a0-3999-4292-a454-53fa128d54a5 a owl:DatatypeProperty ;
+    skos:definition "the subject establishes the terms or conditions under which the object is granted or occurs." ;
+    skos:prefLabel "provide for" .
+
+od:7667359f-7598-4c39-b4b4-9b232e597294 a owl:Class ;
+    od:4de3a522-9762-42f2-8e11-e4b522ddf5be "policy to lapse" ;
+    skos:prefLabel "Failure to pay the premium by the end of the grace period" .
+
+od:78601c28-a495-498d-8de8-ca4fe55ff848 a owl:DatatypeProperty ;
+    skos:definition "the subject has the authority to cancel the object." ;
+    skos:prefLabel "revoke" .
+
+od:795ba2a3-3eaf-455d-a2c9-1bbfb0b9f330 a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "granted for the payment of each premium after the first" ;
+    skos:prefLabel "grace period of 31 days" .
+
+od:797c0438-cf2b-454f-8816-32cf7a89003d a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "31-day period following missed premium during which policy remains in force" ;
+    skos:prefLabel "grace period" .
+
+od:864141a7-6299-4f57-b07b-d7e7a271152c a owl:Class ;
+    od:58c84d5a-8722-4ebf-b538-d6fed8506560 "policy void" ;
+    skos:prefLabel "misrepresentations or omissions that materially affect the acceptance of risk" .
+
+od:86810161-60ec-4722-8b09-f9b11e51e19e a owl:DatatypeProperty ;
+    skos:definition "the subject is modified to match the value of the object based on specific conditions." ;
+    skos:prefLabel "be adjust to" .
+
+od:8c3830b4-0f8c-4d77-8a51-5c90ae2ab758 a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "Male" ;
+    skos:prefLabel "Gender" .
+
+od:8fd2ac3d-21ef-4a58-bdff-3124c8a3265c a owl:DatatypeProperty ;
+    skos:definition "the subject collectively forms the entirety of the object" ;
+    skos:prefLabel "constitute" .
+
+od:954374b3-555d-4313-8127-eb650e39f622 a owl:DatatypeProperty ;
+    skos:altLabel "submit" ;
+    skos:definition "the subject is required to deliver the object to the company to qualify for a benefit." ;
+    skos:prefLabel "provide" .
+
+od:96504d08-d35f-41fe-bc54-8c2115f4db00 a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "5 Years from Lapse" ;
+    skos:prefLabel "Reinstatement Period" .
+
+od:a0fe6bae-91a4-42d0-8343-a0a2978b2e71 a owl:ObjectProperty ;
+    skos:definition "the subject is distributed to the object under specific conditions" ;
+    skos:prefLabel "pay to" .
+
+od:a72453d8-2ac8-4578-9db2-09903d66c66c a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "two-year period" ;
+    skos:prefLabel "Incontestability Period" .
+
+od:a7cef5c7-b82c-4fd6-aa2f-e463cd1c0243 a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "refund of premiums paid" ;
+    skos:prefLabel "Company’s liability" .
+
+od:ae76899d-e51c-47b3-a02e-09bad68c7c16 a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "deducted" ;
+    skos:prefLabel "outstanding loans or liens on the policy" .
+
+od:b32225a7-13ac-4c6f-9abf-c5a7d1a8ff5d a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "process by which lapsed policy may be restored to active status" ;
+    skos:prefLabel "Reinstatement" .
+
+od:b7be6ab9-57fb-4a22-8d97-9f7e806982a6 a owl:DatatypeProperty ;
+    skos:definition "the subject holds the legal entitlements specified by the object" ;
+    skos:prefLabel "possess" .
+
+od:b9561110-65d1-4faa-9c27-d80a37bd9cc2 a owl:DatatypeProperty ;
+    skos:definition "the subject has the right to challenge the object" ;
+    skos:prefLabel "contest" .
+
+od:b9e4918d-febb-4d97-9c0c-8ecb58c4f77e a owl:ObjectProperty ;
+    skos:definition "the subject has the legal right to modify the identity of the object" ;
+    skos:prefLabel "change" .
+
+od:bcd78a97-c9c5-4e44-97c7-494cbb39a5c9 a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "shown in the Schedule of Benefits" ;
+    skos:prefLabel "premium amount and payment mode" .
+
+od:bfef26c6-2cc5-4a3f-aea2-0bb76e01b0e0 a owl:DatatypeProperty ;
+    skos:definition "the subject commences its validity or operation at the time and place specified by the object" ;
+    skos:prefLabel "begin" .
+
+od:c43a8b20-a454-47a1-8004-b94660ec0df7 a owl:DatatypeProperty ;
+    skos:definition "the subject is subtracted from the object." ;
+    skos:prefLabel "deduct" .
+
+od:c53cd4c4-3577-44a0-9818-fb05932c0c8a a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "subject to the timely payment of all subsequent premiums due" ;
+    skos:prefLabel "Continued coverage" .
+
+od:c7407e7d-0f79-4fe9-9507-445f6de32d0b a owl:ObjectProperty ;
+    skos:definition "the subject is defined as the object" ;
+    skos:prefLabel "be" .
+
+od:c88d7376-4170-44e4-9d1a-0ab130b24779 a owl:DatatypeProperty ;
+    skos:definition "the object is one of the specific items that qualifies as the subject." ;
+    skos:prefLabel "include" .
+
+od:cd021cb7-c422-4fba-a66e-b939f08aea10 a owl:ObjectProperty ;
+    skos:definition "the subject holds the legal entitlements specified by the object" ;
+    skos:prefLabel "possess" .
+
+od:d198f89c-c7e9-4d4b-aeca-acb678293898 a owl:DatatypeProperty ;
+    skos:definition "the subject ceases to be in force starting from the date specified by the object." ;
+    skos:prefLabel "lapse" .
+
+od:dfc14a30-833a-41a3-975d-b76c3fabc766 a owl:Class ;
+    od:c7407e7d-0f79-4fe9-9507-445f6de32d0b od:5faf51db-e83a-4f74-ae89-13f591cf52f7 ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "person whose life is covered under this policy" ;
+    skos:prefLabel "Insured" .
+
+od:e1d58bc6-2995-4bcf-af1a-4e2e04c7755f a owl:ObjectProperty ;
+    skos:definition "the subject collectively forms the entirety of the object" ;
+    skos:prefLabel "constitute" .
+
+od:e970245f-bd96-4bb9-a21f-aeb30f0f75d9 a owl:DatatypeProperty ;
+    skos:definition "the subject accumulates over a period of time ending on the object" ;
+    skos:prefLabel "accrue" .
+
+od:e970bf9f-de82-42a1-ad1e-a31247e45f2e a owl:ObjectProperty ;
+    skos:definition "the subject executes a legal document on behalf of the object" ;
+    skos:prefLabel "sign for" .
+
+od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 a owl:DatatypeProperty ;
+    skos:definition "the subject is defined as the object" ;
+    skos:prefLabel "be" .
+
+od:eefee973-adde-4f24-8f54-48919707e5e7 a owl:DatatypeProperty ;
+    skos:definition "the subject is legally regulated and interpreted according to the object" ;
+    skos:prefLabel "be govern by" .
+
+od:f365953c-feb6-4302-beea-eecadd5aa874 a owl:ObjectProperty ;
+    skos:definition "the subject includes the object as one of its terms or provisions." ;
+    skos:prefLabel "contain" .
+
+od:f3d6bd48-95d3-4ed7-aacf-13023175874d a owl:Class ;
+    od:c43a8b20-a454-47a1-8004-b94660ec0df7 "from the Death Benefit" ;
+    skos:prefLabel "any unpaid premium due" .
+
+od:f9d770c0-8709-484e-a06c-e282b3c0df01 a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "subject to a maximum limit determined by the Company" ;
+    skos:prefLabel "amount payable" .
+
+od:176fb779-eb51-4aea-b9ea-e54a7518c3c2 a owl:Class ;
+    skos:prefLabel "written request" .
+
+od:1ada6766-a4f4-4946-ba5b-cdda1b6fa60e a owl:Class ;
+    skos:prefLabel "contractual rights" .
+
+od:3eb9bf36-1f1d-4b82-a85a-a6ae7000cfad a owl:Class ;
+    skos:prefLabel "suicide exclusion clause" .
+
+od:4ac9127d-05d9-4210-89b9-626e1b720cd5 a owl:Class ;
+    skos:prefLabel "Owner’s estate" .
+
+od:593603d8-9497-4ccb-ba86-29a222fd0cde a owl:Class ;
+    od:1a918c5d-acd3-4ef3-a032-475e6f472682 "method by which Death Benefit is paid to Beneficiary" ;
+    od:5a8db815-df46-4ec5-8f1c-7fe8bfd8c948 "right to request any applicable riders or endorsements",
+        "right to request beneficiary designations",
+        "right to request copy of policy",
+        "right to request premium payment history" ;
+    od:6e4101ea-217a-495a-ab4d-649e705c6d01 od:176fb779-eb51-4aea-b9ea-e54a7518c3c2 ;
+    od:78601c28-a495-498d-8de8-ca4fe55ff848 "request for accelerated benefits" ;
+    od:954374b3-555d-4313-8127-eb650e39f622 "medical documentation acceptable to the Company" ;
+    od:b7be6ab9-57fb-4a22-8d97-9f7e806982a6 "right to assign the policy",
+        "right to request cancellation" ;
+    od:b9e4918d-febb-4d97-9c0c-8ecb58c4f77e od:6acb6eec-6055-44be-a6b8-9e986c332c80 ;
+    od:cd021cb7-c422-4fba-a66e-b939f08aea10 od:1ada6766-a4f4-4946-ba5b-cdda1b6fa60e,
+        od:90838b37-9fd3-4e41-8061-e51532694724 ;
+    skos:hiddenLabel "Policyowner" ;
+    skos:prefLabel "Policy Owner" .
+
+od:5faf51db-e83a-4f74-ae89-13f591cf52f7 a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "person who has all rights of ownership under the policy" ;
+    skos:prefLabel "Owner" .
+
+od:6acb6eec-6055-44be-a6b8-9e986c332c80 a owl:Class ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "person or entity named in application or most recent written designation on file with Company",
+        "person(s) designated to receive Death Benefit upon Insured’s death" ;
+    skos:prefLabel "Beneficiary" .
+
+od:6f25f46f-903b-4266-9958-15ed2c6dd1fb a owl:Class ;
+    od:551d4c81-ee05-4171-8b96-52f86c36efbd "on a monthly, quarterly, semi-annual, or annual basis" ;
+    od:ec3da2f1-ba5f-4c98-9185-2ba4bbd71d71 "level",
+        "payment required to keep the policy in force" ;
+    skos:prefLabel "premium" .
+
+od:90838b37-9fd3-4e41-8061-e51532694724 a owl:Class ;
+    skos:prefLabel "Right to Change Beneficiary" .
+
+od:ecad07eb-608d-4c74-9957-4927e49ba3d7 a owl:Class ;
+    skos:prefLabel "two-year contestability period" .
+
