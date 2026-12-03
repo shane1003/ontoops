@@ -1,0 +1,33 @@
+# Working process, not results: agent settings, working agreement, design and
+# decision notes, internal leak patterns (kept locally, never committed)
+.claude/
+CLAUDE.md
+docs/internal/
+scripts/internal/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Local merge-request drafts
+MR.md
+
+# Ouroboros session state (local SQLite, regenerated per session)
+.ouroboros/
+
+# Public snapshot export target
+release/
+
+# Model caches
+.hf_cache/
+
+# Local environment (endpoints, keys): never commit
+.env
+
+# Paper drafts and repository notes for the journal submission (local only).
+# Anchored: services/experiment/paper/ holds the experiment write-ups and stays tracked.
+/paper/
