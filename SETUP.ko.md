@@ -1,6 +1,6 @@
-# OntoOps 서비스
+# 설치
 
-English: [README.md](README.md)
+English: [SETUP.md](SETUP.md)
 
 `docker-compose.yml` 로 이 저장소의 서비스 여섯 개를 한 호스트에서 실행한다.
 

@@ -5,9 +5,9 @@ This product includes software developed at INFINIQ (https://www.infiniq.co.kr/e
 
 Licensed under the Apache License, Version 2.0; see LICENSE for the terms.
 
-The OntoOps services under services/ (cq-generation, ontoagent, ontorouter,
-hermit and odl) and the runners under services/run/ are part of this work and
-are licensed under the same terms.
+The OntoOps services (cq-generation, ontoagent, ontorouter, hermit and odl),
+the runners under run/ and the experiments under experiment/ are part of this
+work and are licensed under the same terms.
 
 Third-party components the service images install at build time (not
 redistributed in this repository; versions are fixed by each service's
@@ -26,7 +26,7 @@ uv.lock or Dockerfile):
 - OpenJDK (GPL-2.0 with the Classpath Exception), the Java runtime installed
   from Debian in the hermit and odl images to run the two jars above.
 - windmill-cli (Apache-2.0), installed in the Windmill sync image under
-  services/run/windmill/.
+  run/windmill/.
 - Other Python dependencies under permissive licences (MIT, BSD, Apache-2.0),
   among them FastAPI, pydantic, LangChain, the OpenAI and Langfuse clients,
   rdflib, numpy and rapidfuzz.

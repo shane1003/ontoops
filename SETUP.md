@@ -1,6 +1,6 @@
-# OntoOps services
+# Setup
 
-한국어: [README.ko.md](README.ko.md)
+Korean: [SETUP.ko.md](SETUP.ko.md)
 
 `docker-compose.yml` runs the six services of this repository on one host.
 

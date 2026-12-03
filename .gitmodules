@@ -1,3 +1,3 @@
-[submodule "services/experiment/baselines/towards_automated_ontology_generation"]
-	path = services/experiment/baselines/towards_automated_ontology_generation
+[submodule "experiment/baselines/towards_automated_ontology_generation"]
+	path = experiment/baselines/towards_automated_ontology_generation
 	url = https://github.com/brains-group/towards_automated_ontology_generation

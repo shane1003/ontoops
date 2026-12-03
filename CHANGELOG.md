@@ -14,7 +14,7 @@ and results of 0.1.0 remain available at the tag `v0.1.0`.
 
 ### Added
 
-#### Services (`services/`)
+#### Services
 
 - `odl` and `hermit`, two small HTTP services that wrap the opendataloader-pdf
   jar and the HermiT reasoner (through owlready2), so the PDF parser and the
@@ -23,10 +23,9 @@ and results of 0.1.0 remain available at the tag `v0.1.0`.
   through every stage and dumps what the services stored, and the Windmill
   flows that run the same stages in production.
 - `docker-compose.yml` and `.env.example` for the whole stack (odl, hermit,
-  cq-generation, ontoagent, OOPS!, ontorouter and an optional PostgreSQL),
-  and `README.md` / `README.ko.md` with the start-up steps.
+  cq-generation, ontoagent, OOPS!, ontorouter and an optional PostgreSQL).
 
-#### Experiments (`services/experiment/`)
+#### Experiments (`experiment/`)
 
 - Code, inputs, metrics and run records of ten experiments: Internal-1
   logical consistency, Internal-2 reproducibility, Internal-3 lossless check,
@@ -45,6 +44,8 @@ and results of 0.1.0 remain available at the tag `v0.1.0`.
 
 ### Changed
 
+- The services moved from `services/` to the repository root, each in its own
+  folder beside `docker-compose.yml`.
 - `cq_generation` is now `cq-generation`; PDF parsing moved to `odl`.
 - `ontoagent` now runs triple mapping, grounding checks, conceptualization
   and TBox and ABox drafting; the HermiT check moved to `hermit`, and the FalkorDB
@@ -52,13 +53,15 @@ and results of 0.1.0 remain available at the tag `v0.1.0`.
 - `ontorouter` serves term lookups from the TTL snapshots alone; the pgvector
   tier is gone.
 - `NOTICE` lists the components of the new images and of the experiment stack.
-- `README.md` describes the new layout and how to reproduce the numbers.
+- `README.md` describes the new layout and how to reproduce the numbers, and
+  `SETUP.md` (with `SETUP.ko.md`) how to bring up the service stack.
 
 ### Removed
 
-- `evaluation/`, `experiments/`, `corpus/`, `SETUP.md` and `METRICS.md`,
-  together with the root `docker-compose.yml`, `.env.example` and `uv.lock`.
-  The experiments of this release live under `services/experiment/` and are
+- `evaluation/`, `experiments/`, `corpus/`, `METRICS.md` and the root
+  `uv.lock`; the root `docker-compose.yml` and `.env.example` now bring up
+  the services above.
+  The experiments of this release live under `experiment/` and are
   described in its README; the 0.1.0 files are kept at `v0.1.0`.
 
 ### Notes

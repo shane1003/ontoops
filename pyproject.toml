@@ -46,8 +46,8 @@ line-length = 88
 target-version = "py312"
 # Markdown is documentation: ruff would otherwise rewrite the Python snippets
 # inside it on every format run.
-# services/ is the vendored method code, linted and tested by its own rules.
-extend-exclude = ["*.md", "services"]
+# The service, runner and experiment folders are linted and tested by their own rules.
+extend-exclude = ["*.md", "cq-generation", "ontoagent", "ontorouter", "hermit", "odl", "run", "experiment"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
@@ -62,9 +62,9 @@ python_version = "3.12"
 strict = true
 ignore_missing_imports = true
 files = ["evaluation"]
-# Another team's git-ignored workspace and the vendored services, each with
-# its own dependencies; `mypy .` would otherwise scan them.
-exclude = ["^RAGAS/", "^services/"]
+# Another team's git-ignored workspace and the service, runner and experiment
+# folders, each with its own dependencies; `mypy .` would otherwise scan them.
+exclude = ["^RAGAS/", "^(cq-generation|ontoagent|ontorouter|hermit|odl|run|experiment)/"]
 
 [dependency-groups]
 dev = [

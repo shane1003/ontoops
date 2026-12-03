@@ -4,7 +4,7 @@
 
 Processes one PDF and exports its DB artifacts for experiments. Use Windmill for production.
 
-[Start the services](../../README.md), then run from `run/`. `uv` provides Python 3.12 and the DB driver.
+[Start the services](../../SETUP.md), then run from `run/`. `uv` provides Python 3.12 and the DB driver.
 
 ```bash
 cd run

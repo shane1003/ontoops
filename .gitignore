@@ -29,5 +29,20 @@ release/
 .env
 
 # Paper drafts and repository notes for the journal submission (local only).
-# Anchored: services/experiment/paper/ holds the experiment write-ups and stays tracked.
+# Anchored: experiment/paper/ holds the experiment write-ups and stays tracked.
 /paper/
+
+# Pipeline dumps outside the experiment records
+runs/
+!experiment/runs/
+
+# Built on first use from the baseline submodule
+experiment/external/data/cq_generator.jsonl
+
+# Review artifacts
+.mr-review/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

@@ -2,7 +2,7 @@
 
 PDF 하나를 처리하고 DB 산출물을 저장하는 실험용 실행기다. 운영에는 Windmill을 사용한다.
 
-[서비스 기동](../../README.ko.md) 후 `run/`에서 실행한다. Python 3.12와 DB 드라이버는 `uv`가 준비한다.
+[서비스 기동](../../SETUP.ko.md) 후 `run/`에서 실행한다. Python 3.12와 DB 드라이버는 `uv`가 준비한다.
 
 ```bash
 cd run
