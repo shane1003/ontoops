@@ -58,7 +58,6 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 RUNS = ROOT / "runs"
 OUT = RUNS / "external" / "6_routing" / "r1"
-GOLD = ROOT / "external" / "data" / "cq_generator.jsonl"  # copy of ontoops-experiment-v1-5 data/life-insurance-synthetic/v1/gold
 IPB_TSV = ROOT / "external" / "data" / "ipb_cq_external.tsv"
 DOCS = ["IPB", "ADRP", "ADP", "sen", "equi"]
 POOLS = {"all": [DOCS], "domain": [["IPB", "ADRP", "ADP"], ["sen", "equi"]]}
@@ -69,6 +68,7 @@ AUX = ["lexical4", "exact_idf", "lexical4_idf", "anchor_idf"]
 CONDITIONS = MAIN + AUX
 MIN_LEXICAL_CHARS = 4
 sys.path.insert(0, str(ROOT / "lib"))
+from gold import GOLD  # noqa: E402
 from textnorm import norm  # noqa: E402
 
 

@@ -25,8 +25,9 @@ OntoOps v1.5 평가 실험의 코드, 입력, 지표, 실행 기록입니다. �
 
 | 폴더·파일 | 내용 |
 |---|---|
-| `pdfs/` | 입력 문서 5종입니다. 해시와 출처는 `SOURCES.tsv`에 있습니다 |
-| `external/data/` | 보험 골드 CQ(`cq_generator.jsonl`), 교범 용어집·색인(`corpus/`), IPB 외부 CQ(`ipb_cq_external.tsv`) |
+| `pdfs/` | 입력 문서 5종입니다. 해시와 출처는 `SOURCES.tsv`에 있습니다. `sen.pdf`, `equi.pdf`는 `baselines/`를 가리키는 링크입니다 |
+| `baselines/` | 보험 베이스라인 git submodule입니다(보험 PDF, 골드 CQ, 베이스라인 온톨로지). clone 후 `git submodule update --init`를 한 번 실행합니다 |
+| `external/data/` | 보험 골드 CQ(`cq_generator.jsonl`, 처음 쓸 때 `baselines/`에서 생성), 교범 용어집·색인(`corpus/`), IPB 외부 CQ(`ipb_cq_external.tsv`) |
 | `lib/` | 여러 스크립트가 함께 쓰는 코드입니다. `textnorm.py`(정규화), `gold.py`(골드 CQ와 답 문자열 검사), `ipb.py`(IPB 실행 읽기), `llm_retry.py`(서버 오류 재시도) |
 | `judges/claude_judge.py` | Claude 판정 호출 코드입니다 |
 | `run_queue.py`, `queue.tsv`, `compose.yml`, `vllm_load.sh` | 파이프라인 실행 큐와 실험 스택입니다 |

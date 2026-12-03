@@ -29,6 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "lib"))
 import llm_retry  # noqa: E402
+from gold import GOLD  # noqa: E402
 import os
 import re
 import threading
@@ -44,7 +45,6 @@ from openai import OpenAI
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-GOLD = ROOT / "external" / "data" / "cq_generator.jsonl"  # copy of ontoops-experiment-v1-5 data/life-insurance-synthetic/v1/gold
 BASELINES = ROOT / "baselines" / "towards_automated_ontology_generation" / "ontology"
 MAX_CYCLES = 15
 GEN_TRIES = 3

@@ -18,3 +18,4 @@ runs/
 .DS_Store
 .idea/
 .vscode/
+experiment/external/data/cq_generator.jsonl

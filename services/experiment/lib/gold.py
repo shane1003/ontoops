@@ -3,17 +3,42 @@ load_gold keys each CQ as page-index-position; answer_in is the rough string che
 in a TTL text (normalized, leading article dropped, whole words)."""
 
 import csv
+import hashlib
 import json
 from pathlib import Path
 
 from textnorm import norm
 
 ROOT = Path(__file__).resolve().parents[1]
-GOLD = ROOT / "external" / "data" / "cq_generator.jsonl"  # copy of ontoops-experiment-v1-5 data/life-insurance-synthetic/v1/gold
+BASELINE = ROOT / "baselines" / "towards_automated_ontology_generation"  # github.com/brains-group/towards_automated_ontology_generation, commit aa2fb01
+GOLD = ROOT / "external" / "data" / "cq_generator.jsonl"  # built from BASELINE cqs/generated on first import
+GOLD_SHA256 = "b3598905bbe382576972dce0457c2481cbaa7fd6786ac6156ad1cf294b88f548"
+GOLD_SOURCES = {"equi": "Equivita Synthetic Life Insurance", "sen": "Sentinel Synthetic Life Insurance"}
 TARGETS = {
     "sen": ["ontoops-sen-r0", "ontoops-sen-r1", "ontoops-sen-r2", "base_sen", "multi_sen"],
     "equi": ["ontoops-equi-r0", "ontoops-equi-r1", "ontoops-equi-r2", "copy", "multi_qa_2"],
 }
+
+def build_gold() -> None:
+    """Writes GOLD from the baseline's generated CQs (pages 0-based there, 1-based here); stops if it differs."""
+    lines = []
+    for document, name in GOLD_SOURCES.items():
+        pages = json.loads((BASELINE / "cqs" / "generated" / f"{name}.json").read_text(encoding="utf-8"))[name]
+        for page, cqs in pages.items():
+            for index, cq in enumerate(cqs):
+                row = {"document": f"{document}.pdf", "page": int(page) + 1, "index": index,
+                       "question": cq["competency_question"], "answer": cq["expected_answer"]}
+                lines.append(json.dumps(row, ensure_ascii=False) + "\n")
+    text = "".join(lines).encode("utf-8")
+    if hashlib.sha256(text).hexdigest() != GOLD_SHA256:
+        raise SystemExit(f"gold CQs built from {BASELINE} differ from the ones the experiments used")
+    GOLD.write_bytes(text)
+
+
+# Without the baseline checkout GOLD stays missing and only the scripts that read it fail.
+if not GOLD.exists() and BASELINE.exists():
+    build_gold()
+
 
 def load_gold(document: str) -> list[dict]:
     # same keys as e3_eval.load_gold

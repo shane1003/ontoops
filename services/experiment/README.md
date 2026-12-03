@@ -25,8 +25,9 @@ The query loop of Ablation-1 is `external/5_queryability/explore_loop.py`. Exter
 
 | Folder / file | Contents |
 |---|---|
-| `pdfs/` | The 5 input documents. Hashes and sources are in `SOURCES.tsv` |
-| `external/data/` | Insurance gold CQs (`cq_generator.jsonl`), field manual glossaries and indexes (`corpus/`), IPB external CQs (`ipb_cq_external.tsv`) |
+| `pdfs/` | The 5 input documents. Hashes and sources are in `SOURCES.tsv`. `sen.pdf` and `equi.pdf` link into `baselines/` |
+| `baselines/` | The life-insurance baseline as a git submodule (insurance PDFs, gold CQs, baseline ontologies). Run `git submodule update --init` once after cloning |
+| `external/data/` | Insurance gold CQs (`cq_generator.jsonl`, built from `baselines/` on first use), field manual glossaries and indexes (`corpus/`), IPB external CQs (`ipb_cq_external.tsv`) |
 | `lib/` | Code shared by several scripts: `textnorm.py` (normalization), `gold.py` (gold CQs and answer string checks), `ipb.py` (reading IPB runs), `llm_retry.py` (retry on server errors) |
 | `judges/claude_judge.py` | Claude judge calls |
 | `run_queue.py`, `queue.tsv`, `compose.yml`, `vllm_load.sh` | Pipeline run queue and experiment stack |
