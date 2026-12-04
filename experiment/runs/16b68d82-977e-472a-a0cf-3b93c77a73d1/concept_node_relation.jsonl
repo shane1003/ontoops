@@ -42,3 +42,4 @@
 {"first_node_id":"0773c3db-79bc-475f-b97c-403b5dc553cf","second_node_id":"916694f4-683f-40e2-84a1-3b7ef4e4cbf4","relation":"contains","cq_ids":["e07ebb76-9246-4ca0-a2fc-1f04539cd348"]}
 {"first_node_id":"0773c3db-79bc-475f-b97c-403b5dc553cf","second_node_id":"4f51cfa2-147e-46cc-a84b-3aa59dcc100c","relation":"contains","cq_ids":["aa51fa42-615d-4b0b-b370-d225397393ba"]}
 {"first_node_id":"916694f4-683f-40e2-84a1-3b7ef4e4cbf4","second_node_id":"670c08ba-9052-44f8-acd5-1d978c1b9f2d","relation":"kind_of","cq_ids":[]}
+{"first_node_id":"bb3118f2-bacb-40b9-9497-30cffff7f184","second_node_id":"c7e1bb29-0b51-4c2f-a1d5-e5460b0839aa","relation":"contains","cq_ids":["ced5c23b-d776-4c88-8788-2f37d02a175d"]}

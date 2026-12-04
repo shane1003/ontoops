@@ -57,3 +57,5 @@
 {"first_node_id":"1c77e6ef-f7fa-42ea-bf89-2873bb80218c","second_node_id":"3ffa9a39-dde9-4759-a9ef-475f1ef1c451","relation":"contains","cq_ids":["5bff7b4d-28eb-48dc-973d-fe3cea73e51c"]}
 {"first_node_id":"de86732a-6bcf-4415-984e-f149671713e1","second_node_id":"e1906c7c-0ac9-43d8-b4c9-77718b80a06e","relation":"kind_of","cq_ids":[]}
 {"first_node_id":"05d89b78-39a7-46b6-9e30-2682083c323c","second_node_id":"015a7025-6b9f-47ff-99c5-2b099be73a0f","relation":"kind_of","cq_ids":[]}
+{"first_node_id":"6dd2b405-2626-4212-b8ec-8b8c38db6604","second_node_id":"43246cab-01a2-40fd-b90d-0b6628a8757d","relation":"contains","cq_ids":["09c069fa-2432-40d7-9f96-24958ada4d42"]}
+{"first_node_id":"d8a8fe79-2371-4a26-8b03-ec3794f3425d","second_node_id":"f14e6c56-9349-47bc-b6c0-212a17c57fd0","relation":"contains","cq_ids":["82926480-d46c-48d5-af99-8b6e6b80d0ea"]}

@@ -1,0 +1,256 @@
+@prefix od: <http://ontoops.local/equi/ablation1-tr-cqr/> .
+@prefix ontoops: <http://ontoops.local/ns/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+od:113024f9-0ba0-4ae2-8c20-df7d5e75da12 ontoops:answer od:7dfd693c-c704-4a27-8b20-1498ec7970c7 .
+
+od:14a19323-965d-489a-a881-6204d3f8d382 ontoops:answer od:92040bd5-80b5-4fc3-8ad1-3d0c98718313 .
+
+od:183943ea-86a8-48cc-bd49-017bb1c66b1c ontoops:answer od:83514665-cd13-4165-b905-bc6204e8851a ;
+    ontoops:broad od:6e529479-7ffc-4756-bb0a-cfa2294fbcad,
+        od:eed33049-653d-41db-9f97-76ac37064f44 .
+
+od:1a776277-6025-43c4-9457-aec7797d8ab2 ontoops:answer od:c7b49ed0-1ca0-47af-b600-5d27657d917c ;
+    ontoops:broad od:8c25c495-4b16-42ea-9321-9caa772125f8 .
+
+od:1a8c2521-8e78-4b1f-a6cf-b21010ff4fcf ontoops:answer od:adcc9077-685c-487e-9094-c9da73817b4b .
+
+od:221f8141-21af-4bc7-a757-aecb73e5783a ontoops:answer od:91cc8271-85bf-4ac8-a716-123b962ada2d .
+
+od:33819503-a693-4e4a-80b4-4807fdd07f9b ontoops:answer od:80c40d82-1cf5-4069-bbc5-1bd20e64d6d7 .
+
+od:3fe3bfec-889e-409e-9bbe-08eb36f5efe0 ontoops:answer od:448c2bb6-9351-4fcb-8ec3-c9a223233eea .
+
+od:4147bd80-c157-4f0e-9558-347ea4da543d ontoops:answer od:2a34b1bd-2d6a-44d7-8d28-ba2b8d017097,
+        od:ed448b09-9bea-4b81-a146-57ba27f7c6c5 ;
+    ontoops:broad od:eed33049-653d-41db-9f97-76ac37064f44 .
+
+od:4240614e-fb8e-48fb-bda9-dd1b5effeb5d ontoops:answer od:879af0ad-1075-4354-b945-fad733b4d337 .
+
+od:448c7e3a-dd53-499f-af20-cae71bb0d865 ontoops:answer od:aa21d2e8-ade1-4d34-b81a-949b74488234 .
+
+od:47d6fa04-25ce-4f6e-8fa0-725ea23ea3d6 ontoops:answer od:e89c7ef8-b3fe-4f3f-b8a3-101cfde95967 .
+
+od:4955433f-b4a9-4e3f-9f57-9536db5dc752 ontoops:answer od:6d5fea0b-0715-4807-9c35-34145193c740 .
+
+od:5647f324-cdc7-44c2-b3b5-5a246c0c32a3 ontoops:answer od:4018f1b1-fcec-451b-8e9c-4a802d194af3,
+        od:b28eec35-ad56-418c-89aa-a24fe1836549 .
+
+od:57a4f7b2-6787-4ad2-a5ff-27dc77cd8dba ontoops:answer od:8bb4bea0-0605-4859-9f69-f79f1becab4a .
+
+od:59858c86-be20-43d8-8c3b-5e7c43d853e8 ontoops:answer od:aada11a7-68f7-4817-9ca7-ecc8ed537e7f .
+
+od:5d658b03-6ced-43d4-b3d8-d61ffd32780c ontoops:answer od:03872487-6759-4360-87d4-e26e1b272fef,
+        od:39fa5ea5-2d0d-4742-bf92-9d44b6c50745 .
+
+od:60838480-1b86-47da-9066-f62bd68a5595 ontoops:answer od:44890cfe-36bd-4a7f-bcdf-07a1cc2f8df1 .
+
+od:64b5056a-0343-4755-94b4-be9a36389a15 ontoops:answer od:ba3a7dc0-965d-4c96-9e0e-f05427f59db7 .
+
+od:67f1e0c1-35b1-4844-ad58-ef2ab1612c04 ontoops:answer od:5d43d0d7-d76c-41e4-a7f1-aac78d7b5ef7 .
+
+od:74f3ff9a-78fa-4489-acae-0f9816c564b9 ontoops:answer od:a2798769-0a76-46c5-b910-02c2e61e74cd .
+
+od:7734e4bc-ca1e-4d9c-b1d6-66f79889e124 ontoops:answer od:7ed234b3-9a49-4251-86bf-e335c26b5a3d .
+
+od:793adeb1-14d3-41be-8d85-d177d0f16b73 ontoops:answer od:16071e12-ecc2-4a61-99f2-4bc2089a9e53 .
+
+od:7b1703ce-2460-4b25-8e00-3b11e06d89b7 ontoops:answer od:b224e3f0-dcbd-41c5-aef0-9b1b4afa199a .
+
+od:7c77e740-1405-4795-a953-ab22b0056202 ontoops:answer od:2c23e425-13e6-47f6-bb71-58dd0896f55a,
+        od:31eb2ae5-313b-42fa-b013-e7c297241b9c .
+
+od:7d2a7dfe-26fb-4958-8d5c-eef30b858312 ontoops:answer od:15a08bda-7748-400a-bca9-3a972a9e1b54,
+        od:c0756605-f8ae-47a6-9095-ddabd24f4f23 ;
+    ontoops:broad od:1c8d1143-609b-4519-b53b-067728d6c6ed .
+
+od:826fd667-9a9f-4341-91df-527022461a2c ontoops:answer od:1e96fad9-4fca-419c-a2e5-a472b6dec014,
+        od:92d77266-1765-4d77-add8-3824349e9a02,
+        od:c1ab8ace-926d-457d-b294-7a70de04080e .
+
+od:82bbd4bf-b261-46a9-bced-74ae67af86f9 ontoops:answer od:54a13f31-44c0-4781-b44c-a1280b94393b ;
+    ontoops:broad od:1dbe296b-a966-456a-a412-775397ae806d,
+        od:361d2cf2-c7c5-4035-a5cd-5139ea0ef84c .
+
+od:82be9103-62f8-48c5-90d9-ecc593265623 ontoops:answer od:47996c3b-95b4-4e42-93f3-1b4ba6e7e9e2,
+        od:bf4f992e-d29b-4da3-ac3e-d54be50bb132 ;
+    ontoops:broad od:87a2b38c-6e3a-4b5d-b510-6d306edd245b .
+
+od:8418aafb-86d1-4f02-b1a2-b2c2e124aa4c ontoops:answer od:b2a6fe09-ee6d-477d-89fc-f364b0e5ed13 .
+
+od:8bb18f7d-5e35-4435-b8de-e8cfc3bc2abd ontoops:answer od:db13eb48-aa36-4975-9be7-88938295b025 ;
+    ontoops:broad od:20e858a8-31b8-4861-a62c-b9152d1a8000 .
+
+od:911fc652-8d3e-4122-93c1-a1aefbdfc1f5 ontoops:answer od:0fee375b-a7bb-41fe-9557-15a0bc699a03,
+        od:656d03e4-5440-40ec-8473-4bc1357e2031,
+        od:9210cb10-f14b-4b7d-a85c-b1b60787893e .
+
+od:9a6b5b06-806b-4c5e-964a-3f72a1f1da0d ontoops:answer od:e585ebf0-7d77-410c-a8e6-a18587d6c79a ;
+    ontoops:broad od:435b01e6-7475-457a-9a00-af1f15552193 .
+
+od:aae1f1d9-e634-4f26-8be2-72f48f6ed4e6 ontoops:answer od:56cad3fc-a349-46b2-88c7-ae093309b854,
+        od:7bee51ba-d85f-4ed0-b352-dc5037194a86 .
+
+od:ae50cbea-4703-45f0-b84d-cb3e93d48539 ontoops:answer od:692cbb1a-ac7e-4e08-b8f4-53fa9d156623 .
+
+od:b198e7cd-c542-4289-aef4-06be7ccaba6b ontoops:answer od:cd502658-8d82-45cc-8e9c-70240d63a431 .
+
+od:c401b3ee-2317-41b1-a6ae-c6444227442a ontoops:answer od:92040bd5-80b5-4fc3-8ad1-3d0c98718313 .
+
+od:c53b5ef1-2144-405d-ac29-3d1a71d45323 ontoops:answer od:8ebab079-95bb-4d14-b404-51c84958b630 ;
+    ontoops:broad od:1b0d6954-5507-483a-a2b3-c571e5c62ed3 .
+
+od:ca0095ba-bf08-4962-b119-6d4d3db098c9 ontoops:answer od:25a8ac9f-ca95-4849-a601-d777a7dc9861 ;
+    ontoops:broad od:eed33049-653d-41db-9f97-76ac37064f44 .
+
+od:d1960388-b09f-4a41-8db9-fef8dbe65bc9 ontoops:answer od:7daaf3f3-cdab-41c9-aa6f-7331bbe8cac1 .
+
+od:d6ec2ff9-de32-4260-bda1-fffc4210fe46 ontoops:answer od:eff3608c-75e8-40ee-875c-f6c13d27d5ca .
+
+od:e80e62e1-5e90-407a-802b-4db136addf1b ontoops:answer od:6bb201c7-d281-4057-8a3b-c01431a7e3de,
+        od:7cd66a10-df7c-47b4-b0b1-4fa0735459cc,
+        od:e5ea5cb4-2cd0-4aa0-aa13-6d1ce7f8ef4d,
+        od:fd2512f7-548c-48a2-b44c-c775d969d21d .
+
+od:eb109363-692b-4cbe-b9f0-7a6221953cd0 ontoops:answer od:94178ba4-01ae-46f8-a710-62d3119bd8dd .
+
+od:ebf9bc7d-9d0b-4894-98ed-7b43d0383333 ontoops:answer od:a5c20ab7-d394-45c4-8836-f2de7e13fd85 .
+
+od:f78b550d-b650-4243-96ac-27c97e62f9fe ontoops:answer od:e69e8946-f06c-443a-a0b4-7d2df447ed9a .
+
+od:fb70f79a-af22-495d-a101-42e8b8941192 ontoops:answer od:b7fb5e0a-ee3c-4298-96ee-2cda2c3d24a6 .
+
+od:fd28f877-ffd0-454d-af17-70999bc8635a ontoops:answer od:7773feed-e661-4ea7-b8cd-47212702c4f8 .
+
+od:fde75fb3-7d5d-4020-8091-aa7a4dd49837 ontoops:answer od:06780882-36e0-4d03-839e-e122b79fad67,
+        od:36e9c4e1-e110-4d44-a82e-c2f2baf9763a,
+        od:73f089dd-21c7-4f93-8029-b57437580cb0,
+        od:deeb82ad-ad53-4a32-9e0e-0cfae7e8e8a9 .
+
+od:fe0a9970-3b96-4654-b389-94708c66c621 ontoops:answer od:e7afabdf-9258-42cb-8201-6ef5ca11bc88 .
+
+ontoops:answer a owl:AnnotationProperty .
+
+ontoops:broad a owl:AnnotationProperty .
+
+ontoops:friend a owl:AnnotationProperty .
+
+od:20e858a8-31b8-4861-a62c-b9152d1a8000 ontoops:answer od:082ceba2-5ec1-4241-baa7-42ad6cd17326,
+        od:0ca82efe-f8e9-4b99-a744-e2a10b732208,
+        od:db13eb48-aa36-4975-9be7-88938295b025 .
+
+od:440b6d08-5580-4562-be84-d86ed7dfc8c7 ontoops:answer od:7cee9312-f352-4806-ac3d-9eae98c1e5c5,
+        od:e41f0dbf-536b-4073-bedc-b4bd4a0def48 ;
+    ontoops:broad od:eed33049-653d-41db-9f97-76ac37064f44 ;
+    ontoops:friend od:8c25c495-4b16-42ea-9321-9caa772125f8 .
+
+od:87a2b38c-6e3a-4b5d-b510-6d306edd245b ontoops:answer od:47996c3b-95b4-4e42-93f3-1b4ba6e7e9e2,
+        od:4e222004-b5cd-476b-903c-f352313ba96e,
+        od:bf4f992e-d29b-4da3-ac3e-d54be50bb132,
+        od:eaa408fc-da1d-4184-ac50-cb71d58abca8 .
+
+od:1b0d6954-5507-483a-a2b3-c571e5c62ed3 ontoops:answer od:8ebab079-95bb-4d14-b404-51c84958b630,
+        od:cc5662f6-3cbe-42c3-beee-1e181f9afb16 ;
+    ontoops:friend od:eed33049-653d-41db-9f97-76ac37064f44 .
+
+od:1c8d1143-609b-4519-b53b-067728d6c6ed ontoops:answer od:0e14049c-5586-4680-8f87-81a8aec5df4d,
+        od:15a08bda-7748-400a-bca9-3a972a9e1b54,
+        od:45c1f6fd-4593-41e2-b317-60386f63604c,
+        od:c0756605-f8ae-47a6-9095-ddabd24f4f23 ;
+    ontoops:friend od:435b01e6-7475-457a-9a00-af1f15552193 .
+
+od:1dbe296b-a966-456a-a412-775397ae806d ontoops:answer od:54a13f31-44c0-4781-b44c-a1280b94393b,
+        od:ce80feed-5c8a-46b4-b9a4-a47bf4812bcc ;
+    ontoops:friend od:361d2cf2-c7c5-4035-a5cd-5139ea0ef84c .
+
+od:1e9086d6-f19d-4ad1-af58-6335e61f3dda ontoops:answer od:32428890-96bc-48e9-ac29-2acd7b97c3ee,
+        od:ce3290ad-0651-4373-b5f0-4d062c04c03f ;
+    ontoops:friend od:87349085-182f-48c1-91a2-396434fa8a5f,
+        od:eed33049-653d-41db-9f97-76ac37064f44 .
+
+od:4e8151ca-a06c-4763-8361-ba1b7abe34ba ontoops:answer od:1a4037c1-9cfa-4b23-be93-bf9627b41cc1,
+        od:2a6a9d81-2b21-484e-8fb0-2c29ce8b4d68 ;
+    ontoops:friend od:1ccbfda2-9532-496d-900f-3409b1ad947f,
+        od:435b01e6-7475-457a-9a00-af1f15552193 .
+
+od:6e529479-7ffc-4756-bb0a-cfa2294fbcad ontoops:answer od:0dd0ca5a-3367-4273-b503-8c0e57c5b8e9,
+        od:64e697a9-b5a7-403d-bd25-c99e4f8e4efa,
+        od:7cb9d12d-77fe-4c49-b953-4d3ffa8d7398,
+        od:83514665-cd13-4165-b905-bc6204e8851a,
+        od:845f25dc-7b9c-447b-9388-6bb64a10a682,
+        od:86cb26fc-e62a-44d2-88cf-b439ca264a74,
+        od:9ff49cb1-952b-4ff2-a69d-320659a3bb3e,
+        od:a5d147fc-1b2a-41ca-a1d0-5862b8358087,
+        od:c682dd5b-0248-4564-a52b-673c032c9206,
+        od:edb3f1b9-f481-49aa-8a34-0cdb595ebf3a ;
+    ontoops:friend od:eed33049-653d-41db-9f97-76ac37064f44 .
+
+od:87349085-182f-48c1-91a2-396434fa8a5f ontoops:answer od:bff0d123-16ab-407e-b40b-733d3327cd76,
+        od:ce3290ad-0651-4373-b5f0-4d062c04c03f ;
+    ontoops:friend od:1e9086d6-f19d-4ad1-af58-6335e61f3dda,
+        od:eed33049-653d-41db-9f97-76ac37064f44 .
+
+od:a0ce83fd-eb67-47de-8932-165d236d95cf ontoops:answer od:36bcdb55-a28f-4f28-9b05-0bd61929718c,
+        od:8c0bf9d7-9356-489c-a7c2-fca3b95ba618 ;
+    ontoops:friend od:1ccbfda2-9532-496d-900f-3409b1ad947f,
+        od:435b01e6-7475-457a-9a00-af1f15552193 .
+
+od:1ccbfda2-9532-496d-900f-3409b1ad947f ontoops:answer od:1118c0d5-b183-45a7-92b2-aaf057ca9cf3,
+        od:138598c4-da24-41cb-adf7-f7c7442df036,
+        od:2a6a9d81-2b21-484e-8fb0-2c29ce8b4d68,
+        od:36bcdb55-a28f-4f28-9b05-0bd61929718c,
+        od:5f317cc4-eb7c-4f0a-b043-401dbcc2d16c,
+        od:8929ee2d-22f4-4440-ba28-20c15d3c1ee0,
+        od:a906c579-f343-4052-a43a-162cb4658411,
+        od:bbb70525-ae7b-46aa-b452-b0f6c574006d ;
+    ontoops:friend od:435b01e6-7475-457a-9a00-af1f15552193,
+        od:4e8151ca-a06c-4763-8361-ba1b7abe34ba,
+        od:a0ce83fd-eb67-47de-8932-165d236d95cf .
+
+od:361d2cf2-c7c5-4035-a5cd-5139ea0ef84c ontoops:answer od:0d805e2d-e7c7-4b13-bf8a-b4f94c6c41dd,
+        od:54a13f31-44c0-4781-b44c-a1280b94393b ;
+    ontoops:friend od:1dbe296b-a966-456a-a412-775397ae806d,
+        od:435b01e6-7475-457a-9a00-af1f15552193 .
+
+od:8c25c495-4b16-42ea-9321-9caa772125f8 ontoops:answer od:7cee9312-f352-4806-ac3d-9eae98c1e5c5,
+        od:c7b49ed0-1ca0-47af-b600-5d27657d917c ;
+    ontoops:friend od:440b6d08-5580-4562-be84-d86ed7dfc8c7,
+        od:eed33049-653d-41db-9f97-76ac37064f44 .
+
+od:435b01e6-7475-457a-9a00-af1f15552193 ontoops:answer od:0d805e2d-e7c7-4b13-bf8a-b4f94c6c41dd,
+        od:0e14049c-5586-4680-8f87-81a8aec5df4d,
+        od:1118c0d5-b183-45a7-92b2-aaf057ca9cf3,
+        od:1a4037c1-9cfa-4b23-be93-bf9627b41cc1,
+        od:36bcdb55-a28f-4f28-9b05-0bd61929718c,
+        od:45c1f6fd-4593-41e2-b317-60386f63604c,
+        od:af9fe318-0da1-4439-a754-f9ac88befd88,
+        od:dc58d63b-a5f6-4ca3-8f64-f9b4e2cafd63,
+        od:e585ebf0-7d77-410c-a8e6-a18587d6c79a ;
+    ontoops:friend od:1c8d1143-609b-4519-b53b-067728d6c6ed,
+        od:1ccbfda2-9532-496d-900f-3409b1ad947f,
+        od:361d2cf2-c7c5-4035-a5cd-5139ea0ef84c,
+        od:4e8151ca-a06c-4763-8361-ba1b7abe34ba,
+        od:a0ce83fd-eb67-47de-8932-165d236d95cf .
+
+od:eed33049-653d-41db-9f97-76ac37064f44 ontoops:answer od:25a8ac9f-ca95-4849-a601-d777a7dc9861,
+        od:2a34b1bd-2d6a-44d7-8d28-ba2b8d017097,
+        od:602dfaa8-a0d7-4309-a8db-32c3730ccde9,
+        od:7cee9312-f352-4806-ac3d-9eae98c1e5c5,
+        od:83514665-cd13-4165-b905-bc6204e8851a,
+        od:9383de68-08b0-4f86-a6bd-b99babb474d1,
+        od:9eae4e90-a49d-42e6-987a-90df6562934a,
+        od:cc5662f6-3cbe-42c3-beee-1e181f9afb16,
+        od:ce3290ad-0651-4373-b5f0-4d062c04c03f,
+        od:cf3aba31-c73e-4d20-b295-e220a672fa27,
+        od:dbe6f323-c5c4-43f7-a48b-d4651896149a,
+        od:e41f0dbf-536b-4073-bedc-b4bd4a0def48,
+        od:ed448b09-9bea-4b81-a146-57ba27f7c6c5,
+        od:ed608b8f-08a1-419f-a115-514a146033c3,
+        od:f1c37a3f-b591-4c1e-9346-3e83b6acfe9a,
+        od:fececd65-a4e9-4bef-8c58-5502dd4bcb7a ;
+    ontoops:friend od:1b0d6954-5507-483a-a2b3-c571e5c62ed3,
+        od:1e9086d6-f19d-4ad1-af58-6335e61f3dda,
+        od:6e529479-7ffc-4756-bb0a-cfa2294fbcad,
+        od:87349085-182f-48c1-91a2-396434fa8a5f,
+        od:8c25c495-4b16-42ea-9321-9caa772125f8 .
+
