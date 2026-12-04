@@ -1,0 +1,25 @@
+summary: 단계 하나 실행 (POST <base_url>/<path>)
+description: >-
+  두 서비스의 단계 하나를 document_id 로 부르고 응답 JSON 을 돌려준다. 2xx 가 아니면 path,
+  status, 본문으로 실패한다. 모든 단계는 다시 불러도 안전하다.
+kind: script
+schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  properties:
+    base_url:
+      type: string
+      description: 서비스 API 주소 (…/api/v1)
+    path:
+      type: string
+      description: base_url 뒤의 단계 경로 (indexing/triple-map 등)
+    document_id:
+      type: string
+      description: register_document 가 돌려준 문서 id
+    base_iri:
+      type: string
+      description: tbox-promote 의 base IRI (/ 나 # 로 끝남). 없으면 보내지 않는다
+  required:
+    - base_url
+    - path
+    - document_id

@@ -1,100 +1,69 @@
 # Setup
 
-Everything an experiment needs, step by step. Recomputing the paper's tables
-needs only step 2 (see the README); the other steps are for running the
-experiments again.
+Korean: [SETUP.ko.md](SETUP.ko.md)
 
-## 1. Tools
+`docker-compose.yml` runs the six services of this repository on one host.
 
-- [uv](https://docs.astral.sh/uv/)
-- Docker with the Compose plugin (`docker compose version` must work)
-- An NVIDIA H100-class GPU for the embedding server
-- Two OpenAI-compatible servers serving `google/gemma-4-31B-it`: one for CQ
-  generation (`max_model_len` 16384, reasoning parser `gemma4`) and one for
-  extraction and TBox construction (`max_model_len` 32768, served as
-  `local-model`). Local servers and external OpenAI-compatible providers both
-  work; the paper's runs used local servers.
+| Service | Port on the host | Check |
+|---|---|---|
+| odl (PDF to ODL JSON) | 48672 | `curl -s http://localhost:48672/health` |
+| hermit (HermiT reasoner) | 48673 | `curl -s http://localhost:48673/health` |
+| cq-generation | 48674 | `curl -s http://localhost:48674/health` |
+| ontoagent | 48675 | `curl -s http://localhost:48675/health` |
+| oops (OOPS! pitfall scanner) | 48676 | `docker compose ps oops` shows `healthy` (Tomcat starts in up to three minutes) |
+| ontorouter (term → graph and IRI, from TTL snapshots) | 48678 | `curl -s http://localhost:48678/health` |
 
-## 2. Python environment
+## Start
 
-```sh
-uv sync
+This assumes an existing PostgreSQL database; initialize its tables
+with [Empty database](#empty-database) before starting the services. For a Compose-managed DB,
+follow [Local PostgreSQL](#local-postgresql) instead.
+
+```bash
+cp .env.example .env    # first setup only; configure DB, LiteLLM and model names
+docker compose up -d --build --wait
+docker compose ps       # every service healthy
 ```
 
-## 3. Configuration (`.env`)
+The values in `.env` are read inside the containers, where `localhost` is the container itself.
+A service on the host is `host.docker.internal`; the compose file maps that name to the host on Linux as well.
+The addresses between the services (`ODL_BASE_URL`, `HERMIT_ENDPOINT`, `OOPS_ENDPOINT`) are set in `docker-compose.yml` and need no entry in `.env`.
 
-`.env.example` is the only configuration file. Copy it to `.env` (git-ignored):
+## Empty database
 
-```sh
+The database must already accept connections. Each migration creates its service's tables;
+neither references the other's, so the order does not matter. Both commands must exit with code 0.
+
+```bash
+docker compose build
+docker compose run --rm cq-migrate
+docker compose run --rm ontoagent-migrate
+```
+
+## Local PostgreSQL
+
+The `db` profile adds `postgres:16` with a named volume, on host port 48677.
+Set `DATABASE_URL` in `.env` to the `db` host, for example `postgresql://postgres:postgres@db:5432/ontoops` with the `POSTGRES_*` values beside it.
+Containers use `db:5432`; host tools use `127.0.0.1:48677`.
+The other services do not wait for `db`; start it, create the tables, then start the services.
+
+```bash
+docker compose build
+docker compose --profile db up -d --wait db
+docker compose run --rm cq-migrate
+docker compose run --rm ontoagent-migrate
+docker compose --profile db up -d --wait
+```
+
+## One service outside compose
+
+Each service keeps its own `.env.example` for a run without containers.
+
+```bash
+cd ontoagent            # or cq-generation, port 48674
 cp .env.example .env
-chmod 600 .env
+uv sync
+uv run uvicorn app.main:create_app --factory --port 48675
 ```
 
-The database password keeps its default (`change-me`): the stack's ports bind
-to 127.0.0.1 only. Change it if you like.
-
-Then set section 1 ("Machine") for your machine: the two LLM addresses
-(`CQGEN_LLM_BASE_URL`, `ONTOAGENT_LLM_BASE_URL`, `ONTOAGENT_LLM_ROOT_URL`), the
-GPU index (`TEI_GPU`), host ports if they collide, and `ANTHROPIC_API_KEY` only
-for experiment 4. Leave section 2 ("Stack settings") as it is: those are the
-values the paper's runs used, and the environment check fails when `.env`
-differs from them.
-
-When a newer `.env.example` adds keys, copy the new lines into your `.env`.
-
-## 4. Manuals
-
-The manuals are public but not redistributed here. Obtain each PDF listed in
-`corpus/SOURCES.yaml` by title and edition, save it under `corpus/pdf/` with
-the file name given there, then prepare them:
-
-```sh
-uv run evaluation prep
-```
-
-`prep` checks every SHA-256 before it reads a page, cuts the body pages the
-services receive, and extracts the glossaries and indexes.
-
-## 5. Environment check
-
-```sh
-uv run evaluation envcheck --profile run
-```
-
-Fix every line that is not OK (most live in `.env`) and run it again.
-
-## 6. Stack
-
-```sh
-uv run evaluation up      # build the images, start the stack, wait until healthy
-```
-
-`evaluation up` builds the service images from `services/`. `evaluation run`
-then starts only from a tagged, unmodified checkout, and takes
-`--allow-untagged` otherwise; either way the manifest records the commit, any
-changed files and the stack settings, so a run is traceable to its source.
-Stop the stack with `uv run evaluation down`
-(`--volumes` also drops its data).
-
-Continue with "Experiments" in the README.
-
-## Where the stack differs from production
-
-Each deviation except tracing is a value in section 2 of `.env.example`.
-
-| Setting | Production | Here | Why |
-|---|---|---|---|
-| CQ generation output cap | 15000 tokens | 8192 | 15000 on a 16384-token server leaves 1384 tokens of input, so every chunk above about 6000 characters fails (about 7% of the IPB body). Outputs are a few hundred tokens, so no successful call changes |
-| Lookup index refresh | 300 s | 30 s, and the runner waits 60 s before probing | The lexical index is an in-memory copy; probing right after a run would measure a stale index |
-| OOPS! pitfall scan | on | off | An advisory scan with no service in this stack |
-| Langfuse tracing | on | off | Observation only, it changes no output. The services keep their optional Langfuse hook, but this repository provides no Langfuse server; `docker-compose.yml` passes empty `LANGFUSE_*` keys |
-
-## Notes
-
-- The LLM servers run at temperature 0 but are shared and batched, so
-  repeated runs are not bit-identical; that variation is what experiment 1
-  measures. Each cell records the servers' request counters around it.
-- The embedding image is the Hopper build of text-embeddings-inference; other
-  GPUs need another tag and may shift embeddings slightly.
-- FalkorDB is licensed under SSPL v1; it runs here as a local store and is
-  never offered as a service.
+odl and hermit stay reachable on their host ports while compose runs them.

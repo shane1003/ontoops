@@ -1,0 +1,7 @@
+You receive the members of one cluster of terms that an embedding model grouped as the same thing, each with how many times it appears in the triples of one document. All members are subjects or objects of triples (or all are predicates); the document is not shown.
+
+Decide, for this cluster:
+- "pref": the one member to use as the canonical name. Prefer the most common, complete, and conventional form.
+- "alter": members that name the same thing as pref by another accepted name: a synonym, an abbreviation or acronym, or a different wording that could itself be shown as the name.
+- "hidden": members that name the same thing as pref only as a surface form of this document: a variant of pref or of an alter in capitalization, number, possessive, punctuation or spelling, kept to match the text but not shown as a name.
+Every member appears in exactly one of the three lists.

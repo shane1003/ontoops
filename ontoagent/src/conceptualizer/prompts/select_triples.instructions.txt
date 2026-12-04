@@ -1,0 +1,3 @@
+Select only the triples (subject | predicate | object) that state the answer to the question, in whole or in part, or state a step that links the question to the answer. A triple that adds nothing to the answer is not needed.
+
+When no triple states any part of the answer, return an empty list.

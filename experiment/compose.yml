@@ -1,0 +1,83 @@
+# The experiment's own stack: own PostgreSQL volume, own service containers, pinned images and
+# ports 48772-48777. Always pass the project name.
+#
+#   docker compose -p ontoops-v15-exp -f ../docker-compose.yml -f compose.yml --profile db up -d
+#   docker compose -p ontoops-v15-exp -f ../docker-compose.yml -f compose.yml --profile migrate \
+#     run --rm cq-migrate && ... run --rm ontoagent-migrate
+#
+# cq-generation and ontoagent :exp-1482407 are built from develop 1482407; odl and hermit from develop fa986cd.
+#   docker build -t cq-generation:exp-1482407 ../cq-generation
+#   docker build -t ontoagent:exp-1482407 ../ontoagent
+# Paths resolve against the repo root.
+name: ontoops-v15-exp
+
+services:
+  odl:
+    image: odl:exp-fa986cd
+    ports: !override
+      - "127.0.0.1:48772:48672"
+
+  hermit:
+    image: hermit:exp-fa986cd
+    ports: !override
+      - "127.0.0.1:48773:48673"
+
+  oops:
+    ports: !override
+      - "127.0.0.1:48776:8080"
+
+  cq-generation:
+    image: cq-generation:exp-1482407
+    env_file: !override experiment/.env
+    ports: !override
+      - "127.0.0.1:48774:48674"
+
+  ontoagent:
+    image: ontoagent:exp-1482407
+    env_file: !override experiment/.env
+    ports: !override
+      - "127.0.0.1:48775:48675"
+
+  cq-migrate:
+    image: cq-generation:exp-1482407
+    env_file: !override experiment/.env
+
+  ontoagent-migrate:
+    image: ontoagent:exp-1482407
+    env_file: !override experiment/.env
+
+  db:
+    # Two services with a pool of 64 each; the default limit of 100 leaves too little headroom.
+    command: ["postgres", "-c", "max_connections=300"]
+    # The base file reads these from a root .env.
+    environment: !override
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: ontoops
+    ports: !override
+      - "127.0.0.1:48777:5432"
+
+  # 외부-5 with a non-gemma, non-Qwen model as SPARQL generator and loop judge.
+  # GPUs 0 and 1 only. Weights from the local Hugging Face cache.
+  #   docker compose -p ontoops-v15-exp -f ../docker-compose.yml -f compose.yml --profile gptoss up -d gpt-oss
+  gpt-oss:
+    profiles: ["gptoss"]
+    image: vllm/vllm-openai:v0.23.0
+    command: ["--model", "openai/gpt-oss-120b", "--served-model-name", "gpt-oss-120b",
+              "--tensor-parallel-size", "2", "--max-model-len", "131072",
+              "--gpu-memory-utilization", "0.90", "--host", "0.0.0.0", "--port", "8000",
+              "--enable-auto-tool-choice", "--tool-call-parser", "openai"]
+    environment:
+      HF_HUB_OFFLINE: "1"
+    volumes:
+      - ${HF_HOME:-~/.cache/huggingface}:/root/.cache/huggingface
+    ipc: host
+    ports:
+      - "48778:8000"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ["0", "1"]
+              capabilities: [gpu]

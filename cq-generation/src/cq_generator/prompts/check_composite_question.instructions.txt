@@ -1,0 +1,10 @@
+You are evaluating one competency question written from a document.
+
+The input is QUESTION: the competency question. No answer is given.
+
+Judge whether the question is COMPOSITE: it asks for two or more independent things that
+have separate answers, for example two queries joined by "and", or a list in parentheses
+that requests several items at once.
+
+A question that targets a single thing is not composite, even when its answer is a list of
+several values of that one thing.

@@ -1,0 +1,126 @@
+term	field	keep	note
+kubernetes ingress controller	IT	y	
+container orchestration	IT	y	
+load balancer health probe	IT	y	
+garbage collector pause	IT	y	
+virtual machine snapshot	IT	y	
+dns resolver cache	IT	y	
+tcp handshake	IT	y	
+css flexbox layout	IT	y	
+javascript closure	IT	y	
+database sharding	IT	y	
+git rebase	IT	y	
+continuous integration pipeline	IT	y	
+neural network backpropagation	IT	y	
+gpu shader compiler	IT	y	
+rest api endpoint	IT	y	
+oauth access token	IT	y	
+solid state drive	IT	y	
+bluetooth pairing	IT	y
+compiler optimization pass	IT	y	
+regular expression engine	IT	y	
+banana bread recipe	cooking	y	
+sourdough starter	cooking	y	
+sous vide steak	cooking	y	
+caramelized onion	cooking	y	
+béchamel sauce	cooking	y	
+pizza dough proofing	cooking	y	
+kimchi fermentation	cooking	y	
+espresso crema	cooking	y	
+whipped cream	cooking	y	
+maple syrup	cooking	y	
+chocolate ganache	cooking	y	
+stir fry wok	cooking	y	
+pickled cucumber	cooking	y	
+baking soda	cooking	y	
+vanilla extract	cooking	y	
+risotto	cooking	y	
+croissant lamination	cooking	y	
+miso soup	cooking	y	
+tempura batter	cooking	y	
+cheese fondue	cooking	y	
+photosynthesis	biology	y	
+mitochondrial dna	biology	y	
+chloroplast membrane	biology	y	
+enzyme kinetics	biology	y	
+cell mitosis	biology	y	
+ribosome assembly	biology	y	
+protein folding	biology	y	
+gene expression	biology	y	
+bacterial flagellum	biology	y	
+coral reef bleaching	biology	y	
+pollen grain	biology	y	
+stem cell differentiation	biology	y	
+neurotransmitter release	biology	y	
+blood platelet	biology	y	
+immune antibody	biology	y	
+frog metamorphosis	biology	y	
+bird migration	biology	y	
+fungal spore	biology	y	
+leaf stomata	biology	y	
+insulin receptor	biology	y	
+penalty kick	sports	y	
+three point shot	sports	y	
+offside rule	sports	y	
+grand slam tournament	sports	y	
+marathon pacing	sports	y	
+tennis racket	sports	y	
+golf handicap	sports	y	
+ice hockey puck	sports	y	
+swimming freestyle	sports	y	
+basketball dribble	sports	y	
+pole vault	sports	y	
+cricket wicket	sports	y	
+figure skating jump	sports	y	
+yoga pose	sports	y	
+surfboard wax	sports	y	
+volleyball spike	sports	y	
+table tennis serve	sports	y	
+cycling peloton	sports	y	
+boxing glove	sports	y	
+ski slalom	sports	y	
+black hole event horizon	astronomy	y	
+red giant star	astronomy	y	
+exoplanet transit	astronomy	y	
+cosmic microwave background	astronomy	y	
+solar eclipse	astronomy	y	
+lunar crater	astronomy	y	
+asteroid belt	astronomy	y	
+neutron star	astronomy	y	
+milky way galaxy	astronomy	y	
+telescope mirror	astronomy	y	
+comet tail	astronomy	y	
+dark matter halo	astronomy	y	
+supernova remnant	astronomy	y	
+saturn rings	astronomy	y	
+meteor shower	astronomy	y	
+guitar chord progression	music	y	
+piano sonata	music	y	
+violin bow	music	y	
+drum kit	music	y	
+jazz improvisation	music	n	사용자 판단: improvisation은 군사 도메인에도 있는 말
+opera aria	music	y	
+electric bass	music	n	
+music tempo	music	y	
+choir rehearsal	music	y	
+synthesizer patch	music	y	
+orchestra conductor	music	y	
+vinyl record	music	y	
+saxophone reed	music	y	
+harmonica	music	y	
+metronome	music	y	
+laundry detergent	daily life	y	
+dishwasher tablet	daily life	y	
+houseplant watering	daily life	y	
+umbrella stand	daily life	y	
+bicycle tire pump	daily life	y	
+toothpaste tube	daily life	y	
+coffee mug	daily life	y	
+bookshelf assembly	daily life	y	
+garden hose	daily life	y	
+alarm clock	daily life	y	
+winter jacket	daily life	y	
+shoelace knot	daily life	y	
+picture frame	daily life	y	
+vacuum cleaner	daily life	y	
+birthday cake	daily life	y

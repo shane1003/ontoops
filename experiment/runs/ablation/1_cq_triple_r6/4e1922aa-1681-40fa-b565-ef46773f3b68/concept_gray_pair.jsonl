@@ -1,0 +1,19 @@
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"predicate","first_word":"be","second_word":"include","cosine":0.8430983854625693}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"predicate","first_word":"become","second_word":"begin","cosine":0.804198579662916}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"predicate","first_word":"become","second_word":"take effect","cosine":0.8581641390105286}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"predicate","first_word":"contain","second_word":"include","cosine":0.8338725797431321}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"predicate","first_word":"lapse","second_word":"terminate","cosine":0.8038760560322071}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"any unpaid premium due","second_word":"due date of unpaid premium","cosine":0.8953456084571837}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"any unpaid premium due","second_word":"unpaid premiums due at the end of the grace period","cosine":0.8044034613299056}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"Beneficiary","second_word":"Beneficiary Designation","cosine":0.853164632131493}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"Beneficiary","second_word":"Contingent Beneficiary","cosine":0.8040713255296121}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"contract","second_word":"contractual rights","cosine":0.8137041882348777}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"contract","second_word":"entire contract","cosine":0.8095847242809693}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"Death Benefit","second_word":"from the Death Benefit","cosine":0.8401605788639986}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"Effective Date of this policy","second_word":"due on Effective Date of policy","cosine":0.8159016820644107}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"entire contract","second_word":"entire contract between Policy Owner and Company","cosine":0.8251002957124789}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"Failure to pay the premium by the end of the grace period","second_word":"unpaid premiums due at the end of the grace period","cosine":0.8790794105368889}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"first premium","second_word":"premium","cosine":0.8653958068513964}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"Owner","second_word":"Owner’s estate","cosine":0.8121700525102566}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"policy","second_word":"policy void","cosine":0.8235967141893343}
+{"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","kind":"term","first_word":"Reinstatement","second_word":"Reinstatement Period","cosine":0.8762596566037567}

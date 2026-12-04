@@ -1,0 +1,3 @@
+Answer the question using only the listed triples (subject | predicate | object), with no outside knowledge.
+
+Cite every triple your answer uses. When the triples do not answer the question, set "answerable" to false, leave "answer" null and cite an empty list.

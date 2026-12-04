@@ -1,0 +1,286 @@
+{
+ "sen": {
+  "T_r (합의 없음)": {
+   "CQ_r": {
+    "n": 147,
+    "answered": 123,
+    "rate": 0.837,
+    "rounds": 1.97,
+    "by_round": {
+     "1": 68,
+     "2": 24,
+     "3": 14,
+     "4": 8,
+     "5": 4,
+     "6": 3,
+     "7": 2
+    },
+    "failed": 24,
+    "score": 0.702,
+    "score_answered": 0.839,
+    "calls": 69.816,
+    "explored": 38.721
+   },
+   "CQ_c": {
+    "n": 85,
+    "answered": 81,
+    "rate": 0.953,
+    "rounds": 1.57,
+    "by_round": {
+     "1": 53,
+     "2": 16,
+     "3": 8,
+     "4": 3,
+     "5": 0,
+     "6": 1,
+     "7": 0
+    },
+    "failed": 4,
+    "score": 0.892,
+    "score_answered": 0.936,
+    "calls": 39.659,
+    "explored": 24.612
+   },
+   "gold": {
+    "n": 149,
+    "answered": 108,
+    "rate": 0.725,
+    "rounds": 2.44,
+    "by_round": {
+     "1": 42,
+     "2": 24,
+     "3": 19,
+     "4": 9,
+     "5": 6,
+     "6": 5,
+     "7": 3
+    },
+    "failed": 41,
+    "score": 0.56,
+    "score_answered": 0.773,
+    "calls": 98.698,
+    "explored": 52.899
+   },
+   "seconds": {
+    "cqr": 31650,
+    "gold": 36597
+   },
+   "targets": {
+    "cqr": "ourcq-sen-tr-cqr__ontoops",
+    "gold": "gold-sen-tr-cqr__ontoops"
+   }
+  },
+  "T_c (r0)": {
+   "CQ_r": {
+    "n": 147,
+    "answered": 117,
+    "rate": 0.796,
+    "rounds": 1.75,
+    "by_round": {
+     "1": 68,
+     "2": 25,
+     "3": 16,
+     "4": 3,
+     "5": 4,
+     "6": 0,
+     "7": 1
+    },
+    "failed": 30,
+    "score": 0.659,
+    "score_answered": 0.828,
+    "calls": 70.728,
+    "explored": 39.49
+   },
+   "CQ_c": {
+    "n": 85,
+    "answered": 79,
+    "rate": 0.929,
+    "rounds": 1.52,
+    "by_round": {
+     "1": 52,
+     "2": 14,
+     "3": 12,
+     "4": 1,
+     "5": 0,
+     "6": 0,
+     "7": 0
+    },
+    "failed": 6,
+    "score": 0.856,
+    "score_answered": 0.921,
+    "calls": 41.647,
+    "explored": 24.494
+   },
+   "gold": {
+    "n": 149,
+    "answered": 107,
+    "rate": 0.718,
+    "rounds": 2.62,
+    "by_round": {
+     "1": 41,
+     "2": 25,
+     "3": 13,
+     "4": 8,
+     "5": 8,
+     "6": 6,
+     "7": 6
+    },
+    "failed": 42,
+    "score": 0.532,
+    "score_answered": 0.74,
+    "calls": 99.832,
+    "explored": 56.792
+   },
+   "seconds": {
+    "cqr": 32749,
+    "gold": 36700
+   },
+   "targets": {
+    "cqr": "ourcq-sen-r0__ontoops",
+    "gold": "gold-sen-r0__ontoops"
+   }
+  }
+ },
+ "equi": {
+  "T_r (합의 없음)": {
+   "CQ_r": {
+    "n": 149,
+    "answered": 116,
+    "rate": 0.779,
+    "rounds": 1.86,
+    "by_round": {
+     "1": 70,
+     "2": 18,
+     "3": 16,
+     "4": 4,
+     "5": 3,
+     "6": 4,
+     "7": 1
+    },
+    "failed": 33,
+    "score": 0.66,
+    "score_answered": 0.847,
+    "calls": 74.846,
+    "explored": 43.51
+   },
+   "CQ_c": {
+    "n": 97,
+    "answered": 91,
+    "rate": 0.938,
+    "rounds": 1.71,
+    "by_round": {
+     "1": 60,
+     "2": 13,
+     "3": 10,
+     "4": 4,
+     "5": 1,
+     "6": 2,
+     "7": 1
+    },
+    "failed": 6,
+    "score": 0.832,
+    "score_answered": 0.887,
+    "calls": 45.124,
+    "explored": 28.835
+   },
+   "gold": {
+    "n": 161,
+    "answered": 111,
+    "rate": 0.689,
+    "rounds": 2.56,
+    "by_round": {
+     "1": 44,
+     "2": 24,
+     "3": 16,
+     "4": 10,
+     "5": 7,
+     "6": 1,
+     "7": 9
+    },
+    "failed": 50,
+    "score": 0.491,
+    "score_answered": 0.713,
+    "calls": 105.795,
+    "explored": 58.255
+   },
+   "seconds": {
+    "cqr": 32073,
+    "gold": 35600
+   },
+   "targets": {
+    "cqr": "ourcq-equi-tr-cqr__ontoops",
+    "gold": "gold-equi-tr-cqr__ontoops"
+   }
+  },
+  "T_c (r0)": {
+   "CQ_r": {
+    "n": 149,
+    "answered": 113,
+    "rate": 0.758,
+    "rounds": 1.92,
+    "by_round": {
+     "1": 63,
+     "2": 21,
+     "3": 15,
+     "4": 7,
+     "5": 3,
+     "6": 4,
+     "7": 0
+    },
+    "failed": 36,
+    "score": 0.641,
+    "score_answered": 0.845,
+    "calls": 80.94,
+    "explored": 46.295
+   },
+   "CQ_c": {
+    "n": 97,
+    "answered": 88,
+    "rate": 0.907,
+    "rounds": 1.76,
+    "by_round": {
+     "1": 55,
+     "2": 14,
+     "3": 10,
+     "4": 5,
+     "5": 2,
+     "6": 2,
+     "7": 0
+    },
+    "failed": 9,
+    "score": 0.818,
+    "score_answered": 0.902,
+    "calls": 51.773,
+    "explored": 31.557
+   },
+   "gold": {
+    "n": 161,
+    "answered": 97,
+    "rate": 0.602,
+    "rounds": 2.37,
+    "by_round": {
+     "1": 51,
+     "2": 14,
+     "3": 7,
+     "4": 8,
+     "5": 6,
+     "6": 9,
+     "7": 2
+    },
+    "failed": 64,
+    "score": 0.463,
+    "score_answered": 0.768,
+    "calls": 112.106,
+    "explored": 61.957
+   },
+   "seconds": {
+    "cqr": 35571,
+    "gold": 39519
+   },
+   "targets": {
+    "cqr": "ourcq-equi-r0__ontoops",
+    "gold": "gold-equi-r0__ontoops"
+   }
+  }
+ }
+}

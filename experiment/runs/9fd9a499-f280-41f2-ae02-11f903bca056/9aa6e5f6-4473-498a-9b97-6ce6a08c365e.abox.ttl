@@ -1,0 +1,50 @@
+@prefix od: <http://ontoops.local/equi/r0/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+od:04e32aeb-06d2-4111-8b55-ac18e4b20d0f a owl:NamedIndividual ;
+    od:84a8b9b1-9c9a-4dab-9986-36af83603dda "due date of unpaid premium" ;
+    od:c96d642e-2f97-4b5a-8a1c-9244ec015214 "in force" ;
+    od:e2b6e2f8-00af-4f34-bca3-ec8ce5341fed "Nonparticipating",
+        "complete agreement between the parties",
+        "construed in accordance with laws of State of New York",
+        "in full force",
+        "void ab initio" ;
+    skos:prefLabel "Policy" .
+
+od:661fca5d-d6fb-4a41-ab63-9a4e9514b798 a owl:NamedIndividual ;
+    skos:prefLabel "Equivita Mutual Life Insurance Company" .
+
+od:7c3b21a7-c2b4-49e8-9bc7-38d192965a09 a owl:NamedIndividual ;
+    od:e2b6e2f8-00af-4f34-bca3-ec8ce5341fed "submitted" ;
+    skos:prefLabel "Satisfactory evidence of the Insured’s insurability" .
+
+od:86c62951-7c6c-44b1-90d0-bdff9232ac96 a owl:NamedIndividual ;
+    od:31b3b96d-cb21-46f6-9a5a-3770ef8f5f7b od:9f1dc0c4-a16f-4cf2-99a1-bfe65e76a94f ;
+    skos:prefLabel "Policy, together with attached application, any supplemental applications, riders, endorsements, and amendments issued by Company" .
+
+od:ac2dac80-0a89-4e72-abe8-1308ca71f299 a owl:NamedIndividual ;
+    od:e2b6e2f8-00af-4f34-bca3-ec8ce5341fed "legal contract between Policy Owner and Equivita Mutual Life Insurance Company" ;
+    skos:prefLabel "This" .
+
+od:add82a4d-3cd9-4e55-a3aa-37c239b959c9 a owl:NamedIndividual ;
+    skos:prefLabel "personal information" .
+
+od:b2c4edf5-fd4d-4b00-8dd2-a74de9370360 a owl:NamedIndividual ;
+    od:e2b6e2f8-00af-4f34-bca3-ec8ce5341fed "Annual" ;
+    skos:prefLabel "Premium Mode" .
+
+od:e2563abb-dff0-4977-a0df-8ef727c64db1 a owl:NamedIndividual ;
+    od:e2b6e2f8-00af-4f34-bca3-ec8ce5341fed "resolved in court of competent jurisdiction located in State of New York" ;
+    skos:prefLabel "Any dispute arising under or related to this Policy" .
+
+od:ff9aaf58-07bf-4838-916b-77a73fa68ed7 a owl:NamedIndividual ;
+    od:ba11166c-a56b-4680-99b5-5bac698354f5 od:d0265d8b-a149-439e-8f8e-66760b9e549b ;
+    skos:prefLabel "Insured Person" .
+
+od:9f1dc0c4-a16f-4cf2-99a1-bfe65e76a94f a owl:NamedIndividual ;
+    skos:prefLabel "Entire Contract" .
+
+od:d0265d8b-a149-439e-8f8e-66760b9e549b a owl:NamedIndividual ;
+    skos:prefLabel "Jordan Ellis" .
+

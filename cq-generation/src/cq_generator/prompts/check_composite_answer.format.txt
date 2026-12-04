@@ -1,0 +1,7 @@
+Return a single JSON object and nothing else, with exactly this shape:
+{"defective":true,"reason":"one sentence"}
+
+- "defective" is a boolean: true when the answer is composite, false when it is not.
+- "reason" is one sentence saying why when "defective" is true, and null when
+  "defective" is false.
+- Output only the JSON object: no prose, no code fences.

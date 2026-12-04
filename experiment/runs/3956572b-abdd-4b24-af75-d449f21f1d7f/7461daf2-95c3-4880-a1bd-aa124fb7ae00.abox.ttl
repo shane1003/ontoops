@@ -1,0 +1,1466 @@
+@prefix od: <http://ontoops.local/IPB/r1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+od:00097694-da7f-48bf-9192-f8d1359f291e a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "sporadic through the AO" ;
+    skos:prefLabel "Russian-speaking population" .
+
+od:011d6e3d-85c4-4e6e-87a0-106d415cdd54 a owl:NamedIndividual ;
+    skos:prefLabel "crew-served weapons" .
+
+od:01e7c624-9893-4419-ab6e-728e7b331c48 a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:0edae714-c17c-4cb6-a136-521e4b1c4610 ;
+    od:b7e9f081-8a7b-4e98-921b-921d1ef3959d "doctrinal principles and tactics, techniques, and procedures threat forces prefer to employ" ;
+    od:b8a7c954-35c5-43e4-b6a0-ec2ce4542087 od:6a433552-8469-4ee1-a697-031bce5864ca ;
+    skos:prefLabel "chapter 5" .
+
+od:01f04bd9-dfe5-470f-9759-d0e3c02f255b a owl:NamedIndividual ;
+    od:199d8c62-1992-4bc6-b098-26f37b937cfd "operations of U.S. forces attacking combat outposts",
+        "operations of U.S. forces attacking convoys",
+        "operations of U.S. forces attacking security forces" ;
+    skos:prefLabel "group’s operations" .
+
+od:032c3413-3c77-42e6-b891-66d670b3d26f a owl:NamedIndividual ;
+    od:13174e24-ec53-463e-ab8d-dcd010d9e111 od:1f435d6e-ff1f-4302-8320-9d796a7cf01a ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "typical widths of mobility corridors for a mechanized force" ;
+    skos:prefLabel "Table 4-2" .
+
+od:035efe54-d1be-4562-946a-e1cc5a53267f a owl:NamedIndividual ;
+    skos:prefLabel "effective organization" .
+
+od:03de8b74-0ce3-4d38-8060-37c3c0582093 a owl:NamedIndividual ;
+    od:909bbd53-a58b-450d-94f4-4f6545a00f40 od:a70ca92e-a578-44d9-8fd2-3a4c53031d9a ;
+    skos:prefLabel "increasing reliance of the United States on space capabilities" .
+
+od:0442eb66-a715-487b-9cbc-7ca829e8a9e1 a owl:NamedIndividual ;
+    skos:prefLabel "host-nation security forces" .
+
+od:0593f952-3afa-43fe-a423-c4b30ff4c522 a owl:NamedIndividual ;
+    od:d2e4b136-28a8-4805-9fba-e635ef25474f "intelligence activities conducted outside United States" ;
+    skos:prefLabel "manual" .
+
+od:06ef1fb2-5985-40c6-9ad0-a3878d09035c a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:136c2f67-89bf-4fc8-adc1-051a14c9b7a6 ;
+    skos:prefLabel "most of roads" .
+
+od:08e44da1-fabd-49d3-a1d6-a5ab496bf280 a owl:NamedIndividual ;
+    skos:prefLabel "support functions" .
+
+od:08f85ca7-e958-4e7d-a62d-74c35ce0a0e6 a owl:NamedIndividual ;
+    od:e3574b67-13e6-4b2a-9b93-2edf278f1c84 "hybrid threats wherever they operate" ;
+    skos:prefLabel "intelligence staffs at all levels" .
+
+od:09313ed9-7bc2-450d-893f-244c4785cfe2 a owl:NamedIndividual ;
+    skos:prefLabel "Offensive cyberspace operations" .
+
+od:0af62ab5-8b8e-4497-a784-df4173e18858 a owl:NamedIndividual ;
+    skos:prefLabel "technologically advanced capabilities" .
+
+od:0b2eb4eb-976f-4eca-a585-1b098969c1da a owl:NamedIndividual ;
+    skos:prefLabel "Operational and support cells" .
+
+od:0bdd33a5-b61c-4926-bd32-0f7976777bc4 a owl:NamedIndividual ;
+    skos:prefLabel "hierarchical structure" .
+
+od:0cb115ce-167e-49ed-a57e-ae09578046bf a owl:NamedIndividual ;
+    skos:prefLabel "external areas" .
+
+od:0d50c807-ff03-4007-9d86-073c329d25b9 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "necessary to compensate for local terrain effects" ;
+    skos:prefLabel "Use of other message delivery platforms" .
+
+od:0d649b33-ab8b-45c0-a779-2747f69cb897 a owl:NamedIndividual ;
+    skos:prefLabel "threat COA statement" .
+
+od:0e9ab4a5-a9de-491b-a48a-ffdb2ec5216f a owl:NamedIndividual ;
+    od:0de79aef-4377-4552-ba1e-310f6c7caf8f "end state of preventing attacking forces from increasing an occupation force’s sphere of influence" ;
+    skos:prefLabel "mechanized infantry unit echeloned with the insurgent cell" .
+
+od:0ea9f745-33fa-485e-9218-06881e333914 a owl:NamedIndividual ;
+    skos:hiddenLabel "continual process" ;
+    skos:prefLabel "continuous process" .
+
+od:0f85284b-67cf-4c28-85b1-bf844d1845a6 a owl:NamedIndividual ;
+    skos:prefLabel "engagement areas" .
+
+od:118a9467-e3e0-4950-8463-4ad8cdf6a03f a owl:NamedIndividual ;
+    od:28385be5-e98b-42e7-927a-1f3af718858b "contrasts between a traditional AO overlay and an AO overlay with cyberspace considerations" ;
+    skos:prefLabel "figure D-2" .
+
+od:126681d4-9dc2-4406-8076-568282d6d54d a owl:NamedIndividual ;
+    skos:prefLabel "small arms weapons capabilities" .
+
+od:12980ace-f399-4871-8a2d-25131dcc645c a owl:NamedIndividual ;
+    skos:prefLabel "contingency operations" .
+
+od:132ce8db-3d0c-460f-95ff-250656575b90 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "restrictive" ;
+    skos:prefLabel "Marshes within the AO" .
+
+od:1368f493-8051-4322-845a-53fb126af316 a owl:NamedIndividual ;
+    skos:prefLabel "nonmilitary or paramilitary groups" .
+
+od:1496e1ce-fd7b-492c-9554-3bd0032bdce4 a owl:NamedIndividual ;
+    od:0a2c5578-a475-4dd5-bd8f-e2b31a7a8a03 "multi-domain operations",
+        "operational framework" ;
+    od:a1e078a4-6b77-4e86-96e8-1863605ace59 od:009e61df-dfeb-492f-b696-b64062dbb733,
+        od:f61a8e06-3999-4d06-8e3e-1c6f93aa3ec0 ;
+    od:c4ca932a-b875-4c75-bd4f-47509e56e609 od:9ab1d722-09bf-44ef-a834-f73b7857ad43 ;
+    skos:prefLabel "Chapter 1" .
+
+od:1524dbe8-6f23-4834-933c-74f5e5722c38 a owl:NamedIndividual ;
+    od:55a9e1ac-7aa7-4607-ab31-8acc05dece7b "changing threat" ;
+    skos:prefLabel "Military advances by China" .
+
+od:16ddbbf3-b6b8-4af0-bbbe-48104250fdee a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Highlight staff processes and products to assist commanders and staffs in identifying when and where to leverage friendly capabilities in the scope of an operation" ;
+    skos:prefLabel "goal of this revision" .
+
+od:171d289e-b199-478d-b659-6cef2c9f2e1a a owl:NamedIndividual ;
+    skos:prefLabel "information activities" .
+
+od:187560c6-287a-4180-911b-7c468c8f2837 a owl:NamedIndividual ;
+    skos:prefLabel "Social media exploitation" .
+
+od:1c7edc35-50c8-48cd-9fa4-f1f671d2391c a owl:NamedIndividual ;
+    skos:prefLabel "Mortar attacks" .
+
+od:1d61c290-412b-4baa-8f80-c452e56a1173 a owl:NamedIndividual ;
+    od:55a9e1ac-7aa7-4607-ab31-8acc05dece7b "one method of determining relevant aspects of littoral environments" ;
+    skos:prefLabel "Table 7-6" .
+
+od:1d6289b5-eedf-4291-962d-f14c860618ba a owl:NamedIndividual ;
+    od:09f4bf5a-b89f-4309-94b8-2401a44dad37 "request for collection on the current locations, dispositions, strengths, and capabilities of these militias" ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:cdb91609-0748-467d-84ef-34392861b316,
+        od:e56c52da-640a-48d2-90f3-1b25940590d9 ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "reported location of attack helicopter battalion" ;
+    od:76656578-de26-4db8-b8d4-91b897a5ca5c od:9b834cfe-3b28-46e4-8036-1f58af0f175b ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "enemy has attack helicopter squadron",
+        "five ethnic groups with armed militias" ;
+    skos:prefLabel "brigade S-2" .
+
+od:1e08ad35-d477-4228-80cd-0ac0a374cced a owl:NamedIndividual ;
+    skos:prefLabel "line and block chart products" .
+
+od:1e1fde49-6300-4281-9f75-22f5f32f9c4c a owl:NamedIndividual ;
+    skos:prefLabel "voting locations" .
+
+od:20c6672d-c32c-49fd-9fa6-eaa156d85c32 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Determine locations of enemy reconnaissance assets needed to support defensive mission" ;
+    skos:prefLabel "Step 3B1" .
+
+od:21d23271-dfb9-49be-bba1-f3f7d2fa59be a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "reported" ;
+    skos:prefLabel "Changes in the status of space assets that yield operational implications according to the commander’s critical information requirements" .
+
+od:226fad45-59dc-4c64-9e45-e32787468c50 a owl:NamedIndividual ;
+    od:cc4c294a-0852-46b9-865d-3008b010a136 "after regular and irregular multinational forces from Britain, Portugal, and Spain prevented France from controlling the Iberian Peninsula" ;
+    skos:prefLabel "Peninsular War" .
+
+od:229baba0-e558-47db-9ed5-88255c3087b6 a owl:NamedIndividual ;
+    skos:prefLabel "staging areas" .
+
+od:22ff653e-31f6-4f7a-b2a5-c63eeda81c44 a owl:NamedIndividual ;
+    od:c4ca932a-b875-4c75-bd4f-47509e56e609 od:fdaffce5-8174-4a63-be1a-bc74839e6603 ;
+    skos:prefLabel "TC 2-91.4" .
+
+od:23c93537-fe2a-4923-8aa1-e082faab138b a owl:NamedIndividual ;
+    skos:prefLabel "friendly operations" .
+
+od:24206793-c3f8-4d2b-813e-ef19639d01c1 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Identify functions used by enemy to reach end state" ;
+    skos:prefLabel "Step 2" .
+
+od:24b28440-bd88-43c8-92e3-ca6f67ba1d18 a owl:NamedIndividual ;
+    skos:prefLabel "U.S. Marine Corps Intelligence Department" .
+
+od:2548de4c-ac88-47c0-9607-2691ea0b0289 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Determine enemy commander’s decision points" ;
+    skos:prefLabel "Step 4B" .
+
+od:259b4622-ea13-4f0a-aaa7-a7eeb5f0f085 a owl:NamedIndividual ;
+    skos:prefLabel "Task organization" .
+
+od:25ca6047-9525-43f6-bc93-e7220a9c7873 a owl:NamedIndividual ;
+    od:03258fb4-6800-4436-9b63-e8a5c1482864 "methods for evaluating external threat organizations" ;
+    skos:prefLabel "Table 7-2" .
+
+od:27c342bc-6304-43cc-9c1b-78e2ed25e487 a owl:NamedIndividual ;
+    skos:prefLabel "baseline data files" .
+
+od:280a930c-3c44-470d-9aa9-b4344f5be8a4 a owl:NamedIndividual ;
+    od:55a9e1ac-7aa7-4607-ab31-8acc05dece7b "event template with developed NAIs for a local threat present in the AO" ;
+    skos:prefLabel "Figure D-9" .
+
+od:2904ee21-bf1b-4f3e-a175-01f7b6253b84 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Determine enemy attack sequence and movement formations" ;
+    skos:prefLabel "Step 4A" .
+
+od:2a2d1679-0788-4064-93ae-2407a9820413 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "likely to increase to 70 percent by 2050" ;
+    od:a1a0aa51-1eb9-4402-9d7c-9e81e3696696 od:ec24c4fc-1725-40b1-89cd-5ba1e3ab88f3 ;
+    skos:prefLabel "more than 50 percent of world population" .
+
+od:2a850aba-d0bb-42b5-a559-8249aa8bb987 a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:48c751df-9b6e-47f4-a3f0-a6fe86307618,
+        od:6ae3f4e1-72dc-48e7-98cd-1684940ca588,
+        od:908bbf0e-6634-44ff-ba2d-434c77b721c2,
+        od:dde623a9-2d7b-4ac8-946a-b7d668e83e59 ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Natural harbors and anchorages",
+        "Surface and subsurface effects",
+        "Threat forces in the OE",
+        "Tidal and current impacts",
+        "Transportation networks",
+        "weather effects" ;
+    skos:prefLabel "following" .
+
+od:2c8cbbe1-bbec-4c13-9145-5d9342755147 a owl:NamedIndividual ;
+    skos:prefLabel "Deception operations" .
+
+od:2cb5ffb3-939c-4fc7-9d76-8236ce788ecc a owl:NamedIndividual ;
+    skos:prefLabel "Threat situation templates" .
+
+od:2de7b731-4be6-4443-bf72-f9e6b5f9831d a owl:NamedIndividual ;
+    od:94052a48-3f9d-4fcc-ad85-1ffda1151331 "conventional capabilities (such as antiarmor weapons, rockets, and C2 networks)",
+        "irregular tactics (including information warfare, nonuniformed combatants, and civilian shielding)" ;
+    skos:prefLabel "Hezbollah" .
+
+od:2e53aafb-68aa-403e-a312-5a9b5dd952ca a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "needed" ;
+    skos:prefLabel "detailed MCOOs" .
+
+od:2e9c10cb-f94b-48f3-b0ca-8a8c3b6fbce5 a owl:NamedIndividual ;
+    skos:prefLabel "Critical events" .
+
+od:2f0a4229-ac03-4f81-b228-b17a12581751 a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:d1ecdb93-64d0-4640-8238-5b96713b3abc,
+        od:de5f89e4-898b-4a09-a5b5-40e6af1a6b68 ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Coastal terrain and composition",
+        "Commerce and trade",
+        "Navigable bodies of water (rivers, lakes, bays, estuaries)",
+        "Population density",
+        "Tidal and current information",
+        "Transportation networks" ;
+    skos:prefLabel "Characteristics to consider" .
+
+od:2fa9eb36-4aaf-4999-9f14-8515bea50750 a owl:NamedIndividual ;
+    od:55a9e1ac-7aa7-4607-ab31-8acc05dece7b "COA with minimal cyberspace components" ;
+    skos:prefLabel "figure D-7" .
+
+od:31224bc1-57a9-4993-a0a0-bb4f4a91c2a0 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "to prevent U.S. forces from providing security to general population" ;
+    skos:prefLabel "objective of group" .
+
+od:3135e7a9-beba-4edc-8248-0a4e969e2bad a owl:NamedIndividual ;
+    skos:prefLabel "religious structures" .
+
+od:3232d914-fab9-4ff0-a842-c1f968a6a8be a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "placed on civil considerations than on the enemy" ;
+    skos:prefLabel "greater emphasis" .
+
+od:3296ddf2-f79c-41c0-92b1-ff1be188713b a owl:NamedIndividual ;
+    skos:prefLabel "transitional operation" .
+
+od:3310f095-7ab8-4f61-b7fa-f4ef395f1be3 a owl:NamedIndividual ;
+    od:03258fb4-6800-4436-9b63-e8a5c1482864 "extensive discussion and appendix on joint intelligence preparation of the OE in urban areas" ;
+    od:c4ca932a-b875-4c75-bd4f-47509e56e609 od:fdaffce5-8174-4a63-be1a-bc74839e6603 ;
+    skos:prefLabel "JP 3-06" .
+
+od:343f79e1-3a1d-4b5a-a659-7bb2c3e8906c a owl:NamedIndividual ;
+    od:98542116-1b15-45c3-81db-a4023420c3d7 "pesticide application to prevent such a swarm" ;
+    skos:prefLabel "Knowing that a particular area may be susceptible to locust swarms" .
+
+od:36bbdc56-1eab-437f-b8eb-3fddc58aeedb a owl:NamedIndividual ;
+    skos:prefLabel "terrain visualization products" .
+
+od:378ba7de-002d-498d-8b68-cea87a618c76 a owl:NamedIndividual ;
+    skos:prefLabel "delaying action" .
+
+od:37f9d98e-ec2c-42b6-bd18-769b69b1b77a a owl:NamedIndividual ;
+    skos:prefLabel "paramilitary forces" .
+
+od:383dbdd3-1b89-46e1-97cf-68797677685d a owl:NamedIndividual ;
+    skos:prefLabel "friendly and enemy forces" .
+
+od:3902ad95-5874-4cb2-812d-338b616812f3 a owl:NamedIndividual ;
+    skos:prefLabel "political objective" .
+
+od:3a386955-c00b-40aa-a8d8-30810762e9d8 a owl:NamedIndividual ;
+    skos:prefLabel "Logistical requirements" .
+
+od:3b2ddb7b-cb96-435c-8130-5f3212c49398 a owl:NamedIndividual ;
+    skos:prefLabel "ADA" .
+
+od:3d9f5087-df7b-4021-9f79-1dfbcc30897a a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "comparable to the threat’s use of and effectiveness in cyberspace" ;
+    skos:prefLabel "level of emphasis on cyberspace" .
+
+od:3e9366e3-c454-4f52-b515-fd7a75f4cb11 a owl:NamedIndividual ;
+    skos:prefLabel "associated COA statement" .
+
+od:3f7f8f1a-e34c-4d1c-a6a1-b98ffcc2ca91 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Determine the vulnerability of this operation" ;
+    skos:prefLabel "Step 1C" .
+
+od:3f944eb6-6cc0-4111-ad2e-6fef45f467ca a owl:NamedIndividual ;
+    skos:prefLabel "largescale combat operations" .
+
+od:3fbcad81-9e63-4d3d-b84e-f1d5df1a733c a owl:NamedIndividual ;
+    skos:prefLabel "offensive actions" .
+
+od:41606046-f7bb-4b36-9c79-056bfaa464b4 a owl:NamedIndividual ;
+    od:90182db6-2aef-4514-95ef-1c830ab9ae70 "terrain effects matrix for operations in the cyberspace domain" ;
+    skos:prefLabel "Table D-3" .
+
+od:4172d6ec-d0de-4c2f-9f5c-5c47099a7f64 a owl:NamedIndividual ;
+    skos:prefLabel "most likely COA" .
+
+od:41a3d009-f518-4749-9c53-42ef29544841 a owl:NamedIndividual ;
+    skos:prefLabel "Visual dead space" .
+
+od:42d916da-fb71-463f-8daa-217e88ebdee3 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "composed of pine trees" ;
+    skos:prefLabel "Wooded areas" .
+
+od:432d7820-d269-4c5d-8dbf-58f3e01f2af6 a owl:NamedIndividual ;
+    skos:prefLabel "Potential engagement areas" .
+
+od:44466c73-8617-42a6-b817-d12fe5532f7e a owl:NamedIndividual ;
+    skos:prefLabel "Guerilla units" .
+
+od:47436148-2bd8-433a-9b8c-03551b7b7d4a a owl:NamedIndividual ;
+    skos:prefLabel "specialized capabilities" .
+
+od:476746f1-a21d-4c61-bec0-c1e5d8325108 a owl:NamedIndividual ;
+    skos:prefLabel "foreign nation special forces" .
+
+od:47ab966e-9b5c-4999-934f-37785024b5ae a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "to retain control of only crossing point suitable for wheeled traffic over Silliasvogel River" ;
+    skos:prefLabel "enemy platoon leader’s likely objective" .
+
+od:49c641a3-38c7-4bff-a46d-3dd23953a476 a owl:NamedIndividual ;
+    skos:prefLabel "enemy forces" .
+
+od:49fe81aa-7971-414b-b6bb-29804f758c31 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "threat’s logistics and maintenance capabilities" ;
+    skos:prefLabel "further consideration" .
+
+od:4a6a6f92-20d3-407f-a77c-f33e81ace98b a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "historical record of hybrid threat operations and activities" ;
+    skos:prefLabel "one result of current operations analysis" .
+
+od:4c2f0f3a-d2bd-4b39-b135-71afd0d5ac03 a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:a7afde7b-5cf8-4f0b-8f1d-419ac72d3720 ;
+    skos:prefLabel "current model" .
+
+od:4d9fc539-93ed-46b2-9c3e-4f1164ef31a7 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "founded as river or ocean port cities" ;
+    skos:prefLabel "Most of the world’s greatest cities" .
+
+od:4ddb8417-43ab-4e51-8a78-e079d41dc337 a owl:NamedIndividual ;
+    od:0de79aef-4377-4552-ba1e-310f6c7caf8f "limited value in preparing intelligence staff to understand this threat" ;
+    skos:prefLabel "model" .
+
+od:502f9f32-c38b-4ec4-9c10-5d1f94ea8a69 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "six to seven feet below ground" ;
+    skos:prefLabel "water table" .
+
+od:50613f1c-df82-4826-82ee-bdbef3ee1247 a owl:NamedIndividual ;
+    od:bfb945b9-9273-48b0-9259-b4e557c75fc1 "joint intelligence center study recent decisions of targeted country’s dictator" ;
+    skos:prefLabel "G-2" .
+
+od:515e6a47-9c9a-48a6-83c7-65e337783393 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Determine the vulnerability of this operation" ;
+    skos:prefLabel "Step 1C (brigade and above)" .
+
+od:51f94927-9432-43c1-b998-25548646993b a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "primary Service responsible for security in the maritime domain" ;
+    skos:prefLabel "Navy" .
+
+od:548ccfdd-416a-4ccb-96f0-d29ad86067bd a owl:NamedIndividual ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "Any common malware used by any threat or threat elements",
+        "Similar TTP patterns against comparable networks worldwide",
+        "Threats’ preferred methods of lateral movement" ;
+    skos:prefLabel "identify" .
+
+od:54b437a4-ca1d-4e5a-9077-bbc77146d7c9 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Review enemy commander’s purpose for defense" ;
+    skos:prefLabel "Step 1D" .
+
+od:5588a3b1-e498-4af5-8333-fd0cfbb28db8 a owl:NamedIndividual ;
+    skos:prefLabel "nonregionally aligned units" .
+
+od:560b3e1a-e7be-491d-a3cc-63889660c89f a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:176bc7ef-a739-4507-a842-4d138c210b7a ;
+    skos:prefLabel "proponent of ATP 2-01.3" .
+
+od:5850bdf8-960b-44b6-91a8-be9d9c21a13d a owl:NamedIndividual ;
+    skos:prefLabel "threat dispositions" .
+
+od:58e2d7a7-0c35-4527-a38e-8b54f545dccc a owl:NamedIndividual ;
+    skos:prefLabel "cellular structure" .
+
+od:596238a9-da89-46cc-a068-f1491fafb4eb a owl:NamedIndividual ;
+    od:25470a5e-ab31-43c0-bd04-fa99a3a3e9b6 "If threat forces will be arrayed distinctively based on cyberspace operations or effects",
+        "Specific units with a task and purpose to produce cyberspace effects in the cyberspace domain",
+        "Threat COAs that may use proxies worldwide, which may be outside of the AOI",
+        "Threats that may be located outside of the AO",
+        "Threats’ ability and desire to employ cyberspace operations against specific friendly operations",
+        "three layers of cyberspace—physical network, logical network, and cyber-persona" ;
+    od:dd7105ab-efb1-48f6-8481-0b57f11704c1 od:c0b83718-1dc0-495f-879f-c01f9d1cccdc ;
+    skos:prefLabel "one" .
+
+od:5a81bc0d-b3e6-4892-8e8b-05eddb1afec3 a owl:NamedIndividual ;
+    skos:hiddenLabel "both friendly and threat COAs" ;
+    skos:prefLabel "friendly and threat COAs" .
+
+od:5c134207-0494-49a8-958d-031a1ba9fc93 a owl:NamedIndividual ;
+    skos:prefLabel "military underground facilities" .
+
+od:5c34b86b-d5c8-4bdb-bcd9-2df45010a1c7 a owl:NamedIndividual ;
+    skos:prefLabel "obstacle considerations" .
+
+od:5da44ec5-c2eb-454b-92bb-d83040365ba9 a owl:NamedIndividual ;
+    od:55a9e1ac-7aa7-4607-ab31-8acc05dece7b "changing threat" ;
+    skos:prefLabel "Military advances by Iran" .
+
+od:5dc23cd7-2c3f-4099-bb87-669d48a5e9d0 a owl:NamedIndividual ;
+    skos:prefLabel "shaping operations" .
+
+od:5ddf6e85-c64b-4711-9ce9-738320a212c8 a owl:NamedIndividual ;
+    od:03258fb4-6800-4436-9b63-e8a5c1482864 "tools to use when performing IPB" ;
+    skos:prefLabel "Appendix B" .
+
+od:5e471961-5d45-4466-8c00-7edbeab3fbd4 a owl:NamedIndividual ;
+    skos:prefLabel "logistical support" .
+
+od:5e4fbae9-9a3f-4c09-844f-73f9de9080da a owl:NamedIndividual ;
+    od:b7e9f081-8a7b-4e98-921b-921d1ef3959d "IPB support to decision making",
+        "relationship between IPB and the military decision-making process" ;
+    skos:prefLabel "Chapter 2" .
+
+od:5e561223-e10f-4da9-a52a-499a3c1c98bc a owl:NamedIndividual ;
+    od:42d2278d-1a78-48a0-ab9b-4ffd970f8d3d "peer threats in large-scale combat operations" ;
+    od:f10c6201-ad77-41d1-9119-33a3c4b72549 od:dfabb425-a23d-4be9-825b-c313a286ffb5 ;
+    skos:prefLabel "FM 3-0" .
+
+od:5e571ca6-96b2-4d06-9acf-802591ebe5aa a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "bounded by the maritime domain" ;
+    skos:prefLabel "Aden, Yemen" .
+
+od:5f2b652e-4d0e-482b-aa05-1bf78e05375d a owl:NamedIndividual ;
+    skos:prefLabel "current situation" .
+
+od:5f35cf12-8658-4697-a9c2-4abffbe82ae3 a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:06bd4d58-9278-472f-9005-9a8ed7a3f3f1,
+        od:71850e4e-0944-48ad-8c36-94a8776b0841 ;
+    skos:prefLabel "major highway that runs through the AO" .
+
+od:62345b18-1710-47c7-ba59-6400cafdf441 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "crucial to the economic health of the area" ;
+    skos:prefLabel "economic health of the bazaar" .
+
+od:63facb2e-79ff-4de3-9993-556434d4488b a owl:NamedIndividual ;
+    skos:prefLabel "scientific buildings" .
+
+od:6418d1c7-5078-4bcf-843b-058721a49f77 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "based on its understanding of these threats before 11 September 2001 (referred to as 9/11)" ;
+    skos:prefLabel "Army’s knowledge of regular threats" .
+
+od:64e5d8c1-ab75-428f-96df-d11b6adcf59c a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Allocate enemy’s resources" ;
+    skos:prefLabel "Step 3" .
+
+od:64fa27f2-f36e-4ff3-a8b8-42d8cf242224 a owl:NamedIndividual ;
+    skos:prefLabel "key capabilities" .
+
+od:65dc7be9-ce5d-43d3-b994-1f02d87fc471 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "chief Israeli objective" ;
+    skos:prefLabel "reopening of straits" .
+
+od:65df3912-72b6-44bd-8e69-5a8f569d874e a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "to convince population to rely on security provided by group rather than by U.S. forces" ;
+    skos:prefLabel "group’s end state" .
+
+od:65eeb516-2730-4f2c-8d93-7ea9d7c493c5 a owl:NamedIndividual ;
+    od:14f0fe67-e7a7-4100-bb83-32e09a1b037f "time phase lines from event template" ;
+    od:217d89cf-afd5-45d7-aead-54e503b9500f "initial collection requirements for each COA" ;
+    od:3098ea8a-01af-473e-9739-01e5caf54493 "judge advocate" ;
+    od:bcc0425d-e643-4679-8db0-8327e7f78377 "associated times they are likely to occur into event matrix",
+        "threat decision points from event template in event matrix" ;
+    skos:prefLabel "you" .
+
+od:65fef518-eb3e-4a01-bade-3c351ab1aa7b a owl:NamedIndividual ;
+    od:bf224e0a-9728-4a8e-b663-cb6ce8394ba7 "both the glossary and the text" ;
+    skos:prefLabel "Selected joint and Army terms and definitions" .
+
+od:6778a85b-9313-4fbe-b8b2-47dfd7efe5a4 a owl:NamedIndividual ;
+    skos:prefLabel "pursuit operations" .
+
+od:678103e9-4c11-48d1-b97c-ae7e24fcf296 a owl:NamedIndividual ;
+    od:275dedb2-5e7c-456f-b188-4da556e70e2e "two major cities" ;
+    skos:prefLabel "40 percent of the population" .
+
+od:68d6648e-54e2-4562-9934-a26cabf3b23d a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "bunker in plain sight that is intended for personnel survivability" ;
+    skos:prefLabel "example of cover without concealment" .
+
+od:69e95453-aaa8-4530-b16c-9b89e4b042da a owl:NamedIndividual ;
+    skos:prefLabel "conventional forces" .
+
+od:6d2cebb7-edf7-4ac1-b82b-f6fae5ba5234 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Determine enemy obstacle locations and intents for each obstacle" ;
+    skos:prefLabel "Step 3B6" .
+
+od:6d40411c-3f7e-4958-9b52-65b243149df0 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "there" ;
+    skos:prefLabel "doctrine or use of doctrinal approaches" .
+
+od:6e53e29d-c671-4ff0-9294-9499c56a1a15 a owl:NamedIndividual ;
+    od:03258fb4-6800-4436-9b63-e8a5c1482864 "examples of threats using hybrid approaches against a superior force" ;
+    skos:prefLabel "history" .
+
+od:6ecfc743-8f77-4fab-93c0-5554a7c0593b a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "to disrupt attacking forces" ;
+    skos:prefLabel "objective of insurgent cell performing an IED attack" .
+
+od:6f22afb9-de78-4426-81d7-4d9b80b161e2 a owl:NamedIndividual ;
+    skos:prefLabel "offensive operation" .
+
+od:6fcf5476-8e70-41ff-a7d1-ae161fe65a8b a owl:NamedIndividual ;
+    od:b2526f7c-37f0-4487-95d2-1e1bef4df63b "cyberspace components and threats" ;
+    skos:prefLabel "Step 1—define the OE" .
+
+od:6ff17757-0680-4d4c-849d-fca81847689e a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "performed" ;
+    skos:prefLabel "Step 5—Conduct Reconnaissance" .
+
+od:6fffce98-4c50-4467-b3ef-3044f2dcb7e0 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "known about character of these threats" ;
+    skos:prefLabel "little" .
+
+od:70f5af82-c2d9-4001-8eea-6a8ec9ff47d0 a owl:NamedIndividual ;
+    skos:altLabel "general aviation operations" ;
+    skos:prefLabel "aviation operations" .
+
+od:74333ce5-c7ac-4d2f-ae4b-21c1de7c310d a owl:NamedIndividual ;
+    od:72420ce0-5e8c-4058-81e9-674e4d4cf61f "British forces" ;
+    skos:prefLabel "Regular French forces" .
+
+od:7476749e-5c9f-4a21-b29d-b22e9aa67073 a owl:NamedIndividual ;
+    skos:prefLabel "assessments areas overlay" .
+
+od:7536c0dc-da99-4947-a73c-45ede501b144 a owl:NamedIndividual ;
+    skos:prefLabel "religious, ethnic, or economic factors" .
+
+od:76c327b3-ba83-42cb-82a1-61b7381328eb a owl:NamedIndividual ;
+    od:55a9e1ac-7aa7-4607-ab31-8acc05dece7b "generic threat formation for occupying village or town without OE constraints",
+        "steps and processes the threat’s cyber element, which is imbedded with the threat’s media element, takes to conduct nondescript cyberspace attack against friendly network" ;
+    skos:hiddenLabel "right half of figure D-6" ;
+    skos:prefLabel "left half of figure D-6" .
+
+od:771f63ba-d14b-47e9-954f-c05b0a2fd322 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "found in the glossary" ;
+    skos:prefLabel "Definitions for these acronyms" .
+
+od:77c8ce64-ac4a-4a8c-adff-9cf367b104ba a owl:NamedIndividual ;
+    od:f0fd1133-f7b4-4c24-aa67-d827d3485592 od:9378d45c-851f-4be1-9eae-53cbb0dde3b6 ;
+    skos:prefLabel "U.S. military, including all Army warfighting functions as well as civil and commercial sectors" .
+
+od:78a44a7e-4a78-4dd8-b68e-826f0fc76c55 a owl:NamedIndividual ;
+    od:380b23ac-2d7f-4b00-97f3-e79fe3a0ad2b od:d1ad3ad5-6dde-4c11-983d-73262a60d76a ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:5dc94965-182e-4ded-8ada-465cc8ffd9e8 ;
+    skos:prefLabel "subterranean portions of the line" .
+
+od:7a5f417d-4559-49f0-87be-102458f1e224 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Display the action form, task, and purpose for each element" ;
+    skos:prefLabel "Step 2C" .
+
+od:7ac4910e-ed79-47eb-994e-8e4aea9178b2 a owl:NamedIndividual ;
+    od:3a49891e-86b9-4b08-90f7-d02e59b0812b "Commander, U.S. Army Intelligence Center of Excellence, ATTN: ATZS-DST-D (ATP 2-01.3), 550 Cibeque Street, Fort Huachuca, AZ 85613-7017",
+        "usarmy.huachuca.icoe.mbx.doctrine@mail.mil" ;
+    skos:prefLabel "comments and recommendations on DA Form 2028 (Recommended Changes to Publications and Blank Forms)" .
+
+od:7ae3b169-da52-474b-b679-3686e5573e5d a owl:NamedIndividual ;
+    od:55a9e1ac-7aa7-4607-ab31-8acc05dece7b "changing threat" ;
+    skos:prefLabel "Military advances by North Korea" .
+
+od:7b332a4d-4bb7-4f4b-a0ad-206a7c9e77f3 a owl:NamedIndividual ;
+    skos:prefLabel "Biographic and Personality Data" .
+
+od:7c738652-f90f-4c70-829d-54aa35c4dba8 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "How many enemy units are required to accomplish the mission?" ;
+    skos:prefLabel "Step 3A" .
+
+od:7e34534d-6887-4f5c-b8a0-3442d8cb83e8 a owl:NamedIndividual ;
+    skos:prefLabel "social structure" .
+
+od:7fd6cc3a-738e-4e21-862b-477865ac845d a owl:NamedIndividual ;
+    skos:prefLabel "EW operations" .
+
+od:80c1b31f-c1a0-4a8b-a3b4-34f30e67d3f7 a owl:NamedIndividual ;
+    skos:prefLabel "water and sewage treatment and distribution facilities" .
+
+od:80f388ea-519f-4a94-9a18-22ac1d48f591 a owl:NamedIndividual ;
+    od:455c204f-b1a8-4bbd-b5f1-437f322d7a57 "model of how dictator makes decisions" ;
+    skos:prefLabel "joint intelligence center" .
+
+od:82967485-6242-417d-bbd8-b9a9f40bf6dd a owl:NamedIndividual ;
+    od:03258fb4-6800-4436-9b63-e8a5c1482864 "IPB considerations for the information environment" ;
+    skos:prefLabel "Table 8-1" .
+
+od:830592b6-10ca-4523-a702-6b67a9026591 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "considered with and weighed against identified variables within the OE" ;
+    skos:prefLabel "significance of a cyber force presence" .
+
+od:83df6fdf-0f0e-4c63-af28-54915793d311 a owl:NamedIndividual ;
+    od:55a9e1ac-7aa7-4607-ab31-8acc05dece7b "completed event template" ;
+    skos:prefLabel "Figure 6-12" .
+
+od:83f0ace0-4b39-47b3-b54f-4d7a9ddf314a a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:807d31ec-0bce-4cfc-ae07-b856cd23d54d ;
+    od:b7e9f081-8a7b-4e98-921b-921d1ef3959d "how significant characteristics of the OE can affect friendly and threat operations" ;
+    skos:prefLabel "Chapter 4" .
+
+od:83fa2004-4e4c-48ed-bd05-5a59cf81854b a owl:NamedIndividual ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "intelligence requirements" ;
+    skos:prefLabel "Table 7-1" .
+
+od:84526e25-0326-4e46-ae2b-74285c8b9162 a owl:NamedIndividual ;
+    skos:prefLabel "common criminals" .
+
+od:84a0c976-a5d4-40ca-84c5-45bab9623961 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Determine initial and subsequent artillery and air defense firing positions",
+        "display the range fans for each type of enemy direct fire system and indirect fire system required to support the mission" ;
+    skos:prefLabel "Step 3B2" .
+
+od:867ca15f-79dd-4a8e-93dd-edc1f936f9e4 a owl:NamedIndividual ;
+    od:03258fb4-6800-4436-9b63-e8a5c1482864 "additional tools" ;
+    skos:prefLabel "Tables B-13 through B-17" .
+
+od:87685e86-264a-4392-9a70-6df38e467933 a owl:NamedIndividual ;
+    skos:prefLabel "Religious, fraternal, or patriotic/service organizations" .
+
+od:877fce32-f2d6-4fc2-8634-6345668ef021 a owl:NamedIndividual ;
+    od:c6469591-4605-488b-a35a-9cd3cc5aa8b8 "MILITARY ASPECTS OF TERRAIN" ;
+    skos:prefLabel "Step 2—Describe Environmental Effects on Operations" .
+
+od:87f9bc25-ff6a-4577-bd51-dadbb26cef2c a owl:NamedIndividual ;
+    skos:prefLabel "established operations" .
+
+od:894bc3d6-65ab-4d13-a012-d4b443dbb266 a owl:NamedIndividual ;
+    skos:prefLabel "Property dispute resolution processes" .
+
+od:8958caae-ff3d-4910-bb66-96070e639a30 a owl:NamedIndividual ;
+    skos:hiddenLabel "activities of staff" ;
+    skos:prefLabel "staff activities" .
+
+od:895cfe5f-711a-485f-bd7f-726b4779acee a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "step 1 of the IPB process" ;
+    od:b7e9f081-8a7b-4e98-921b-921d1ef3959d "analysis of the significant characteristics of or activities within the OE that may influence friendly and threat courses of action and command decisions",
+        "physical space the mission will occupy" ;
+    skos:prefLabel "Chapter 3" .
+
+od:8b3a1f7f-b18d-44db-a419-37fac2f0e7db a owl:NamedIndividual ;
+    skos:prefLabel "surreptitious movement" .
+
+od:8b91c816-a2b8-4947-90f4-fbe9c62b905b a owl:NamedIndividual ;
+    skos:prefLabel "Biometric and Forensic Data" .
+
+od:8be19671-bd9f-470d-9a88-d09636a6158a a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "more than 20 worldwide" ;
+    skos:prefLabel "megacities" .
+
+od:8c9e108e-3ae4-4e86-b48c-1dbea8f9476d a owl:NamedIndividual ;
+    skos:prefLabel "sustaining operations" .
+
+od:8e4247e9-f3df-4f41-9d04-a9ed708b5ecc a owl:NamedIndividual ;
+    od:25470a5e-ab31-43c0-bd04-fa99a3a3e9b6 "importance of the population" ;
+    skos:prefLabel "intelligence staff and the rest of the staff" .
+
+od:8e79ddc2-807b-4502-84ff-35368c856c17 a owl:NamedIndividual ;
+    od:03258fb4-6800-4436-9b63-e8a5c1482864 "TTP for presenting this information" ;
+    skos:prefLabel "Steps 1 and 2 in table 7-4" .
+
+od:8e79e549-8008-44f7-9835-523716a5a381 a owl:NamedIndividual ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "how the threat might react to the loss of each identified HVT" ;
+    skos:prefLabel "Determine" .
+
+od:8f680c37-0388-4154-a170-3c64264cf98e a owl:NamedIndividual ;
+    od:e97d9565-2ab7-4e41-a29b-60066128fcaa od:79ac900e-6ee8-4910-96f8-6b99aa44294b ;
+    skos:prefLabel "some of the text" .
+
+od:8fbce14c-6b59-4617-b042-dfbe1582e899 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "located on the ridgeline in the northeastern sector of the AO" ;
+    skos:prefLabel "highest point" .
+
+od:8ffc864d-2cb2-44bf-8f1e-2ce9dc4fc934 a owl:NamedIndividual ;
+    od:b7e9f081-8a7b-4e98-921b-921d1ef3959d "IPB support to offense, defense, and stability tasks",
+        "types of information needed to support offensive, defensive, and stability tasks",
+        "unique characteristics of littoral, urban, and subterranean environments" ;
+    skos:prefLabel "Chapter 7" .
+
+od:9093e902-6270-4951-8e5f-8e5c17beb771 a owl:NamedIndividual ;
+    od:215d4842-2875-4cc3-9bb5-317eac84515c od:440e26a6-c531-4d23-94b4-44a426c95bed ;
+    od:6f8358e2-ab2d-4fe0-8689-4cac46ca884c "riverbed itself" ;
+    od:890249ec-9bee-4916-ab9f-0167f5259c44 od:440e26a6-c531-4d23-94b4-44a426c95bed ;
+    skos:prefLabel "He" .
+
+od:90954569-9cfa-42c6-84c4-f8adf644e879 a owl:NamedIndividual ;
+    od:ef4ada6b-3157-4dd3-8c8d-928ca3401b1f "economic boost" ;
+    skos:prefLabel "Country B" .
+
+od:90d40cd0-6378-4f34-ab36-c983db64e338 a owl:NamedIndividual ;
+    skos:prefLabel "common goals" .
+
+od:914c896e-4ff6-47d2-a08a-3f66350667bf a owl:NamedIndividual ;
+    skos:prefLabel "defensive actions" .
+
+od:9175fb82-e1a8-4d99-beee-f4ccf28abdbb a owl:NamedIndividual ;
+    od:40b9a779-6de9-4c68-8116-3f24347278b6 "discussing specific disciplines and complementary intelligence capabilities" ;
+    od:75c575ef-4094-4f9b-8073-3dd8ccb92ff0 "how the commander and staff examine mission variables to understand how these variables may affect operations" ;
+    od:b7e9f081-8a7b-4e98-921b-921d1ef3959d "IPB support to decision making",
+        "intelligence preparation of the battlefield (IPB) as a critical component of the military decision-making process" ;
+    skos:prefLabel "publication" .
+
+od:91864f94-2b28-4c70-8adc-7b4f8f1b4494 a owl:NamedIndividual ;
+    od:25470a5e-ab31-43c0-bd04-fa99a3a3e9b6 "If threats emit any unique electronic signatures",
+        "If threats use any specific malware",
+        "Media’s production flow locally, regionally, and globally",
+        "Networks used to conduct operations and operations security",
+        "Threat assets’ C2",
+        "Threats’ exfiltration TTP",
+        "Threats’ intent",
+        "Threats’ or other relevant actors’ skill level",
+        "Threats’ planning, scanning, and exploitation TTP",
+        "their ability to move laterally across networks" ;
+    skos:prefLabel "D-43" .
+
+od:92a9fe4d-1acb-4653-8cf3-d532860d0ef8 a owl:NamedIndividual ;
+    od:852330e3-40fc-4bef-9e87-e28d46ad37c7 od:62ab2707-380d-406d-82a2-b488661ddcdc ;
+    skos:prefLabel "D-17" .
+
+od:92b43b9c-e622-4a4f-9507-1ee33a605b2a a owl:NamedIndividual ;
+    skos:prefLabel "built-up areas" .
+
+od:92eb413d-3f29-4ccd-ba4c-aead2a0fb05f a owl:NamedIndividual ;
+    od:55a9e1ac-7aa7-4607-ab31-8acc05dece7b "same threats attacking a friendly network" ;
+    skos:prefLabel "Figure D-10" .
+
+od:935554c9-7e61-4e30-abf1-fcb79027672e a owl:NamedIndividual ;
+    skos:prefLabel "internal areas" .
+
+od:96c9f2cf-015b-497b-9b3b-d41efef61263 a owl:NamedIndividual ;
+    od:03258fb4-6800-4436-9b63-e8a5c1482864 "broad aspects of terrain analysis" ;
+    skos:prefLabel "discussion in this section" .
+
+od:9792e76f-6eb8-4f21-bd88-c9c97fca8ffd a owl:NamedIndividual ;
+    od:53307af1-6ea0-4c3a-9c8c-0776d2d3fd0a od:51f7158b-c085-486f-bcf6-34d80b6c6da1 ;
+    skos:prefLabel "revision of this publication" .
+
+od:987a482e-2d71-4bfd-97db-3721e96b6bf5 a owl:NamedIndividual ;
+    od:75c575ef-4094-4f9b-8073-3dd8ccb92ff0 "Threat Characteristics for Regular, Irregular, and Hybrid Threats" ;
+    skos:prefLabel "Appendix C" .
+
+od:98adeddf-3d0b-44ea-958b-22f4769bd1f9 a owl:NamedIndividual ;
+    od:ac20b9e1-e8ac-40d2-95c4-6f425f0bd946 "critical infrastructure" ;
+    skos:prefLabel "Electrical elements" .
+
+od:98f295a6-1f7f-4d09-b63a-574759a7b722 a owl:NamedIndividual ;
+    od:13174e24-ec53-463e-ab8d-dcd010d9e111 od:3e85b0cb-8320-467a-aefa-705fe9bb3cc4,
+        od:df25a180-07bc-4d3d-9746-f327b82eacaf ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "Commonly used encryption techniques",
+        "Commonly used software applications",
+        "Current activity baselines on friendly networks",
+        "Friendly logical network configurations and vulnerabilities",
+        "How friendly data is shared",
+        "Intrusion methods",
+        "Threat information portals used in the AO",
+        "Websites or web pages that influence or have a social impact on the AO",
+        "critical logical nodes",
+        "how they can be masked",
+        "uniform resource locaters (known as URLs)" ;
+    skos:prefLabel "analyzing the logical network layer" .
+
+od:992518ac-fd95-44b8-89ca-b71c0abf4a2a a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "defined during step 2" ;
+    skos:prefLabel "type of threat and their cyberspace capabilities" .
+
+od:99db893e-66e0-401b-b7df-4b92a524813f a owl:NamedIndividual ;
+    skos:prefLabel "regionally based irregular forces" .
+
+od:9a744644-5505-4aac-a41c-e9d1dece6b24 a owl:NamedIndividual ;
+    od:b7e9f081-8a7b-4e98-921b-921d1ef3959d "how to integrate cyberspace considerations into the IPB process" ;
+    od:b8a7c954-35c5-43e4-b6a0-ec2ce4542087 od:3c6db449-174d-40cd-8356-6c97731a8e93 ;
+    skos:prefLabel "Appendix D" .
+
+od:9acfc85f-a6ad-4526-8ee8-6458767c6824 a owl:NamedIndividual ;
+    skos:prefLabel "relevant domains" .
+
+od:9c8457e6-c066-42d5-a52e-1eb150b79aa6 a owl:NamedIndividual ;
+    od:03261c67-8b75-4821-a59a-0c13075ec87f od:ca7cf3e1-0ed0-4065-8511-aef1401761fb ;
+    skos:prefLabel "S-2 for brigade conducting operation" .
+
+od:9c9d097c-e92c-4250-b873-a2976373d0c3 a owl:NamedIndividual ;
+    skos:prefLabel "key people" .
+
+od:9d696f30-fedf-4cdc-ac4e-055fa6a156d1 a owl:NamedIndividual ;
+    od:4534ce7e-323c-4421-96be-ede348b2e3e5 od:d1ad3ad5-6dde-4c11-983d-73262a60d76a ;
+    skos:prefLabel "Regular British forces" .
+
+od:9e16ee4e-d435-443c-a052-3206bc73804f a owl:NamedIndividual ;
+    od:1ec8f97e-f4a5-40a9-b743-b88170ccb039 "more than 10 years of terrain analysis techniques" ;
+    skos:prefLabel "Center for Army Lessons Learned (also called CALL)" .
+
+od:9eeb341d-79a0-4c5c-82cf-a0397b6017b0 a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:8a3051ff-4462-4813-89fb-598c7f82f64d ;
+    skos:prefLabel "locations and actions of noncombatant elements and nongovernmental and other civilian organizations in the AO that may impact operations" .
+
+od:9f45a438-c43d-4bf7-adcd-a260da5ce02d a owl:NamedIndividual ;
+    skos:prefLabel "preliminary diversionary actions" .
+
+od:9f8b12e4-b738-4dd1-9ca5-5eb3f66428a7 a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:87d484c0-feb3-43bd-99e8-ba7cd44031d9 ;
+    skos:prefLabel "infrastructure associated with TV communications" .
+
+od:9fa8ba6f-7d54-4b91-95e5-0b546eae8875 a owl:NamedIndividual ;
+    od:56d332dd-0263-4d73-abd4-02bd69f8ff52 "preemptive strike against Egyptian Air Force assets" ;
+    skos:prefLabel "Israel Prime Minister Levi Eshkol" .
+
+od:a023901d-9d88-4152-87de-309084e5333d a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:3bb2801d-b649-4614-816f-f05b1618859b ;
+    od:75c575ef-4094-4f9b-8073-3dd8ccb92ff0 "how threat courses of action can influence friendly operations" ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "how threat courses of action can influence friendly operations" ;
+    skos:prefLabel "Chapter 6" .
+
+od:a07cf7e2-c4ce-487c-98de-9d6d9fac8d7d a owl:NamedIndividual ;
+    od:385c9f42-e949-422d-b319-c7e68468219f od:d8c420ac-3af9-467a-9ffe-b80ebbb451f1 ;
+    od:f22a5f91-115b-4761-9f4a-46dad30750b3 "Army’s current doctrine on stability tasks" ;
+    skos:prefLabel "FM 3-07" .
+
+od:a1fe4aee-7d6a-4df8-a37d-7ed12070e088 a owl:NamedIndividual ;
+    skos:prefLabel "host-nation military and police forces" .
+
+od:a2e3ad8d-d6cb-4386-9b25-cfd6f2a9d4cc a owl:NamedIndividual ;
+    od:385c9f42-e949-422d-b319-c7e68468219f od:6259f7dc-5db5-436a-8b2b-bc89b1eb2f4a ;
+    od:67e2b71c-1940-49cd-b81a-3e48214401e0 "large urban areas" ;
+    skos:prefLabel "many littoral areas in Central and South America" .
+
+od:a412c6e1-278a-497e-816c-36136520b809 a owl:NamedIndividual ;
+    skos:prefLabel "religious organizations" .
+
+od:a43e20fb-796b-4b38-b12e-212ba2af6430 a owl:NamedIndividual ;
+    skos:prefLabel "wave propagation" .
+
+od:a44aee7a-557c-455d-89a1-9106152d2634 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Determine locations of enemy disruption zones, battle zones, and support zones with suspected unit boundaries" ;
+    skos:prefLabel "Step 3B5" .
+
+od:a46c42c7-5419-48c3-8d59-561ae9495be3 a owl:NamedIndividual ;
+    skos:prefLabel "seven-step planning process" .
+
+od:a46e51ab-ccf7-4d22-9235-1eff9a104df9 a owl:NamedIndividual ;
+    skos:prefLabel "insurgent organizations" .
+
+od:a5178175-23b2-41e3-9aa9-b5af0b3ceb2a a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "that planning can become too enemy-centric and ignore other lines of operations" ;
+    skos:prefLabel "consistent observation from commands involved in Operation Iraqi Freedom and Operation Enduring Freedom" .
+
+od:a599d433-502f-49fc-a7a6-f61f2ceab6e5 a owl:NamedIndividual ;
+    skos:hiddenLabel "population’s support" ;
+    skos:prefLabel "Support of the population" .
+
+od:a6453b38-e762-4fb8-b129-24a22330fcd4 a owl:NamedIndividual ;
+    skos:prefLabel "utility tunnels" .
+
+od:a6844d00-94ae-43f4-94fe-4c50ba4ff17c a owl:NamedIndividual ;
+    skos:prefLabel "base locations" .
+
+od:a7135ab6-0721-4b6e-878f-0afeb1ff2db7 a owl:NamedIndividual ;
+    skos:prefLabel "retrograde operations" .
+
+od:a842d8bf-92a1-41cd-9972-ff3dd4b5982a a owl:NamedIndividual ;
+    od:fb8a875e-a77a-4166-a08e-7f1eeada326a "light rain with mild thunderstorms" ;
+    skos:prefLabel "weather during this time of year" .
+
+od:a8639d14-7835-4045-9732-4d577b323db6 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "bounded by the maritime domain" ;
+    skos:prefLabel "Lagos, Nigeria" .
+
+od:a92a2fb6-54c1-46d6-a587-5dc8ae1e3a42 a owl:NamedIndividual ;
+    od:0d9cc8eb-18ad-498d-aebc-0a871a8f09e7 od:60cae2cd-db32-4749-8442-cb971958fe4e ;
+    skos:prefLabel "Table 7-10" .
+
+od:a93e48b5-076f-4162-90bf-b9f3ced851aa a owl:NamedIndividual ;
+    skos:prefLabel "Engineering operations" .
+
+od:aa1647f7-98e6-496a-bc01-e597aee54330 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Review U.S. forces’ offensive plan" ;
+    skos:prefLabel "Step 1A" .
+
+od:ab7b26a2-9ae6-43a9-9082-578adb4ded15 a owl:NamedIndividual ;
+    od:14ae847f-3826-4952-bb2a-31f07343d3d3 od:64612e8e-6241-4c0e-9645-e28cd70fe9fb ;
+    od:4c23c204-41d2-4480-b143-ce91230fc6ad od:0bd7a1d1-a460-49ea-8ead-a1e8c7815ad2 ;
+    skos:prefLabel "Viet Cong" .
+
+od:aba92fc9-f5ce-4860-871c-b3d1d579ae39 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Determine potential locations where enemy may employ special munitions to isolate part of friendly offense" ;
+    skos:prefLabel "Step 3B3" .
+
+od:abbda897-f47c-49ad-bc04-57ccfae6d554 a owl:NamedIndividual ;
+    od:dd7105ab-efb1-48f6-8481-0b57f11704c1 od:4b0ac45f-da8b-4472-a7f2-72b354ee1d02,
+        od:7f145b01-3687-4376-9220-aa070bb26083 ;
+    skos:prefLabel "intelligence staff and other staff sections" .
+
+od:abe549c9-a62c-4efa-8da0-a7bff1a02c39 a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:136c2f67-89bf-4fc8-adc1-051a14c9b7a6 ;
+    skos:prefLabel "soil composition" .
+
+od:ac99d1c9-100c-4d4b-95ab-8490619cdc55 a owl:NamedIndividual ;
+    od:33e25587-9080-4344-ba4c-9b7477a4b1bb od:0a376fe3-13f8-4f49-9074-7234649a5710 ;
+    od:af9f1016-2231-4638-a7e4-71e85210b2ea od:87666401-675a-41b0-bef1-608138dea9b7 ;
+    skos:prefLabel "Egypt President Gamal Abdel Nasir" .
+
+od:adacf471-c54c-44a3-b3e2-4d849570fb47 a owl:NamedIndividual ;
+    od:212fc8d2-52f9-4e0a-a1d6-a9329866d19c "S-6 staff" ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "HVT lists within the cyberspace domain" ;
+    skos:prefLabel "Step 4—determine threat COAs" .
+
+od:adc11a07-a61b-4da6-b44f-fb760f002da8 a owl:NamedIndividual ;
+    skos:prefLabel "interplanetary space" .
+
+od:ae74c2e1-57e2-40da-884e-30e9988bca7a a owl:NamedIndividual ;
+    skos:prefLabel "Phishing attacks" .
+
+od:af745624-9bab-455a-bfac-d831148f10e9 a owl:NamedIndividual ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "Data and information consumers in the AO",
+        "Entities capable of penetrating the networks",
+        "How local actors interrelate with the physical network (mobile phone or internet café) and logical network (websites or software) layers",
+        "Threat presence in and usage of the cyberspace domain" ;
+    skos:prefLabel "analyzing the cyber-persona layer" .
+
+od:afded51b-6e47-4e38-8746-6d3fbe4bfee8 a owl:NamedIndividual ;
+    od:bb0d6f6a-dbbe-4e0e-90c0-b131b8312266 "part of the threat model" ;
+    skos:prefLabel "record them" .
+
+od:afee3a14-5a46-4468-a65d-13d3a414454a a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Determine enemy air AAs that enable enemy’s use of CAS to support mission" ;
+    skos:prefLabel "Step 3B4" .
+
+od:b0f6d496-70d9-4fa8-b161-2019c58cc6fc a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Continue refining enemy COA" ;
+    skos:prefLabel "Step 5" .
+
+od:b33f28d2-dbdd-468b-8837-b1f1bbe66704 a owl:NamedIndividual ;
+    skos:prefLabel "civilian requirements" .
+
+od:b3d20d19-4b30-47fb-8191-3ac52345189a a owl:NamedIndividual ;
+    skos:prefLabel "C2 functions" .
+
+od:b4144d73-a53b-43b9-b513-44c478db123d a owl:NamedIndividual ;
+    skos:prefLabel "lateral movement" .
+
+od:b45152cd-15f7-49a2-9001-28ecd7808aea a owl:NamedIndividual ;
+    skos:prefLabel "force capabilities" .
+
+od:b461eb9b-8a15-4b7a-bdb3-687198bd65d4 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "conducted using the maritime domain" ;
+    skos:prefLabel "approximately 80 percent of global trade" .
+
+od:b5abb09e-2d13-4743-9a12-2f77b4938866 a owl:NamedIndividual ;
+    skos:prefLabel "Natural and man-made obstacles" .
+
+od:b636a8a0-4d75-44d1-a6cf-e71cebd7eef7 a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:8a3051ff-4462-4813-89fb-598c7f82f64d ;
+    skos:prefLabel "all domains in which Army and threat operations occur" .
+
+od:b67127cf-2e50-4d1a-9539-93a3710772f1 a owl:NamedIndividual ;
+    skos:prefLabel "warfighting function" .
+
+od:b8f2e00b-ca44-407e-95c5-dea4aa8955dc a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "heightened" ;
+    skos:prefLabel "Tensions between Israel and Arab alliance of Egypt, Jordan, Iraq, and Syria" .
+
+od:b923243c-50e6-48ee-b249-796d27ca5f24 a owl:NamedIndividual ;
+    skos:prefLabel "paramilitary or military forces" .
+
+od:b9daa789-fdd2-454e-82e9-2785fb3b44d5 a owl:NamedIndividual ;
+    od:03258fb4-6800-4436-9b63-e8a5c1482864 "example of a traditional threat template with cyberspace considerations using the Cyber Kill Chain methodology" ;
+    skos:prefLabel "figure D-6 on page D-12" .
+
+od:bb71e850-bf8a-4998-a431-f73c3dce98ee a owl:NamedIndividual ;
+    skos:prefLabel "Sniper attacks" .
+
+od:bb91f759-06cd-4bd8-b6a0-d08183fee611 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "continuous" ;
+    od:fdbc7e31-f0ec-4f00-b69c-48afc37cb67d "changes in both equipment and techniques employed" ;
+    skos:prefLabel "Analysis of threat capabilities" .
+
+od:bc0dae33-337e-426c-a966-d84d81209445 a owl:NamedIndividual ;
+    skos:prefLabel "Terrain and weather products" .
+
+od:bca2e403-164e-41fd-a6af-adf1e71650f8 a owl:NamedIndividual ;
+    skos:prefLabel "civilian activities" .
+
+od:bdb25aa6-74bd-4397-9bac-1a096f16dd98 a owl:NamedIndividual ;
+    skos:prefLabel "Amphibious operations" .
+
+od:bf62215f-65bd-4e79-9745-112b3b2a40a3 a owl:NamedIndividual ;
+    od:0d9cc8eb-18ad-498d-aebc-0a871a8f09e7 od:25cc6cd0-0257-4c42-ab67-b19e9209c872,
+        od:c07336bf-a61d-4a89-b0d2-ca415240ea84 ;
+    skos:hiddenLabel "Figure 6-6" ;
+    skos:prefLabel "Figure 6-5" .
+
+od:c04dd271-8b35-4cca-9ce0-0cc08a8840cb a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "tactical Army commanders and staffs" ;
+    skos:prefLabel "principal audience for ATP 2-01.3" .
+
+od:c0ebaaa7-dae7-4135-a8cf-c856dc0d6b51 a owl:NamedIndividual ;
+    skos:prefLabel "Government buildings" .
+
+od:c12ac434-3f43-43e5-a1c5-6f1ee2b877b6 a owl:NamedIndividual ;
+    skos:prefLabel "Shoulder-fired antiaircraft weapons" .
+
+od:c17c6a4c-8253-4947-b211-cbae3022b0dd a owl:NamedIndividual ;
+    od:b7e9f081-8a7b-4e98-921b-921d1ef3959d "unique aspects of each domain" ;
+    od:b8a7c954-35c5-43e4-b6a0-ec2ce4542087 od:6b0f5270-8047-471b-a0ca-aa1d63aa6e30,
+        od:d71c7b87-7202-407a-af94-6c735c5be7ba ;
+    skos:prefLabel "Chapter 8" .
+
+od:c2e6e804-5fb5-4762-95c7-579460448c20 a owl:NamedIndividual ;
+    skos:prefLabel "well-defined AAs" .
+
+od:c39695ed-906f-4b3b-8b84-48b721d377cc a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Determine enemy’s end state to make U.S. forces combat ineffective" ;
+    skos:prefLabel "Step 1" .
+
+od:c43bc19d-aac6-426b-9211-cf00212858c3 a owl:NamedIndividual ;
+    od:75c575ef-4094-4f9b-8073-3dd8ccb92ff0 "potential irregular threats" ;
+    od:bcc0425d-e643-4679-8db0-8327e7f78377 "potential irregular threats" ;
+    skos:prefLabel "Table C-1" .
+
+od:c47cd849-7aa2-4747-8f47-3666dbf96437 a owl:NamedIndividual ;
+    od:ac20b9e1-e8ac-40d2-95c4-6f425f0bd946 "critical infrastructure" ;
+    skos:prefLabel "sewage elements" .
+
+od:c4c6493b-1982-4699-8d64-bef9c35c8bf7 a owl:NamedIndividual ;
+    od:217d89cf-afd5-45d7-aead-54e503b9500f "hybrid threat model for training combined arms teams" ;
+    od:7a89d239-6280-4687-a073-74e406e9faf1 od:3c76b69c-d428-4f20-ad8f-f59814d05ce9,
+        od:75980be2-2ee1-42d8-b810-0d43189c5090,
+        od:a8c0c68e-1d73-44ca-bf07-6463d0992926 ;
+    od:8794c0aa-c7b9-4222-ae20-5b03ea830906 "primary threat it will face will come from hybrid threats" ;
+    od:ee655088-c87f-49f4-8133-75ce470c5c0f "how diverse and adaptive these threats can be" ;
+    skos:prefLabel "Army" .
+
+od:c59d7357-876b-428e-9ac2-27eb8e4a099d a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "FOR EACH COURSE OF ACTION" ;
+    skos:prefLabel "IDENTIFY INITIAL COLLECTION REQUIREMENTS" .
+
+od:c5a74312-b8b3-45af-884f-976e23497f6f a owl:NamedIndividual ;
+    od:a1f1aba8-e9dd-423c-8121-5464fd14a0d0 od:3215bf62-ad66-4de4-aff3-f7317053e2b7 ;
+    skos:prefLabel "terrain brigade must attack through" .
+
+od:c5c55daf-0d07-4d11-9c83-482db67b5c8d a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "basic attack and/or defense hybrid threat scenarios" ;
+    skos:prefLabel "TC 7-100.3" .
+
+od:c7062476-d16f-42fd-932e-de61965cfa27 a owl:NamedIndividual ;
+    skos:prefLabel "civil control" .
+
+od:c99c342a-60ca-4485-883e-230e7e3d3839 a owl:NamedIndividual ;
+    skos:prefLabel "Community watch groups" .
+
+od:c9ad6212-2116-433b-b14e-1c20e632ac10 a owl:NamedIndividual ;
+    od:5b4176d1-fc0f-464b-81fc-4e85df666861 od:8a3051ff-4462-4813-89fb-598c7f82f64d ;
+    skos:prefLabel "possibility of repaying locals for using shared facilities or building more of the same facilities" .
+
+od:cc9df058-a1af-40fa-95d0-8cbd7f552292 a owl:NamedIndividual ;
+    skos:prefLabel "conventional and special operations forces" .
+
+od:cd06682c-38fe-4270-9c4d-3ecb3b83061f a owl:NamedIndividual ;
+    od:99fb141c-2a8c-44f0-bee2-74fe0c543844 "more than 90 percent of Egyptian Air Force" ;
+    od:fd9b6f4a-2dfc-484c-b9da-9255e7d0fb1d "Israeli freedom of action in air domain" ;
+    skos:prefLabel "strike" .
+
+od:cd3320ec-6d9b-4f9b-b614-6ea9700cff56 a owl:NamedIndividual ;
+    skos:prefLabel "conventional military forces" .
+
+od:cde794f3-3bff-427a-bc4f-28aacf6878d5 a owl:NamedIndividual ;
+    od:ac20b9e1-e8ac-40d2-95c4-6f425f0bd946 "critical infrastructure" ;
+    skos:prefLabel "water elements" .
+
+od:cf340f5a-214a-4dfa-9e89-fcbe9aa29c60 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "viewed as a system of systems" ;
+    skos:prefLabel "infrastructure of a city" .
+
+od:cff6c58e-e0ac-4cc5-b612-571eccd738c7 a owl:NamedIndividual ;
+    od:c4ca932a-b875-4c75-bd4f-47509e56e609 od:fdaffce5-8174-4a63-be1a-bc74839e6603 ;
+    skos:prefLabel "ATTP 3-06.11" .
+
+od:d122d31b-296a-4e65-a576-cb1da4b9e446 a owl:NamedIndividual ;
+    skos:prefLabel "coastal areas" .
+
+od:d1318b8a-6a4f-4434-ac5e-279bccc563b1 a owl:NamedIndividual ;
+    skos:prefLabel "assigned operational area" .
+
+od:d1ae4787-ea81-452b-83ee-a0c97a859e3e a owl:NamedIndividual ;
+    skos:prefLabel "most dangerous COA" .
+
+od:d2483337-5181-44e0-87af-df57c379e8e2 a owl:NamedIndividual ;
+    skos:prefLabel "Marine Corps Intelligence Activity" .
+
+od:d26d1eda-9cdb-43ba-80a0-16286190f6d5 a owl:NamedIndividual ;
+    skos:prefLabel "Procurement methods" .
+
+od:d3d198c2-308d-4a66-a8bb-cfdafc9c2aeb a owl:NamedIndividual ;
+    skos:prefLabel "defined goals" .
+
+od:d4ab3198-3732-4587-82ca-5bc9ee736cdc a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "considered in the final evaluation" ;
+    skos:prefLabel "cumulative effects of individual obstacles" .
+
+od:d4c2a648-d0de-47d2-b9cf-85330cfafd56 a owl:NamedIndividual ;
+    skos:prefLabel "group's activity" .
+
+od:d4e63ea1-e070-4e64-bfa0-dafc631f11f0 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "for him to establish trench line astride main road" ;
+    skos:prefLabel "variant of this COA" .
+
+od:d6dccf30-401a-4ddc-bed5-f0e0839b4d7a a owl:NamedIndividual ;
+    od:2a454417-c04a-4bbb-a300-2395594e11ff "nonDepartment of Defense agencies" ;
+    skos:prefLabel "standard" .
+
+od:d7202b9a-6a08-4d1c-866c-4b9dade4d40b a owl:NamedIndividual ;
+    skos:prefLabel "terrorist organizations" .
+
+od:d7d52ebd-7791-4a8c-b3d5-f0102b5b6621 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "examples of irregular threats" ;
+    skos:prefLabel "al-Qaida" .
+
+od:d856ecf0-0388-4533-98e5-c55cfb3c1c76 a owl:NamedIndividual ;
+    od:b809fa66-98f8-406b-9364-3002dad24dc9 od:4dd1b5da-22b9-4155-935e-2900424b2021 ;
+    skos:prefLabel "staff and subordinate staffs" .
+
+od:d8e2bc23-8ddc-4c20-9798-10ef6681ed7c a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "performed" ;
+    skos:prefLabel "Step 3—Make a Tentative Plan" .
+
+od:d9be4787-fef6-4f09-b058-20120d6728b1 a owl:NamedIndividual ;
+    skos:prefLabel "threat operations" .
+
+od:d9f0e006-2541-4ed0-9c2c-71fe05f2b4b2 a owl:NamedIndividual ;
+    skos:prefLabel "information considerations" .
+
+od:da8bf3d8-536a-4418-9f42-1661bf01dfa9 a owl:NamedIndividual ;
+    skos:prefLabel "activist groups" .
+
+od:dc085f7f-4e19-485d-a402-40e3320d0d4e a owl:NamedIndividual ;
+    od:6ebbeb26-4fe0-4923-804e-24808ab483a8 "identifying all threats" ;
+    skos:hiddenLabel "Evaluating the threat" ;
+    skos:prefLabel "Evaluate the threat" .
+
+od:dc23e197-0a32-49b5-a9dd-10c98cb55524 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "What types of capabilities are required to support the enemy’s mission?" ;
+    skos:hiddenLabel "Step3B" ;
+    skos:prefLabel "Step 3B" .
+
+od:dc9ba14f-24c3-4259-bb3b-a829bddce98e a owl:NamedIndividual ;
+    skos:prefLabel "Public outreach and community rebuilding programs" .
+
+od:dcda3f14-7460-4441-b0e3-8f3d8d41707c a owl:NamedIndividual ;
+    skos:prefLabel "close indirect fire support" .
+
+od:dd06553f-7429-43fe-81d4-b8827938f27c a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "possible" ;
+    skos:prefLabel "develop a combined friendly and threat DST with decisions or counterdecisions keyed to points, events, or time phase lines" .
+
+od:de1cdb29-c5b5-4203-8b2a-65373b887148 a owl:NamedIndividual ;
+    od:1d356c4e-3a88-4c00-ab87-73b8af913377 od:3d261959-a3a0-416b-8b36-e502ed66435a ;
+    od:212fc8d2-52f9-4e0a-a1d6-a9329866d19c "whole region" ;
+    skos:prefLabel "One potable water treatment plant" .
+
+od:de328e87-0619-4a3f-8929-6147775e781e a owl:NamedIndividual ;
+    skos:prefLabel "nongovernmental organizations" .
+
+od:df321bb0-ce70-43c2-9df2-777e0d37541c a owl:NamedIndividual ;
+    skos:prefLabel "River operations" .
+
+od:df5b67bc-24a1-49b9-bfe3-ceb44e4f60fe a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "clearly annotated with full details" ;
+    skos:prefLabel "Population effects on operations" .
+
+od:dfc194ec-98a1-4b30-b1ff-4372b85c7705 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "excellent model for developing valid threat COAs" ;
+    skos:prefLabel "COA development discussion in ADRP 5-0" .
+
+od:e0f4e21b-902f-4749-9cf8-2eca538d41a0 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Determine action element (what enemy uses to accomplish mission)",
+        "Determine the action element" ;
+    skos:prefLabel "Step 2A" .
+
+od:e138940d-227e-4316-aa9f-e9c423865c8d a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "examples of irregular threats" ;
+    skos:prefLabel "Hamas" .
+
+od:e1800c22-f732-46a9-b9e7-227e2aecfa5f a owl:NamedIndividual ;
+    skos:prefLabel "cyberspace electromagnetic activities" .
+
+od:e2b75374-8b8c-4a52-b1ed-2080c299dc52 a owl:NamedIndividual ;
+    od:03258fb4-6800-4436-9b63-e8a5c1482864 "detailed discussion of IPB considerations for urban operations" ;
+    skos:prefLabel "ATP 3-06" .
+
+od:e2f122b8-e309-4803-b2df-f356d6dce571 a owl:NamedIndividual ;
+    skos:prefLabel "friendly vulnerabilities" .
+
+od:e2f96725-defd-4ee7-8eda-27e1aec4ab41 a owl:NamedIndividual ;
+    od:151e407d-9885-4bcc-9249-68fd6fdb1bf2 od:ff9342d4-2893-42b2-801e-0d55ae9643b5 ;
+    skos:prefLabel "Table 4-1" .
+
+od:e329b866-9d87-4d9d-a753-7d3a09ade2f8 a owl:NamedIndividual ;
+    skos:prefLabel "airborne operations" .
+
+od:e373f5b3-8e89-41d1-a878-35fd5506cf7c a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Identify the U.S. forces’ key targets on the battlefield that the enemy commander would attack (enemy commander HPTs)" ;
+    skos:prefLabel "Step 1B" .
+
+od:e4101eb4-c759-4db8-9238-a781bbcdeee8 a owl:NamedIndividual ;
+    skos:prefLabel "Current threat situation" .
+
+od:e52f0f5c-9733-4f79-b6b8-bb191ce9e94f a owl:NamedIndividual ;
+    skos:prefLabel "Threat composition" .
+
+od:e53d2b81-08b6-4c1d-a9e0-54be2eb7bc7e a owl:NamedIndividual ;
+    skos:prefLabel "host-nation forces" .
+
+od:e57d966f-0a22-40b5-a8ff-36313f31ba87 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Boundaries of international and territorial waters",
+        "Contested waterways and their proximity to land",
+        "Regional trade patterns, including legal and illicit trade",
+        "Status of and access to waterways",
+        "Status of treaties and other agreements among regional territories that may potentially create conflict",
+        "Types of commercial and military watercraft in the area and their ranges" ;
+    skos:prefLabel "Factors to consider" .
+
+od:e68461f0-0b83-4f9d-80ae-ae2c31fc2dae a owl:NamedIndividual ;
+    od:0d9cc8eb-18ad-498d-aebc-0a871a8f09e7 od:00fcd035-5a47-45bf-82b1-389251f242d3 ;
+    od:55a9e1ac-7aa7-4607-ab31-8acc05dece7b "practical application of doctrine",
+        "proper use of tactics" ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "classic vignette from The Defence of Duffer’s Drift, by Sir Ernest Swinton" ;
+    skos:prefLabel "Example 1" .
+
+od:e766f995-bcec-4e7c-9dad-282219b651fa a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "metric conversion chart for the measurements in this publication" ;
+    skos:prefLabel "Table B-17" .
+
+od:e780545b-eebf-4b5c-91b7-0323ee08393c a owl:NamedIndividual ;
+    skos:prefLabel "operations process" .
+
+od:e8cf26ec-960b-4dc5-be6d-6e719d68b543 a owl:NamedIndividual ;
+    od:5a01eef7-e7a7-4918-b901-59ee31462bd5 "basic how to of IPB" ;
+    skos:prefLabel "Table A-1" .
+
+od:e9757947-dcf7-4bb2-9513-75f941240fa7 a owl:NamedIndividual ;
+    od:73fffbda-4783-4ee2-a3dd-75f7e7328bad od:8184e5de-bf18-47f2-a709-cac1aa7b6d7f ;
+    skos:prefLabel "small group of Russian-speaking population" .
+
+od:ea30a1aa-8f98-4f8d-8220-a6d8f1465471 a owl:NamedIndividual ;
+    skos:prefLabel "Complex attacks" .
+
+od:ea8e2f1b-eca4-4f02-aa74-8a1b805bb3fb a owl:NamedIndividual ;
+    od:fb8a875e-a77a-4166-a08e-7f1eeada326a "substeps and outputs shown in figure 4-1" ;
+    skos:hiddenLabel "Describing environmental effects on operations" ;
+    skos:prefLabel "Describe environmental effects on operations" .
+
+od:eaa7bea0-de57-4629-8065-c842a2fd42bc a owl:NamedIndividual ;
+    skos:prefLabel "terrorist cells" .
+
+od:eb1eb179-64e0-48c5-b5f6-1372ec76c131 a owl:NamedIndividual ;
+    skos:prefLabel "operational framework considerations" .
+
+od:eb53897f-cfe5-46c3-bcfb-adf9c6bff25c a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Synchronize enemy mission" ;
+    skos:prefLabel "Step 4" .
+
+od:ebc58781-54de-4ccc-bfda-cc6085ef569f a owl:NamedIndividual ;
+    skos:prefLabel "information collection requirements" .
+
+od:ebf0e0f7-7fe7-4231-bee4-697abb71b7ac a owl:NamedIndividual ;
+    od:55a9e1ac-7aa7-4607-ab31-8acc05dece7b "changing threat" ;
+    skos:prefLabel "Military advances by Russia" .
+
+od:ec7cd1d5-8bd2-411e-bae5-baf21528ef6f a owl:NamedIndividual ;
+    skos:prefLabel "Political groups" .
+
+od:ec840e21-fa45-4554-acde-52a5e466b87f a owl:NamedIndividual ;
+    skos:prefLabel "behavioral patterns" .
+
+od:ed11183b-e218-4060-93e3-6d016a1232f6 a owl:NamedIndividual ;
+    skos:prefLabel "external resources" .
+
+od:ee0be70d-4202-4d3a-9827-54ff728c730f a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "key to analyzing subsurface areas and understanding their effects on friendly and threat operations" ;
+    skos:prefLabel "determining, during step 1 of IPB, if subsurface areas are present in the AO, how they have been used in the past, and what capabilities they facilitate" .
+
+od:eeb1964f-2b3e-4d40-81ec-608dc6cca877 a owl:NamedIndividual ;
+    od:03261c67-8b75-4821-a59a-0c13075ec87f od:50514ac1-ef94-45cc-bd3a-44dd0a305482 ;
+    od:099a0557-ead8-4396-aa79-51ba7abca258 od:c07336bf-a61d-4a89-b0d2-ca415240ea84 ;
+    od:372cdd2f-3e46-4f7c-9728-be7d84319a87 "selected NAIs on event template" ;
+    od:42d2278d-1a78-48a0-ab9b-4ffd970f8d3d "differences that may provide most reliable indications of adoption of each unique COA" ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "differences",
+        "specific hour at which particular event occurs",
+        "what action confirms or denies particular threat COA (indicators)",
+        "where events may occur that differentiate between threat COAs" ;
+    od:ac73d245-52f6-4b56-b5f0-cdff67db87b0 "threat COAs with decision points and NAIs" ;
+    od:c1d3d18a-08a5-47a7-90cd-062611ba22d6 "both time phase lines and decision points" ;
+    od:fb8df581-d872-4e27-b894-195625e07ca6 "NAIs and indicators associated with each COA against others" ;
+    skos:prefLabel "To create event template" .
+
+od:ef0bc162-0f96-470f-bcc3-f84e9728ca9b a owl:NamedIndividual ;
+    skos:prefLabel "threat locations" .
+
+od:ef31838d-4fc9-47d4-9bb0-1c5a8b30d3e8 a owl:NamedIndividual ;
+    skos:prefLabel "U.S. Coast Guard" .
+
+od:f0f43466-d24e-465a-a47f-8f2d3caf4590 a owl:NamedIndividual ;
+    skos:prefLabel "subsequent operations" .
+
+od:f1c961c3-3952-45e1-b358-541b7c1c0ca5 a owl:NamedIndividual ;
+    skos:prefLabel "hasty attack" .
+
+od:f1f7351e-8e75-4282-8439-a3d90a3f7c49 a owl:NamedIndividual ;
+    od:0f8ed9fc-7a0a-4f79-be97-c2a724745831 od:9ab1d722-09bf-44ef-a834-f73b7857ad43 ;
+    od:67e2b71c-1940-49cd-b81a-3e48214401e0 "eight chapters",
+        "four appendixes" ;
+    od:ce834a39-068c-4765-a32a-e43514e43008 od:9ab1d722-09bf-44ef-a834-f73b7857ad43 ;
+    od:d3b9e1dc-7f3d-47aa-b83e-4dfb30938ee6 od:98f32039-c75e-4831-ba66-622e2bc94c3b ;
+    od:df8788bb-21f4-4c01-b8c2-100c8d1cc51d od:27900fef-f188-4572-be9e-2d5d2dc3ab3a,
+        od:61868263-0e90-4a65-9b03-bc521912d8eb,
+        od:8d4ce0a0-b540-452c-a88c-ae9b644a50d2 ;
+    od:f22a5f91-115b-4761-9f4a-46dad30750b3 "current doctrine on how to systematically evaluate the effects of significant characteristics of the operational environment (OE) for specific missions" ;
+    skos:prefLabel "ATP 2-01.3" .
+
+od:f371bcd0-b646-473a-ae26-cf632c3be45a a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Korean War (1950 to 1953)",
+        "Nicaraguan Civil War (1979 to 1990)",
+        "Syrian Civil War (2011)",
+        "Ukraine crisis (2014)" ;
+    skos:prefLabel "Historic conflicts that relied on proxy force capabilities" .
+
+od:f389953b-b8b8-4c0e-8d47-42be20ca1b5c a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "Determine enabling elements (what makes it possible for action element to accomplish mission)",
+        "Determine the enabling elements" ;
+    skos:prefLabel "Step 2B" .
+
+od:f61d711f-6bd7-4b25-870f-c4d758103cc1 a owl:NamedIndividual ;
+    skos:prefLabel "COA statements" .
+
+od:f6b0d647-7acf-4e94-9abc-49a763d36165 a owl:NamedIndividual ;
+    skos:prefLabel "key objectives" .
+
+od:f80a03cc-ba3b-486b-9118-8f5d1845a4f1 a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "determined by mentally war-gaming and thinking through any specified operations under consideration" ;
+    skos:prefLabel "initial HVT list" .
+
+od:f8759d6a-cfdf-4d65-8c13-2a6ed632d891 a owl:NamedIndividual ;
+    od:03258fb4-6800-4436-9b63-e8a5c1482864 "checklist to the S-2 on the how to of IPB" ;
+    skos:prefLabel "Appendix A" .
+
+od:f8891132-b21f-4aee-b2b4-ba41e00feb09 a owl:NamedIndividual ;
+    skos:prefLabel "IED attack" .
+
+od:f8baeb94-a4be-4cf1-87ff-aaa8e1609a6e a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "financial" ;
+    skos:prefLabel "their only concern" .
+
+od:f98be2a8-f4be-45db-857c-c423d0da3aff a owl:NamedIndividual ;
+    od:7414f84f-5fc4-4497-9b78-8bf18e387291 "influenced and informed by performing a thorough CFA—normally associated with a center of gravity analysis—of the threat and other relevant actors" ;
+    skos:prefLabel "intelligence staff’s tactical judgement" .
+
+od:fadc9f0b-0ee6-4ff6-a5a3-bef798b8c0d0 a owl:NamedIndividual ;
+    skos:prefLabel "electronic data" .
+
+od:fce836d2-09a3-4ebc-b590-61427a81759b a owl:NamedIndividual ;
+    od:da530f84-252f-4a56-abce-86fa7b77efaa "order of their relative worth to the threat’s operation" ;
+    skos:prefLabel "place them" .
+
+od:fdca8074-7f13-4ef3-be04-e3bf09ffc337 a owl:NamedIndividual ;
+    od:03258fb4-6800-4436-9b63-e8a5c1482864 "example of weather data information",
+        "how it can affect operation systems on battlefield" ;
+    skos:prefLabel "Table B-12" .
+
+od:ff866e49-6313-46ff-8e86-4b97bd048d50 a owl:NamedIndividual ;
+    skos:prefLabel "Personnel strength" .
+
+od:ffb40b03-e062-45af-a226-650030ad7ec1 a owl:NamedIndividual ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "how the threat has executed and integrated cyberspace operations independently of and in concert with traditional operations",
+        "what the threat’s capabilities are in and through cyberspace" ;
+    skos:prefLabel "creating a threat model that incorporates cyberspace considerations" .
+
+od:0bd7a1d1-a460-49ea-8ead-a1e8c7815ad2 a owl:NamedIndividual ;
+    skos:prefLabel "conventional and unconventional units" .
+
+od:0edae714-c17c-4cb6-a136-521e4b1c4610 a owl:NamedIndividual ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "doctrinal principles and TTP threat forces prefer to employ" ;
+    od:fb8a875e-a77a-4166-a08e-7f1eeada326a "substeps and outputs shown in figure 5-1" ;
+    skos:prefLabel "step 3 of the IPB process" .
+
+od:176bc7ef-a739-4507-a842-4d138c210b7a a owl:NamedIndividual ;
+    skos:prefLabel "U.S. Army Intelligence Center of Excellence" .
+
+od:27900fef-f188-4572-be9e-2d5d2dc3ab3a a owl:NamedIndividual ;
+    skos:prefLabel "Active Army" .
+
+od:3bb2801d-b649-4614-816f-f05b1618859b a owl:NamedIndividual ;
+    od:75c575ef-4094-4f9b-8073-3dd8ccb92ff0 "threat COAs that can influence friendly operations" ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "threat COAs that can influence friendly operations" ;
+    skos:hiddenLabel "step 4 of IPB" ;
+    skos:prefLabel "step 4 of the IPB process" .
+
+od:51f7158b-c085-486f-bcf6-34d80b6c6da1 a owl:NamedIndividual ;
+    skos:prefLabel "complex OE" .
+
+od:61868263-0e90-4a65-9b03-bc521912d8eb a owl:NamedIndividual ;
+    skos:prefLabel "Army National Guard/Army National Guard of the United States" .
+
+od:64612e8e-6241-4c0e-9645-e28cd70fe9fb a owl:NamedIndividual ;
+    skos:prefLabel "regular and irregular forces" .
+
+od:7185bf02-d231-4245-b67c-a7672000ba16 a owl:NamedIndividual ;
+    skos:prefLabel "reconnaissance operations" .
+
+od:807d31ec-0bce-4cfc-ae07-b856cd23d54d a owl:NamedIndividual ;
+    od:ac6756c9-1d40-4741-904e-d8143eb2d403 "how significant characteristics of the OE can affect friendly and threat operations" ;
+    skos:prefLabel "step 2 of the IPB process" .
+
+od:8184e5de-bf18-47f2-a709-cac1aa7b6d7f a owl:NamedIndividual ;
+    skos:prefLabel "National Liberation Group" .
+
+od:87666401-675a-41b0-bef1-608138dea9b7 a owl:NamedIndividual ;
+    skos:prefLabel "Egyptian forces" .
+
+od:8d4ce0a0-b540-452c-a88c-ae9b644a50d2 a owl:NamedIndividual ;
+    skos:prefLabel "U.S. Army Reserve" .
+
+od:98f32039-c75e-4831-ba66-622e2bc94c3b a owl:NamedIndividual ;
+    skos:prefLabel "joint terms" .
+
+od:440e26a6-c531-4d23-94b4-44a426c95bed a owl:NamedIndividual ;
+    skos:prefLabel "Kraal village" .
+
+od:d1ad3ad5-6dde-4c11-983d-73262a60d76a a owl:NamedIndividual ;
+    od:42e90e10-4d74-4038-a71d-d3bab6b22009 od:7185bf02-d231-4245-b67c-a7672000ba16 ;
+    od:59329209-2df4-4ed6-837d-03ce21801df6 "undetected" ;
+    od:66a64509-5850-487a-9fbe-b93ca06f2454 od:f4d7adbb-735d-4c94-ad52-c6d800bd1721 ;
+    od:c4ca932a-b875-4c75-bd4f-47509e56e609 od:f4d7adbb-735d-4c94-ad52-c6d800bd1721 ;
+    skos:prefLabel "French forces" .
+
+od:8a3051ff-4462-4813-89fb-598c7f82f64d a owl:NamedIndividual ;
+    od:25470a5e-ab31-43c0-bd04-fa99a3a3e9b6 "AO and AOI effects",
+        "how the threat may use multiple capabilities to create the effects of one or more HVTs",
+        "how threat forces may use assets to disrupt friendly operations at multiple echelons and locations",
+        "multi-domain nature of complex OEs",
+        "potentially broader effects" ;
+    skos:hiddenLabel "considered" ;
+    skos:prefLabel "Consider" .
+

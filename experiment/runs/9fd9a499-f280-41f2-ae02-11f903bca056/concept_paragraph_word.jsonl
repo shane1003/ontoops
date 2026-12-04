@@ -1,0 +1,577 @@
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":0,"text":"Equivita Mutual Life Insurance Company","kind":"term","head":null}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":1,"text":"INDIVIDUAL LEVEL TERM LIFE INSURANCE POLICY","kind":"term","head":null}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":2,"text":"Policy Number","kind":"term","head":"Number"}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":3,"text":"EML-2025-00028391","kind":"other","head":null}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":4,"text":"Issue Date","kind":"term","head":"Date"}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":5,"text":"August 1, 2025","kind":"other","head":null}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":6,"text":"Policy Owner","kind":"term","head":"Owner"}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":7,"text":"Jordan Ellis","kind":"term","head":null}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":8,"text":"Insured Person","kind":"term","head":"Person"}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":9,"text":"Beneficiary","kind":"noun","head":null}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":10,"text":"Taylor Ellis","kind":"term","head":null}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":11,"text":"Spouse","kind":"noun","head":null}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":12,"text":"Face Amount","kind":"term","head":"Amount"}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":13,"text":"$500,000","kind":"other","head":null}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":14,"text":"Policy Type","kind":"term","head":"Type"}
+{"paragraph_id":"bfee554c-fd8f-47a8-8688-d16980b4df7c","position":15,"text":"20-Year Level Term","kind":"term","head":null}
+{"paragraph_id":"69288add-1e8f-42ca-88ed-ef4052e97d4d","position":0,"text":"Equivita Mutual Life Insurance Company","kind":"term","head":null}
+{"paragraph_id":"69288add-1e8f-42ca-88ed-ef4052e97d4d","position":1,"text":"INDIVIDUAL LEVEL TERM LIFE INSURANCE POLICY","kind":"term","head":null}
+{"paragraph_id":"69288add-1e8f-42ca-88ed-ef4052e97d4d","position":2,"text":"legal contract","kind":"compound","head":"contract"}
+{"paragraph_id":"69288add-1e8f-42ca-88ed-ef4052e97d4d","position":3,"text":"Policy Owner","kind":"term","head":null}
+{"paragraph_id":"69288add-1e8f-42ca-88ed-ef4052e97d4d","position":4,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"69288add-1e8f-42ca-88ed-ef4052e97d4d","position":5,"text":"insurance","kind":"noun","head":null}
+{"paragraph_id":"69288add-1e8f-42ca-88ed-ef4052e97d4d","position":6,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"69288add-1e8f-42ca-88ed-ef4052e97d4d","position":7,"text":"terms and conditions","kind":"compound","head":"terms and conditions"}
+{"paragraph_id":"0b8a8869-3c48-4cef-9bd5-50b1233271b5","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"0b8a8869-3c48-4cef-9bd5-50b1233271b5","position":1,"text":"Issue Date","kind":"term","head":null}
+{"paragraph_id":"0b8a8869-3c48-4cef-9bd5-50b1233271b5","position":2,"text":"August 1, 2025","kind":"other","head":null}
+{"paragraph_id":"ca92989b-b5ab-43dd-914a-1fc797502c9d","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"ca92989b-b5ab-43dd-914a-1fc797502c9d","position":1,"text":"Policy Owner","kind":"term","head":"Owner"}
+{"paragraph_id":"ca92989b-b5ab-43dd-914a-1fc797502c9d","position":2,"text":"Jordan Ellis","kind":"term","head":null}
+{"paragraph_id":"a17b6726-0c64-413e-a9ff-af3c5502db04","position":0,"text":"Policy Specifications","kind":"compound","head":"Specifications"}
+{"paragraph_id":"a17b6726-0c64-413e-a9ff-af3c5502db04","position":1,"text":"Insured Person","kind":"term","head":"Person"}
+{"paragraph_id":"a17b6726-0c64-413e-a9ff-af3c5502db04","position":2,"text":"Jordan Ellis","kind":"term","head":null}
+{"paragraph_id":"29f39747-ec13-402f-b505-05f5b399f949","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"29f39747-ec13-402f-b505-05f5b399f949","position":1,"text":"Date of Birth","kind":"term","head":"Date"}
+{"paragraph_id":"29f39747-ec13-402f-b505-05f5b399f949","position":2,"text":"March 15, 1990","kind":"other","head":null}
+{"paragraph_id":"85678d70-14c4-49df-96ba-3e421257e101","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"85678d70-14c4-49df-96ba-3e421257e101","position":1,"text":"Sex","kind":"noun","head":null}
+{"paragraph_id":"85678d70-14c4-49df-96ba-3e421257e101","position":2,"text":"Male","kind":"noun","head":null}
+{"paragraph_id":"81127027-4bdc-474b-bffa-b40283812277","position":0,"text":"Policy Specifications","kind":"compound","head":"Specifications"}
+{"paragraph_id":"81127027-4bdc-474b-bffa-b40283812277","position":1,"text":"Risk Class","kind":"term","head":"Class"}
+{"paragraph_id":"81127027-4bdc-474b-bffa-b40283812277","position":2,"text":"Standard Non-Smoker","kind":"term","head":"Non-Smoker"}
+{"paragraph_id":"42c71193-4726-4f72-b215-78d13fdaa701","position":0,"text":"Policy Specifications","kind":"compound","head":"Specifications"}
+{"paragraph_id":"42c71193-4726-4f72-b215-78d13fdaa701","position":1,"text":"Policy Type","kind":"compound","head":"Type"}
+{"paragraph_id":"42c71193-4726-4f72-b215-78d13fdaa701","position":2,"text":"20-Year Level Term","kind":"term","head":"Term"}
+{"paragraph_id":"a676cdf8-da04-4e85-94bb-4c91f153785d","position":0,"text":"Policy Specifications","kind":"compound","head":"Specifications"}
+{"paragraph_id":"a676cdf8-da04-4e85-94bb-4c91f153785d","position":1,"text":"Coverage Term","kind":"term","head":"Term"}
+{"paragraph_id":"a676cdf8-da04-4e85-94bb-4c91f153785d","position":2,"text":"August 1, 2025 to July 31, 2045","kind":"other","head":null}
+{"paragraph_id":"1c5696f2-17a2-43a7-b3f2-183728505f71","position":0,"text":"Policy Specifications","kind":"compound","head":"Specifications"}
+{"paragraph_id":"1c5696f2-17a2-43a7-b3f2-183728505f71","position":1,"text":"Face Amount","kind":"term","head":"Amount"}
+{"paragraph_id":"1c5696f2-17a2-43a7-b3f2-183728505f71","position":2,"text":"Annual Premium","kind":"term","head":"Premium"}
+{"paragraph_id":"1c5696f2-17a2-43a7-b3f2-183728505f71","position":3,"text":"Premium Mode","kind":"term","head":"Mode"}
+{"paragraph_id":"1c5696f2-17a2-43a7-b3f2-183728505f71","position":4,"text":"Grace Period","kind":"term","head":"Period"}
+{"paragraph_id":"8eefafca-97a5-4446-b872-2796e0b30cef","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"8eefafca-97a5-4446-b872-2796e0b30cef","position":1,"text":"Beneficiary","kind":"noun","head":null}
+{"paragraph_id":"8eefafca-97a5-4446-b872-2796e0b30cef","position":2,"text":"Taylor Ellis","kind":"term","head":null}
+{"paragraph_id":"8eefafca-97a5-4446-b872-2796e0b30cef","position":3,"text":"Spouse","kind":"noun","head":null}
+{"paragraph_id":"7a6055e2-dfe2-4cc9-a4fb-998563562f28","position":0,"text":"Policy Specifications","kind":"compound","head":"Specifications"}
+{"paragraph_id":"7a6055e2-dfe2-4cc9-a4fb-998563562f28","position":1,"text":"Definitions","kind":"noun","head":null}
+{"paragraph_id":"7a6055e2-dfe2-4cc9-a4fb-998563562f28","position":2,"text":"Policy","kind":"noun","head":null}
+{"paragraph_id":"7a6055e2-dfe2-4cc9-a4fb-998563562f28","position":3,"text":"Company","kind":"noun","head":null}
+{"paragraph_id":"7a6055e2-dfe2-4cc9-a4fb-998563562f28","position":4,"text":"Equivita Mutual Life Insurance Company","kind":"term","head":"Company"}
+{"paragraph_id":"0686f9dc-4107-496b-bc97-8bfa5b597bba","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"0686f9dc-4107-496b-bc97-8bfa5b597bba","position":1,"text":"Definitions","kind":"noun","head":null}
+{"paragraph_id":"0686f9dc-4107-496b-bc97-8bfa5b597bba","position":2,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"0686f9dc-4107-496b-bc97-8bfa5b597bba","position":3,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"0686f9dc-4107-496b-bc97-8bfa5b597bba","position":4,"text":"individual","kind":"noun","head":null}
+{"paragraph_id":"0686f9dc-4107-496b-bc97-8bfa5b597bba","position":5,"text":"Insured Person","kind":"term","head":null}
+{"paragraph_id":"a54c1ddc-8a7d-48d1-a108-c9c992aae468","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"a54c1ddc-8a7d-48d1-a108-c9c992aae468","position":1,"text":"Definitions","kind":"noun","head":null}
+{"paragraph_id":"a54c1ddc-8a7d-48d1-a108-c9c992aae468","position":2,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"a54c1ddc-8a7d-48d1-a108-c9c992aae468","position":3,"text":"Policy Owner","kind":"term","head":"Owner"}
+{"paragraph_id":"a54c1ddc-8a7d-48d1-a108-c9c992aae468","position":4,"text":"person","kind":"noun","head":null}
+{"paragraph_id":"a54c1ddc-8a7d-48d1-a108-c9c992aae468","position":5,"text":"rights","kind":"noun","head":null}
+{"paragraph_id":"99d68ee0-b82a-47e8-8ef9-5fa267cbb3aa","position":0,"text":"Policy Specifications","kind":"compound","head":"Specifications"}
+{"paragraph_id":"99d68ee0-b82a-47e8-8ef9-5fa267cbb3aa","position":1,"text":"Definitions","kind":"noun","head":null}
+{"paragraph_id":"99d68ee0-b82a-47e8-8ef9-5fa267cbb3aa","position":2,"text":"Policy","kind":"noun","head":null}
+{"paragraph_id":"99d68ee0-b82a-47e8-8ef9-5fa267cbb3aa","position":3,"text":"Beneficiary","kind":"term","head":null}
+{"paragraph_id":"99d68ee0-b82a-47e8-8ef9-5fa267cbb3aa","position":4,"text":"person","kind":"noun","head":null}
+{"paragraph_id":"99d68ee0-b82a-47e8-8ef9-5fa267cbb3aa","position":5,"text":"death benefit proceeds","kind":"compound","head":"proceeds"}
+{"paragraph_id":"99d68ee0-b82a-47e8-8ef9-5fa267cbb3aa","position":6,"text":"death","kind":"noun","head":null}
+{"paragraph_id":"99d68ee0-b82a-47e8-8ef9-5fa267cbb3aa","position":7,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"b0004d0c-5c14-4202-8c2b-3b25f2ee9487","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"b0004d0c-5c14-4202-8c2b-3b25f2ee9487","position":1,"text":"Definitions","kind":"noun","head":null}
+{"paragraph_id":"b0004d0c-5c14-4202-8c2b-3b25f2ee9487","position":2,"text":"Face Amount","kind":"term","head":null}
+{"paragraph_id":"b0004d0c-5c14-4202-8c2b-3b25f2ee9487","position":3,"text":"amount","kind":"noun","head":null}
+{"paragraph_id":"b0004d0c-5c14-4202-8c2b-3b25f2ee9487","position":4,"text":"death","kind":"noun","head":null}
+{"paragraph_id":"b0004d0c-5c14-4202-8c2b-3b25f2ee9487","position":5,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"a3a678af-84a2-439d-a161-e3b9ea11a7a2","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"a3a678af-84a2-439d-a161-e3b9ea11a7a2","position":1,"text":"Definitions","kind":"noun","head":null}
+{"paragraph_id":"a3a678af-84a2-439d-a161-e3b9ea11a7a2","position":2,"text":"Face Amount","kind":"term","head":"Amount"}
+{"paragraph_id":"a3a678af-84a2-439d-a161-e3b9ea11a7a2","position":3,"text":"Premium","kind":"term","head":null}
+{"paragraph_id":"a3a678af-84a2-439d-a161-e3b9ea11a7a2","position":4,"text":"amount","kind":"noun","head":null}
+{"paragraph_id":"a3a678af-84a2-439d-a161-e3b9ea11a7a2","position":5,"text":"Policy Owner","kind":"compound","head":"Owner"}
+{"paragraph_id":"a3a678af-84a2-439d-a161-e3b9ea11a7a2","position":6,"text":"Policy","kind":"noun","head":null}
+{"paragraph_id":"5da42e2a-243a-495f-ba8c-1f622df41061","position":0,"text":"Policy Specifications","kind":"compound","head":"Specifications"}
+{"paragraph_id":"5da42e2a-243a-495f-ba8c-1f622df41061","position":1,"text":"Definitions","kind":"noun","head":null}
+{"paragraph_id":"5da42e2a-243a-495f-ba8c-1f622df41061","position":2,"text":"Face Amount","kind":"term","head":"Amount"}
+{"paragraph_id":"5da42e2a-243a-495f-ba8c-1f622df41061","position":3,"text":"Policy Anniversary","kind":"term","head":"Anniversary"}
+{"paragraph_id":"5da42e2a-243a-495f-ba8c-1f622df41061","position":4,"text":"anniversary","kind":"noun","head":null}
+{"paragraph_id":"5da42e2a-243a-495f-ba8c-1f622df41061","position":5,"text":"Policy","kind":"noun","head":null}
+{"paragraph_id":"5da42e2a-243a-495f-ba8c-1f622df41061","position":6,"text":"Issue Date","kind":"term","head":"Date"}
+{"paragraph_id":"eb9e2fde-80ba-4019-8fb9-7172f655f35a","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"eb9e2fde-80ba-4019-8fb9-7172f655f35a","position":1,"text":"Definitions","kind":"noun","head":null}
+{"paragraph_id":"eb9e2fde-80ba-4019-8fb9-7172f655f35a","position":2,"text":"Face Amount","kind":"term","head":"Amount"}
+{"paragraph_id":"eb9e2fde-80ba-4019-8fb9-7172f655f35a","position":3,"text":"Grace Period","kind":"term","head":"Period"}
+{"paragraph_id":"eb9e2fde-80ba-4019-8fb9-7172f655f35a","position":4,"text":"31-day period","kind":"other","head":"period"}
+{"paragraph_id":"eb9e2fde-80ba-4019-8fb9-7172f655f35a","position":5,"text":"premium due date","kind":"compound","head":"date"}
+{"paragraph_id":"eb9e2fde-80ba-4019-8fb9-7172f655f35a","position":6,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"eb9e2fde-80ba-4019-8fb9-7172f655f35a","position":7,"text":"force","kind":"noun","head":null}
+{"paragraph_id":"eb9e2fde-80ba-4019-8fb9-7172f655f35a","position":8,"text":"Lapse","kind":"term","head":null}
+{"paragraph_id":"eb9e2fde-80ba-4019-8fb9-7172f655f35a","position":9,"text":"termination","kind":"noun","head":null}
+{"paragraph_id":"eb9e2fde-80ba-4019-8fb9-7172f655f35a","position":10,"text":"nonpayment","kind":"noun","head":null}
+{"paragraph_id":"eb9e2fde-80ba-4019-8fb9-7172f655f35a","position":11,"text":"premiums","kind":"noun","head":null}
+{"paragraph_id":"f13864c9-8ced-4cbe-9599-f99e5493c424","position":0,"text":"Policy Specifications","kind":"compound","head":"Specifications"}
+{"paragraph_id":"f13864c9-8ced-4cbe-9599-f99e5493c424","position":1,"text":"Definitions","kind":"noun","head":null}
+{"paragraph_id":"f13864c9-8ced-4cbe-9599-f99e5493c424","position":2,"text":"Face Amount","kind":"term","head":"Amount"}
+{"paragraph_id":"f13864c9-8ced-4cbe-9599-f99e5493c424","position":3,"text":"Reinstatement","kind":"term","head":null}
+{"paragraph_id":"f13864c9-8ced-4cbe-9599-f99e5493c424","position":4,"text":"process","kind":"noun","head":null}
+{"paragraph_id":"f13864c9-8ced-4cbe-9599-f99e5493c424","position":5,"text":"lapsed Policy","kind":"compound","head":"Policy"}
+{"paragraph_id":"f13864c9-8ced-4cbe-9599-f99e5493c424","position":6,"text":"active status","kind":"compound","head":"status"}
+{"paragraph_id":"f13864c9-8ced-4cbe-9599-f99e5493c424","position":7,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"f13864c9-8ced-4cbe-9599-f99e5493c424","position":8,"text":"Incontestability Period","kind":"term","head":"Period"}
+{"paragraph_id":"f13864c9-8ced-4cbe-9599-f99e5493c424","position":9,"text":"two-year period","kind":"compound","head":"period"}
+{"paragraph_id":"f13864c9-8ced-4cbe-9599-f99e5493c424","position":10,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"f13864c9-8ced-4cbe-9599-f99e5493c424","position":11,"text":"validity","kind":"noun","head":null}
+{"paragraph_id":"f081a77e-8f05-45cb-a47b-cd2e7d8ce244","position":0,"text":"Policy Specifications","kind":"compound","head":"Specifications"}
+{"paragraph_id":"f081a77e-8f05-45cb-a47b-cd2e7d8ce244","position":1,"text":"Definitions","kind":"noun","head":null}
+{"paragraph_id":"f081a77e-8f05-45cb-a47b-cd2e7d8ce244","position":2,"text":"Face Amount","kind":"term","head":"Amount"}
+{"paragraph_id":"f081a77e-8f05-45cb-a47b-cd2e7d8ce244","position":3,"text":"Suicide Exclusion Period","kind":"term","head":"Period"}
+{"paragraph_id":"f081a77e-8f05-45cb-a47b-cd2e7d8ce244","position":4,"text":"two-year period","kind":"other","head":"period"}
+{"paragraph_id":"f081a77e-8f05-45cb-a47b-cd2e7d8ce244","position":5,"text":"death benefit","kind":"compound","head":"benefit"}
+{"paragraph_id":"f081a77e-8f05-45cb-a47b-cd2e7d8ce244","position":6,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"f081a77e-8f05-45cb-a47b-cd2e7d8ce244","position":7,"text":"suicide","kind":"noun","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":1,"text":"General Provisions","kind":"term","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":2,"text":"Entire Contract","kind":"term","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":3,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":4,"text":"application","kind":"noun","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":5,"text":"supplemental applications","kind":"compound","head":"applications"}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":6,"text":"riders","kind":"noun","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":7,"text":"endorsements","kind":"noun","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":8,"text":"amendments","kind":"noun","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":9,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":10,"text":"entire contract","kind":"compound","head":"contract"}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":11,"text":"statements","kind":"noun","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":12,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":13,"text":"Policy Owner","kind":"term","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":14,"text":"absence of fraud","kind":"other","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":15,"text":"representations","kind":"noun","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":16,"text":"warranties","kind":"noun","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":17,"text":"statement","kind":"noun","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":18,"text":"defense of a claim","kind":"other","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":19,"text":"claim","kind":"noun","head":null}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":20,"text":"written application","kind":"compound","head":"application"}
+{"paragraph_id":"32de0d49-8a7b-46f1-82e8-1d440e22857c","position":21,"text":"copy","kind":"noun","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":1,"text":"General Provisions","kind":"term","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":2,"text":"Modifications","kind":"term","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":3,"text":"change","kind":"noun","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":4,"text":"modification","kind":"noun","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":5,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":6,"text":"executive officer","kind":"compound","head":"officer"}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":7,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":8,"text":"agent","kind":"noun","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":9,"text":"producer","kind":"noun","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":10,"text":"field representative","kind":"compound","head":"representative"}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":11,"text":"authority","kind":"noun","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":12,"text":"provision","kind":"noun","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":13,"text":"time","kind":"noun","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":14,"text":"payment","kind":"noun","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":15,"text":"premiums","kind":"noun","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":16,"text":"statutory or regulatory change","kind":"compound","head":"change"}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":17,"text":"governing law","kind":"compound","head":"law"}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":18,"text":"notice","kind":"noun","head":null}
+{"paragraph_id":"1094b9b0-a7b5-4ce5-ab17-98693292d1fc","position":19,"text":"Policy Owner","kind":"term","head":null}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":1,"text":"General Provisions","kind":"term","head":"Provisions"}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":2,"text":"Misstatement of Age or Sex","kind":"term","head":"Misstatement"}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":3,"text":"age","kind":"noun","head":null}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":4,"text":"sex","kind":"noun","head":null}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":5,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":6,"text":"amount","kind":"noun","head":null}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":7,"text":"death benefit","kind":"compound","head":"benefit"}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":8,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":9,"text":"premium","kind":"noun","head":null}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":10,"text":"correction","kind":"noun","head":null}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":11,"text":"overpayment of premiums","kind":"compound","head":"overpayment"}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":12,"text":"premiums","kind":"noun","head":null}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":13,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":14,"text":"excess","kind":"noun","head":null}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":15,"text":"Policy Owner","kind":"term","head":"Owner"}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":16,"text":"interest","kind":"noun","head":null}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":17,"text":"underpayment of premiums","kind":"compound","head":"underpayment"}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":18,"text":"insurable age range","kind":"compound","head":"range"}
+{"paragraph_id":"5cb6d5ce-c1c6-4f70-bcf3-743fe1e12ffa","position":19,"text":"issue","kind":"noun","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":1,"text":"General Provisions","kind":"term","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":2,"text":"Assignment","kind":"term","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":3,"text":"Policy Owner","kind":"term","head":"Owner"}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":4,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":5,"text":"rights","kind":"noun","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":6,"text":"written notice","kind":"compound","head":"notice"}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":7,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":8,"text":"assignment","kind":"noun","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":9,"text":"receipt","kind":"noun","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":10,"text":"recording","kind":"noun","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":11,"text":"notice","kind":"noun","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":12,"text":"responsibility","kind":"noun","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":13,"text":"validity","kind":"noun","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":14,"text":"sufficiency","kind":"noun","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":15,"text":"tax consequences","kind":"compound","head":"consequences"}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":16,"text":"irrevocable beneficiary","kind":"compound","head":"beneficiary"}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":17,"text":"assignee","kind":"noun","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":18,"text":"beneficiary","kind":"noun","head":null}
+{"paragraph_id":"bd55926d-6efb-4862-a867-f4b8cc2c704e","position":19,"text":"exercise","kind":"noun","head":null}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":1,"text":"General Provisions","kind":"term","head":"Provisions"}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":2,"text":"Policy Owner Rights","kind":"term","head":"Rights"}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":3,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":4,"text":"assignment","kind":"noun","head":null}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":5,"text":"irrevocable beneficiary designation","kind":"compound","head":"designation"}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":6,"text":"Policy Owner","kind":"term","head":"Owner"}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":7,"text":"contractual rights","kind":"compound","head":"rights"}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":8,"text":"consent","kind":"noun","head":null}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":9,"text":"person","kind":"noun","head":null}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":10,"text":"rights","kind":"noun","head":null}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":11,"text":"Beneficiary","kind":"term","head":null}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":12,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":13,"text":"optional forms of benefits","kind":"compound","head":"forms"}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":14,"text":"policy information","kind":"compound","head":"information"}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":15,"text":"Actions","kind":"noun","head":null}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":16,"text":"parties","kind":"noun","head":null}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":17,"text":"interest","kind":"noun","head":null}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":18,"text":"applicable law","kind":"compound","head":"law"}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":19,"text":"terms","kind":"noun","head":null}
+{"paragraph_id":"4060abf0-966d-4c85-8ebc-d79cdc14ca50","position":20,"text":"Nonparticipating","kind":"term","head":null}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":1,"text":"General Provisions","kind":"term","head":null}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":2,"text":"Policy Owner Rights","kind":"term","head":null}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":3,"text":"Policy","kind":"noun","head":null}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":4,"text":"surplus","kind":"noun","head":null}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":5,"text":"earnings","kind":"noun","head":null}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":6,"text":"Company","kind":"noun","head":null}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":7,"text":"dividends","kind":"noun","head":null}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":8,"text":"Policy Owner","kind":"term","head":null}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":9,"text":"future","kind":"noun","head":null}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":10,"text":"Premium rates","kind":"compound","head":"rates"}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":11,"text":"underwriting class","kind":"compound","head":"class"}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":12,"text":"Insured","kind":"noun","head":null}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":13,"text":"pricing standards","kind":"compound","head":"standards"}
+{"paragraph_id":"22751a86-c075-4f1a-9eec-18730b67c53a","position":14,"text":"time of issue","kind":"compound","head":"time"}
+{"paragraph_id":"fd9a8afc-a558-4235-8ebd-bc0d0faa8c2c","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"fd9a8afc-a558-4235-8ebd-bc0d0faa8c2c","position":1,"text":"Premiums","kind":"noun","head":null}
+{"paragraph_id":"fd9a8afc-a558-4235-8ebd-bc0d0faa8c2c","position":2,"text":"Grace Period","kind":"compound","head":"Period"}
+{"paragraph_id":"fd9a8afc-a558-4235-8ebd-bc0d0faa8c2c","position":3,"text":"Premium Payments","kind":"compound","head":"Payments"}
+{"paragraph_id":"fd9a8afc-a558-4235-8ebd-bc0d0faa8c2c","position":4,"text":"due date","kind":"compound","head":"date"}
+{"paragraph_id":"fd9a8afc-a558-4235-8ebd-bc0d0faa8c2c","position":5,"text":"Policy Owner","kind":"term","head":"Owner"}
+{"paragraph_id":"fd9a8afc-a558-4235-8ebd-bc0d0faa8c2c","position":6,"text":"payment mode","kind":"compound","head":"mode"}
+{"paragraph_id":"fd9a8afc-a558-4235-8ebd-bc0d0faa8c2c","position":7,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"fd9a8afc-a558-4235-8ebd-bc0d0faa8c2c","position":8,"text":"approval","kind":"noun","head":null}
+{"paragraph_id":"fd9a8afc-a558-4235-8ebd-bc0d0faa8c2c","position":9,"text":"Administrative Office","kind":"compound","head":"Office"}
+{"paragraph_id":"fd9a8afc-a558-4235-8ebd-bc0d0faa8c2c","position":10,"text":"authorized agent","kind":"compound","head":"agent"}
+{"paragraph_id":"fd9a8afc-a558-4235-8ebd-bc0d0faa8c2c","position":11,"text":"official receipt","kind":"compound","head":"receipt"}
+{"paragraph_id":"26ea1fe2-1b57-4cf7-a2b8-413e4c8e386b","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"26ea1fe2-1b57-4cf7-a2b8-413e4c8e386b","position":1,"text":"Premiums and Grace Period","kind":"term","head":null}
+{"paragraph_id":"26ea1fe2-1b57-4cf7-a2b8-413e4c8e386b","position":2,"text":"Grace Period","kind":"term","head":"Period"}
+{"paragraph_id":"26ea1fe2-1b57-4cf7-a2b8-413e4c8e386b","position":3,"text":"grace period","kind":"term","head":"period"}
+{"paragraph_id":"26ea1fe2-1b57-4cf7-a2b8-413e4c8e386b","position":4,"text":"31 days","kind":"other","head":null}
+{"paragraph_id":"26ea1fe2-1b57-4cf7-a2b8-413e4c8e386b","position":5,"text":"payment","kind":"noun","head":null}
+{"paragraph_id":"26ea1fe2-1b57-4cf7-a2b8-413e4c8e386b","position":6,"text":"premium","kind":"noun","head":null}
+{"paragraph_id":"26ea1fe2-1b57-4cf7-a2b8-413e4c8e386b","position":7,"text":"period","kind":"noun","head":null}
+{"paragraph_id":"26ea1fe2-1b57-4cf7-a2b8-413e4c8e386b","position":8,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"26ea1fe2-1b57-4cf7-a2b8-413e4c8e386b","position":9,"text":"force","kind":"noun","head":null}
+{"paragraph_id":"26ea1fe2-1b57-4cf7-a2b8-413e4c8e386b","position":10,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"26ea1fe2-1b57-4cf7-a2b8-413e4c8e386b","position":11,"text":"death benefit","kind":"compound","head":"benefit"}
+{"paragraph_id":"432ad644-e746-423d-915d-a9c0cd5c4d3e","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"432ad644-e746-423d-915d-a9c0cd5c4d3e","position":1,"text":"Premiums","kind":"noun","head":null}
+{"paragraph_id":"432ad644-e746-423d-915d-a9c0cd5c4d3e","position":2,"text":"Grace Period","kind":"term","head":"Period"}
+{"paragraph_id":"432ad644-e746-423d-915d-a9c0cd5c4d3e","position":3,"text":"Lapse for Nonpayment","kind":"term","head":"Lapse"}
+{"paragraph_id":"432ad644-e746-423d-915d-a9c0cd5c4d3e","position":4,"text":"premium","kind":"noun","head":null}
+{"paragraph_id":"432ad644-e746-423d-915d-a9c0cd5c4d3e","position":5,"text":"end","kind":"noun","head":null}
+{"paragraph_id":"432ad644-e746-423d-915d-a9c0cd5c4d3e","position":6,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"432ad644-e746-423d-915d-a9c0cd5c4d3e","position":7,"text":"due date","kind":"compound","head":"date"}
+{"paragraph_id":"432ad644-e746-423d-915d-a9c0cd5c4d3e","position":8,"text":"coverage","kind":"noun","head":null}
+{"paragraph_id":"432ad644-e746-423d-915d-a9c0cd5c4d3e","position":9,"text":"benefits","kind":"noun","head":null}
+{"paragraph_id":"432ad644-e746-423d-915d-a9c0cd5c4d3e","position":10,"text":"Reinstatement provision","kind":"term","head":"provision"}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":1,"text":"Premiums","kind":"noun","head":null}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":2,"text":"Grace Period","kind":"compound","head":"Period"}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":3,"text":"Reinstatement Rights","kind":"compound","head":"Rights"}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":4,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":5,"text":"five years","kind":"other","head":null}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":6,"text":"date of lapse","kind":"compound","head":"date"}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":7,"text":"conditions","kind":"noun","head":null}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":8,"text":"written request for reinstatement","kind":"compound","head":"request"}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":9,"text":"reinstatement","kind":"noun","head":null}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":10,"text":"evidence of insurability","kind":"compound","head":"evidence"}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":11,"text":"overdue premiums","kind":"compound","head":"premiums"}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":12,"text":"interest","kind":"noun","head":null}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":13,"text":"rate","kind":"noun","head":null}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":14,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":15,"text":"time of reinstatement","kind":"compound","head":"time"}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":16,"text":"coverage","kind":"noun","head":null}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":17,"text":"Incontestability and Suicide Exclusion provisions","kind":"compound","head":"provisions"}
+{"paragraph_id":"95a260be-1c55-4ba7-8d80-abebb4fedb8f","position":18,"text":"date of reinstatement","kind":"compound","head":"date"}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":6,"text":"Company","kind":"noun","head":null}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":1,"text":"Death Benefit","kind":"term","head":null}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":2,"text":"Benefit Payable Upon Death","kind":"term","head":null}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":3,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":4,"text":"Policy","kind":"noun","head":null}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":5,"text":"Expiry Date","kind":"compound","head":"Date"}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":7,"text":"death benefit","kind":"term","head":null}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":8,"text":"Beneficiary","kind":"noun","head":null}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":9,"text":"terms","kind":"noun","head":null}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":10,"text":"conditions","kind":"noun","head":null}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":11,"text":"Face Amount","kind":"compound","head":"Amount"}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":12,"text":"premiums","kind":"noun","head":null}
+{"paragraph_id":"57ae38a1-1ba5-4d83-9154-871f38fe6296","position":13,"text":"indebtedness","kind":"noun","head":null}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":1,"text":"Death Benefit","kind":"term","head":null}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":2,"text":"Proof of Death","kind":"term","head":null}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":3,"text":"death benefit","kind":"compound","head":"benefit"}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":4,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":5,"text":"proof","kind":"noun","head":null}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":6,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":7,"text":"death","kind":"noun","head":null}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":8,"text":"certified death certificate","kind":"compound","head":"certificate"}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":9,"text":"additional documentation","kind":"other","head":"documentation"}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":10,"text":"right","kind":"noun","head":null}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":11,"text":"cause","kind":"noun","head":null}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":12,"text":"circumstances","kind":"noun","head":null}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":13,"text":"claim","kind":"noun","head":null}
+{"paragraph_id":"d84cf65c-9905-4b7e-a32b-e477144bd968","position":14,"text":"contestability period","kind":"compound","head":"period"}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":1,"text":"Death Benefit","kind":"term","head":"Benefit"}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":2,"text":"Payment of Proceeds","kind":"term","head":"Payment"}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":3,"text":"Death benefit proceeds","kind":"compound","head":"proceeds"}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":4,"text":"lump sum","kind":"compound","head":"sum"}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":5,"text":"alternative payment option","kind":"compound","head":"option"}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":6,"text":"Policy Owner","kind":"term","head":"Owner"}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":7,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":8,"text":"lifetime","kind":"noun","head":null}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":9,"text":"Beneficiary","kind":"term","head":null}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":10,"text":"death","kind":"noun","head":null}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":11,"text":"Payment","kind":"noun","head":null}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":12,"text":"receipt","kind":"noun","head":null}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":13,"text":"approval","kind":"noun","head":null}
+{"paragraph_id":"2aac2baa-7ad1-47de-89c4-d69d31b21b99","position":14,"text":"required claim documentation","kind":"compound","head":"documentation"}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":1,"text":"Beneficiary Provisions","kind":"term","head":null}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":2,"text":"Designation of Beneficiary","kind":"term","head":null}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":3,"text":"Beneficiary","kind":"term","head":null}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":4,"text":"person","kind":"noun","head":null}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":5,"text":"Policy Owner","kind":"term","head":null}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":6,"text":"death benefit","kind":"compound","head":"benefit"}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":7,"text":"death","kind":"noun","head":null}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":8,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":9,"text":"designation","kind":"noun","head":null}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":10,"text":"writing","kind":"noun","head":null}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":11,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":12,"text":"distribution percentages","kind":"compound","head":"percentages"}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":13,"text":"proceeds","kind":"noun","head":null}
+{"paragraph_id":"77bd9b29-c03e-421b-bb5b-19ffe578deaa","position":14,"text":"equal shares","kind":"other","head":"shares"}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":1,"text":"Beneficiary Provisions","kind":"term","head":null}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":2,"text":"Change of Beneficiary","kind":"term","head":null}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":3,"text":"irrevocable Beneficiary","kind":"compound","head":"Beneficiary"}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":4,"text":"Beneficiary","kind":"noun","head":null}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":5,"text":"Policy Owner","kind":"compound","head":"Owner"}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":6,"text":"lifetime","kind":"noun","head":null}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":7,"text":"Insured","kind":"noun","head":null}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":8,"text":"written request","kind":"compound","head":"request"}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":9,"text":"request","kind":"noun","head":null}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":10,"text":"Company","kind":"noun","head":null}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":11,"text":"change","kind":"noun","head":null}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":12,"text":"date","kind":"noun","head":null}
+{"paragraph_id":"3075ce1b-de6e-4bcf-a976-a4393dd67123","position":13,"text":"time","kind":"noun","head":null}
+{"paragraph_id":"5bccaf54-15a4-409a-8820-9f48f7c51fed","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"5bccaf54-15a4-409a-8820-9f48f7c51fed","position":1,"text":"Beneficiary Provisions","kind":"term","head":"Provisions"}
+{"paragraph_id":"5bccaf54-15a4-409a-8820-9f48f7c51fed","position":2,"text":"Simultaneous Death and Disclaimer","kind":"term","head":null}
+{"paragraph_id":"5bccaf54-15a4-409a-8820-9f48f7c51fed","position":3,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"5bccaf54-15a4-409a-8820-9f48f7c51fed","position":4,"text":"Beneficiary","kind":"term","head":null}
+{"paragraph_id":"5bccaf54-15a4-409a-8820-9f48f7c51fed","position":5,"text":"circumstances","kind":"noun","head":null}
+{"paragraph_id":"5bccaf54-15a4-409a-8820-9f48f7c51fed","position":6,"text":"order of death","kind":"compound","head":"order"}
+{"paragraph_id":"5bccaf54-15a4-409a-8820-9f48f7c51fed","position":7,"text":"death","kind":"noun","head":null}
+{"paragraph_id":"5bccaf54-15a4-409a-8820-9f48f7c51fed","position":8,"text":"proceeds","kind":"noun","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":1,"text":"Beneficiary Provisions","kind":"term","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":2,"text":"Facility of Payment","kind":"term","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":3,"text":"Beneficiary","kind":"noun","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":4,"text":"Insured","kind":"noun","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":5,"text":"90 days","kind":"other","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":6,"text":"death","kind":"noun","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":7,"text":"Company","kind":"noun","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":8,"text":"proceeds","kind":"noun","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":9,"text":"estate","kind":"noun","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":10,"text":"person","kind":"noun","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":11,"text":"expenses","kind":"noun","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":12,"text":"last illness","kind":"compound","head":"illness"}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":13,"text":"burial","kind":"noun","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":14,"text":"payment","kind":"noun","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":15,"text":"liability","kind":"noun","head":null}
+{"paragraph_id":"8b995f93-21cc-4a0f-944c-fe08b8d3f53c","position":16,"text":"amount","kind":"noun","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":1,"text":"Contestability and Suicide Clause","kind":"term","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":2,"text":"Incontestability","kind":"term","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":3,"text":"Policy","kind":"noun","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":4,"text":"lifetime","kind":"noun","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":5,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":6,"text":"period","kind":"noun","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":7,"text":"two (2) years","kind":"other","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":8,"text":"Issue Date","kind":"term","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":9,"text":"nonpayment","kind":"noun","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":10,"text":"premiums","kind":"noun","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":11,"text":"two-year contestability period","kind":"compound","head":"period"}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":12,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":13,"text":"claim","kind":"noun","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":14,"text":"material misrepresentation","kind":"compound","head":"misrepresentation"}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":15,"text":"application","kind":"noun","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":16,"text":"contestability period","kind":"compound","head":"period"}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":17,"text":"validity","kind":"noun","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":18,"text":"event","kind":"noun","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":19,"text":"misstatement","kind":"noun","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":20,"text":"fraud","kind":"noun","head":null}
+{"paragraph_id":"8f179a13-39af-4179-b51c-4bc217befb97","position":21,"text":"applicable state law","kind":"compound","head":"law"}
+{"paragraph_id":"152e1477-84c7-4597-9489-8d2e09bd08f9","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"152e1477-84c7-4597-9489-8d2e09bd08f9","position":1,"text":"Contestability and Suicide Clause","kind":"term","head":null}
+{"paragraph_id":"152e1477-84c7-4597-9489-8d2e09bd08f9","position":2,"text":"Contestability After Reinstatement","kind":"term","head":null}
+{"paragraph_id":"152e1477-84c7-4597-9489-8d2e09bd08f9","position":3,"text":"Policy","kind":"noun","head":null}
+{"paragraph_id":"152e1477-84c7-4597-9489-8d2e09bd08f9","position":4,"text":"two-year contestability period","kind":"compound","head":"contestability period"}
+{"paragraph_id":"152e1477-84c7-4597-9489-8d2e09bd08f9","position":5,"text":"contestability period","kind":"compound","head":"period"}
+{"paragraph_id":"152e1477-84c7-4597-9489-8d2e09bd08f9","position":6,"text":"date of reinstatement","kind":"compound","head":"date"}
+{"paragraph_id":"152e1477-84c7-4597-9489-8d2e09bd08f9","position":7,"text":"reinstatement","kind":"noun","head":null}
+{"paragraph_id":"152e1477-84c7-4597-9489-8d2e09bd08f9","position":8,"text":"statements","kind":"noun","head":null}
+{"paragraph_id":"152e1477-84c7-4597-9489-8d2e09bd08f9","position":9,"text":"reinstatement application","kind":"compound","head":"application"}
+{"paragraph_id":"152e1477-84c7-4597-9489-8d2e09bd08f9","position":10,"text":"application","kind":"noun","head":null}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":1,"text":"Contestability and Suicide Clause","kind":"term","head":"Clause"}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":2,"text":"Suicide Exclusion","kind":"term","head":"Exclusion"}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":3,"text":"Insured","kind":"term","head":null}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":4,"text":"suicide","kind":"noun","head":null}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":5,"text":"two (2) years","kind":"other","head":null}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":6,"text":"Issue Date","kind":"term","head":"Date"}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":7,"text":"date of reinstatement","kind":"compound","head":"date"}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":8,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":9,"text":"liability","kind":"noun","head":null}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":10,"text":"amount","kind":"noun","head":null}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":11,"text":"total premiums paid","kind":"compound","head":"premiums"}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":12,"text":"interest","kind":"noun","head":null}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":13,"text":"two years","kind":"other","head":null}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":14,"text":"full death benefit","kind":"compound","head":"benefit"}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":15,"text":"cause of death","kind":"compound","head":"cause"}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":16,"text":"terms","kind":"noun","head":null}
+{"paragraph_id":"bb013654-d3d1-40b6-b517-0dd267de59e5","position":17,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":1,"text":"Reinstatement and Continuation","kind":"term","head":null}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":2,"text":"Right to Reinstate","kind":"term","head":"Right"}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":3,"text":"Policy","kind":"noun","head":null}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":4,"text":"nonpayment","kind":"noun","head":null}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":5,"text":"premiums","kind":"noun","head":null}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":6,"text":"five (5) years","kind":"other","head":null}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":7,"text":"date of lapse","kind":"compound","head":"date"}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":8,"text":"conditions","kind":"noun","head":null}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":9,"text":"Policy Owner","kind":"term","head":"Owner"}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":10,"text":"written application for reinstatement","kind":"compound","head":"application"}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":11,"text":"Satisfactory evidence of the Insured’s insurability","kind":"other","head":null}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":12,"text":"evidence","kind":"noun","head":null}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":13,"text":"Insured’s insurability","kind":"compound","head":"insurability"}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":14,"text":"overdue premiums","kind":"compound","head":"premiums"}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":15,"text":"interest","kind":"noun","head":null}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":16,"text":"rate","kind":"noun","head":null}
+{"paragraph_id":"c984eb96-6826-4bb1-ab0f-4c61ddbeb06d","position":17,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"8379d869-d761-4c43-85c9-2bd7b420b582","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"8379d869-d761-4c43-85c9-2bd7b420b582","position":1,"text":"Reinstatement and Continuation","kind":"term","head":null}
+{"paragraph_id":"8379d869-d761-4c43-85c9-2bd7b420b582","position":2,"text":"Effect of Reinstatement","kind":"term","head":"Effect"}
+{"paragraph_id":"8379d869-d761-4c43-85c9-2bd7b420b582","position":3,"text":"reinstatement","kind":"noun","head":null}
+{"paragraph_id":"8379d869-d761-4c43-85c9-2bd7b420b582","position":4,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"8379d869-d761-4c43-85c9-2bd7b420b582","position":5,"text":"two-year contestability period","kind":"compound","head":"period"}
+{"paragraph_id":"8379d869-d761-4c43-85c9-2bd7b420b582","position":6,"text":"date of reinstatement","kind":"compound","head":"date"}
+{"paragraph_id":"8379d869-d761-4c43-85c9-2bd7b420b582","position":7,"text":"suicide exclusion","kind":"compound","head":"exclusion"}
+{"paragraph_id":"8379d869-d761-4c43-85c9-2bd7b420b582","position":8,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"8379d869-d761-4c43-85c9-2bd7b420b582","position":9,"text":"claim","kind":"noun","head":null}
+{"paragraph_id":"8379d869-d761-4c43-85c9-2bd7b420b582","position":10,"text":"event","kind":"noun","head":null}
+{"paragraph_id":"8379d869-d761-4c43-85c9-2bd7b420b582","position":11,"text":"period","kind":"noun","head":null}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":1,"text":"Reinstatement and Continuation","kind":"term","head":null}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":2,"text":"Extension or Conversion at Expiry","kind":"term","head":null}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":3,"text":"Policy","kind":"noun","head":null}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":4,"text":"term period","kind":"compound","head":"period"}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":5,"text":"Expiry Date","kind":"term","head":"Date"}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":6,"text":"Policy Owner","kind":"term","head":"Owner"}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":7,"text":"permanent life insurance policy","kind":"compound","head":"policy"}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":8,"text":"Company","kind":"noun","head":null}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":9,"text":"evidence of insurability","kind":"compound","head":"evidence"}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":10,"text":"request","kind":"noun","head":null}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":11,"text":"conversion period","kind":"compound","head":"period"}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":12,"text":"Insured","kind":"noun","head":null}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":13,"text":"maximum conversion age","kind":"compound","head":"age"}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":14,"text":"time of request","kind":"other","head":"time"}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":15,"text":"Premiums","kind":"noun","head":null}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":16,"text":"new policy","kind":"other","head":"policy"}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":17,"text":"terms","kind":"noun","head":null}
+{"paragraph_id":"896cf093-1570-4b42-96f8-a8517c37151c","position":18,"text":"selected product","kind":"other","head":"product"}
+{"paragraph_id":"ad4e73de-9066-4d0c-a41c-105deb2ea4a0","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"ad4e73de-9066-4d0c-a41c-105deb2ea4a0","position":1,"text":"Legal Provisions and Governing Law","kind":"term","head":null}
+{"paragraph_id":"ad4e73de-9066-4d0c-a41c-105deb2ea4a0","position":2,"text":"Governing Law","kind":"term","head":"Law"}
+{"paragraph_id":"ad4e73de-9066-4d0c-a41c-105deb2ea4a0","position":3,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"ad4e73de-9066-4d0c-a41c-105deb2ea4a0","position":4,"text":"laws","kind":"noun","head":null}
+{"paragraph_id":"ad4e73de-9066-4d0c-a41c-105deb2ea4a0","position":5,"text":"State of New York","kind":"term","head":"State"}
+{"paragraph_id":"ad4e73de-9066-4d0c-a41c-105deb2ea4a0","position":6,"text":"dispute","kind":"noun","head":null}
+{"paragraph_id":"ad4e73de-9066-4d0c-a41c-105deb2ea4a0","position":7,"text":"court of competent jurisdiction","kind":"compound","head":"court"}
+{"paragraph_id":"ad4e73de-9066-4d0c-a41c-105deb2ea4a0","position":8,"text":"law","kind":"noun","head":null}
+{"paragraph_id":"6d7b5a1c-518c-4fcb-bfcf-282eaf6131bd","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"6d7b5a1c-518c-4fcb-bfcf-282eaf6131bd","position":1,"text":"Legal Provisions and Governing Law","kind":"term","head":null}
+{"paragraph_id":"6d7b5a1c-518c-4fcb-bfcf-282eaf6131bd","position":2,"text":"Notice and Correspondence","kind":"term","head":null}
+{"paragraph_id":"6d7b5a1c-518c-4fcb-bfcf-282eaf6131bd","position":3,"text":"notices","kind":"noun","head":null}
+{"paragraph_id":"6d7b5a1c-518c-4fcb-bfcf-282eaf6131bd","position":4,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"6d7b5a1c-518c-4fcb-bfcf-282eaf6131bd","position":5,"text":"Administrative Office","kind":"compound","head":"Office"}
+{"paragraph_id":"6d7b5a1c-518c-4fcb-bfcf-282eaf6131bd","position":6,"text":"address","kind":"noun","head":null}
+{"paragraph_id":"6d7b5a1c-518c-4fcb-bfcf-282eaf6131bd","position":7,"text":"Policy Owner","kind":"term","head":"Owner"}
+{"paragraph_id":"6d7b5a1c-518c-4fcb-bfcf-282eaf6131bd","position":8,"text":"records","kind":"noun","head":null}
+{"paragraph_id":"6d7b5a1c-518c-4fcb-bfcf-282eaf6131bd","position":9,"text":"responsibility","kind":"noun","head":null}
+{"paragraph_id":"6d7b5a1c-518c-4fcb-bfcf-282eaf6131bd","position":10,"text":"change","kind":"noun","head":null}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":1,"text":"Legal Provisions","kind":"compound","head":"Provisions"}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":2,"text":"Governing Law","kind":"compound","head":"Law"}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":3,"text":"Policy Statements","kind":"compound","head":"Statements"}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":4,"text":"Confirmations","kind":"noun","head":null}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":5,"text":"Company","kind":"noun","head":null}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":6,"text":"periodic statements","kind":"other","head":"statements"}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":7,"text":"confirmations of coverage","kind":"compound","head":"confirmations"}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":8,"text":"coverage","kind":"noun","head":null}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":9,"text":"premium payment status","kind":"compound","head":"status"}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":10,"text":"relevant information","kind":"other","head":"information"}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":11,"text":"terms","kind":"noun","head":null}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":12,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":13,"text":"properly authorized amendment","kind":"other","head":"amendment"}
+{"paragraph_id":"f2749a2d-74ad-4c44-8e38-0224cd506d60","position":14,"text":"rider","kind":"noun","head":null}
+{"paragraph_id":"2de3974a-847b-4d10-bcc5-e495063efa2f","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"2de3974a-847b-4d10-bcc5-e495063efa2f","position":1,"text":"Legal Provisions and Governing Law","kind":"term","head":null}
+{"paragraph_id":"2de3974a-847b-4d10-bcc5-e495063efa2f","position":2,"text":"Privacy and Confidentiality","kind":"term","head":null}
+{"paragraph_id":"2de3974a-847b-4d10-bcc5-e495063efa2f","position":3,"text":"Company","kind":"noun","head":null}
+{"paragraph_id":"2de3974a-847b-4d10-bcc5-e495063efa2f","position":4,"text":"personal information","kind":"compound","head":"information"}
+{"paragraph_id":"2de3974a-847b-4d10-bcc5-e495063efa2f","position":5,"text":"Policy","kind":"noun","head":null}
+{"paragraph_id":"2de3974a-847b-4d10-bcc5-e495063efa2f","position":6,"text":"information","kind":"noun","head":null}
+{"paragraph_id":"2de3974a-847b-4d10-bcc5-e495063efa2f","position":7,"text":"underwriting","kind":"noun","head":null}
+{"paragraph_id":"2de3974a-847b-4d10-bcc5-e495063efa2f","position":8,"text":"claims","kind":"noun","head":null}
+{"paragraph_id":"2de3974a-847b-4d10-bcc5-e495063efa2f","position":9,"text":"administrative purposes","kind":"compound","head":"purposes"}
+{"paragraph_id":"2de3974a-847b-4d10-bcc5-e495063efa2f","position":10,"text":"privacy laws and regulations","kind":"compound","head":"laws and regulations"}
+{"paragraph_id":"cb816490-a30a-429e-aec7-cc806b8a625a","position":0,"text":"Policy Specifications","kind":"term","head":"Specifications"}
+{"paragraph_id":"cb816490-a30a-429e-aec7-cc806b8a625a","position":1,"text":"Legal Provisions and Governing Law","kind":"term","head":null}
+{"paragraph_id":"cb816490-a30a-429e-aec7-cc806b8a625a","position":2,"text":"Severability","kind":"term","head":null}
+{"paragraph_id":"cb816490-a30a-429e-aec7-cc806b8a625a","position":3,"text":"provision","kind":"noun","head":null}
+{"paragraph_id":"cb816490-a30a-429e-aec7-cc806b8a625a","position":4,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"cb816490-a30a-429e-aec7-cc806b8a625a","position":5,"text":"applicable law","kind":"compound","head":"law"}
+{"paragraph_id":"cb816490-a30a-429e-aec7-cc806b8a625a","position":6,"text":"remaining provisions","kind":"compound","head":"provisions"}
+{"paragraph_id":"cb816490-a30a-429e-aec7-cc806b8a625a","position":7,"text":"full force and effect","kind":"compound","head":null}
+{"paragraph_id":"cb816490-a30a-429e-aec7-cc806b8a625a","position":8,"text":"extent","kind":"noun","head":null}
+{"paragraph_id":"cb816490-a30a-429e-aec7-cc806b8a625a","position":9,"text":"law","kind":"noun","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":0,"text":"Policy Specifications","kind":"term","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":1,"text":"Legal Provisions and Governing Law","kind":"term","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":2,"text":"Entire Agreement and Waiver","kind":"term","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":3,"text":"Policy","kind":"term","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":4,"text":"complete agreement","kind":"compound","head":"agreement"}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":5,"text":"parties","kind":"noun","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":6,"text":"waiver","kind":"noun","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":7,"text":"term","kind":"noun","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":8,"text":"condition","kind":"noun","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":9,"text":"writing","kind":"noun","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":10,"text":"authorized officer","kind":"compound","head":"officer"}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":11,"text":"officer","kind":"noun","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":12,"text":"Company","kind":"term","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":13,"text":"Failure","kind":"noun","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":14,"text":"provision","kind":"noun","head":null}
+{"paragraph_id":"2d290023-05ea-4142-ad3e-f472305efafc","position":15,"text":"future enforcement","kind":"compound","head":"enforcement"}

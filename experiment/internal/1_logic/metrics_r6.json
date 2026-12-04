@@ -1,0 +1,1689 @@
+[
+ {
+  "slug": "IPB",
+  "run": "0",
+  "document_id": "e8c6266d-f3be-4f01-8d71-8ad246549b37",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/IPB/r0/",
+   "tbox": {
+    "iris": 2462,
+    "base": 2453,
+    "std": 9,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 513,
+    "base": 508,
+    "std": 5,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 7652,
+    "base": 7640,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 2160,
+    "complete": 2160,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 502,
+    "complete": 502,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 4056,
+    "complete": 4056,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 219,
+    "complete": 0,
+    "no_source": 219,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 701,
+   "with_pages": 701,
+   "ratio": 1.0,
+   "reached_with_lexicon": 702,
+   "with_pages_lexicon": 702,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 753
+  },
+  "prov_match": {
+   "entity": {
+    "mismatch": 618,
+    "match": 1542
+   },
+   "entity_service": {
+    "match": 2160
+   },
+   "property": {
+    "match": 502
+   },
+   "edge": {
+    "match": 4275
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "IPB",
+  "run": "1",
+  "document_id": "3956572b-abdd-4b24-af75-d449f21f1d7f",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/IPB/r1/",
+   "tbox": {
+    "iris": 2472,
+    "base": 2463,
+    "std": 9,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 517,
+    "base": 512,
+    "std": 5,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 7632,
+    "base": 7620,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 2170,
+    "complete": 2170,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 502,
+    "complete": 502,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 4052,
+    "complete": 4052,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 215,
+    "complete": 0,
+    "no_source": 215,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 680,
+   "with_pages": 680,
+   "ratio": 1.0,
+   "reached_with_lexicon": 680,
+   "with_pages_lexicon": 680,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 730
+  },
+  "prov_match": {
+   "entity": {
+    "mismatch": 619,
+    "match": 1551
+   },
+   "entity_service": {
+    "match": 2170
+   },
+   "property": {
+    "match": 502
+   },
+   "edge": {
+    "match": 4267
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "IPB",
+  "run": "2",
+  "document_id": "71617cdc-6f3c-49e7-b886-6c59c0ca0611",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/IPB/r2/",
+   "tbox": {
+    "iris": 2460,
+    "base": 2451,
+    "std": 9,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 522,
+    "base": 517,
+    "std": 5,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 7707,
+    "base": 7695,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 2166,
+    "complete": 2166,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 500,
+    "complete": 500,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 4095,
+    "complete": 4095,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 217,
+    "complete": 0,
+    "no_source": 217,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 715,
+   "with_pages": 715,
+   "ratio": 1.0,
+   "reached_with_lexicon": 716,
+   "with_pages_lexicon": 716,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 767
+  },
+  "prov_match": {
+   "entity": {
+    "match": 1541,
+    "mismatch": 625
+   },
+   "entity_service": {
+    "match": 2166
+   },
+   "property": {
+    "match": 500
+   },
+   "edge": {
+    "match": 4312
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "ADRP",
+  "run": "0",
+  "document_id": "9bce50a1-3d15-46e4-a93a-ce28dc2f8123",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/ADRP/r0/",
+   "tbox": {
+    "iris": 1258,
+    "base": 1249,
+    "std": 9,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 183,
+    "base": 179,
+    "std": 4,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 3560,
+    "base": 3548,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 930,
+    "complete": 930,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 357,
+    "complete": 357,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 1854,
+    "complete": 1854,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 95,
+    "complete": 0,
+    "no_source": 95,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 311,
+   "with_pages": 311,
+   "ratio": 1.0,
+   "reached_with_lexicon": 311,
+   "with_pages_lexicon": 311,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 333
+  },
+  "prov_match": {
+   "entity": {
+    "mismatch": 355,
+    "match": 575
+   },
+   "entity_service": {
+    "match": 930
+   },
+   "property": {
+    "match": 357
+   },
+   "edge": {
+    "match": 1949
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "ADRP",
+  "run": "1",
+  "document_id": "3fa802f4-2e85-4b0d-8768-28b2026a3332",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/ADRP/r1/",
+   "tbox": {
+    "iris": 1257,
+    "base": 1248,
+    "std": 9,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 179,
+    "base": 175,
+    "std": 4,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 3578,
+    "base": 3566,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 923,
+    "complete": 923,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 364,
+    "complete": 364,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 1866,
+    "complete": 1866,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 98,
+    "complete": 0,
+    "no_source": 98,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 314,
+   "with_pages": 314,
+   "ratio": 1.0,
+   "reached_with_lexicon": 314,
+   "with_pages_lexicon": 314,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 335
+  },
+  "prov_match": {
+   "entity": {
+    "mismatch": 351,
+    "match": 572
+   },
+   "entity_service": {
+    "match": 923
+   },
+   "property": {
+    "match": 364
+   },
+   "edge": {
+    "match": 1964
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "ADRP",
+  "run": "2",
+  "document_id": "1e5310ee-37a7-4e89-801d-57e7326bcb35",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/ADRP/r2/",
+   "tbox": {
+    "iris": 1254,
+    "base": 1245,
+    "std": 9,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 176,
+    "base": 172,
+    "std": 4,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 3565,
+    "base": 3553,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 924,
+    "complete": 924,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 361,
+    "complete": 361,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 1856,
+    "complete": 1856,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 98,
+    "complete": 0,
+    "no_source": 98,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 313,
+   "with_pages": 313,
+   "ratio": 1.0,
+   "reached_with_lexicon": 313,
+   "with_pages_lexicon": 313,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 333
+  },
+  "prov_match": {
+   "entity": {
+    "mismatch": 354,
+    "match": 570
+   },
+   "entity_service": {
+    "match": 924
+   },
+   "property": {
+    "match": 361
+   },
+   "edge": {
+    "match": 1954
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "ADP",
+  "run": "0",
+  "document_id": "2ad9e683-d7a8-4646-957b-747f299d3cc2",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/ADP/r0/",
+   "tbox": {
+    "iris": 1696,
+    "base": 1687,
+    "std": 9,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 209,
+    "base": 205,
+    "std": 4,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 4723,
+    "base": 4711,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 1294,
+    "complete": 1294,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 447,
+    "complete": 447,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 2370,
+    "complete": 2370,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 165,
+    "complete": 0,
+    "no_source": 165,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 434,
+   "with_pages": 434,
+   "ratio": 1.0,
+   "reached_with_lexicon": 434,
+   "with_pages_lexicon": 434,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 457
+  },
+  "prov_match": {
+   "entity": {
+    "mismatch": 444,
+    "match": 850
+   },
+   "entity_service": {
+    "match": 1294
+   },
+   "property": {
+    "match": 447
+   },
+   "edge": {
+    "match": 2535
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "ADP",
+  "run": "1",
+  "document_id": "64b5e379-43f5-4ba9-91d1-a2a124976076",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/ADP/r1/",
+   "tbox": {
+    "iris": 1696,
+    "base": 1687,
+    "std": 9,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 205,
+    "base": 201,
+    "std": 4,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 4724,
+    "base": 4712,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 1297,
+    "complete": 1297,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 446,
+    "complete": 446,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 2372,
+    "complete": 2372,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 162,
+    "complete": 0,
+    "no_source": 162,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 434,
+   "with_pages": 434,
+   "ratio": 1.0,
+   "reached_with_lexicon": 434,
+   "with_pages_lexicon": 434,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 457
+  },
+  "prov_match": {
+   "entity": {
+    "mismatch": 441,
+    "match": 856
+   },
+   "entity_service": {
+    "match": 1297
+   },
+   "property": {
+    "match": 446
+   },
+   "edge": {
+    "match": 2534
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "ADP",
+  "run": "2",
+  "document_id": "7a073cd7-0d1f-443a-933a-f1edb245db05",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/ADP/r2/",
+   "tbox": {
+    "iris": 1690,
+    "base": 1681,
+    "std": 9,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 207,
+    "base": 203,
+    "std": 4,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 4699,
+    "base": 4687,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 1287,
+    "complete": 1287,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 447,
+    "complete": 447,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 2360,
+    "complete": 2360,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 159,
+    "complete": 0,
+    "no_source": 159,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 433,
+   "with_pages": 433,
+   "ratio": 1.0,
+   "reached_with_lexicon": 433,
+   "with_pages_lexicon": 433,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 457
+  },
+  "prov_match": {
+   "entity": {
+    "mismatch": 447,
+    "match": 840
+   },
+   "entity_service": {
+    "match": 1287
+   },
+   "property": {
+    "match": 447
+   },
+   "edge": {
+    "match": 2519
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "sen",
+  "run": "0",
+  "document_id": "bb9ac645-5cc6-4112-a64f-325b5a0c973f",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/sen/r0/",
+   "tbox": {
+    "iris": 82,
+    "base": 73,
+    "std": 9,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 30,
+    "base": 27,
+    "std": 3,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 233,
+    "base": 221,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 54,
+    "complete": 54,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 33,
+    "complete": 33,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 79,
+    "complete": 79,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 1,
+    "complete": 0,
+    "no_source": 1,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 53,
+   "with_pages": 53,
+   "ratio": 1.0,
+   "reached_with_lexicon": 53,
+   "with_pages_lexicon": 53,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 71
+  },
+  "prov_match": {
+   "entity": {
+    "mismatch": 23,
+    "match": 31
+   },
+   "entity_service": {
+    "match": 54
+   },
+   "property": {
+    "match": 33
+   },
+   "edge": {
+    "match": 80
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "sen",
+  "run": "1",
+  "document_id": "16b68d82-977e-472a-a0cf-3b93c77a73d1",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/sen/r1/",
+   "tbox": {
+    "iris": 79,
+    "base": 71,
+    "std": 8,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 30,
+    "base": 27,
+    "std": 3,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 227,
+    "base": 215,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 51,
+    "complete": 51,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 34,
+    "complete": 34,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 77,
+    "complete": 77,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 52,
+   "with_pages": 52,
+   "ratio": 1.0,
+   "reached_with_lexicon": 52,
+   "with_pages_lexicon": 52,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 71
+  },
+  "prov_match": {
+   "entity": {
+    "mismatch": 21,
+    "match": 30
+   },
+   "entity_service": {
+    "match": 51
+   },
+   "property": {
+    "match": 34
+   },
+   "edge": {
+    "match": 77
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "sen",
+  "run": "2",
+  "document_id": "031f6ba8-e558-4621-80e0-3bcaa7f9b61e",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/sen/r2/",
+   "tbox": {
+    "iris": 82,
+    "base": 73,
+    "std": 9,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 30,
+    "base": 27,
+    "std": 3,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 233,
+    "base": 221,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 54,
+    "complete": 54,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 33,
+    "complete": 33,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 79,
+    "complete": 79,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 1,
+    "complete": 0,
+    "no_source": 1,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 53,
+   "with_pages": 53,
+   "ratio": 1.0,
+   "reached_with_lexicon": 53,
+   "with_pages_lexicon": 53,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 71
+  },
+  "prov_match": {
+   "entity": {
+    "mismatch": 22,
+    "match": 32
+   },
+   "entity_service": {
+    "match": 54
+   },
+   "property": {
+    "match": 33
+   },
+   "edge": {
+    "match": 80
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "equi",
+  "run": "0",
+  "document_id": "9fd9a499-f280-41f2-ae02-11f903bca056",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/equi/r0/",
+   "tbox": {
+    "iris": 95,
+    "base": 87,
+    "std": 8,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 19,
+    "base": 16,
+    "std": 3,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 253,
+    "base": 241,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 58,
+    "complete": 58,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 36,
+    "complete": 36,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 95,
+    "complete": 95,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 2,
+    "complete": 0,
+    "no_source": 2,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 49,
+   "with_pages": 49,
+   "ratio": 1.0,
+   "reached_with_lexicon": 49,
+   "with_pages_lexicon": 49,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 58
+  },
+  "prov_match": {
+   "entity": {
+    "match": 33,
+    "mismatch": 25
+   },
+   "entity_service": {
+    "match": 58
+   },
+   "property": {
+    "match": 36
+   },
+   "edge": {
+    "match": 97
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "equi",
+  "run": "1",
+  "document_id": "f4389cd7-6b4c-4bab-a509-b6c9758c2d15",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/equi/r1/",
+   "tbox": {
+    "iris": 97,
+    "base": 89,
+    "std": 8,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 19,
+    "base": 16,
+    "std": 3,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 253,
+    "base": 241,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 58,
+    "complete": 58,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 38,
+    "complete": 38,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 94,
+    "complete": 94,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 2,
+    "complete": 0,
+    "no_source": 2,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 48,
+   "with_pages": 48,
+   "ratio": 1.0,
+   "reached_with_lexicon": 48,
+   "with_pages_lexicon": 48,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 58
+  },
+  "prov_match": {
+   "entity": {
+    "mismatch": 25,
+    "match": 33
+   },
+   "entity_service": {
+    "match": 58
+   },
+   "property": {
+    "match": 38
+   },
+   "edge": {
+    "match": 96
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ },
+ {
+  "slug": "equi",
+  "run": "2",
+  "document_id": "c3c7a670-4a4b-48af-8560-76d32879ebf9",
+  "verification": {
+   "rows": 1,
+   "passed": true,
+   "syntax_ok": true,
+   "punning_ok": true,
+   "consistent": true,
+   "reasoner_note": "",
+   "oops_note": "",
+   "syntax_error": "",
+   "punned": [],
+   "pitfalls": 0,
+   "pitfall_severity": {},
+   "pitfall_kind": {}
+  },
+  "namespace": {
+   "base_iri": "http://ontoops.local/equi/r2/",
+   "tbox": {
+    "iris": 95,
+    "base": 87,
+    "std": 8,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "abox": {
+    "iris": 19,
+    "base": 16,
+    "std": 3,
+    "ns": 0,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   },
+   "prov": {
+    "iris": 255,
+    "base": 243,
+    "std": 10,
+    "ns": 2,
+    "other": 0,
+    "purity": 1.0,
+    "other_examples": [],
+    "file_matches_snapshot": true
+   }
+  },
+  "provenance": {
+   "entity": {
+    "n": 58,
+    "complete": 58,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "property": {
+    "n": 36,
+    "complete": 36,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:asserts": {
+    "n": 97,
+    "complete": 97,
+    "no_source": 0,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 1.0
+   },
+   "edge:subclass_of": {
+    "n": 2,
+    "complete": 0,
+    "no_source": 2,
+    "dangling_triple": 0,
+    "dangling_paragraph": 0,
+    "closure": 0.0
+   }
+  },
+  "page_trace": {
+   "reached_paragraphs": 49,
+   "with_pages": 49,
+   "ratio": 1.0,
+   "reached_with_lexicon": 49,
+   "with_pages_lexicon": 49,
+   "ratio_lexicon": 1.0,
+   "lexicon_dangling_paragraph": 0,
+   "paragraphs_total": 58
+  },
+  "prov_match": {
+   "entity": {
+    "mismatch": 24,
+    "match": 34
+   },
+   "entity_service": {
+    "match": 58
+   },
+   "property": {
+    "match": 36
+   },
+   "edge": {
+    "match": 99
+   },
+   "prov_only_elements": 0,
+   "examples": []
+  }
+ }
+]

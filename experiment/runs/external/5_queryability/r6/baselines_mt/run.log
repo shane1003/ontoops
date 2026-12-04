@@ -1,0 +1,9 @@
+2026-12-04T09:12:31+09:00 start gold-sen__multi_sen
+2026-12-04T09:12:31+09:00 start gold-sen__base_sen
+2026-12-04T09:12:31+09:00 start gold-equi__copy
+2026-12-04T09:12:31+09:00 start gold-equi__multi_qa_2
+2026-12-04T12:07:19+09:00 end gold-equi__multi_qa_2 exit 0
+2026-12-04T12:55:19+09:00 end gold-equi__copy exit 0
+2026-12-04T13:52:07+09:00 end gold-sen__base_sen exit 0
+2026-12-04T14:35:09+09:00 end gold-sen__multi_sen exit 0
+2026-12-04T14:35:09+09:00 all done

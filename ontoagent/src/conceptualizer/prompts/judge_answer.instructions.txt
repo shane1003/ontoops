@@ -1,0 +1,1 @@
+Grade the candidate answer against the reference answer to the question.

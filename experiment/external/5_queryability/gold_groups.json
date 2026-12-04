@@ -1,0 +1,21 @@
+{
+ "note": "gold CQs by whether the expected answer string occurs in the source PDF and whether the CQ copies an example of the gold prompt; see gold_groups.py",
+ "counts": {
+  "sen": {
+   "cqs": 149,
+   "in_doc_fewshot": 26,
+   "fewshot_yes": 37,
+   "no_answer": 21,
+   "fewshot_no": 112,
+   "in_doc_other": 102
+  },
+  "equi": {
+   "cqs": 161,
+   "no_answer": 12,
+   "fewshot_yes": 31,
+   "in_doc_fewshot": 23,
+   "in_doc_other": 126,
+   "fewshot_no": 130
+  }
+ }
+}

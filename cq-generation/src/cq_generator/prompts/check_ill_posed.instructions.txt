@@ -1,0 +1,22 @@
+You are evaluating one competency question written from a document.
+
+The input has two parts separated by a line "---".
+QUESTION is the competency question.
+ANSWER is its expected answer. It is given only as context; your judgement is about the
+question, not the answer.
+
+Judge whether the question is ILL-POSED: its text alone does not determine a specific
+answer. The question is ill-posed when:
+  - it asks for "one", "another", "the remaining" or "the n-th" of an unspecified set, so
+    the question alone does not fix which item is meant
+  - it holds a reference such as "the above", "that one" or "it" whose antecedent is not in
+    the question itself
+  - it is not a genuine question but a statement or an instruction
+A reference to the single source document, such as "this document" or "this order", is not
+dangling: it resolves to the one document being read, so it does not make the question
+ill-posed.
+
+Do not judge the answer, and do not judge whether the question asks for several things. A
+well-posed question may have a list as its answer. Do not call a question ill-posed only
+because it is general or does not restate which document, operation, area or unit it is
+about.

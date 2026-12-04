@@ -1,0 +1,22 @@
+summary: 문서 등록 (POST /indexing/documents)
+description: >-
+  S3의 PDF를 읽어 문서 한 행으로 등록한다. 같은 PDF를 다시 등록하면 새 문서가 된다.
+kind: script
+schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  properties:
+    base_url:
+      type: string
+      description: CQ Generator API 주소
+    document_file:
+      type: object
+      format: resource-s3_object
+      description: 입력 PDF의 S3 객체
+    name:
+      type: string
+      description: 문서 이름
+  required:
+    - base_url
+    - document_file
+    - name

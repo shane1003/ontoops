@@ -1,0 +1,7 @@
+Return a single JSON object and nothing else, with exactly this shape:
+{"triples":[{"subject":"text","predicate":"text","object":"text","annotation":"text"}],"unmapped":["text"]}
+
+- "triples" lists the statements in the order the paragraph makes them. Use [] when the paragraph makes none.
+- "subject", "predicate", and "object" are non-empty text; "annotation" is text or null.
+- "unmapped" lists spans in paragraph order. Use [] when everything was mapped.
+- Output only the JSON object: no prose, no code fences.

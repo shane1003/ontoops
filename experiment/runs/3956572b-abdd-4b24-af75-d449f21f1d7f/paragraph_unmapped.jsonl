@@ -1,0 +1,1030 @@
+{"paragraph_id":"5e0b7676-3f63-49dc-ab62-88e1ef38e524","position":0,"span":"2-26."}
+{"paragraph_id":"a4c0d182-9c9a-4a09-9d9c-dd95425731eb","position":0,"span":"Note."}
+{"paragraph_id":"ff2689fb-f210-424c-bb05-fa40373e52d2","position":0,"span":"D-3."}
+{"paragraph_id":"3d233144-675e-4325-9184-7fb8e7b97050","position":0,"span":"STEP 1 CYBERSPACE CONSIDERATIONS"}
+{"paragraph_id":"3d233144-675e-4325-9184-7fb8e7b97050","position":1,"span":"Appendix D IPB Cyberspace Considerations"}
+{"paragraph_id":"3d233144-675e-4325-9184-7fb8e7b97050","position":2,"span":"INTEGRATING CYBERSPACE CONSIDERATIONS INTO IPB"}
+{"paragraph_id":"3d233144-675e-4325-9184-7fb8e7b97050","position":3,"span":"STEP 1—DEFINE THE OPERATIONAL ENVIRONMENT"}
+{"paragraph_id":"5adb3578-f600-430e-b3df-4d1b2fa7f98a","position":0,"span":"D-4."}
+{"paragraph_id":"bd0fe50d-4864-4343-a60b-fd958c6dac65","position":0,"span":"Note."}
+{"paragraph_id":"a170e74a-9e59-484d-96a5-a8e455e90b00","position":0,"span":"4-33."}
+{"paragraph_id":"d70d6e51-8d1f-441f-a503-79d256c473f4","position":0,"span":"4-43."}
+{"paragraph_id":"e2617e4c-cf75-4295-9368-837f33f3d77f","position":0,"span":"(continued)"}
+{"paragraph_id":"e2617e4c-cf75-4295-9368-837f33f3d77f","position":1,"span":"---"}
+{"paragraph_id":"e2617e4c-cf75-4295-9368-837f33f3d77f","position":2,"span":"PART TWO Fundamental Task Techniques"}
+{"paragraph_id":"e2617e4c-cf75-4295-9368-837f33f3d77f","position":3,"span":"Chapter 4 Step 2—Describe Environmental Effects on Operations"}
+{"paragraph_id":"e2617e4c-cf75-4295-9368-837f33f3d77f","position":4,"span":"HOW TO DO IT: THE PROCESS"}
+{"paragraph_id":"e2617e4c-cf75-4295-9368-837f33f3d77f","position":5,"span":"DESCRIBE HOW CIVIL CONSIDERATIONS CAN AFFECT FRIENDLY AND THREAT OPERATIONS"}
+{"paragraph_id":"e2617e4c-cf75-4295-9368-837f33f3d77f","position":6,"span":"POLITICAL"}
+{"paragraph_id":"45227489-8aee-4999-909b-874073e0cedc","position":0,"span":"1-23."}
+{"paragraph_id":"45227489-8aee-4999-909b-874073e0cedc","position":1,"span":"(Chapter 5 discusses step 3 more fully.)"}
+{"paragraph_id":"d114f7b9-1991-4efc-9d0a-eddf348e61fc","position":0,"span":"Preface"}
+{"paragraph_id":"051417f9-258e-41d2-8a74-9f644cefa988","position":0,"span":"Preface"}
+{"paragraph_id":"51f7f771-7819-41d5-ab63-1fb8746708b7","position":0,"span":"(See FM 27-10.)"}
+{"paragraph_id":"627207f6-4792-4a35-94e9-b44676ba4017","position":0,"span":"Preface"}
+{"paragraph_id":"a4d4ff21-cdea-4f30-a521-52669198d4c0","position":0,"span":"or"}
+{"paragraph_id":"19502da8-3edd-4a47-8ccf-ef63775c60e0","position":0,"span":"Acknowledgement"}
+{"paragraph_id":"22e37385-7051-4b42-88c6-d4f7bdc1ae4f","position":0,"span":"Introduction"}
+{"paragraph_id":"667eb6b4-a2f3-4654-8706-c90eb2080753","position":0,"span":"Introduction"}
+{"paragraph_id":"c744e9a4-63ba-469a-ad5e-c240acd23d01","position":0,"span":"This publication—"}
+{"paragraph_id":"c744e9a4-63ba-469a-ad5e-c240acd23d01","position":1,"span":"---"}
+{"paragraph_id":"c744e9a4-63ba-469a-ad5e-c240acd23d01","position":2,"span":"Introduction"}
+{"paragraph_id":"960e8a8d-8265-426f-a48c-a4a9456c499e","position":0,"span":"1-1."}
+{"paragraph_id":"e24fc90d-f3f7-44bb-930a-5ccc71280f68","position":0,"span":"1-2."}
+{"paragraph_id":"e24fc90d-f3f7-44bb-930a-5ccc71280f68","position":1,"span":"Additionally,"}
+{"paragraph_id":"59af2f0c-34e3-403b-9ea1-3a205a3e9481","position":0,"span":"1-3."}
+{"paragraph_id":"59af2f0c-34e3-403b-9ea1-3a205a3e9481","position":1,"span":"(See FM 2-0 and ADRP 1-03 for intelligence warfighting function tasks and measures of performance, respectively.)"}
+{"paragraph_id":"fd7e5346-4436-4369-8d0c-5a76232f7813","position":0,"span":"1-4."}
+{"paragraph_id":"3a468343-633c-4c77-8556-d8f308f15263","position":0,"span":"1-5."}
+{"paragraph_id":"106867bc-fec7-4a22-ac31-e717a2e3af3f","position":0,"span":"1-6."}
+{"paragraph_id":"c48810ce-229c-4e1d-8321-974624a22d15","position":0,"span":"1-7."}
+{"paragraph_id":"768b8515-661b-49df-8338-0e2631e29d42","position":0,"span":"1-8."}
+{"paragraph_id":"0bb63452-0d86-4072-9b0e-f431b49b96df","position":0,"span":"1-9."}
+{"paragraph_id":"0bb63452-0d86-4072-9b0e-f431b49b96df","position":1,"span":"(See chapter 8.)"}
+{"paragraph_id":"0bb63452-0d86-4072-9b0e-f431b49b96df","position":2,"span":"(See FM 3-0 for more on these operations.)"}
+{"paragraph_id":"0bb63452-0d86-4072-9b0e-f431b49b96df","position":3,"span":"(See paragraph 1-60.)"}
+{"paragraph_id":"2eecc211-a319-42f2-a5aa-eb803cf9b63a","position":0,"span":"1-10."}
+{"paragraph_id":"2eecc211-a319-42f2-a5aa-eb803cf9b63a","position":1,"span":"(See paragraphs 127 through 1-33.)"}
+{"paragraph_id":"5e13d0ce-972c-4508-ac08-832134032eee","position":0,"span":"1-11."}
+{"paragraph_id":"d4dc4f3b-66fc-455c-a20f-efec8dc8f9fc","position":0,"span":"1-12."}
+{"paragraph_id":"d4dc4f3b-66fc-455c-a20f-efec8dc8f9fc","position":1,"span":"(See FM 6-0 for more information on the running estimate.)"}
+{"paragraph_id":"e9f9fe29-4de1-4ce8-b31c-c8b85b1fe7e3","position":0,"span":"1-13."}
+{"paragraph_id":"58252afc-c135-4fde-8ad3-de7241804ede","position":0,"span":"1-14."}
+{"paragraph_id":"58252afc-c135-4fde-8ad3-de7241804ede","position":1,"span":"(JP 3-0)."}
+{"paragraph_id":"0d9853b7-3df6-4d6b-9412-2960d49b26c1","position":0,"span":"1-15."}
+{"paragraph_id":"57829b85-ded1-4991-9996-459f76c23bd7","position":0,"span":"1-16."}
+{"paragraph_id":"cceea208-86e8-4a88-beaa-0bb7373a7400","position":0,"span":"1-17."}
+{"paragraph_id":"5d481fa6-47ca-4f63-bd88-9d0f1dcc5a56","position":0,"span":"1-18."}
+{"paragraph_id":"c0e633fe-5af5-4ccb-bb2d-991477b08c36","position":0,"span":"1-19."}
+{"paragraph_id":"a79da127-e54e-4569-99aa-f5f44e401657","position":0,"span":"1-20."}
+{"paragraph_id":"a79da127-e54e-4569-99aa-f5f44e401657","position":1,"span":"(Chapter 4 discusses step 2 fully.)"}
+{"paragraph_id":"0a8a3804-fd0b-4323-99fe-f6555b0c72da","position":0,"span":"1-21."}
+{"paragraph_id":"06270cec-2547-4b2d-814d-36cf65f54577","position":0,"span":"1-22."}
+{"paragraph_id":"b424bcdd-3b91-4fd2-a79d-b6ff80441984","position":0,"span":"1-24."}
+{"paragraph_id":"478122e3-d8d8-4e85-932a-cd023677c710","position":0,"span":"1-25."}
+{"paragraph_id":"98220ac5-cd50-49b7-abd3-283a0a98ec3a","position":0,"span":"1-26."}
+{"paragraph_id":"98220ac5-cd50-49b7-abd3-283a0a98ec3a","position":1,"span":"(Chapter 6 discusses step 4 fully.)"}
+{"paragraph_id":"80a8a207-e043-4695-ad31-89bcffb4da7b","position":0,"span":"1-27."}
+{"paragraph_id":"d0a87db0-7f8f-4daf-9090-1f7752988d06","position":0,"span":"1-28."}
+{"paragraph_id":"94479882-9f1c-4d2b-ab88-5c3ad90a639b","position":0,"span":"1-29."}
+{"paragraph_id":"a729b82e-422a-477f-8cb7-11d87f06c175","position":0,"span":"1-30."}
+{"paragraph_id":"a729b82e-422a-477f-8cb7-11d87f06c175","position":1,"span":"however,"}
+{"paragraph_id":"e3f77f6e-ba0c-49dd-b6e8-b91a9d82a705","position":0,"span":"1-32."}
+{"paragraph_id":"e3f77f6e-ba0c-49dd-b6e8-b91a9d82a705","position":1,"span":"(See FM 3-13.)"}
+{"paragraph_id":"e3f77f6e-ba0c-49dd-b6e8-b91a9d82a705","position":2,"span":"(See ATP 3-34.81.)"}
+{"paragraph_id":"e3f77f6e-ba0c-49dd-b6e8-b91a9d82a705","position":3,"span":"(See ATP 3-01.16.)"}
+{"paragraph_id":"e3f77f6e-ba0c-49dd-b6e8-b91a9d82a705","position":4,"span":"(See FM 3-12.)"}
+{"paragraph_id":"69765695-a9f2-4190-9f0d-1e682cd05a92","position":0,"span":"1-33."}
+{"paragraph_id":"4727f863-ffdd-4bb9-979d-5e1f18fa4645","position":0,"span":"1-34."}
+{"paragraph_id":"4727f863-ffdd-4bb9-979d-5e1f18fa4645","position":1,"span":"(See chapter 2.)"}
+{"paragraph_id":"c1ce34aa-b374-464f-932c-bbcbbc42d5cc","position":0,"span":"7-19."}
+{"paragraph_id":"7af2f64a-f5b9-4d52-8d09-05547c308e48","position":0,"span":"1-35."}
+{"paragraph_id":"c9dcab27-a81e-40dc-9b3e-7ef06f848287","position":0,"span":"1-36."}
+{"paragraph_id":"3e87f9bd-68ca-4494-a277-9518cf854e02","position":0,"span":"1-37."}
+{"paragraph_id":"3e87f9bd-68ca-4494-a277-9518cf854e02","position":1,"span":"(JP 3-60)"}
+{"paragraph_id":"d4cdfe85-a3be-4d55-a110-0b80d33e06ba","position":0,"span":"1-38."}
+{"paragraph_id":"d4cdfe85-a3be-4d55-a110-0b80d33e06ba","position":1,"span":"(Chapter 6 discusses the identification of HVTs and indicators.)"}
+{"paragraph_id":"eca3ce65-5e9e-49a8-878f-2186398f1d60","position":0,"span":"1-39."}
+{"paragraph_id":"eca3ce65-5e9e-49a8-878f-2186398f1d60","position":1,"span":"(See ATP 3-60.)"}
+{"paragraph_id":"c23ecf1e-5887-4658-ae35-559a08ce3dcd","position":0,"span":"1-40."}
+{"paragraph_id":"c23ecf1e-5887-4658-ae35-559a08ce3dcd","position":1,"span":"(See ATP 5-19 for additional information on risk management.)"}
+{"paragraph_id":"915abecd-954c-48a7-ae12-8c1b7788b99b","position":0,"span":"1-41."}
+{"paragraph_id":"be424eef-1b83-491d-873e-4568ea4fe200","position":0,"span":"1-42."}
+{"paragraph_id":"ab67623e-05bd-4360-ac8d-65fc2cd8ae00","position":0,"span":"1-43."}
+{"paragraph_id":"24dcd7d7-9b81-46fc-b794-43246690de1c","position":0,"span":"1-44."}
+{"paragraph_id":"24dcd7d7-9b81-46fc-b794-43246690de1c","position":1,"span":"This means that"}
+{"paragraph_id":"292418d9-7cd0-4c6a-a294-9687939e43e3","position":0,"span":"1-45."}
+{"paragraph_id":"182f6ae6-378e-4522-9034-aa5d8006a7e5","position":0,"span":"1-46."}
+{"paragraph_id":"182f6ae6-378e-4522-9034-aa5d8006a7e5","position":1,"span":"(JP 2-01.3)"}
+{"paragraph_id":"182f6ae6-378e-4522-9034-aa5d8006a7e5","position":2,"span":"(JP 2-01.3)"}
+{"paragraph_id":"182f6ae6-378e-4522-9034-aa5d8006a7e5","position":3,"span":"rather"}
+{"paragraph_id":"969ce004-a19f-4298-8191-759e1f1f4c3e","position":0,"span":"1-47."}
+{"paragraph_id":"40db90cc-bec3-4516-9fef-ba54552189a9","position":0,"span":"1-48."}
+{"paragraph_id":"40db90cc-bec3-4516-9fef-ba54552189a9","position":1,"span":"(See ATP 2-33.4 for more on functional analysis.)"}
+{"paragraph_id":"19f3122d-6bbf-4cf8-8182-4edf30d85edf","position":0,"span":"1-49."}
+{"paragraph_id":"55a2ac23-a90e-4e27-9a47-7f70f063a4cc","position":0,"span":"1-50."}
+{"paragraph_id":"55a2ac23-a90e-4e27-9a47-7f70f063a4cc","position":1,"span":"(See FM 2-0 for more information on the generate intelligence knowledge task.)"}
+{"paragraph_id":"8c195adc-5c3a-4340-a411-d3c6b33ffc06","position":0,"span":"1-51."}
+{"paragraph_id":"a328b3f5-b01b-4253-8b36-39a90f6e78e8","position":0,"span":"1-52."}
+{"paragraph_id":"1bb7097e-f4e6-4783-b5a4-aa1e8c3a7fc8","position":0,"span":"1-53."}
+{"paragraph_id":"f2ca251c-73f9-4311-b0ed-f186d8cbbfe7","position":0,"span":"1-54."}
+{"paragraph_id":"f2ca251c-73f9-4311-b0ed-f186d8cbbfe7","position":1,"span":"(See FM 3-0.)"}
+{"paragraph_id":"b119620b-1f56-4c3d-afb5-df3ad91a7109","position":0,"span":"1-55."}
+{"paragraph_id":"b119620b-1f56-4c3d-afb5-df3ad91a7109","position":1,"span":"Note."}
+{"paragraph_id":"b119620b-1f56-4c3d-afb5-df3ad91a7109","position":2,"span":"(JP 5-0)"}
+{"paragraph_id":"060b0976-4c73-4c2a-b677-e9508b882b88","position":0,"span":"1-56."}
+{"paragraph_id":"060b0976-4c73-4c2a-b677-e9508b882b88","position":1,"span":"Note."}
+{"paragraph_id":"372aac1d-4453-4cdd-921d-8fd95abd299a","position":0,"span":"1-57."}
+{"paragraph_id":"372aac1d-4453-4cdd-921d-8fd95abd299a","position":1,"span":"(See FM 3-0 for more information on these defeat mechanisms.)"}
+{"paragraph_id":"cfadfb0a-e8a9-47d0-89d8-299f59fbbf9c","position":0,"span":"1967 Arab-Israeli Six-Day War"}
+{"paragraph_id":"cfadfb0a-e8a9-47d0-89d8-299f59fbbf9c","position":1,"span":"Window of Opportunity Exploit the Window Position of Relative Advantage IPB Products to Identify"}
+{"paragraph_id":"cfadfb0a-e8a9-47d0-89d8-299f59fbbf9c","position":2,"span":"(See figure 6-14 on page 6-23.)"}
+{"paragraph_id":"cfadfb0a-e8a9-47d0-89d8-299f59fbbf9c","position":3,"span":"(See figure 6-15 on page 6-24.)"}
+{"paragraph_id":"cfadfb0a-e8a9-47d0-89d8-299f59fbbf9c","position":4,"span":"Threat overlay, threat model, threat template, situation template, threat model, threat template, situation template, and event template and matrix Enable"}
+{"paragraph_id":"d3f8e58d-f0a9-48ab-8419-11b7defb03fb","position":0,"span":"1-58."}
+{"paragraph_id":"6611ecf0-3fd4-4405-9f50-7b1cc5d65c38","position":0,"span":"1-59."}
+{"paragraph_id":"6713b37e-cce0-49c0-87b2-6385fb53d57f","position":0,"span":"1-60."}
+{"paragraph_id":"6713b37e-cce0-49c0-87b2-6385fb53d57f","position":1,"span":"(See FM 3-0 for details on operational framework considerations.)"}
+{"paragraph_id":"9dba8379-f140-44c4-9cb4-33de42565336","position":0,"span":"1-61."}
+{"paragraph_id":"9dba8379-f140-44c4-9cb4-33de42565336","position":1,"span":"(See chapter 8 for a detailed discussion.)"}
+{"paragraph_id":"57600863-2fb4-4721-b928-53138241e5d8","position":0,"span":"1-62."}
+{"paragraph_id":"b40912ec-2aca-4eae-9eed-798016b690eb","position":0,"span":"1-63."}
+{"paragraph_id":"b40912ec-2aca-4eae-9eed-798016b690eb","position":1,"span":"(See JP 2-01.3 for a detailed discussion of physical areas and factors.)"}
+{"paragraph_id":"7ac64d61-9028-4dff-9c00-7724672b76f7","position":0,"span":"1-64."}
+{"paragraph_id":"7ac64d61-9028-4dff-9c00-7724672b76f7","position":1,"span":"(For additional information on systems perspective, see JP 2-01.3 and JP 3-0.)"}
+{"paragraph_id":"0c914fb9-535a-4d67-ad97-841b4b9c6720","position":0,"span":"1-65."}
+{"paragraph_id":"43b717da-69e8-4c23-8716-a0a6e4aa23d6","position":0,"span":"2-1."}
+{"paragraph_id":"b4ca617f-d671-4744-b4df-a7276197d424","position":0,"span":"2-2."}
+{"paragraph_id":"b4d24e34-6b3b-48ff-9820-974ff3e985b0","position":0,"span":"2-3."}
+{"paragraph_id":"b4d24e34-6b3b-48ff-9820-974ff3e985b0","position":1,"span":"(See ADRP 5-0 for more information on the MDMP.)"}
+{"paragraph_id":"bf0c58b0-6a79-49b5-a8a0-9946430719fb","position":0,"span":"2-4."}
+{"paragraph_id":"d96615bd-3baf-4a4a-83ab-b021eb4dae3f","position":0,"span":"2-5."}
+{"paragraph_id":"f5c1e80a-1918-4148-b325-9d152d6c119d","position":0,"span":"2-6."}
+{"paragraph_id":"f5c1e80a-1918-4148-b325-9d152d6c119d","position":1,"span":""}
+{"paragraph_id":"1938d4e4-aa9e-4391-b4c7-72cf3e5facd6","position":0,"span":"2-17."}
+{"paragraph_id":"f2ae9ebd-4421-475c-8124-5a1b0343bf28","position":0,"span":"2-7."}
+{"paragraph_id":"071fe4a8-a4e3-4694-8d03-39ccd2cb8889","position":0,"span":"2-8."}
+{"paragraph_id":"10804dee-f9d6-4309-b029-5a76d7af516b","position":0,"span":"2-9."}
+{"paragraph_id":"f3d59127-16fa-4b2a-9297-b1dcb8f5a2cf","position":0,"span":"2-10."}
+{"paragraph_id":"ff5b6698-fb19-445a-b0b9-8442ad2de0c5","position":0,"span":"2-12."}
+{"paragraph_id":"427182c5-dfe6-4f45-a094-04100563ee62","position":0,"span":"2-13."}
+{"paragraph_id":"427182c5-dfe6-4f45-a094-04100563ee62","position":1,"span":"The following includes"}
+{"paragraph_id":"398b4d51-37a9-4770-b209-0fed5c8a6f99","position":0,"span":"2-14."}
+{"paragraph_id":"f1b01d92-98c9-42d6-82df-6d229a4f2ce8","position":0,"span":"2-15."}
+{"paragraph_id":"200f4826-c008-49a0-96bd-0039c102c177","position":0,"span":"2-16."}
+{"paragraph_id":"12d89ac6-ddfc-416f-b795-11ac2fe469f4","position":0,"span":"2-18."}
+{"paragraph_id":"0b7bb8b5-249d-4e9e-80cd-0a4d4cac12f0","position":0,"span":"2-19."}
+{"paragraph_id":"f586dc0d-8375-45ef-8649-db40bc2a3a72","position":0,"span":"2-20."}
+{"paragraph_id":"4371f54c-31e3-4c63-8b45-7cedf23d5404","position":0,"span":"2-21."}
+{"paragraph_id":"27b99b73-b4a9-4f95-a464-d5d006b32182","position":0,"span":"2-22."}
+{"paragraph_id":"d9f447a7-2a0c-4385-864b-f222014ff88a","position":0,"span":"2-23."}
+{"paragraph_id":"d9f447a7-2a0c-4385-864b-f222014ff88a","position":1,"span":"(For more information on the operations process, see ADRP 5-0.)"}
+{"paragraph_id":"5c99f198-23d5-4fd8-91d3-01846ee3a2c9","position":0,"span":"2-24."}
+{"paragraph_id":"5c99f198-23d5-4fd8-91d3-01846ee3a2c9","position":1,"span":"Understand."}
+{"paragraph_id":"5c99f198-23d5-4fd8-91d3-01846ee3a2c9","position":2,"span":"Visualize."}
+{"paragraph_id":"5c99f198-23d5-4fd8-91d3-01846ee3a2c9","position":3,"span":"Describe."}
+{"paragraph_id":"d26b187e-d647-4513-ba1b-6d03efd0288a","position":0,"span":"2-25."}
+{"paragraph_id":"fd480906-5ce0-4c8e-8f05-b2bd2d4acf00","position":0,"span":"3-1."}
+{"paragraph_id":"baa98b5f-b482-45a9-a7dc-ffb4f893434c","position":0,"span":"3-2."}
+{"paragraph_id":"baa98b5f-b482-45a9-a7dc-ffb4f893434c","position":1,"span":"Outcome of success:"}
+{"paragraph_id":"baa98b5f-b482-45a9-a7dc-ffb4f893434c","position":2,"span":"Consequences of failure:"}
+{"paragraph_id":"913f8cf6-c3cf-4d30-a0e2-1168d8550fc7","position":0,"span":"3-3."}
+{"paragraph_id":"619d9652-4f71-4422-a5cc-829d6343d7fc","position":0,"span":"(JP 3-0)"}
+{"paragraph_id":"75b245cf-e014-4b61-bf67-22049c9688c3","position":0,"span":"3-5."}
+{"paragraph_id":"75b245cf-e014-4b61-bf67-22049c9688c3","position":1,"span":"(See FM 3-0 for more information on AOs and decisive, shaping, and operational operations.)"}
+{"paragraph_id":"750f777e-a857-492c-8e0f-baf74377c13c","position":0,"span":"3-6."}
+{"paragraph_id":"993aef5c-c4a7-4ae6-aeeb-03aea5d27866","position":0,"span":"3-7. The AOI is—"}
+{"paragraph_id":"02cb1aed-48a4-4099-a3d5-853709ae74d7","position":0,"span":"3-8."}
+{"paragraph_id":"7de32076-bbfe-4e46-8d41-d8aecfaf3db3","position":0,"span":"3-9."}
+{"paragraph_id":"7de32076-bbfe-4e46-8d41-d8aecfaf3db3","position":1,"span":"(see paragraphs 3-19 through 3-22)"}
+{"paragraph_id":"e73b8627-ba8c-410b-a071-e0488ca946bd","position":0,"span":"3-10."}
+{"paragraph_id":"601b0ef6-f418-4268-913d-f5c73b6b35ba","position":0,"span":"3-11."}
+{"paragraph_id":"601b0ef6-f418-4268-913d-f5c73b6b35ba","position":1,"span":"for example,"}
+{"paragraph_id":"78723ec4-27fd-4e23-8c9f-65db5b5d8ec1","position":0,"span":"3-12."}
+{"paragraph_id":"f58078b2-7ede-49ef-b705-5fef013f297c","position":0,"span":"3-13."}
+{"paragraph_id":"99bd1873-20e3-4374-95f7-217170be32cc","position":0,"span":"3-14."}
+{"paragraph_id":"16f2633b-24aa-4e81-b22b-fcb6b1d91ccf","position":0,"span":"3-15."}
+{"paragraph_id":"94365a92-2660-44a9-bfd6-741f87cb0322","position":0,"span":"3-16."}
+{"paragraph_id":"97e9a6c1-9e3d-46d1-913e-4cf31f121a78","position":0,"span":"3-17."}
+{"paragraph_id":"d901c1ee-344a-4993-b4ea-8ea9dcfbda83","position":0,"span":"3-18."}
+{"paragraph_id":"d901c1ee-344a-4993-b4ea-8ea9dcfbda83","position":1,"span":"(See chapter 4 for more information on weather effects.)"}
+{"paragraph_id":"7989f9f5-19a3-46ba-9d03-6e79bad830d0","position":0,"span":"3-19."}
+{"paragraph_id":"7989f9f5-19a3-46ba-9d03-6e79bad830d0","position":1,"span":"(See chapter 4.)"}
+{"paragraph_id":"a0b1c50e-7e59-4d0d-a435-644a24188a80","position":0,"span":"3-20."}
+{"paragraph_id":"0b26a5ee-a376-4571-bba3-7e3974087810","position":0,"span":"4-31."}
+{"paragraph_id":"23892f5e-d8b4-48d4-8e33-94ba9706c826","position":0,"span":"3-21."}
+{"paragraph_id":"5b4f7669-d6a6-4c4b-a0d8-fd3dd0021a19","position":0,"span":"3-22."}
+{"paragraph_id":"5b4f7669-d6a6-4c4b-a0d8-fd3dd0021a19","position":1,"span":"(See paragraphs 4-96 through 4-103.)"}
+{"paragraph_id":"59703a84-b92c-48aa-8ce6-6bc73a2b570e","position":0,"span":"3-23."}
+{"paragraph_id":"5b9fe6a6-0341-4698-8f77-7916d2f5876b","position":0,"span":"Weather:"}
+{"paragraph_id":"0c5556ae-9c81-4ae0-b5ba-13677e053061","position":0,"span":"Enemy:"}
+{"paragraph_id":"447784ab-ed97-4bd7-9d00-b2b6f9c740c8","position":0,"span":"3-24."}
+{"paragraph_id":"4ea57fe9-c4d9-47e0-9b5e-dcd7788e3f19","position":0,"span":"3-25."}
+{"paragraph_id":"4ea57fe9-c4d9-47e0-9b5e-dcd7788e3f19","position":1,"span":"(See FM 3-55 for more information on information collection. See ATP 2-01 for more information on collection management.)"}
+{"paragraph_id":"b1bd21c6-4747-4862-b3fd-ab33b9980d57","position":0,"span":"4-1."}
+{"paragraph_id":"5b402816-16fc-4b17-aded-2bcad5569964","position":0,"span":"4-2."}
+{"paragraph_id":"5b402816-16fc-4b17-aded-2bcad5569964","position":1,"span":"Outcome of success:"}
+{"paragraph_id":"5b402816-16fc-4b17-aded-2bcad5569964","position":2,"span":"Consequences of failure:"}
+{"paragraph_id":"5b402816-16fc-4b17-aded-2bcad5569964","position":3,"span":"For example,"}
+{"paragraph_id":"1959f9dc-1c9f-41fb-adc2-58177a0f9eed","position":0,"span":"4-3."}
+{"paragraph_id":"162455b7-d192-4cb0-8a9f-a4634889d325","position":0,"span":"4-4."}
+{"paragraph_id":"162455b7-d192-4cb0-8a9f-a4634889d325","position":1,"span":"therefore,"}
+{"paragraph_id":"162455b7-d192-4cb0-8a9f-a4634889d325","position":2,"span":"For example—"}
+{"paragraph_id":"f55abd8d-6fd8-461f-99c0-34a9f9563100","position":0,"span":"4-5."}
+{"paragraph_id":"f55abd8d-6fd8-461f-99c0-34a9f9563100","position":1,"span":"(See chapter 5 for descriptions of regular, irregular, and hybrid threats.)"}
+{"paragraph_id":"8c66372e-5fe6-4bc4-a96d-32b51158695a","position":0,"span":"4-6."}
+{"paragraph_id":"1e375638-b9f3-48bd-8cf5-43587dc7c617","position":0,"span":"4-7."}
+{"paragraph_id":"535dd301-9658-4e82-9869-629a77cd3b61","position":0,"span":"4-8."}
+{"paragraph_id":"50012df6-4739-4ec2-b4b4-4fb0b2af87df","position":0,"span":"ANALYZE THE MILITARY ASPECTS OF TERRAIN"}
+{"paragraph_id":"50012df6-4739-4ec2-b4b4-4fb0b2af87df","position":1,"span":"PART TWO Fundamental Task Techniques"}
+{"paragraph_id":"50012df6-4739-4ec2-b4b4-4fb0b2af87df","position":2,"span":"Chapter 4 Step 2—Describe Environmental Effects on Operations"}
+{"paragraph_id":"50012df6-4739-4ec2-b4b4-4fb0b2af87df","position":3,"span":"HOW TO DO IT: THE PROCESS"}
+{"paragraph_id":"50012df6-4739-4ec2-b4b4-4fb0b2af87df","position":4,"span":"DESCRIBE HOW TERRAIN CAN AFFECT FRIENDLY AND THREAT OPERATIONS"}
+{"paragraph_id":"7d286308-fc61-485d-9cb9-c9c2d9379f9d","position":0,"span":"4-10."}
+{"paragraph_id":"c2854c78-b440-4f72-a1c0-c2eecc2ba66c","position":0,"span":"4-11."}
+{"paragraph_id":"c2854c78-b440-4f72-a1c0-c2eecc2ba66c","position":1,"span":"such as—"}
+{"paragraph_id":"075455a9-7593-4430-92b2-0ded36c084c2","position":0,"span":"Note."}
+{"paragraph_id":"075455a9-7593-4430-92b2-0ded36c084c2","position":1,"span":"(For more information on the military aspects of terrain, see ATP 3-34.80 and JP 2-03.)"}
+{"paragraph_id":"86d75a2e-df85-486b-a8a8-62be526c1fe0","position":0,"span":"4-12."}
+{"paragraph_id":"86d75a2e-df85-486b-a8a8-62be526c1fe0","position":1,"span":"(For LOS distances in nautical miles [height of eye] versus statute miles [horizon range], see appendix B.)"}
+{"paragraph_id":"944d3b50-6e10-4550-a945-4b55f2fd74c0","position":0,"span":"4-13."}
+{"paragraph_id":"944d3b50-6e10-4550-a945-4b55f2fd74c0","position":1,"span":"Figure 4-4 shows how"}
+{"paragraph_id":"4e6872d7-7241-40e1-9a3c-6c5d5a6d418e","position":0,"span":"4-14."}
+{"paragraph_id":"4e6872d7-7241-40e1-9a3c-6c5d5a6d418e","position":1,"span":"(see figure 4-3 on page 4-5)"}
+{"paragraph_id":"37ccdcf6-4e2e-48fd-ba48-c4e838f40290","position":0,"span":"4-32."}
+{"paragraph_id":"37257565-508b-4495-9fe7-051d01978390","position":0,"span":"Note."}
+{"paragraph_id":"37257565-508b-4495-9fe7-051d01978390","position":1,"span":"For example,"}
+{"paragraph_id":"37257565-508b-4495-9fe7-051d01978390","position":2,"span":"(See ATP 3-21.51.)"}
+{"paragraph_id":"2786c423-29df-4fb1-84a5-a5c652be1041","position":0,"span":"4-15."}
+{"paragraph_id":"31bd2ec0-2060-4d1c-948b-6fe6d9723788","position":0,"span":"4-16."}
+{"paragraph_id":"a0ad5f6a-093c-4974-9110-6c28729f9f53","position":0,"span":"4-17."}
+{"paragraph_id":"37539409-2813-46a7-9468-37476cb02634","position":0,"span":"4-18."}
+{"paragraph_id":"1ba8a7ef-c6d2-44d0-91ee-beeba20eaf81","position":0,"span":"4-19."}
+{"paragraph_id":"6936a081-da2b-41bb-818d-f47978f4c21b","position":0,"span":"4-20."}
+{"paragraph_id":"6936a081-da2b-41bb-818d-f47978f4c21b","position":1,"span":"Figure 4-5 on page 4-8 shows LOS analysis used to depict observation and fields of fire from a point on, or above, the ground."}
+{"paragraph_id":"d4c3de11-894c-4bc7-a728-c0faed065688","position":0,"span":"4-21."}
+{"paragraph_id":"55bc5966-ac34-4137-8984-a405bd758543","position":0,"span":"4-22."}
+{"paragraph_id":"55bc5966-ac34-4137-8984-a405bd758543","position":1,"span":"(See figure 4-6.)"}
+{"paragraph_id":"5bdbd74c-dc13-4089-a564-7739124cd227","position":0,"span":"4-23."}
+{"paragraph_id":"2c4f3a72-9de2-43a6-86b0-7b800facee9a","position":0,"span":"4-24."}
+{"paragraph_id":"2c4f3a72-9de2-43a6-86b0-7b800facee9a","position":1,"span":"(JP 2-01.3)."}
+{"paragraph_id":"2c4f3a72-9de2-43a6-86b0-7b800facee9a","position":2,"span":"(For more information on terrain visualization products, see ATP 3-34.80.)"}
+{"paragraph_id":"d0575796-7f77-4249-aa15-d95a06f2c3ee","position":0,"span":"4-25."}
+{"paragraph_id":"9352a5ac-5845-4a1e-8ec8-720580c344f7","position":0,"span":"4-26."}
+{"paragraph_id":"691c7a5e-d2af-4e21-8791-9e41e7463e99","position":0,"span":"4-27."}
+{"paragraph_id":"886dce2d-b684-48bb-9473-681f055b6499","position":0,"span":"4-28."}
+{"paragraph_id":"886dce2d-b684-48bb-9473-681f055b6499","position":1,"span":"(See figure 4-7.)"}
+{"paragraph_id":"92e76d96-c219-43bb-9340-2b2a02891dd1","position":0,"span":"4-29."}
+{"paragraph_id":"42f1c9ed-360d-43a5-96d2-bfd291ff828f","position":0,"span":"Economic or social institution:"}
+{"paragraph_id":"42f1c9ed-360d-43a5-96d2-bfd291ff828f","position":1,"span":"Government institution:"}
+{"paragraph_id":"c43fefdc-eb45-47af-9527-05eb1798efd0","position":0,"span":"4-30."}
+{"paragraph_id":"5df042b9-4609-48f6-9cd3-454b8911ea86","position":0,"span":"4-34."}
+{"paragraph_id":"838399fe-c082-481b-a262-bb218ddd4c22","position":0,"span":"4-35."}
+{"paragraph_id":"838399fe-c082-481b-a262-bb218ddd4c22","position":1,"span":"(JP 3-15)."}
+{"paragraph_id":"5618a732-cd27-42c2-b467-20a7707bb6c1","position":0,"span":"4-36."}
+{"paragraph_id":"60fe664d-b640-4888-a881-f1e7c22c4a0c","position":0,"span":"4-37."}
+{"paragraph_id":"60fe664d-b640-4888-a881-f1e7c22c4a0c","position":1,"span":"Mounted mobility."}
+{"paragraph_id":"60fe664d-b640-4888-a881-f1e7c22c4a0c","position":2,"span":"Dismounted mobility."}
+{"paragraph_id":"2f15730e-0f26-4c4b-85f6-874891aec1e9","position":0,"span":"4-38."}
+{"paragraph_id":"33a3957e-4cc7-4748-986e-3a1b11e7e8e0","position":0,"span":"4-39."}
+{"paragraph_id":"4a54c96d-a249-4c8e-bdc2-a8acb2353b2e","position":0,"span":"4-40."}
+{"paragraph_id":"4a54c96d-a249-4c8e-bdc2-a8acb2353b2e","position":1,"span":"(FM 3-96)."}
+{"paragraph_id":"4a54c96d-a249-4c8e-bdc2-a8acb2353b2e","position":2,"span":"(See appendix B for examples of cover; see ATP 3-37.34 for more information on hardening infrastructure and creating survivability positions.)"}
+{"paragraph_id":"9017fd92-9335-44c5-a8b6-e5323d574505","position":0,"span":"4-41."}
+{"paragraph_id":"e2b6a712-a566-4d8b-9d6c-6e50cd21ddb8","position":0,"span":"4-42."}
+{"paragraph_id":"0b2955d1-6238-4528-b59d-a6d9752bfec0","position":0,"span":"4-44."}
+{"paragraph_id":"9a4b71e0-d1fb-4891-88e0-f4c735c2c1eb","position":0,"span":"4-45."}
+{"paragraph_id":"9a4b71e0-d1fb-4891-88e0-f4c735c2c1eb","position":1,"span":"(JP 2-01.3)"}
+{"paragraph_id":"0c43535d-91ff-4eae-a958-d60af3b299ff","position":0,"span":"4-46."}
+{"paragraph_id":"0c43535d-91ff-4eae-a958-d60af3b299ff","position":1,"span":"(See figure 4-9 and table 4-4 on page 4-14 for an example of and color control measures for MCOO overlays, respectively.)"}
+{"paragraph_id":"0c43535d-91ff-4eae-a958-d60af3b299ff","position":2,"span":"(See appendix B for information on severely restricted terrain for mechanize or armored forces.)"}
+{"paragraph_id":"0c43535d-91ff-4eae-a958-d60af3b299ff","position":3,"span":"(See appendix B for information on restricted terrain for mechanize or armored forces.)"}
+{"paragraph_id":"cc31217c-937f-40f1-9524-df5e4092959c","position":0,"span":"4-47."}
+{"paragraph_id":"cc31217c-937f-40f1-9524-df5e4092959c","position":1,"span":"The staff should consider the following:"}
+{"paragraph_id":"4dbd577f-95ad-4347-b843-2a04ff93b39f","position":0,"span":"4-48."}
+{"paragraph_id":"4dbd577f-95ad-4347-b843-2a04ff93b39f","position":1,"span":"(See figure 4-10.)"}
+{"paragraph_id":"cdf9fdbd-1c8f-4fd1-9748-835fd23625cd","position":0,"span":"Note."}
+{"paragraph_id":"cdf9fdbd-1c8f-4fd1-9748-835fd23625cd","position":1,"span":"(See chapter 7 for more on urban areas.)"}
+{"paragraph_id":"0c21114b-13e6-48cb-b1c4-03ae8adb9509","position":0,"span":"4-49."}
+{"paragraph_id":"bfb7b0ea-bcf6-41df-b187-7545391fba40","position":0,"span":"4-50."}
+{"paragraph_id":"bfb7b0ea-bcf6-41df-b187-7545391fba40","position":1,"span":"(See table 4-5.)"}
+{"paragraph_id":"7af502e4-4109-4e9f-946a-1eea5b4a5875","position":0,"span":"4-51."}
+{"paragraph_id":"7af502e4-4109-4e9f-946a-1eea5b4a5875","position":1,"span":"(See figure 4-11.)"}
+{"paragraph_id":"7af502e4-4109-4e9f-946a-1eea5b4a5875","position":2,"span":"(See figure 4-12 on page 4-18.)"}
+{"paragraph_id":"7af502e4-4109-4e9f-946a-1eea5b4a5875","position":3,"span":"(See figure 4-13 on page 4-18.)"}
+{"paragraph_id":"7af502e4-4109-4e9f-946a-1eea5b4a5875","position":4,"span":"(See figure 4-14 on page 4-19.)"}
+{"paragraph_id":"93275f2b-e000-430e-a0d8-ec5652401e64","position":0,"span":"4-52."}
+{"paragraph_id":"3cb150c3-8c17-46e0-9c58-1e3a0842cbac","position":0,"span":"4-53."}
+{"paragraph_id":"06efc4ed-f085-48c2-a35b-fb895f13d6c3","position":0,"span":"4-54."}
+{"paragraph_id":"df848e70-dd51-448a-b464-1915d0879a00","position":0,"span":"4-55."}
+{"paragraph_id":"4c854217-139d-4eec-a33a-7af4efc8db42","position":0,"span":"4-71."}
+{"paragraph_id":"77e383d9-23e0-4af1-9380-760168bf579d","position":0,"span":"4-56."}
+{"paragraph_id":"77e383d9-23e0-4af1-9380-760168bf579d","position":1,"span":"(See ATP 3-18.10 for information on how the moon phases affect illumination and when moonrise and moonlight will occur.)"}
+{"paragraph_id":"5de03467-e479-4484-b480-5631e20dde0a","position":0,"span":"4-57."}
+{"paragraph_id":"c0dfbcf7-c101-45ee-b1b6-bd190d1497ad","position":0,"span":"4-58."}
+{"paragraph_id":"e3ae9cc0-eb83-47f3-89d8-f0ad1d5c513f","position":0,"span":"4-59."}
+{"paragraph_id":"0ff3d991-58ba-4605-944d-130315417c54","position":0,"span":"4-60."}
+{"paragraph_id":"bb476618-128a-46dd-9b82-e845a6093956","position":0,"span":"4-61."}
+{"paragraph_id":"05168d26-609a-4a7b-a004-274f775fed78","position":0,"span":"4-62."}
+{"paragraph_id":"05168d26-609a-4a7b-a004-274f775fed78","position":1,"span":"For example,"}
+{"paragraph_id":"05168d26-609a-4a7b-a004-274f775fed78","position":2,"span":"For example,"}
+{"paragraph_id":"b210ddeb-0a06-42c4-a1e3-663d24dd2f41","position":0,"span":"4-96."}
+{"paragraph_id":"53b7f423-ec30-466c-836d-3f79c72bbcc5","position":0,"span":"4-63."}
+{"paragraph_id":"73fb1124-caee-45a8-9306-bac45024a19c","position":0,"span":"4-64."}
+{"paragraph_id":"155b3c4b-2d8a-4495-b392-88f85e70ee0f","position":0,"span":"4-65."}
+{"paragraph_id":"155b3c4b-2d8a-4495-b392-88f85e70ee0f","position":1,"span":"(See JP 3-04 for information on aircraft operations.)"}
+{"paragraph_id":"015e793b-a405-4c00-ba76-76a5fcd4c8a1","position":0,"span":"4-66."}
+{"paragraph_id":"015e793b-a405-4c00-ba76-76a5fcd4c8a1","position":1,"span":"The following are examples of direct and indirect effects on military operations:"}
+{"paragraph_id":"015e793b-a405-4c00-ba76-76a5fcd4c8a1","position":2,"span":""}
+{"paragraph_id":"d1af9aaa-5239-43ff-bf7a-9374a1977d53","position":0,"span":"4-67."}
+{"paragraph_id":"5d025561-beae-48d1-aa2d-e5557023d0f9","position":0,"span":"4-68."}
+{"paragraph_id":"379371c2-1905-4fd3-a944-3de6000c7e12","position":0,"span":"4-69."}
+{"paragraph_id":"f2b6f6f9-337d-4412-a2cc-36e4a49e7a57","position":0,"span":"4-70."}
+{"paragraph_id":"fc01a138-8b36-43a9-98d8-4a50f914b3a1","position":0,"span":"4-72."}
+{"paragraph_id":"1aa9eb13-834a-40ec-915f-51551836a356","position":0,"span":"4-73."}
+{"paragraph_id":"1aa9eb13-834a-40ec-915f-51551836a356","position":1,"span":"(Appendix B provides examples of how to determine the importance of some structures in the OE.)"}
+{"paragraph_id":"884fa086-42de-4c71-b6b5-15c349f4aea1","position":0,"span":"4-74."}
+{"paragraph_id":"41346058-59fd-485a-9621-3b5fce8d83f4","position":0,"span":"4-75."}
+{"paragraph_id":"13a39418-26e3-482c-9e69-a45f2c417b9e","position":0,"span":"4-76."}
+{"paragraph_id":"9c18d12e-79c5-4805-9850-fb9926576bb4","position":0,"span":"4-77."}
+{"paragraph_id":"0725feac-58ec-4ba1-8d4c-858d5435e057","position":0,"span":"4-79."}
+{"paragraph_id":"9771b923-7bf9-49ef-93f7-6a8301e550ad","position":0,"span":"4-80."}
+{"paragraph_id":"e5042f64-3013-4fa5-811b-38119d34dbcb","position":0,"span":"4-81."}
+{"paragraph_id":"fc76f5a8-bace-4992-b409-6335828221b9","position":0,"span":"4-82."}
+{"paragraph_id":"fc76f5a8-bace-4992-b409-6335828221b9","position":1,"span":"Note."}
+{"paragraph_id":"0ad7c4dd-3413-423f-8366-246241b4314e","position":0,"span":"4-83."}
+{"paragraph_id":"52ae2303-5ee3-49a4-bafa-5ecca2033d7f","position":0,"span":"4-84."}
+{"paragraph_id":"50b6fc6e-0b07-4966-9a86-036a626f2be6","position":0,"span":"4-85."}
+{"paragraph_id":"50b6fc6e-0b07-4966-9a86-036a626f2be6","position":1,"span":"(For a detailed discussion on network engagement, see ATP 3-55.4 and ATP 5-0.6.)"}
+{"paragraph_id":"e3142851-6d65-4511-838b-41829341353d","position":0,"span":"4-86."}
+{"paragraph_id":"e3142851-6d65-4511-838b-41829341353d","position":1,"span":"(JP 2-01.3)"}
+{"paragraph_id":"5f1b8298-3755-4304-b667-9937129c56f9","position":0,"span":"4-87."}
+{"paragraph_id":"e58075f6-6736-4e74-aa09-21f00899dc41","position":0,"span":"4-88."}
+{"paragraph_id":"cf9f2a08-86f4-4beb-87f8-4e8f16136fc6","position":0,"span":"4-89."}
+{"paragraph_id":"06c88bba-9a89-48c8-bb91-7f365f42940b","position":0,"span":"4-90."}
+{"paragraph_id":"06c88bba-9a89-48c8-bb91-7f365f42940b","position":1,"span":"the following when incorporating religion into planning:"}
+{"paragraph_id":"bd43d678-a752-4586-8265-85416ae8e89d","position":0,"span":"4-91."}
+{"paragraph_id":"527f5572-fda7-46c1-a9a9-b2412f837e1e","position":0,"span":"4-92."}
+{"paragraph_id":"f3ac427d-cd66-4cf7-abdb-e8a3c64e5864","position":0,"span":"4-93."}
+{"paragraph_id":"3de64127-b371-49bf-8ea0-eec4b1e9ba91","position":0,"span":"4-94."}
+{"paragraph_id":"505d58a9-cb03-415c-9f73-c032cabff125","position":0,"span":"4-95."}
+{"paragraph_id":"258350ef-db4c-4a78-bd59-0a06ac7c3016","position":0,"span":"Example"}
+{"paragraph_id":"c88478d2-18ba-4ede-a9f8-9c2e475fc758","position":0,"span":"4-97."}
+{"paragraph_id":"ce94c90e-cbc0-4fc4-8294-7a777acb74b3","position":0,"span":"4-98."}
+{"paragraph_id":"8756d66e-4adf-4e93-bbca-942a04631f15","position":0,"span":"4-99."}
+{"paragraph_id":"d7075c35-7707-40d4-8295-67ac948339cb","position":0,"span":"("}
+{"paragraph_id":"60ea4ea7-7a3c-46dd-add4-3b4999b22602","position":0,"span":"4-101."}
+{"paragraph_id":"7f86e780-7bbb-41d1-98f1-aeb0bf9816f1","position":0,"span":"4-102."}
+{"paragraph_id":"ce4468a0-27eb-43c1-b86e-e9b4ea49bf8d","position":0,"span":"4-103."}
+{"paragraph_id":"e1cff8bc-87ab-4b23-9e77-72dcfa5972eb","position":0,"span":"5-1."}
+{"paragraph_id":"1afda803-cede-48b5-823b-6186ab565133","position":0,"span":"Example"}
+{"paragraph_id":"458006f6-1336-47df-af4d-41d1406820c2","position":0,"span":"5-2."}
+{"paragraph_id":"483ee87c-38f5-469a-a2ab-33c39daf6bbb","position":0,"span":"5-3."}
+{"paragraph_id":"66b2f4ed-14f9-4413-b738-685b10c627d4","position":0,"span":"5-4."}
+{"paragraph_id":"66b2f4ed-14f9-4413-b738-685b10c627d4","position":1,"span":"(ADRP 3-0)."}
+{"paragraph_id":"66b2f4ed-14f9-4413-b738-685b10c627d4","position":2,"span":"(See ADRP 3-0.)"}
+{"paragraph_id":"35ac3f4d-8f8f-4f1b-9900-4f9b17be790a","position":0,"span":"5-5."}
+{"paragraph_id":"69d35e19-9d09-4624-9f30-c0b07e2003db","position":0,"span":"5-6. Peer threats—"}
+{"paragraph_id":"c2c8a3e5-01a3-4eb5-bfcb-b8780b2b0829","position":0,"span":"5-7."}
+{"paragraph_id":"c2c8a3e5-01a3-4eb5-bfcb-b8780b2b0829","position":1,"span":"(See FM 3-0.)"}
+{"paragraph_id":"dc4371e4-cf9c-49d2-8872-9c3193325d22","position":0,"span":"5-8."}
+{"paragraph_id":"033b00c7-1678-4e56-98c4-ef083faff864","position":0,"span":"7-60."}
+{"paragraph_id":"1a840780-2971-449f-8f44-8d9245fa109e","position":0,"span":"5-10."}
+{"paragraph_id":"1a840780-2971-449f-8f44-8d9245fa109e","position":1,"span":"therefore,"}
+{"paragraph_id":"af8a92b8-d1df-4d56-a374-2b20c67ee7ec","position":0,"span":"5-11."}
+{"paragraph_id":"ede8d76b-376b-40e8-9791-f3dad1d716b8","position":0,"span":"5-12."}
+{"paragraph_id":"f7e9e18b-3022-4394-83e3-2148e913d9d8","position":0,"span":"5-13."}
+{"paragraph_id":"bc06182f-fbbc-41c9-8b56-792368a6f7e9","position":0,"span":"5-14."}
+{"paragraph_id":"bc06182f-fbbc-41c9-8b56-792368a6f7e9","position":1,"span":"For example,"}
+{"paragraph_id":"b5730375-02af-40d8-9b04-62d32db6e8e8","position":0,"span":"5-15."}
+{"paragraph_id":"5b25bf67-634e-4962-ab86-a519f29c5891","position":0,"span":"5-16."}
+{"paragraph_id":"5b25bf67-634e-4962-ab86-a519f29c5891","position":1,"span":"(ADRP 3-0)"}
+{"paragraph_id":"ac7d5ffd-0f0c-41ec-8a78-dac564a2e5b6","position":0,"span":"Hybrid Threat Example"}
+{"paragraph_id":"9129ded8-609f-464f-9994-b631221f9124","position":0,"span":"5-17."}
+{"paragraph_id":"1d454e32-fede-4cfe-939e-b5f766a90260","position":0,"span":"5-18."}
+{"paragraph_id":"3ac53ba8-4603-40a2-9354-c0740a1ac5d3","position":0,"span":"5-19."}
+{"paragraph_id":"e217ec9d-5507-4f23-b18c-4ab2da142ba4","position":0,"span":"5-20."}
+{"paragraph_id":"e217ec9d-5507-4f23-b18c-4ab2da142ba4","position":1,"span":"(JP 2-01.3)"}
+{"paragraph_id":"dfb82e8f-55ab-4bc2-8e56-a6c649631ea9","position":0,"span":"Note."}
+{"paragraph_id":"9930cce3-33c7-477b-a3fe-1722608c1499","position":0,"span":"5-21."}
+{"paragraph_id":"f4895f10-0315-430e-a708-4e387dff2528","position":0,"span":"5-22."}
+{"paragraph_id":"77ae33af-e090-4910-aa1d-9e6f81d4b5cb","position":0,"span":"5-23."}
+{"paragraph_id":"77ae33af-e090-4910-aa1d-9e6f81d4b5cb","position":1,"span":"(See appendix C for threat characteristics associated with regular, irregular, and hybrid threats.)"}
+{"paragraph_id":"cb866ebf-3394-4555-9f0f-3c528845f327","position":0,"span":"5-24."}
+{"paragraph_id":"08bb578d-0098-4da6-9193-df0cec0306e7","position":0,"span":"5-25."}
+{"paragraph_id":"08bb578d-0098-4da6-9193-df0cec0306e7","position":1,"span":"(See figure 5-2 and figure 5-3 on page 5-6.)"}
+{"paragraph_id":"7810e432-5c9b-4dd3-9de1-ce3169ebe9ce","position":0,"span":"5-26."}
+{"paragraph_id":"bff781f2-2f62-423c-b4d4-085b1ccb0773","position":0,"span":"5-27."}
+{"paragraph_id":"929e5ffc-cbad-4509-96a5-18f1729c7468","position":0,"span":"5-28."}
+{"paragraph_id":"74475e5a-dc0d-4fd8-9e2a-db70f6632481","position":0,"span":"5-29."}
+{"paragraph_id":"fa2d8994-8180-44e4-9a24-b4e6cca4796d","position":0,"span":"5-30."}
+{"paragraph_id":"789ccbb0-53b2-42f0-9c7c-63dd0d74f8ff","position":0,"span":"5-31."}
+{"paragraph_id":"07ce6cf9-5245-474f-b1d7-b231b8dfd14b","position":0,"span":"5-32."}
+{"paragraph_id":"0ddee356-76b3-49c3-8f40-57daf382d584","position":0,"span":"5-33."}
+{"paragraph_id":"0ddee356-76b3-49c3-8f40-57daf382d584","position":1,"span":"The following"}
+{"paragraph_id":"2dea9926-0322-4ff7-bb40-8b814149e642","position":0,"span":"5-34."}
+{"paragraph_id":"6ac81931-2d9e-4e9e-a63a-0018689052c4","position":0,"span":"5-35."}
+{"paragraph_id":"18274de3-fd0d-432d-a5cd-6e680834b320","position":0,"span":"5-36."}
+{"paragraph_id":"18274de3-fd0d-432d-a5cd-6e680834b320","position":1,"span":"(see paragraphs 4-91 through 4-93)"}
+{"paragraph_id":"0b491496-c41e-4936-aa59-b203b700c291","position":0,"span":"5-37."}
+{"paragraph_id":"0b491496-c41e-4936-aa59-b203b700c291","position":1,"span":"because"}
+{"paragraph_id":"beba8938-7a76-4772-b8d5-3a82b5cb8fb9","position":0,"span":"5-38."}
+{"paragraph_id":"d46ae7dc-67eb-453e-a46d-95bb2eaee48b","position":0,"span":"5-39."}
+{"paragraph_id":"d46ae7dc-67eb-453e-a46d-95bb2eaee48b","position":1,"span":"(See ATP 2-33.4 and ATP 5-0.6 for more information on link and network analysis.)"}
+{"paragraph_id":"d46ae7dc-67eb-453e-a46d-95bb2eaee48b","position":2,"span":"Note."}
+{"paragraph_id":"fb986032-30f4-4b06-a6ad-7c724b3c4c27","position":0,"span":"5-40."}
+{"paragraph_id":"db458b8b-fb00-407a-b795-94fced889b44","position":0,"span":"5-41."}
+{"paragraph_id":"8547dd53-9a3e-4142-a83f-99a98abf9af8","position":0,"span":"5-42."}
+{"paragraph_id":"8547dd53-9a3e-4142-a83f-99a98abf9af8","position":1,"span":"Are members viewed as potential competitors, or as important organizational contributors?"}
+{"paragraph_id":"8547dd53-9a3e-4142-a83f-99a98abf9af8","position":2,"span":"Is the attitude consistent throughout the organization?"}
+{"paragraph_id":"8547dd53-9a3e-4142-a83f-99a98abf9af8","position":3,"span":"How do organizations replace leader and cadre casualties?"}
+{"paragraph_id":"8547dd53-9a3e-4142-a83f-99a98abf9af8","position":4,"span":"What are the primary factors that determine how these replacements are selected?"}
+{"paragraph_id":"8547dd53-9a3e-4142-a83f-99a98abf9af8","position":5,"span":"What are the rewards and punishments?"}
+{"paragraph_id":"8547dd53-9a3e-4142-a83f-99a98abf9af8","position":6,"span":"Are they consistently applied?"}
+{"paragraph_id":"8547dd53-9a3e-4142-a83f-99a98abf9af8","position":7,"span":"Are internal rivalries complex, or does organizational discipline have primacy?"}
+{"paragraph_id":"8547dd53-9a3e-4142-a83f-99a98abf9af8","position":8,"span":"How are policies adjusted and adjudicated, through violence or dialogue?"}
+{"paragraph_id":"8547dd53-9a3e-4142-a83f-99a98abf9af8","position":9,"span":"What are potential divisions and policy fractures?"}
+{"paragraph_id":"8547dd53-9a3e-4142-a83f-99a98abf9af8","position":10,"span":"Which leaders support specific positions, and why?"}
+{"paragraph_id":"8547dd53-9a3e-4142-a83f-99a98abf9af8","position":11,"span":"Are leader motivations organizational, family, or personal?"}
+{"paragraph_id":"51da415b-3b57-4559-bb54-caf6382a1168","position":0,"span":"5-43."}
+{"paragraph_id":"68628a44-5d04-4d80-9d27-e39c55cb32cc","position":0,"span":"5-44."}
+{"paragraph_id":"148fd93b-e129-46a1-b54d-474402bf845e","position":0,"span":"5-45."}
+{"paragraph_id":"148fd93b-e129-46a1-b54d-474402bf845e","position":1,"span":"(see figure 5-4 on page 5-10):"}
+{"paragraph_id":"370485da-7da5-4a3d-905e-e2206415b2c9","position":0,"span":"CONVERT THREAT DOCTRINE OR PATTERNS OF OPERATIONS TO GRAPHICS"}
+{"paragraph_id":"b2529f77-0bf9-44a0-9fec-cea426ea5547","position":0,"span":"5-46."}
+{"paragraph_id":"5bc4f1ab-fdcd-4b28-a6ae-561b7a4a7a57","position":0,"span":"5-47."}
+{"paragraph_id":"5bc4f1ab-fdcd-4b28-a6ae-561b7a4a7a57","position":1,"span":"(See ATP 2-33.4 for more on pattern analysis and association matrices.)"}
+{"paragraph_id":"23264464-8a5e-4682-82a2-35844a0732d4","position":0,"span":"5-48."}
+{"paragraph_id":"f5f79800-9ed3-4b37-bde7-43a3ea514cb5","position":0,"span":"5-49."}
+{"paragraph_id":"a37e5297-0c03-4086-984c-c9b3917b094c","position":0,"span":"Note."}
+{"paragraph_id":"e9ea0b08-062a-4ba5-955f-7e4786310929","position":0,"span":"5-50."}
+{"paragraph_id":"9ca92ca1-9ce8-4191-8dcd-51bcc6da0fe1","position":0,"span":"Tactics 5-51."}
+{"paragraph_id":"5fc0a3b2-0d08-446d-a5f7-88f464755589","position":0,"span":"5-52."}
+{"paragraph_id":"64ea0a76-6a4f-41dd-8a0f-6595638eab55","position":0,"span":"5-53."}
+{"paragraph_id":"8e322d16-f4ac-482a-94d8-6e04783837ad","position":0,"span":"5-67."}
+{"paragraph_id":"8e322d16-f4ac-482a-94d8-6e04783837ad","position":1,"span":"Note."}
+{"paragraph_id":"bc46bd28-1338-48ce-84cf-00ee65a66bbd","position":0,"span":"5-54."}
+{"paragraph_id":"48560ca9-c226-46da-9607-e659e675f3b8","position":0,"span":"5-55."}
+{"paragraph_id":"ab972c99-6a84-41a5-a2e6-fd1e9aeff637","position":0,"span":"5-56."}
+{"paragraph_id":"4f182e77-9000-4eaf-9bcd-486597c40879","position":0,"span":"5-57."}
+{"paragraph_id":"4f182e77-9000-4eaf-9bcd-486597c40879","position":1,"span":"(see table 5-2 on page 5-16)"}
+{"paragraph_id":"4f182e77-9000-4eaf-9bcd-486597c40879","position":2,"span":"(see figure 5-5)"}
+{"paragraph_id":"4f182e77-9000-4eaf-9bcd-486597c40879","position":3,"span":"(See ATP 2-33.4 for information on time event charts.)"}
+{"paragraph_id":"632a8a39-bbb3-4197-b64d-0488c7f46bbc","position":0,"span":"5-58."}
+{"paragraph_id":"56cfe65f-42bd-45a7-bee7-d2d6bccb74c7","position":0,"span":"Note."}
+{"paragraph_id":"56cfe65f-42bd-45a7-bee7-d2d6bccb74c7","position":1,"span":"(See ATP 3-60 and JP 3-60 for more information on target value analysis.)"}
+{"paragraph_id":"c7e10eb8-7785-4e99-bc0e-59da3000cd92","position":0,"span":"5-59."}
+{"paragraph_id":"c7e10eb8-7785-4e99-bc0e-59da3000cd92","position":1,"span":"(See table 5-2.)"}
+{"paragraph_id":"27b89d72-8f3a-410c-8cfa-d9fe627073a0","position":0,"span":"6-22."}
+{"paragraph_id":"27b89d72-8f3a-410c-8cfa-d9fe627073a0","position":1,"span":"These support elements can provide the following types of support:"}
+{"paragraph_id":"27b89d72-8f3a-410c-8cfa-d9fe627073a0","position":2,"span":"Perform"}
+{"paragraph_id":"a5933ece-484b-4245-85bd-687067181ae8","position":0,"span":"5-60."}
+{"paragraph_id":"a5933ece-484b-4245-85bd-687067181ae8","position":1,"span":"(See ADP 2-0 and FM 2-0 for additional information on threat capabilities.)"}
+{"paragraph_id":"3f0a7453-8377-45d6-9bd9-51dc885fe706","position":0,"span":"5-61."}
+{"paragraph_id":"7c4c6980-5acf-42e7-9bb5-6cfb4df61fd2","position":0,"span":"5-62."}
+{"paragraph_id":"5efada05-1d6d-4a55-a6c8-14654e1b904f","position":0,"span":"5-63."}
+{"paragraph_id":"c4dafc04-8fcb-482b-b4f6-7f9dbf7dac75","position":0,"span":"5-64."}
+{"paragraph_id":"ce25d9ed-8625-4cf0-831f-442309187f4c","position":0,"span":"5-65."}
+{"paragraph_id":"50525b9d-4eb0-4345-b4af-2da1d9559dc8","position":0,"span":"5-66."}
+{"paragraph_id":"50525b9d-4eb0-4345-b4af-2da1d9559dc8","position":1,"span":"(See figure 5-6.)"}
+{"paragraph_id":"e4e928a3-a4b8-4600-b75c-d68a5691fe34","position":0,"span":"5-68."}
+{"paragraph_id":"e9aa952d-5917-4880-90ba-0e8df482ceed","position":0,"span":"5-69."}
+{"paragraph_id":"7e3935fe-cd87-4c0b-8237-3b9b5788177d","position":0,"span":"5-70."}
+{"paragraph_id":"7e3935fe-cd87-4c0b-8237-3b9b5788177d","position":1,"span":"(See figure 5-7.)"}
+{"paragraph_id":"4aa5e9af-5e50-4fbb-90de-21a821943c21","position":0,"span":"THREAT CAPABILITY STATEMENT 5-71."}
+{"paragraph_id":"cd8a5c30-562c-4da3-98b0-0c2b48d21b46","position":0,"span":"6-1."}
+{"paragraph_id":"bf9fd0e6-5f84-42f1-9256-44c0deac892c","position":0,"span":"Example A Boer S-2 tells his commander: “Sir,"}
+{"paragraph_id":"bf9fd0e6-5f84-42f1-9256-44c0deac892c","position":1,"span":"PART TWO Fundamental Task Techniques"}
+{"paragraph_id":"bf9fd0e6-5f84-42f1-9256-44c0deac892c","position":2,"span":"Step 4—Determine Threat Courses of Action"}
+{"paragraph_id":"bf9fd0e6-5f84-42f1-9256-44c0deac892c","position":3,"span":"WHAT IS IT?"}
+{"paragraph_id":"9e81326e-d520-4153-8832-373cfebca858","position":0,"span":"Sir,"}
+{"paragraph_id":"2154c0c1-6ac6-45b6-9318-a410e716ba07","position":0,"span":"6-2."}
+{"paragraph_id":"3e60ef95-6caf-4848-b2c4-08641a228d31","position":0,"span":"6-3."}
+{"paragraph_id":"3e60ef95-6caf-4848-b2c4-08641a228d31","position":1,"span":"Outcome of success:"}
+{"paragraph_id":"3e60ef95-6caf-4848-b2c4-08641a228d31","position":2,"span":"Consequences of failure:"}
+{"paragraph_id":"5197a490-efca-42d2-a8cc-8d1149437128","position":0,"span":"6-5."}
+{"paragraph_id":"d2658704-fab3-45cb-b1d7-bce4b5c18763","position":0,"span":"6-48."}
+{"paragraph_id":"acfa3185-6d44-43d1-a9f6-c80d119e533c","position":0,"span":"6-6."}
+{"paragraph_id":"d3c3bef4-1dd0-4bc3-af2a-5587ede0024b","position":0,"span":"6-7."}
+{"paragraph_id":"663d58f3-cf72-455e-b887-d3f3cb947fb8","position":0,"span":"6-8."}
+{"paragraph_id":"8b758cc6-c438-4be1-b7e2-408f3290e2da","position":0,"span":"6-10."}
+{"paragraph_id":"6ac956f4-ebe0-4e36-9ec9-3b3a7e0faf9b","position":0,"span":"6-11."}
+{"paragraph_id":"d20990bc-2dec-4ded-b015-20f48f6ac456","position":0,"span":"6-12."}
+{"paragraph_id":"42b4e8fc-2c9b-4ace-b294-0a5b3b221e14","position":0,"span":"6-13."}
+{"paragraph_id":"308bd1f9-dd01-4e68-9189-271e99901fb6","position":0,"span":"6-14."}
+{"paragraph_id":"147f893a-480f-49b5-b111-4c6b390acbad","position":0,"span":"6-15."}
+{"paragraph_id":"147f893a-480f-49b5-b111-4c6b390acbad","position":1,"span":"For example—"}
+{"paragraph_id":"b99db6d4-5127-4f6f-93f9-6007b9cb9a73","position":0,"span":"6-16."}
+{"paragraph_id":"88fe1f6b-0cff-4072-bce1-9adb6418a0f0","position":0,"span":"6-17."}
+{"paragraph_id":"e8345550-08cd-4a82-8d2c-64e14e3e6589","position":0,"span":"Disruption 6-18."}
+{"paragraph_id":"e8345550-08cd-4a82-8d2c-64e14e3e6589","position":1,"span":"Fixing"}
+{"paragraph_id":"5e0df372-a93e-4c09-9342-8b8cd2af274a","position":0,"span":"6-19."}
+{"paragraph_id":"5e0df372-a93e-4c09-9342-8b8cd2af274a","position":1,"span":"Security"}
+{"paragraph_id":"7fa363c2-f516-4d05-aca9-1e5ca742fb0e","position":0,"span":"6-20."}
+{"paragraph_id":"fd8e23ac-21df-47bd-a429-55cc6998299d","position":0,"span":"6-21."}
+{"paragraph_id":"0a596e76-61b9-41fe-8f31-0e80edb7e5bd","position":0,"span":"6-23."}
+{"paragraph_id":"3095f0da-23b0-429b-8dc2-4d9921538140","position":0,"span":"6-24."}
+{"paragraph_id":"c4f672d4-dc3a-47a9-b6a8-07cb6e44d40c","position":0,"span":"6-25."}
+{"paragraph_id":"07d54e52-2bfd-46f7-b9ec-8544047758bf","position":0,"span":"6-26."}
+{"paragraph_id":"07d54e52-2bfd-46f7-b9ec-8544047758bf","position":1,"span":"(See ATP 2-33.4 for more information about functional analysis.)"}
+{"paragraph_id":"b1539108-8245-4a2a-a27a-9031a2e58d86","position":0,"span":"6-27."}
+{"paragraph_id":"5c0a8e5a-cb4a-4c9b-a889-9aa686ad5c00","position":0,"span":"6-28."}
+{"paragraph_id":"5c0a8e5a-cb4a-4c9b-a889-9aa686ad5c00","position":1,"span":"as it largely mirrors the methodology used to identify COAs for friendly capabilities."}
+{"paragraph_id":"5c0a8e5a-cb4a-4c9b-a889-9aa686ad5c00","position":2,"span":"(See FM 6-0 for further discussion on developing friendly COAs.)"}
+{"paragraph_id":"caf9b67e-5eba-41c5-aaa8-ee4731779e5d","position":0,"span":"6-29."}
+{"paragraph_id":"8ff8c2fd-272c-4470-b46f-bf0f1fb5922b","position":0,"span":"6-30."}
+{"paragraph_id":"c9eaa8d1-2c60-4508-907e-2f785257b2ef","position":0,"span":"D-36."}
+{"paragraph_id":"a1654d02-2776-4ab6-be0a-81150f649b5d","position":0,"span":"6-31."}
+{"paragraph_id":"d6154d6d-21ce-4312-be3d-7dc96ffd1d77","position":0,"span":"6-32."}
+{"paragraph_id":"d6154d6d-21ce-4312-be3d-7dc96ffd1d77","position":1,"span":"(See ATP 5-0.6 for information on network engagement.)"}
+{"paragraph_id":"0779b4a4-6b7e-4b18-9285-24427b638fec","position":0,"span":"6-33."}
+{"paragraph_id":"5848dd6b-f6b0-444d-b05c-d726e8f66e72","position":0,"span":"6-34."}
+{"paragraph_id":"5dc243a4-fc29-4972-9930-48973416d4a0","position":0,"span":"6-35."}
+{"paragraph_id":"bd835f09-151e-4d4b-9323-3c940fd6115b","position":0,"span":"6-36."}
+{"paragraph_id":"cc886729-a7dc-4c49-bf68-ba2500dd6376","position":0,"span":"6-37."}
+{"paragraph_id":"1f9f0f30-fce2-4151-88ab-636f004601d6","position":0,"span":"6-38."}
+{"paragraph_id":"020361fa-a871-47cc-a65c-34c53efdcbea","position":0,"span":"6-39."}
+{"paragraph_id":"020361fa-a871-47cc-a65c-34c53efdcbea","position":1,"span":"(See appendix B and ATP 3-34.80 for examples.)"}
+{"paragraph_id":"020361fa-a871-47cc-a65c-34c53efdcbea","position":2,"span":"(See ATP 3-34.80 for examples.)"}
+{"paragraph_id":"6d75e622-8964-4cfb-9e1a-8f747fc8af44","position":0,"span":"6-40."}
+{"paragraph_id":"6d75e622-8964-4cfb-9e1a-8f747fc8af44","position":1,"span":"For example,"}
+{"paragraph_id":"6d75e622-8964-4cfb-9e1a-8f747fc8af44","position":2,"span":"However,"}
+{"paragraph_id":"6d75e622-8964-4cfb-9e1a-8f747fc8af44","position":3,"span":"As another example,"}
+{"paragraph_id":"6d75e622-8964-4cfb-9e1a-8f747fc8af44","position":4,"span":"Therefore,"}
+{"paragraph_id":"02402af9-4ff1-4038-b585-255bd0fd1799","position":0,"span":"6-41."}
+{"paragraph_id":"02402af9-4ff1-4038-b585-255bd0fd1799","position":1,"span":"(See figure 6-2.)"}
+{"paragraph_id":"02402af9-4ff1-4038-b585-255bd0fd1799","position":2,"span":"(See figure 6-3 on page 6-10.)"}
+{"paragraph_id":"02402af9-4ff1-4038-b585-255bd0fd1799","position":3,"span":""}
+{"paragraph_id":"02402af9-4ff1-4038-b585-255bd0fd1799","position":4,"span":"Note."}
+{"paragraph_id":"8f9bfec4-7188-4fb2-82fc-f675fc4ac7fb","position":0,"span":"6-42."}
+{"paragraph_id":"cfd56994-b4f5-4c06-8575-403ac2e95642","position":0,"span":"6-43."}
+{"paragraph_id":"cfd56994-b4f5-4c06-8575-403ac2e95642","position":1,"span":"For example,"}
+{"paragraph_id":"6c23c84e-e3ec-448f-b252-6ab02d250191","position":0,"span":"6-44."}
+{"paragraph_id":"2743d978-e1e2-49b5-9e4d-74d2f6ffca62","position":0,"span":"6-45."}
+{"paragraph_id":"29314294-632a-4f15-a883-96275c074fe7","position":0,"span":"Note."}
+{"paragraph_id":"767be149-d408-413c-899d-161bb8b874b4","position":0,"span":"6-46."}
+{"paragraph_id":"a90aecf3-b129-4a49-8731-983a75cee7e0","position":0,"span":"6-47."}
+{"paragraph_id":"4bf9b996-533d-4329-a606-6a982ebf94e7","position":0,"span":"6-49."}
+{"paragraph_id":"b9f73149-5820-423f-87b6-1dd9caa24a0c","position":0,"span":"6-50."}
+{"paragraph_id":"a2e4d7e4-0a51-4cb1-a059-fa920240bf9a","position":0,"span":"6-51."}
+{"paragraph_id":"83748018-80e1-4044-92d0-0f5c80191ec5","position":0,"span":"Overlays Depicting the Enemy in Defensive Tasks 6-52."}
+{"paragraph_id":"5adaadaa-6e53-41cc-b823-dd3648e682d8","position":0,"span":"6-53."}
+{"paragraph_id":"64a7309c-701c-447b-b755-818ee52217c1","position":0,"span":"Figure 6-6."}
+{"paragraph_id":"64a7309c-701c-447b-b755-818ee52217c1","position":1,"span":"Overlays Depicting Irregular Forces"}
+{"paragraph_id":"072ff761-4089-4f79-8ef6-5da50726ac58","position":0,"span":"6-54."}
+{"paragraph_id":"072ff761-4089-4f79-8ef6-5da50726ac58","position":1,"span":"(see figure 6-7)"}
+{"paragraph_id":"8e53d168-31ea-4fa3-9ac8-01f11255640f","position":0,"span":"6-57."}
+{"paragraph_id":"362cb67a-ab14-4f73-94b5-6005b92b1957","position":0,"span":"6-58."}
+{"paragraph_id":"362cb67a-ab14-4f73-94b5-6005b92b1957","position":1,"span":"(see figure 6-9)"}
+{"paragraph_id":"362cb67a-ab14-4f73-94b5-6005b92b1957","position":2,"span":"developed for each threat COA to develop the HPT list during the COA development step of the MDMP."}
+{"paragraph_id":"ca73a505-af5e-4752-a484-cc95e0bf925e","position":0,"span":"6-59."}
+{"paragraph_id":"ca73a505-af5e-4752-a484-cc95e0bf925e","position":1,"span":"(see figure 6-10)"}
+{"paragraph_id":"ca73a505-af5e-4752-a484-cc95e0bf925e","position":2,"span":"(For a detailed discussion on targeting, see ATP 3-60.)"}
+{"paragraph_id":"306fcbca-5ff0-46b6-9a50-151496ed2fbe","position":0,"span":"PART TWO Fundamental Task Techniques"}
+{"paragraph_id":"306fcbca-5ff0-46b6-9a50-151496ed2fbe","position":1,"span":"Step 4—Determine Threat Courses of Action"}
+{"paragraph_id":"306fcbca-5ff0-46b6-9a50-151496ed2fbe","position":2,"span":"HOW TO DO IT: THE PROCESS"}
+{"paragraph_id":"306fcbca-5ff0-46b6-9a50-151496ed2fbe","position":3,"span":"DEVELOP THREAT COURSES OF ACTION"}
+{"paragraph_id":"306fcbca-5ff0-46b6-9a50-151496ed2fbe","position":4,"span":"IDENTIFY HIGH-VALUE TARGETS FOR EACH COURSE OF ACTION"}
+{"paragraph_id":"472a8407-cd58-43a1-ba35-ab7995dcb930","position":0,"span":"6-60."}
+{"paragraph_id":"49a6de61-0a33-4a95-a419-025e92878c00","position":0,"span":"6-61."}
+{"paragraph_id":"49a6de61-0a33-4a95-a419-025e92878c00","position":1,"span":"(JP 2-0)"}
+{"paragraph_id":"49a6de61-0a33-4a95-a419-025e92878c00","position":2,"span":"(JP 2-0)"}
+{"paragraph_id":"0f50cff9-2d5c-42bf-a174-2ced69fc1a38","position":0,"span":"6-62."}
+{"paragraph_id":"e4ad2ef8-a05c-4cb1-b76c-6e56cbe79b1e","position":0,"span":"6-63."}
+{"paragraph_id":"46a6961f-cff3-446c-ba51-9e90fc345780","position":0,"span":"6-64."}
+{"paragraph_id":"905b5db1-680a-4200-bffb-133602c507b6","position":0,"span":"6-65."}
+{"paragraph_id":"905b5db1-680a-4200-bffb-133602c507b6","position":1,"span":"(JP 2-01.3)"}
+{"paragraph_id":"905b5db1-680a-4200-bffb-133602c507b6","position":2,"span":"(see FM 3-55)"}
+{"paragraph_id":"8eb0a0ac-a44d-4ac0-b9de-b5e588d2cf1d","position":0,"span":"7-16."}
+{"paragraph_id":"069319a4-93f9-4d63-a473-621839182daf","position":0,"span":"6-66."}
+{"paragraph_id":"7ad9fa46-9677-472d-9a82-bffbd66a6a37","position":0,"span":"6-67."}
+{"paragraph_id":"ccbd6f08-2ee9-4f65-8624-e9fa2d526433","position":0,"span":"6-68."}
+{"paragraph_id":"83665152-f72e-4f80-82cf-5240f46b050c","position":0,"span":"6-69."}
+{"paragraph_id":"83665152-f72e-4f80-82cf-5240f46b050c","position":1,"span":"(See chapter 7 for more on defensive tasks.)"}
+{"paragraph_id":"f7c5c372-ac5d-460c-8738-900640db1ec6","position":0,"span":"6-70."}
+{"paragraph_id":"f7c5c372-ac5d-460c-8738-900640db1ec6","position":1,"span":"(See figure 6-13.)"}
+{"paragraph_id":"12e486d5-3e57-4dec-981a-e3090bea57c0","position":0,"span":"6-71."}
+{"paragraph_id":"12e486d5-3e57-4dec-981a-e3090bea57c0","position":1,"span":"(see figure 6-14 and figure 6-15 on page 6-24)"}
+{"paragraph_id":"11050fc1-3591-4468-98ba-f6e64088d988","position":0,"span":"6-72."}
+{"paragraph_id":"0648a4b5-4640-4768-89eb-c7d02b7acf9a","position":0,"span":"7-1."}
+{"paragraph_id":"15d2a97b-d577-4d04-bf4a-7381a96c459b","position":0,"span":"7-17."}
+{"paragraph_id":"15d2a97b-d577-4d04-bf4a-7381a96c459b","position":1,"span":"(ADRP 3-07)"}
+{"paragraph_id":"b292f862-bd53-4b96-a3d7-9cfda37fc670","position":0,"span":"7-2."}
+{"paragraph_id":"b292f862-bd53-4b96-a3d7-9cfda37fc670","position":1,"span":"(ADRP 3-0)."}
+{"paragraph_id":"b292f862-bd53-4b96-a3d7-9cfda37fc670","position":2,"span":"(For further discussion on unified land operations, see ADP 3-0.)"}
+{"paragraph_id":"f996edf7-a1d3-41e1-a660-17d4b9f73a34","position":0,"span":"7-3."}
+{"paragraph_id":"87fe22b4-da6c-4ea6-bb0c-c3817f74156b","position":0,"span":"7-4."}
+{"paragraph_id":"87fe22b4-da6c-4ea6-bb0c-c3817f74156b","position":1,"span":"(See ADP 3-90 for additional information on offensive tasks.)"}
+{"paragraph_id":"39056f44-8b96-4c39-926c-8a782ac9b39f","position":0,"span":"7-5."}
+{"paragraph_id":"ea411be2-ed67-40a5-81b5-e0933147166b","position":0,"span":"7-6."}
+{"paragraph_id":"ea411be2-ed67-40a5-81b5-e0933147166b","position":1,"span":"(ADP 3-90)"}
+{"paragraph_id":"4a133f99-1d06-48b3-b9c1-b22e3f230206","position":0,"span":"7-7."}
+{"paragraph_id":"4a133f99-1d06-48b3-b9c1-b22e3f230206","position":1,"span":"(JP 2-01.3)"}
+{"paragraph_id":"fca078ad-30c0-4ad0-98bc-cd0ba2eaea76","position":0,"span":"7-18."}
+{"paragraph_id":"61edef55-0dc6-41b8-9a18-c515bb003e07","position":0,"span":"7-8."}
+{"paragraph_id":"2c686ebf-90e2-4507-91df-2575cced9a98","position":0,"span":"7-9."}
+{"paragraph_id":"af58da02-7b95-432b-9215-7d77fb2c252b","position":0,"span":"7-10."}
+{"paragraph_id":"af58da02-7b95-432b-9215-7d77fb2c252b","position":1,"span":"(See ADP 3-90 for additional information on defensive tasks.)"}
+{"paragraph_id":"56041d5c-1db3-4ccb-8735-56972e668282","position":0,"span":"7-12."}
+{"paragraph_id":"df1a1fc7-1388-4834-aef8-3ec8955823cd","position":0,"span":"7-13."}
+{"paragraph_id":"f0102b26-66ac-421f-969e-88d72608f039","position":0,"span":"7-14."}
+{"paragraph_id":"cf824e38-ec43-42c2-b66e-772bf8a5355f","position":0,"span":"7-20."}
+{"paragraph_id":"23a601ed-2cdc-43a0-abfb-ad22764c4348","position":0,"span":"7-21."}
+{"paragraph_id":"aefe4c9e-dde7-4997-b1ab-f6aeb874c851","position":0,"span":"7-22."}
+{"paragraph_id":"f927bd9e-57e9-4b8f-bbb8-19d7a545a82e","position":0,"span":"7-23."}
+{"paragraph_id":"dd4b4fd3-53da-4b52-9838-03e5e25c93b6","position":0,"span":"7-24."}
+{"paragraph_id":"e96fc704-d4c7-4c26-91ee-7018dbb2009a","position":0,"span":"7-25."}
+{"paragraph_id":"008cc999-215b-4418-87a3-0fb17e8bbf35","position":0,"span":"7-26."}
+{"paragraph_id":"87af7e92-36ef-41d0-9ba2-f119056e2280","position":0,"span":"7-27."}
+{"paragraph_id":"17717356-2374-4d1f-a978-7511c8d762c6","position":0,"span":"7-43."}
+{"paragraph_id":"fd5ae385-1905-475e-b374-75e312824524","position":0,"span":"7-28."}
+{"paragraph_id":"fd5ae385-1905-475e-b374-75e312824524","position":1,"span":"Note."}
+{"paragraph_id":"fd5ae385-1905-475e-b374-75e312824524","position":2,"span":"(See paragraph 5-11 for more information on proxy forces.)"}
+{"paragraph_id":"bac08dfc-357d-4628-8c9f-59837ff03ee7","position":0,"span":"7-29."}
+{"paragraph_id":"2765dd26-e558-4063-9d1d-1e4436ef9d73","position":0,"span":"7-30."}
+{"paragraph_id":"d8f3be44-e501-4076-b9af-88a278bbdc2f","position":0,"span":"7-31."}
+{"paragraph_id":"181bbaf3-54d0-4920-913f-2897819a1cf1","position":0,"span":"7-32."}
+{"paragraph_id":"497aaddc-bf14-4b73-9ae8-fc19f158b15d","position":0,"span":"7-33."}
+{"paragraph_id":"36b1000f-0d76-413d-9ffb-37c6c8f06b72","position":0,"span":"7-34."}
+{"paragraph_id":"36b1000f-0d76-413d-9ffb-37c6c8f06b72","position":1,"span":"To separate these forces from the population,"}
+{"paragraph_id":"3eef3754-862d-4542-84e2-2d8f0175861b","position":0,"span":"7-35."}
+{"paragraph_id":"7be0719e-6c59-4085-af1d-267ab01faeea","position":0,"span":"ESTABLISH CIVIL CONTROL"}
+{"paragraph_id":"7be0719e-6c59-4085-af1d-267ab01faeea","position":1,"span":"PART THREE Considerations for Operations and Environments"}
+{"paragraph_id":"7be0719e-6c59-4085-af1d-267ab01faeea","position":2,"span":"Chapter 7 IPB for Unified Action and Unique Environments"}
+{"paragraph_id":"7be0719e-6c59-4085-af1d-267ab01faeea","position":3,"span":"SECTION I – UNIFIED ACTION"}
+{"paragraph_id":"7be0719e-6c59-4085-af1d-267ab01faeea","position":4,"span":"STABILITY TASKS"}
+{"paragraph_id":"7be0719e-6c59-4085-af1d-267ab01faeea","position":5,"span":"ESTABLISH CIVIL SECURITY"}
+{"paragraph_id":"5671e92e-cab4-4128-a3ff-8f327dfa8071","position":0,"span":"7-61."}
+{"paragraph_id":"79638a5e-5393-4546-8cbf-7d3e4240e034","position":0,"span":"7-36."}
+{"paragraph_id":"9d246d4b-9f19-43fd-9c58-b50ecb9777ff","position":0,"span":"7-37."}
+{"paragraph_id":"69827238-f664-4238-996e-f4bccaf5cf4d","position":0,"span":"7-38."}
+{"paragraph_id":"54edb169-f9d2-4671-be25-de61aa0c33f0","position":0,"span":"7-39."}
+{"paragraph_id":"788fbea2-2d22-453d-b012-321d0530a292","position":0,"span":"7-40."}
+{"paragraph_id":"f61ef42c-b6f0-4d6c-8ad5-6344a2b6f547","position":0,"span":"7-41."}
+{"paragraph_id":"eb75b2cc-7a0d-4a7a-8bdb-f75e63186197","position":0,"span":"7-42."}
+{"paragraph_id":"3cee1dd8-0b14-411f-a54d-87d1b9bde378","position":0,"span":"7-44."}
+{"paragraph_id":"b0714345-e8d1-4db5-abef-707944f87a09","position":0,"span":"7-45."}
+{"paragraph_id":"23e56a28-7146-47cb-b8b2-23551327baca","position":0,"span":"7-46."}
+{"paragraph_id":"e8417de6-3279-46af-a9b5-c62f5a9f506f","position":0,"span":"7-47."}
+{"paragraph_id":"815ae507-ae82-4892-9fcc-f4abd2abc0c3","position":0,"span":"7-48."}
+{"paragraph_id":"2ab3416b-505b-497d-84cf-23ecb6d8969d","position":0,"span":"7-49."}
+{"paragraph_id":"d1309849-8440-4e33-9e38-a02e27046aa1","position":0,"span":"7-50."}
+{"paragraph_id":"4b246192-bddd-4b58-b4b9-ce8d8b4e780e","position":0,"span":"7-59."}
+{"paragraph_id":"4b246192-bddd-4b58-b4b9-ce8d8b4e780e","position":1,"span":"(see figure 7-1):"}
+{"paragraph_id":"1ca59cd4-d438-4585-b217-6f7e4f0b27ad","position":0,"span":"7-51."}
+{"paragraph_id":"1ca59cd4-d438-4585-b217-6f7e4f0b27ad","position":1,"span":"(ATP 3-34.81)"}
+{"paragraph_id":"53b9373f-d70a-411f-a3c8-9f0084123293","position":0,"span":"7-52."}
+{"paragraph_id":"53b9373f-d70a-411f-a3c8-9f0084123293","position":1,"span":"(See FM 6-22 for more information on security cooperation activities.)"}
+{"paragraph_id":"a78d8b0d-ec59-4dbc-8d13-11ba9cc29d36","position":0,"span":"LITTORAL ENVIRONMENTS"}
+{"paragraph_id":"d6ebd936-de0c-48ee-a36b-d3e854b20d07","position":0,"span":"7-54."}
+{"paragraph_id":"d6ebd936-de0c-48ee-a36b-d3e854b20d07","position":1,"span":"1."}
+{"paragraph_id":"d6ebd936-de0c-48ee-a36b-d3e854b20d07","position":2,"span":"2."}
+{"paragraph_id":"d6ebd936-de0c-48ee-a36b-d3e854b20d07","position":3,"span":"(JP 2-01.3)"}
+{"paragraph_id":"ba7b4217-57d5-4fde-86c5-6edc7b54fa4f","position":0,"span":"7-55."}
+{"paragraph_id":"709a81bf-c784-4916-b238-98283422308a","position":0,"span":"7-56."}
+{"paragraph_id":"8ef53d70-e6fc-417d-8b66-a87cc974f17a","position":0,"span":"7-57."}
+{"paragraph_id":"9b25bdd1-227d-4ea6-b4bf-0545f6f0b50d","position":0,"span":"7-58."}
+{"paragraph_id":"1a386dda-72ab-4b37-b8b0-6c7026721c6c","position":0,"span":"7-62."}
+{"paragraph_id":"bd1ae2e2-6160-41c1-99a4-1db32f2b0f1f","position":0,"span":"7-63."}
+{"paragraph_id":"18ef162c-b302-4903-b7a9-476bed925e40","position":0,"span":"7-64."}
+{"paragraph_id":"ddcd8a5f-3788-43e8-a77d-b3405ddc22d2","position":0,"span":"7-65."}
+{"paragraph_id":"ddcd8a5f-3788-43e8-a77d-b3405ddc22d2","position":1,"span":"the following aspects:"}
+{"paragraph_id":"9c4da3de-4df0-4b5d-be5d-3480be2b86ae","position":0,"span":"7-66."}
+{"paragraph_id":"c820ab3c-2b80-43b4-9f0f-6a485da828f2","position":0,"span":"7-67."}
+{"paragraph_id":"05f011a1-e657-4d76-b7ca-536faca6db1f","position":0,"span":"7-68."}
+{"paragraph_id":"6555d2af-fc27-46c7-bc3a-a5a1062d8aed","position":0,"span":"7-69."}
+{"paragraph_id":"0bbab088-69d2-4dc4-a7dc-1ef4ef384026","position":0,"span":"7-70."}
+{"paragraph_id":"0bbab088-69d2-4dc4-a7dc-1ef4ef384026","position":1,"span":"(see figure 7-2)"}
+{"paragraph_id":"0bbab088-69d2-4dc4-a7dc-1ef4ef384026","position":2,"span":"(See ATP 3-06.)"}
+{"paragraph_id":"402bd0b9-5e7b-4773-95f9-8b2cff539934","position":0,"span":"7-71."}
+{"paragraph_id":"402bd0b9-5e7b-4773-95f9-8b2cff539934","position":1,"span":"(See ATP 3-06.)"}
+{"paragraph_id":"3f4ab42b-346a-45b0-ba4e-4214d7057524","position":0,"span":"7-72."}
+{"paragraph_id":"bf56c9ad-a1c2-4f92-8fe2-1292680ed0ff","position":0,"span":"7-73."}
+{"paragraph_id":"bf56c9ad-a1c2-4f92-8fe2-1292680ed0ff","position":1,"span":"(See JP 3-06.)"}
+{"paragraph_id":"7dd60996-6d21-4405-b280-3be3b646805b","position":0,"span":"7-74."}
+{"paragraph_id":"7dd60996-6d21-4405-b280-3be3b646805b","position":1,"span":"(See ATP 3-06.)"}
+{"paragraph_id":"813cfa5e-9e69-4ddf-8228-affb04da4d65","position":0,"span":"7-75."}
+{"paragraph_id":"33f206cd-2fe7-404b-ad98-b8aea05d1324","position":0,"span":"7-76."}
+{"paragraph_id":"33f206cd-2fe7-404b-ad98-b8aea05d1324","position":1,"span":"(See ATP 3-06.)"}
+{"paragraph_id":"db56747e-138a-4366-b005-9e5ff37440fb","position":0,"span":"7-77."}
+{"paragraph_id":"a1be94f6-2c45-4e2f-953a-8c18a7a6eefd","position":0,"span":"7-78."}
+{"paragraph_id":"a1be94f6-2c45-4e2f-953a-8c18a7a6eefd","position":1,"span":"(See ATP 3-06 for associated risks.)"}
+{"paragraph_id":"75dbc10b-69da-44f3-b212-3089df6d88d7","position":0,"span":"7-79."}
+{"paragraph_id":"e10d4741-b1c5-411e-bb38-1ec535f861bc","position":0,"span":"7-80."}
+{"paragraph_id":"e10d4741-b1c5-411e-bb38-1ec535f861bc","position":1,"span":"(See section I of this chapter)."}
+{"paragraph_id":"55c94367-d0cb-4fb4-8e04-be4cd9ab649d","position":0,"span":"7-81."}
+{"paragraph_id":"1751925b-3bcb-4a6d-939b-cd95f9ae9a60","position":0,"span":"7-82."}
+{"paragraph_id":"800f1c0b-2d71-440a-a74c-10d84b9b939d","position":0,"span":"7-83."}
+{"paragraph_id":"800f1c0b-2d71-440a-a74c-10d84b9b939d","position":1,"span":"(See ATP 3-06 for more information on relevant aspects of urban environments.)"}
+{"paragraph_id":"fe25bd13-cc0f-4349-b899-831348faaa1f","position":0,"span":"7-84."}
+{"paragraph_id":"ac3611e8-70c1-4ff5-b8a3-7de7c68cf26b","position":0,"span":"7-85."}
+{"paragraph_id":"ac3611e8-70c1-4ff5-b8a3-7de7c68cf26b","position":1,"span":"Therefore,"}
+{"paragraph_id":"ae6672c0-8758-45de-964a-4bf08164cbca","position":0,"span":"7-86."}
+{"paragraph_id":"dd6ffefd-f723-4dbc-b9ca-bb1c548a7371","position":0,"span":"7-87."}
+{"paragraph_id":"d9e154d5-3c51-47b0-98a6-1024199f59e3","position":0,"span":"7-88."}
+{"paragraph_id":"657e8933-66c1-409e-8658-7f4604a1921e","position":0,"span":"7-89."}
+{"paragraph_id":"657e8933-66c1-409e-8658-7f4604a1921e","position":1,"span":"(see figure 7-3)"}
+{"paragraph_id":"52aefe25-8358-4a9e-a81a-b9ed680313ec","position":0,"span":"7-90."}
+{"paragraph_id":"52aefe25-8358-4a9e-a81a-b9ed680313ec","position":1,"span":"(See ATP 3-06 and TC 2-91.4 for detailed urban area considerations.)"}
+{"paragraph_id":"4b711600-9a03-4103-928f-34b64d187ad4","position":0,"span":"7-91."}
+{"paragraph_id":"4b711600-9a03-4103-928f-34b64d187ad4","position":1,"span":"(see figure 4-3 on page 4-5)"}
+{"paragraph_id":"c941617f-656b-492b-a570-2dfe1aac867f","position":0,"span":"7-92."}
+{"paragraph_id":"2093d91f-ae7e-4e54-8654-2935ff663efc","position":0,"span":"7-93."}
+{"paragraph_id":"6d766568-da42-467e-ad8a-e11deeae05ca","position":0,"span":"7-94."}
+{"paragraph_id":"6d766568-da42-467e-ad8a-e11deeae05ca","position":1,"span":"(See figure 7-5 on page 7-24.)"}
+{"paragraph_id":"369a81e7-954e-430b-926b-3cf01dca9a6e","position":0,"span":"7-119."}
+{"paragraph_id":"ceecc976-1c0c-4711-b2f4-153b6de123ac","position":0,"span":"7-95."}
+{"paragraph_id":"ceecc976-1c0c-4711-b2f4-153b6de123ac","position":1,"span":"(See ATP 3-34.81 for more information on geospatial engineering and urban considerations.)"}
+{"paragraph_id":"1d98caa5-fe84-4664-97b3-b62141cad020","position":0,"span":"7-96."}
+{"paragraph_id":"1d98caa5-fe84-4664-97b3-b62141cad020","position":1,"span":"(See TC 2-91.4 for detailed urban weather considerations.)"}
+{"paragraph_id":"cac4c283-5229-4fcd-8c65-22d71f85cc63","position":0,"span":"7-97."}
+{"paragraph_id":"5c206961-abcd-4c26-8284-affcdc69ddc7","position":0,"span":"7-98."}
+{"paragraph_id":"5c206961-abcd-4c26-8284-affcdc69ddc7","position":1,"span":"(See figure 7-6.)"}
+{"paragraph_id":"735c6191-fcf8-4fc7-be2d-e8afd1bfc0ea","position":0,"span":"7-99."}
+{"paragraph_id":"c12de461-506b-4e03-815b-da01b20d6512","position":0,"span":"7-100."}
+{"paragraph_id":"c12de461-506b-4e03-815b-da01b20d6512","position":1,"span":"(See ATP 3-06.)"}
+{"paragraph_id":"09a802ca-a19b-4e59-b9c1-1c3ba2a079f3","position":0,"span":"7-101."}
+{"paragraph_id":"6340ad8d-d65d-43a7-98e8-0bb84faf7fc2","position":0,"span":"7-102."}
+{"paragraph_id":"6340ad8d-d65d-43a7-98e8-0bb84faf7fc2","position":1,"span":"(see figure 7-7 on page 7-26)"}
+{"paragraph_id":"3cf38aeb-6c4e-4fb9-82ca-81ff2bfd0acd","position":0,"span":"7-110."}
+{"paragraph_id":"2d0ca168-9a5d-4351-bdd6-ef478163e8eb","position":0,"span":"7-103."}
+{"paragraph_id":"b95013c8-4d5c-4060-b3b5-5f0948708c76","position":0,"span":"7-104."}
+{"paragraph_id":"b95013c8-4d5c-4060-b3b5-5f0948708c76","position":1,"span":"The following includes types of pattern effects:"}
+{"paragraph_id":"0d50d8a3-bda6-42b6-9446-ba72c1b27dce","position":0,"span":"7-105."}
+{"paragraph_id":"0d50d8a3-bda6-42b6-9446-ba72c1b27dce","position":1,"span":"(See figure 7-8.)"}
+{"paragraph_id":"cec48273-b239-45f0-a5f2-0db6c424c39e","position":0,"span":"7-106."}
+{"paragraph_id":"cec48273-b239-45f0-a5f2-0db6c424c39e","position":1,"span":"(See figure 7-9.)"}
+{"paragraph_id":"798ccbf0-4b02-4740-9c12-011e54eff543","position":0,"span":"7-107."}
+{"paragraph_id":"244efce7-71c4-48e6-9db3-91ad12149e3c","position":0,"span":"7-108."}
+{"paragraph_id":"0857ac68-e617-4543-a1c7-bd257ca6faec","position":0,"span":"7-109."}
+{"paragraph_id":"bd8d1de1-299a-4978-8510-0b691a687f77","position":0,"span":"7-111."}
+{"paragraph_id":"952b387f-6a2a-4555-9528-c860a23e9975","position":0,"span":"7-112."}
+{"paragraph_id":"952b387f-6a2a-4555-9528-c860a23e9975","position":1,"span":"For example,"}
+{"paragraph_id":"890e894e-adf8-4871-8272-9ad82b72f701","position":0,"span":"7-113."}
+{"paragraph_id":"890e894e-adf8-4871-8272-9ad82b72f701","position":1,"span":"For example, figure 7-10 illustrates how"}
+{"paragraph_id":"38b99dc4-9e6d-4c5a-8213-fac2ad794db1","position":0,"span":"7-114."}
+{"paragraph_id":"38b99dc4-9e6d-4c5a-8213-fac2ad794db1","position":1,"span":"Note."}
+{"paragraph_id":"e5135841-bf3c-4cca-9db4-d769ac16fce1","position":0,"span":"7-115."}
+{"paragraph_id":"b330f521-0d15-4390-ba35-e6de4a2ed900","position":0,"span":"7-116."}
+{"paragraph_id":"b330f521-0d15-4390-ba35-e6de4a2ed900","position":1,"span":"Figure 7-11 depicts cover and concealment use in urban environments."}
+{"paragraph_id":"25a7aee4-e776-4c24-bd7a-bae6fc3fab62","position":0,"span":"7-117."}
+{"paragraph_id":"89eeba10-975f-4ae7-b7ac-90f997caf749","position":0,"span":"7-118."}
+{"paragraph_id":"89eeba10-975f-4ae7-b7ac-90f997caf749","position":1,"span":"(See TC 2-91.4 for detailed urban threat considerations.)"}
+{"paragraph_id":"83331716-6294-4297-975d-8bed738da09f","position":0,"span":"7-129."}
+{"paragraph_id":"30cd0f3c-56c9-4dcd-bbc4-0a03592bf6a3","position":0,"span":"7-120."}
+{"paragraph_id":"30cd0f3c-56c9-4dcd-bbc4-0a03592bf6a3","position":1,"span":"(See ATP 3-06.)"}
+{"paragraph_id":"fa736de0-3358-4fa1-b550-55142eb74629","position":0,"span":"7-121."}
+{"paragraph_id":"fa736de0-3358-4fa1-b550-55142eb74629","position":1,"span":"(See TC 2-91.4.)"}
+{"paragraph_id":"c9341ddd-e77f-451b-ae4a-ecae8ec6f473","position":0,"span":"7-122."}
+{"paragraph_id":"3214967c-a2b6-43a2-aad3-ff97c61f854d","position":0,"span":"7-123."}
+{"paragraph_id":"3214967c-a2b6-43a2-aad3-ff97c61f854d","position":1,"span":"The following includes"}
+{"paragraph_id":"c5832e89-4dff-47df-a62e-c2522bcd211a","position":0,"span":"7-124."}
+{"paragraph_id":"c5832e89-4dff-47df-a62e-c2522bcd211a","position":1,"span":"(see paragraph 7-92)"}
+{"paragraph_id":"421c3a05-5de9-44bf-ba07-cff7894ac3bb","position":0,"span":"7-125."}
+{"paragraph_id":"46cf0b5b-86d7-41da-88a2-e1eef2fc369f","position":0,"span":"7-126."}
+{"paragraph_id":"46cf0b5b-86d7-41da-88a2-e1eef2fc369f","position":1,"span":"(See TC 2-91.4 for detailed urban infrastructure considerations.)"}
+{"paragraph_id":"4f470d30-d98b-402e-a363-800db5b24deb","position":0,"span":"7-127."}
+{"paragraph_id":"0785c57b-a3a5-4183-8bc1-3d94707b9e29","position":0,"span":"7-128."}
+{"paragraph_id":"59521b84-e352-4d3d-a368-6585fbc46728","position":0,"span":"7-130."}
+{"paragraph_id":"6d50932a-ba9c-45ae-8c41-e07eb16f9bbd","position":0,"span":"7-131."}
+{"paragraph_id":"6d50932a-ba9c-45ae-8c41-e07eb16f9bbd","position":1,"span":"mainly because"}
+{"paragraph_id":"6d50932a-ba9c-45ae-8c41-e07eb16f9bbd","position":2,"span":"Figure 7-13 on page 7-32 shows examples of how supersurfaces can be used in urban environments."}
+{"paragraph_id":"6d50932a-ba9c-45ae-8c41-e07eb16f9bbd","position":3,"span":"(See ATP 3-06 for more information on supersurface areas.)"}
+{"paragraph_id":"962fb430-16c9-4f17-afc2-cb299e469303","position":0,"span":"7-132."}
+{"paragraph_id":"4b4bb20f-ca7c-402e-b803-599ee7ae4de4","position":0,"span":"7-133."}
+{"paragraph_id":"da4ef112-2c28-4a45-840b-51df99b279df","position":0,"span":"7-134."}
+{"paragraph_id":"da4ef112-2c28-4a45-840b-51df99b279df","position":1,"span":"(See ATP 3-06 for more information on subsurface areas.)"}
+{"paragraph_id":"579d0282-b0ae-4fcf-8fb0-7ac8533b8f51","position":0,"span":"7-135."}
+{"paragraph_id":"9eed2a3f-ebd7-4af1-a6eb-166843d1f215","position":0,"span":"7-136."}
+{"paragraph_id":"1f45471f-d46e-40f1-b583-c7e4fa57975b","position":0,"span":"7-137."}
+{"paragraph_id":"66693757-a040-4eef-899e-199bfb2d1133","position":0,"span":"7-138."}
+{"paragraph_id":"bbcec38e-b5ca-43d7-a953-b3928ff63d4d","position":0,"span":"7-139."}
+{"paragraph_id":"41ded8aa-8c31-49cb-b84c-8b42929b99b3","position":0,"span":"7-140."}
+{"paragraph_id":"03a1e5ef-79ac-468a-9e4d-7e67f5933c80","position":0,"span":"7-141."}
+{"paragraph_id":"fcdfae20-989b-4b34-b40b-035f1988924f","position":0,"span":"7-142."}
+{"paragraph_id":"47834d67-92b2-48f5-a148-ab09c7c29d0f","position":0,"span":"7-143."}
+{"paragraph_id":"2da0393a-2ca1-4647-858a-f24bf95ba98b","position":0,"span":"7-144."}
+{"paragraph_id":"2f9a1be0-ee65-4ee0-9ec8-56b38e6c53bb","position":0,"span":"7-145."}
+{"paragraph_id":"efac9c59-6a2a-49da-a67c-df57fc846897","position":0,"span":"7-146."}
+{"paragraph_id":"2ab84389-6748-401b-8ed7-473b44e8a39a","position":0,"span":"7-147."}
+{"paragraph_id":"2ab84389-6748-401b-8ed7-473b44e8a39a","position":1,"span":"(See ATP 3-21.51.)"}
+{"paragraph_id":"d776fc55-97e8-4603-8118-bdaaeadc1bff","position":0,"span":"7-148."}
+{"paragraph_id":"b400e0ea-7792-442c-b9e9-e25175ed6ad2","position":0,"span":"7-149."}
+{"paragraph_id":"07b754c4-171e-4ea3-a15c-7733599ba84e","position":0,"span":"Table 7-8. Subterranean environment categories"}
+{"paragraph_id":"db16d599-ee66-4df2-8b5b-e3afc0f2e0f9","position":0,"span":"7-150."}
+{"paragraph_id":"1b895c86-2901-4a33-b089-d038fa3440fc","position":0,"span":"7-151."}
+{"paragraph_id":"76f53ab8-58d0-47d9-b0b5-27590d1febd1","position":0,"span":"7-152."}
+{"paragraph_id":"2e1bce0e-59e6-4895-8c5e-1a45c93bf46c","position":0,"span":"7-153."}
+{"paragraph_id":"4fa5b2f0-a891-4081-8eee-7b3bdfca528c","position":0,"span":"8-8."}
+{"paragraph_id":"4fa5b2f0-a891-4081-8eee-7b3bdfca528c","position":1,"span":"(JP 3-32)."}
+{"paragraph_id":"4fa5b2f0-a891-4081-8eee-7b3bdfca528c","position":2,"span":"(See JP 2-01.3.)"}
+{"paragraph_id":"a8db6394-fc6a-4122-ad9b-99df99612e7a","position":0,"span":"7-154."}
+{"paragraph_id":"e19083ac-f000-47d1-88ea-d4bfff59b1bd","position":0,"span":"The Maginot Line"}
+{"paragraph_id":"5415d23a-ebef-49db-b637-e8055173b48d","position":0,"span":"7-155."}
+{"paragraph_id":"95df87fc-8a33-4dcc-bec8-a5c9d3b3ec93","position":0,"span":"7-156."}
+{"paragraph_id":"c8df7634-4729-4eed-9311-7b4e7dae9bd5","position":0,"span":"7-157."}
+{"paragraph_id":"e97e110e-3a47-4635-ae19-3aa62cde5275","position":0,"span":"7-158."}
+{"paragraph_id":"814bcda6-6f22-4e1e-ad4c-46be4dbb5456","position":0,"span":"7-159."}
+{"paragraph_id":"48ac3211-b345-405a-9468-65c17752e200","position":0,"span":"7-160."}
+{"paragraph_id":"f6835d1f-58bf-496b-947c-c7016c46ad0a","position":0,"span":"7-161."}
+{"paragraph_id":"d1d0f1c0-e285-4368-b065-e7679f3b597e","position":0,"span":"7-162."}
+{"paragraph_id":"d1d0f1c0-e285-4368-b065-e7679f3b597e","position":1,"span":"Tunnels."}
+{"paragraph_id":"d1d0f1c0-e285-4368-b065-e7679f3b597e","position":2,"span":"Bunkers."}
+{"paragraph_id":"d1d0f1c0-e285-4368-b065-e7679f3b597e","position":3,"span":"Subways."}
+{"paragraph_id":"d1d0f1c0-e285-4368-b065-e7679f3b597e","position":4,"span":"Caves and caverns."}
+{"paragraph_id":"d1d0f1c0-e285-4368-b065-e7679f3b597e","position":5,"span":"Sewers."}
+{"paragraph_id":"1def135a-4329-4ef1-b300-302f9dcd48fb","position":0,"span":"8-1."}
+{"paragraph_id":"21e2d44d-12e3-4aeb-863e-976f0fec582b","position":0,"span":"8-2."}
+{"paragraph_id":"21e2d44d-12e3-4aeb-863e-976f0fec582b","position":1,"span":"(See JP 2-01.3.)"}
+{"paragraph_id":"984e6ede-2238-4213-a2ac-89803fd0f29f","position":0,"span":"8-3."}
+{"paragraph_id":"984e6ede-2238-4213-a2ac-89803fd0f29f","position":1,"span":"(For more on IPB considerations for the air domain, see FM 3-01.)"}
+{"paragraph_id":"9352988f-f621-4dd8-9618-fb83e1766d86","position":0,"span":"8-4."}
+{"paragraph_id":"6fca2464-c751-4980-b1a6-6641ea823a73","position":0,"span":"8-5."}
+{"paragraph_id":"39170a6c-a87c-4260-a023-a74acbd6681f","position":0,"span":"8-6."}
+{"paragraph_id":"39170a6c-a87c-4260-a023-a74acbd6681f","position":1,"span":"(JP 3-31)"}
+{"paragraph_id":"9e3f15c6-2dcd-4cf6-8f0c-2823a6e576aa","position":0,"span":"8-7."}
+{"paragraph_id":"52e7ef0d-c115-4d87-a55a-06cd594fb4d4","position":0,"span":"8-9."}
+{"paragraph_id":"c4918b56-379d-4ac9-84fc-28d1b3ea0758","position":0,"span":"8-10."}
+{"paragraph_id":"c4918b56-379d-4ac9-84fc-28d1b3ea0758","position":1,"span":"Therefore,"}
+{"paragraph_id":"05da4116-a131-41ef-826d-07c9c264c9b7","position":0,"span":"8-11."}
+{"paragraph_id":"7aa94f23-72a8-42e2-9cb7-d1f0614d8c1a","position":0,"span":"8-12."}
+{"paragraph_id":"d31a4172-0cbc-4d57-836b-ffda1b3eb512","position":0,"span":"8-13."}
+{"paragraph_id":"5f7d5711-42d0-41f3-848c-bff99765a213","position":0,"span":"8-14."}
+{"paragraph_id":"3e52b53c-a6df-4c1b-8de0-9a85b8c8b943","position":0,"span":"8-15."}
+{"paragraph_id":"3bca24f8-5176-47c5-8305-149967a1d049","position":0,"span":"8-16."}
+{"paragraph_id":"3bca24f8-5176-47c5-8305-149967a1d049","position":1,"span":"(JP 3-14)"}
+{"paragraph_id":"3bca24f8-5176-47c5-8305-149967a1d049","position":2,"span":"(See FM 3-14 and JP 3-14.)"}
+{"paragraph_id":"f3c488ea-5d96-4af3-a969-419fdd1604da","position":0,"span":"8-17."}
+{"paragraph_id":"1479f2a4-d56b-4b10-b385-9122095867f0","position":0,"span":"8-18."}
+{"paragraph_id":"bee5b9fc-b495-42d1-8f3f-b2ef7c23a873","position":0,"span":"8-19."}
+{"paragraph_id":"bee5b9fc-b495-42d1-8f3f-b2ef7c23a873","position":1,"span":"(See ATP 3-14.3 for more on space domain capabilities.)"}
+{"paragraph_id":"aaaa783b-5c1d-4344-98cf-b980d5570f31","position":0,"span":"8-20."}
+{"paragraph_id":"2434930f-e9cf-49ae-9d0e-d84b94d60fb4","position":0,"span":"8-21."}
+{"paragraph_id":"f46058f2-574f-4261-87e2-1d61875c933f","position":0,"span":"8-22."}
+{"paragraph_id":"5b790baa-6e21-4b58-b748-8a8fe8d86cce","position":0,"span":"8-23."}
+{"paragraph_id":"deedfa7c-12c3-4857-a0c4-0cd918378761","position":0,"span":"8-24."}
+{"paragraph_id":"deedfa7c-12c3-4857-a0c4-0cd918378761","position":1,"span":"(JP 3-59)"}
+{"paragraph_id":"c7371042-1f9f-4443-82a0-b0f1c0c26fea","position":0,"span":"8-25."}
+{"paragraph_id":"c7371042-1f9f-4443-82a0-b0f1c0c26fea","position":1,"span":"(For more information on radio wave propagation, see ATP 2-22.6-2.)"}
+{"paragraph_id":"88cd3165-2810-429b-90eb-07f5d12f5e97","position":0,"span":"8-26."}
+{"paragraph_id":"88cd3165-2810-429b-90eb-07f5d12f5e97","position":1,"span":"(see figure 8-1)."}
+{"paragraph_id":"88cd3165-2810-429b-90eb-07f5d12f5e97","position":2,"span":"(See ATP 2-22.6-2 for a detailed explanation of those layers of the Earth’s atmosphere.)"}
+{"paragraph_id":"60f8685f-0510-4b94-b7a6-5301b4c39c14","position":0,"span":"8-27."}
+{"paragraph_id":"f386794e-1dc7-41c4-a650-2fe9a002925d","position":0,"span":"8-28."}
+{"paragraph_id":"aa48be7a-a67f-402c-abc0-4dfa1024a6ec","position":0,"span":"8-29."}
+{"paragraph_id":"fdc0d353-8327-4bae-b767-69be38b184e8","position":0,"span":"8-30."}
+{"paragraph_id":"6ab9074a-9a8f-4181-a8aa-3de99c50f590","position":0,"span":"8-31."}
+{"paragraph_id":"2f53667b-a44a-48d9-be71-d4cdceeb81e6","position":0,"span":"8-32."}
+{"paragraph_id":"e7dac8d7-a379-43ec-ba4f-e6592ec238d9","position":0,"span":"8-41."}
+{"paragraph_id":"e7dac8d7-a379-43ec-ba4f-e6592ec238d9","position":1,"span":"(See ATP 2-22.6-2 and ATP 3-36 for more in SIGINT and EW, respectively.)"}
+{"paragraph_id":"e5cf3f07-c44c-4bda-bc5e-1b3dbb494622","position":0,"span":"CYBERSPACE DOMAIN 8-33"}
+{"paragraph_id":"e5cf3f07-c44c-4bda-bc5e-1b3dbb494622","position":1,"span":"(JP 3-12)"}
+{"paragraph_id":"e5cf3f07-c44c-4bda-bc5e-1b3dbb494622","position":2,"span":"(For considerations unique to the cyberspace domain, see appendix D.)"}
+{"paragraph_id":"d64b3a90-776f-47b5-91ed-513841ed7612","position":0,"span":"8-34."}
+{"paragraph_id":"d64b3a90-776f-47b5-91ed-513841ed7612","position":1,"span":"(See FM 3-13 and ATP 3-13.1 for a detailed discussion on information operations considerations for IPB.)"}
+{"paragraph_id":"f2896b87-24af-4315-ba11-166cc41399f4","position":0,"span":"8-35."}
+{"paragraph_id":"1ca90c1e-3a87-45b0-8c0b-d93a4095e683","position":0,"span":"8-36."}
+{"paragraph_id":"8994a1f4-f0c8-4745-90ab-03185ef7eceb","position":0,"span":"8-37."}
+{"paragraph_id":"8994a1f4-f0c8-4745-90ab-03185ef7eceb","position":1,"span":"(JP 3-13.1)"}
+{"paragraph_id":"8994a1f4-f0c8-4745-90ab-03185ef7eceb","position":2,"span":""}
+{"paragraph_id":"8994a1f4-f0c8-4745-90ab-03185ef7eceb","position":3,"span":""}
+{"paragraph_id":"8994a1f4-f0c8-4745-90ab-03185ef7eceb","position":4,"span":""}
+{"paragraph_id":"a249e7fa-b5cc-472a-91bd-3eb262c0fdc9","position":0,"span":"8-38."}
+{"paragraph_id":"c7e159bd-f52f-478b-8998-2f0d79fa9cf2","position":0,"span":"8-39."}
+{"paragraph_id":"5de9f277-6471-45a0-94b0-5cd49a892f5b","position":0,"span":"8-40."}
+{"paragraph_id":"a490bcf0-2135-476b-8d99-94bd73e526b0","position":0,"span":"8-42."}
+{"paragraph_id":"eb4abd48-6f21-4d24-bbd0-498a2653539d","position":0,"span":"8-43."}
+{"paragraph_id":"4b0d15e8-b1b8-466d-8ef9-77b412860d2e","position":0,"span":"A-1."}
+{"paragraph_id":"ee7cfb55-d349-4a9e-859f-7ffd256a0fdc","position":0,"span":"B-1."}
+{"paragraph_id":"ee7cfb55-d349-4a9e-859f-7ffd256a0fdc","position":1,"span":"Note."}
+{"paragraph_id":"b8fc9a87-c2eb-4f32-876a-934eac6bd2f8","position":0,"span":"Note."}
+{"paragraph_id":"4ece611a-1f86-423a-a838-f19745e18936","position":0,"span":"B-2."}
+{"paragraph_id":"4ece611a-1f86-423a-a838-f19745e18936","position":1,"span":"Note."}
+{"paragraph_id":"776c2412-bc2b-4814-84c1-d4ab27480f96","position":0,"span":"B-3."}
+{"paragraph_id":"776c2412-bc2b-4814-84c1-d4ab27480f96","position":1,"span":"Table B-13. Maximum ranges for the identification of select targets"}
+{"paragraph_id":"1e2d0fd7-4a80-48a8-b406-4d693090e554","position":0,"span":"B-4."}
+{"paragraph_id":"01740838-75c8-4235-bc1b-aa0e04d375e3","position":0,"span":"C-1. Regular threat."}
+{"paragraph_id":"01740838-75c8-4235-bc1b-aa0e04d375e3","position":1,"span":"(see figures 5-2 and 5-3 on pages 5-5 and 5-6 respectively)"}
+{"paragraph_id":"2cc7d5e1-937c-4b0b-b45d-ec54881a1709","position":0,"span":"C-2. Irregular threat."}
+{"paragraph_id":"64bad1c9-297e-4eb5-b6cd-57b0b9bf8624","position":0,"span":"C-3."}
+{"paragraph_id":"63a41efd-8f22-44d6-b46f-258adbf74f2a","position":0,"span":"C-4. Hybrid threat."}
+{"paragraph_id":"63a41efd-8f22-44d6-b46f-258adbf74f2a","position":1,"span":"(See table C-1)"}
+{"paragraph_id":"63a41efd-8f22-44d6-b46f-258adbf74f2a","position":2,"span":"(See table C-1.)"}
+{"paragraph_id":"63a41efd-8f22-44d6-b46f-258adbf74f2a","position":3,"span":"(See table C-1.)"}
+{"paragraph_id":"cbd633c2-38c5-4d65-895b-06bf4be1efc8","position":0,"span":"C-23. Hybrid threat."}
+{"paragraph_id":"a0ec631e-1ef6-4b92-af53-1bf00723f348","position":0,"span":"C-5. Regular threat."}
+{"paragraph_id":"f50344f3-c9f1-40ba-b0ae-14d14023a869","position":0,"span":"C-6."}
+{"paragraph_id":"dd617178-108d-49b0-9800-dfe54ad6cca8","position":0,"span":"C-7. Irregular threat."}
+{"paragraph_id":"5db35b0a-b9c3-49c0-b910-34ac6cabd2b9","position":0,"span":"C-8. Hybrid threat."}
+{"paragraph_id":"7f977737-cc43-4610-a585-403d3e3574ce","position":0,"span":"C-9. Regular threat."}
+{"paragraph_id":"fc8f9c6a-b481-4f40-800c-43774487ed6d","position":0,"span":"C-10. Irregular threat."}
+{"paragraph_id":"ea1a5242-8eb8-4210-8aaa-56f865a53d93","position":0,"span":"C-11. Hybrid threat."}
+{"paragraph_id":"a76edf24-b0ab-409e-b9b4-2fee7032ccb0","position":0,"span":"C-12."}
+{"paragraph_id":"76dbc302-2d4b-4c77-85a3-3ceedfc8a207","position":0,"span":"C-13. Regular threat."}
+{"paragraph_id":"5c31972a-1f6f-4f33-9d81-bc4ed976a5bf","position":0,"span":"C-24."}
+{"paragraph_id":"6bfda6f9-8e29-4596-9f4b-404e315dbf05","position":0,"span":"C-14. Irregular threat."}
+{"paragraph_id":"6bfda6f9-8e29-4596-9f4b-404e315dbf05","position":1,"span":"---"}
+{"paragraph_id":"eeb7354a-3d77-4889-aaa8-1d241bf90294","position":0,"span":"C-15. Hybrid threat."}
+{"paragraph_id":"c6175558-cb78-4c4b-9673-38b40f50ccab","position":0,"span":"C-16. Regular threat."}
+{"paragraph_id":"b153610b-809c-4de2-99fb-eef91e0be9b6","position":0,"span":"C-17. Irregular threat."}
+{"paragraph_id":"a59fd6a2-ea42-44f7-af07-7aa030eab1d3","position":0,"span":"C-18. Hybrid threat."}
+{"paragraph_id":"fa4e6237-0d9e-4160-9b36-b301d858b01f","position":0,"span":"C-20."}
+{"paragraph_id":"a3bc423b-b11c-4930-b228-cdd5de569c27","position":0,"span":"C-21. Regular threat."}
+{"paragraph_id":"fcd1d8f6-6a66-4a2b-be3d-4312899abb66","position":0,"span":"C-22. Irregular threat."}
+{"paragraph_id":"6e7d9b59-b923-4154-9753-b4316c31aceb","position":0,"span":"C-25. Regular threat."}
+{"paragraph_id":"d17c2cdb-dcb7-474a-a3d9-08e2dfb32c8f","position":0,"span":"C-26. Irregular threat."}
+{"paragraph_id":"64ceb00d-d46a-417c-a41d-5667269591b8","position":0,"span":"C-27. Hybrid threat."}
+{"paragraph_id":"fe26b1c0-f8cb-403b-a5ab-7ed9ca1c0a44","position":0,"span":"C-28. Regular threat."}
+{"paragraph_id":"7386ec42-3e9a-4944-95ed-665689240bab","position":0,"span":"C-29. Irregular threat."}
+{"paragraph_id":"04558f38-f44a-47f5-a490-1616a6c4d2c3","position":0,"span":"C-30. Hybrid threat."}
+{"paragraph_id":"a40a9992-84c3-42a4-ad52-1d65cce55db2","position":0,"span":"Adaptation."}
+{"paragraph_id":"6b7d013b-7cf8-4a13-a549-407020f39077","position":0,"span":"Transition."}
+{"paragraph_id":"1854599d-362f-4575-925b-d7646ff54223","position":0,"span":"C-31."}
+{"paragraph_id":"1c119d43-a6ab-4426-a515-563cf372c3ad","position":0,"span":"C-32. Regular threat."}
+{"paragraph_id":"9de7bdaa-8eee-4551-9160-2a86142d2437","position":0,"span":"C-33. Irregular threat."}
+{"paragraph_id":"5b344616-f909-435d-ab50-3334f17cd3c6","position":0,"span":"C-34. Hybrid threat."}
+{"paragraph_id":"5fdba532-46ff-4466-91e0-2a2b4fdddc64","position":0,"span":"C-35. Regular threat."}
+{"paragraph_id":"f0033904-6fd9-4700-bc95-3e9806b6758d","position":0,"span":"C-36."}
+{"paragraph_id":"f0033904-6fd9-4700-bc95-3e9806b6758d","position":1,"span":"Irregular threat."}
+{"paragraph_id":"1bcae8d6-7c55-4c39-b278-abe33cb8a043","position":0,"span":"C-37. Hybrid threat."}
+{"paragraph_id":"be2c2a4c-2b21-44c6-be96-0269701c343d","position":0,"span":"1754 to 1763—"}
+{"paragraph_id":"be2c2a4c-2b21-44c6-be96-0269701c343d","position":1,"span":"1814—"}
+{"paragraph_id":"be2c2a4c-2b21-44c6-be96-0269701c343d","position":2,"span":"1954 to 1976—"}
+{"paragraph_id":"be2c2a4c-2b21-44c6-be96-0269701c343d","position":3,"span":"2006—"}
+{"paragraph_id":"be2c2a4c-2b21-44c6-be96-0269701c343d","position":4,"span":"2016—"}
+{"paragraph_id":"cbda99f4-27f1-4c4a-95d4-fa4d5115af6f","position":0,"span":"C-38. Regular threat."}
+{"paragraph_id":"2e410565-3c25-48b9-bffe-7daf26f8d420","position":0,"span":"C-39. Irregular threat."}
+{"paragraph_id":"d260ad09-2b2d-4b34-b161-6d876017bf97","position":0,"span":"Note."}
+{"paragraph_id":"f74c72d0-b23f-434d-9379-aa2c1c099bcf","position":0,"span":"D-1."}
+{"paragraph_id":"08811f95-20a9-4ff4-bf69-778ec498063a","position":0,"span":"D-2."}
+{"paragraph_id":"3535006f-b0d6-408a-ad80-90e449e78ea7","position":0,"span":"D-5."}
+{"paragraph_id":"8c5ef1a7-0fa6-4b7e-af42-956b18dc6363","position":0,"span":"D-6."}
+{"paragraph_id":"8c5ef1a7-0fa6-4b7e-af42-956b18dc6363","position":1,"span":"Note."}
+{"paragraph_id":"0f82b3ac-0814-4020-8def-e7e6af75dd45","position":0,"span":"D-7."}
+{"paragraph_id":"fa5845ea-7351-4045-962b-10b21d749ab1","position":0,"span":"D-8."}
+{"paragraph_id":"718b1ce8-ac39-4fc4-a9a5-23eb3e78e88f","position":0,"span":"D-9."}
+{"paragraph_id":"2dbc4aaa-54f8-4d46-b612-ab1b9bad6929","position":0,"span":"D-11."}
+{"paragraph_id":"ac8a4af1-1d24-4a9e-aaa0-463d76ab1068","position":0,"span":"D-12."}
+{"paragraph_id":"ac8a4af1-1d24-4a9e-aaa0-463d76ab1068","position":1,"span":"(see ATP 2-33.4)"}
+{"paragraph_id":"7012b872-126c-405d-a7dc-305725faedb5","position":0,"span":"D-13."}
+{"paragraph_id":"7012b872-126c-405d-a7dc-305725faedb5","position":1,"span":"as illustrated in figure D-1."}
+{"paragraph_id":"9e79a323-1ca7-48fb-bc0c-eb0fd68d2fb6","position":0,"span":"D-37."}
+{"paragraph_id":"6c66510a-34af-4890-a413-c10d49704796","position":0,"span":"D-14."}
+{"paragraph_id":"6c66510a-34af-4890-a413-c10d49704796","position":1,"span":"as illustrated in figure D-2."}
+{"paragraph_id":"6c66510a-34af-4890-a413-c10d49704796","position":2,"span":"Note."}
+{"paragraph_id":"31b5899c-0a56-43df-ae17-94cfe384e2a0","position":0,"span":"D-15."}
+{"paragraph_id":"78df6206-ebea-4473-a56e-28c620cc9a8c","position":0,"span":"STEP 2 CYBERSPACE CONSIDERATIONS"}
+{"paragraph_id":"78df6206-ebea-4473-a56e-28c620cc9a8c","position":1,"span":"---"}
+{"paragraph_id":"78df6206-ebea-4473-a56e-28c620cc9a8c","position":2,"span":"Appendix D IPB Cyberspace Considerations"}
+{"paragraph_id":"78df6206-ebea-4473-a56e-28c620cc9a8c","position":3,"span":"INTEGRATING CYBERSPACE CONSIDERATIONS INTO IPB"}
+{"paragraph_id":"78df6206-ebea-4473-a56e-28c620cc9a8c","position":4,"span":"STEP 2—DESCRIBE ENVIRONMENTAL EFFECTS ON OPERATIONS"}
+{"paragraph_id":"dd017eef-5cc1-436f-8b3b-596c12e993d0","position":0,"span":"D-16."}
+{"paragraph_id":"dd017eef-5cc1-436f-8b3b-596c12e993d0","position":1,"span":"(See chapter 3 for the traditional approach to threat effects on friendly operations.)"}
+{"paragraph_id":"239a8b11-a5e0-4cbd-a941-aa439ceda2bb","position":0,"span":"D-18."}
+{"paragraph_id":"ecb6dc07-2eb7-4cab-a535-923458fb84bc","position":0,"span":"D-19."}
+{"paragraph_id":"0e46163f-c574-4ab1-803b-02033b2ce603","position":0,"span":"D-20."}
+{"paragraph_id":"0e46163f-c574-4ab1-803b-02033b2ce603","position":1,"span":"(see figure D-3)"}
+{"paragraph_id":"119b1506-a634-46f7-9c42-0bc6cca4cb97","position":0,"span":"D-21."}
+{"paragraph_id":"119b1506-a634-46f7-9c42-0bc6cca4cb97","position":1,"span":"(see table D-2)."}
+{"paragraph_id":"63f91437-9a3b-41ae-bbd8-74533f2a000d","position":0,"span":"D-38."}
+{"paragraph_id":"63f91437-9a3b-41ae-bbd8-74533f2a000d","position":1,"span":"High-Value Targets"}
+{"paragraph_id":"6a8fad57-a314-4eb2-a785-6347fd44eada","position":0,"span":"D-22."}
+{"paragraph_id":"6a8fad57-a314-4eb2-a785-6347fd44eada","position":1,"span":"(See figures D-4 and D-5 on page D-8.)"}
+{"paragraph_id":"6a8fad57-a314-4eb2-a785-6347fd44eada","position":2,"span":"Note."}
+{"paragraph_id":"66f59faf-99aa-4586-9ab7-c5798a427783","position":0,"span":"Note."}
+{"paragraph_id":"f9bbe4d8-4efd-41f7-a22c-217e1b23ed47","position":0,"span":"D-23."}
+{"paragraph_id":"a147b637-307c-47c7-9deb-e3e7ae1d235d","position":0,"span":"Table D-3. Terrain effects matrix with cyberspace considerations example"}
+{"paragraph_id":"155ac0cb-db89-4b91-bca5-ec0c689d0598","position":0,"span":"D-24."}
+{"paragraph_id":"155ac0cb-db89-4b91-bca5-ec0c689d0598","position":1,"span":"(See paragraph 4-68.)"}
+{"paragraph_id":"bcf1d733-4a8f-4bd1-9c29-8c465e6a0e61","position":0,"span":"D-25."}
+{"paragraph_id":"bcf1d733-4a8f-4bd1-9c29-8c465e6a0e61","position":1,"span":"Additionally,"}
+{"paragraph_id":"c14fca43-c745-4f3d-afe4-365d4c18af51","position":0,"span":"D-26."}
+{"paragraph_id":"8d027508-da31-46d3-969d-b936d5530ef9","position":0,"span":"D-27."}
+{"paragraph_id":"ae7c8c9b-ab86-464d-bb70-b9f999159630","position":0,"span":"D-28."}
+{"paragraph_id":"ae7c8c9b-ab86-464d-bb70-b9f999159630","position":1,"span":"When evaluating the threat, understand that"}
+{"paragraph_id":"ae7c8c9b-ab86-464d-bb70-b9f999159630","position":2,"span":"However,"}
+{"paragraph_id":"ae7c8c9b-ab86-464d-bb70-b9f999159630","position":3,"span":"Therefore,"}
+{"paragraph_id":"ae7c8c9b-ab86-464d-bb70-b9f999159630","position":4,"span":"(See table D-4.)"}
+{"paragraph_id":"0b26ba26-d00c-4f29-a467-b6bae65d60ad","position":0,"span":"D-39."}
+{"paragraph_id":"c2b72d1d-a1d4-46e1-b8db-d70dd9de1322","position":0,"span":"D-29."}
+{"paragraph_id":"c55e8934-4ed3-4205-8107-c4d0683f755d","position":0,"span":"Note."}
+{"paragraph_id":"de41fa22-c4a6-4342-9002-4005e545a87a","position":0,"span":"D-30."}
+{"paragraph_id":"8662dcc1-2172-4123-95c8-45a4b32a3015","position":0,"span":"(see chapter 5 and appendix C)"}
+{"paragraph_id":"a7853d06-061c-478a-9775-de150eaf4fc5","position":0,"span":"D-32."}
+{"paragraph_id":"a7853d06-061c-478a-9775-de150eaf4fc5","position":1,"span":"Threat Template"}
+{"paragraph_id":"b60b60d2-eec0-47eb-bbc7-73a2664dfeac","position":0,"span":"D-33."}
+{"paragraph_id":"34d4df57-1f29-4bad-bed3-3469e11a47c3","position":0,"span":"D-34."}
+{"paragraph_id":"8d64d2e9-f14f-4732-9c1c-649b99578f6a","position":0,"span":"D-35."}
+{"paragraph_id":"8d64d2e9-f14f-4732-9c1c-649b99578f6a","position":1,"span":"Note."}
+{"paragraph_id":"9b6a13f3-689f-4ff9-bf1b-fcbc07964a3a","position":0,"span":"D-40."}
+{"paragraph_id":"9b6a13f3-689f-4ff9-bf1b-fcbc07964a3a","position":1,"span":"(See JP 5-0.)"}
+{"paragraph_id":"feae2106-de6f-451c-91b6-a5658199f48b","position":0,"span":"D-41."}
+{"paragraph_id":"feae2106-de6f-451c-91b6-a5658199f48b","position":1,"span":"(JP 5-0)."}
+{"paragraph_id":"feae2106-de6f-451c-91b6-a5658199f48b","position":2,"span":"(JP 5-0)."}
+{"paragraph_id":"feae2106-de6f-451c-91b6-a5658199f48b","position":3,"span":"(JP 5-0)."}
+{"paragraph_id":"feae2106-de6f-451c-91b6-a5658199f48b","position":4,"span":"Note."}
+{"paragraph_id":"feae2106-de6f-451c-91b6-a5658199f48b","position":5,"span":"(See chapter 5.)"}
+{"paragraph_id":"4a4eb2e0-c81d-4077-a73a-83548c6361e6","position":0,"span":"D-42."}
+{"paragraph_id":"4a4eb2e0-c81d-4077-a73a-83548c6361e6","position":1,"span":"(See JP 3-12 for more on offensive and defensive cyberspace operations.)"}
+{"paragraph_id":"8908ffd1-d7cc-4294-a3e4-dc9376826e52","position":0,"span":"D-44."}
+{"paragraph_id":"b1694309-1ce1-4e96-b0e6-5e3227fc7c75","position":0,"span":"D-45."}
+{"paragraph_id":"59ce942d-7e71-4367-af00-20c148eba096","position":0,"span":"D-46."}
+{"paragraph_id":"fe31f2aa-9f2d-423d-8542-237aa68d86ac","position":0,"span":"D-47."}
+{"paragraph_id":"54e89086-9167-4200-af39-477457dc9261","position":0,"span":"D-48."}
+{"paragraph_id":"d5d710d2-0821-45b4-9799-b7639f4784f5","position":0,"span":"D-49."}
+{"paragraph_id":"432a16f2-3200-4d33-86b0-9d42a62d6fc7","position":0,"span":"D-50."}
+{"paragraph_id":"cfd1abb7-5ba1-419d-8413-20156368856b","position":0,"span":"D-51."}
+{"paragraph_id":"9dc41f15-4586-4d5c-aea6-440161699984","position":0,"span":"D-52."}
+{"paragraph_id":"9dc41f15-4586-4d5c-aea6-440161699984","position":1,"span":"as shown in figure D-7."}
+{"paragraph_id":"9dc41f15-4586-4d5c-aea6-440161699984","position":2,"span":"as shown in figure D-8 on page D-16."}
+{"paragraph_id":"4b298d0a-1952-4679-a02e-a8476cfba2f3","position":0,"span":"D-53."}
+{"paragraph_id":"30529e43-49ee-41a7-a39c-ff13a1af4f6c","position":0,"span":"Note."}
+{"paragraph_id":"eda165f6-2c5e-4a39-859e-785363aea8cf","position":0,"span":"D-54."}
+{"paragraph_id":"2f478890-6f9f-4498-9820-43cacc8b7e9c","position":0,"span":"D-55."}
+{"paragraph_id":"2f478890-6f9f-4498-9820-43cacc8b7e9c","position":1,"span":"Consider that"}
+{"paragraph_id":"2f478890-6f9f-4498-9820-43cacc8b7e9c","position":2,"span":"Note."}
+{"paragraph_id":"87f9f2c3-02bf-41a2-973b-f1d6f2de3696","position":0,"span":"D-56."}
+{"paragraph_id":"c1fba988-48e9-497c-8c60-9a68ae871e7c","position":0,"span":"D-57."}
+{"paragraph_id":"c1fba988-48e9-497c-8c60-9a68ae871e7c","position":1,"span":"(See table D-5.)"}
+{"paragraph_id":"de673ee8-ea78-459d-97c0-89d8af2576b1","position":0,"span":"D-58."}
+{"paragraph_id":"4a7bd173-8c4f-4930-8910-c4ed653aa9d4","position":0,"span":"D-59."}

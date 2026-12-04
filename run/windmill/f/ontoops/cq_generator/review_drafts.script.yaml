@@ -1,0 +1,13 @@
+summary: 초안 검토 링크 (suspend 게이트)
+description: >-
+  검토 앱 링크와 resume URL을 만든다. 실제로 멈추는 것은 flow의 suspend이고, 검토자는 앱에서 accept, rewrite, reanswer, drop을 기록한 뒤 resume URL을 부른다.
+kind: script
+schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  properties:
+    document_id:
+      type: string
+      description: register_document가 돌려준 문서 id
+  required:
+    - document_id

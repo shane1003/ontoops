@@ -1,0 +1,6 @@
+file	sha256	bytes	source
+IPB.pdf	72c11425920c1d1d3a6a0add0c3388bf9cfa6503301164d325bf9fe5f69ec96e	10101348	ontology-experiment/corpus/prepared/IPB.pdf (body pages only)
+ADRP.pdf	eb78580244747eaa0e6762f1037199f21dbe173b1555c64ab9b77b2b75e59d04	1877594	ontology-experiment/corpus/prepared/ADRP.pdf (body pages only)
+ADP.pdf	1f263b09b1820070136851c7eb74a1647b80bec964a11aaa6c244468da9caadd	1558094	ontology-experiment/corpus/prepared/ADP.pdf (body pages only)
+sen.pdf	c8ba3ce992e73339ada95239b58fa8e6ef6132776c52bd9b28ae085aa175aa5f	135859	github.com/brains-group/towards_automated_ontology_generation@aa2fb01 contracts/sen.pdf
+equi.pdf	01401d2e4d543b9844a1a9fb8aa26e7009afd9d7011c64c905c7498cbad3080f	136702	github.com/brains-group/towards_automated_ontology_generation@aa2fb01 contracts/equi.pdf

@@ -6,6 +6,74 @@ numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-03
+
+Updates the OntoOps services and adds the experiments of the revised paper,
+with their inputs, metrics and run records. The evaluation harness, configs
+and results of 0.1.0 remain available at the tag `v0.1.0`.
+
+### Added
+
+#### Services
+
+- `odl` and `hermit`, two small HTTP services that wrap the opendataloader-pdf
+  jar and the HermiT reasoner (through owlready2), so the PDF parser and the
+  reasoner run in their own images.
+- `run/`: a native runner (`run/native/run_document.py`) that takes one PDF
+  through every stage and dumps what the services stored, and the Windmill
+  flows that run the same stages in production.
+- `docker-compose.yml` and `.env.example` for the whole stack (odl, hermit,
+  cq-generation, ontoagent, OOPS!, ontorouter and an optional PostgreSQL).
+
+#### Experiments (`experiment/`)
+
+- Code, inputs, metrics and run records of eleven experiments: Internal-1
+  logical consistency, Internal-2 reproducibility, Internal-3 lossless check,
+  Internal-4 provenance chain, Internal-6 faithfulness, External-3 term
+  coverage, External-4 information retention, External-5 gold CQ audit,
+  External-6 routing, External-7 baseline comparison and Ablation-1
+  consensus step. Each is written up in
+  `paper/v6/` (in Korean).
+- `runs/`: the dumps of the 15 pipeline runs (five documents, three runs
+  each) and the judgment records the metrics are recomputed from, with no
+  model calls.
+- `run_queue.py`, `queue.tsv` and `compose.yml` to run the pipeline again.
+- `baselines/towards_automated_ontology_generation`, the life-insurance
+  baseline as a git submodule pinned at `aa2fb01`. Its two contracts are
+  linked from `pdfs/`, and its generated CQs are turned into the gold CQ file
+  on first use and checked against a recorded SHA-256.
+
+### Changed
+
+- The services moved from `services/` to the repository root, each in its own
+  folder beside `docker-compose.yml`.
+- `cq_generation` is now `cq-generation`; PDF parsing moved to `odl`.
+- `ontoagent` now runs triple mapping, grounding checks, conceptualization
+  and TBox and ABox drafting; the HermiT check moved to `hermit`, and the FalkorDB
+  upload is gone.
+- `ontorouter` serves term lookups from the TTL snapshots alone; the pgvector
+  tier is gone.
+- `NOTICE` lists the components of the new images and of the experiment stack.
+- The root `pyproject.toml` no longer builds a package or installs
+  dependencies; `uv run` below the root uses only what each command names.
+- `README.md` describes the new layout and how to reproduce the numbers, and
+  `SETUP.md` (with `SETUP.ko.md`) how to bring up the service stack.
+
+### Removed
+
+- `evaluation/`, `experiments/`, `corpus/`, `METRICS.md` and the root
+  `uv.lock`; the root `docker-compose.yml` and `.env.example` now bring up
+  the services above.
+  The experiments of this release live under `experiment/` and are
+  described in its README; the 0.1.0 files are kept at `v0.1.0`.
+
+### Notes
+
+- The service packages (`cq-generation`, `ontoagent`, `ontorouter`) keep
+  their own version, `0.1.0`.
+- Recomputing the metrics needs the submodule: clone with `--recursive`, or
+  run `git submodule update --init` once.
+
 ## [0.1.0] - 2026-10-27
 
 First tagged release of the OntoOps evaluation repository: the three method
@@ -280,5 +348,6 @@ matches the `config_sha256` its manifest records.
 - No test suite and no CI workflow ship with this release. The lint and type
   gates above are run by hand.
 
-[Unreleased]: https://github.com/shane1003/ontoops/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/shane1003/ontoops/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/shane1003/ontoops/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/shane1003/ontoops/releases/tag/v0.1.0

@@ -1,0 +1,19 @@
+# 실행 계획. 한 줄에 `약칭 실행번호 PDF경로` (경로는 experiment/ 기준). # 뒤는 주석.
+# CHECKPOINT 줄에서 큐가 멈춘다. 결과를 확인한 뒤 그 줄을 지우고 래퍼를 다시 띄운다.
+IPB   0  pdfs/IPB.pdf
+IPB   1  pdfs/IPB.pdf
+IPB   2  pdfs/IPB.pdf
+ADRP  0  pdfs/ADRP.pdf
+ADRP  1  pdfs/ADRP.pdf
+ADRP  2  pdfs/ADRP.pdf
+ADP   0  pdfs/ADP.pdf
+ADP   1  pdfs/ADP.pdf
+ADP   2  pdfs/ADP.pdf
+sen   0  pdfs/sen.pdf
+sen   1  pdfs/sen.pdf
+sen   2  pdfs/sen.pdf
+equi  0  pdfs/equi.pdf
+equi  1  pdfs/equi.pdf
+equi  2  pdfs/equi.pdf
+# r3, r4 (문서당 5회째까지)는 r0~r2 결과를 확인한 뒤 추가한다.
+# JP2, JP3 (각 3회)는 다른 실험이 모두 끝난 훨씬 뒤에 추가한다.

@@ -1,0 +1,99 @@
+id	template	type	chapter	paragraphs	cq	answer
+CQ001	15	COUNT	1	1-13	How many steps comprise the IPB process?	4
+CQ002	60a	SELECT	1	1-13	What are the steps of the IPB process?	Define the OE; Describe environmental effects on operations; Evaluate the threat; Determine threat COAs
+CQ003	55	SELECT	1	1-1	What mission variables does IPB analyze?	Enemy; terrain; weather; civil considerations
+CQ004	60a	SELECT	1	1-4	What are the elements of PMESII-PT?	Political; military; economic; social; information; infrastructure; physical environment; time
+CQ005	55	SELECT	1	1-2	What products does IPB produce?	Threat situation templates (w/ COA statements, HVT lists); event templates & matrices; MCOOs, terrain effects matrices, terrain assessments; weather effects work aids; civil considerations overlays & assessments
+CQ006	88	SELECT	1	1-3	Who leads the IPB effort?	J-2/G-2/S-2
+CQ007	81	SELECT	1	1-31	Which staff officer assists in developing the MCOO?	Engineer coordinator
+CQ008	81	SELECT	1	1-31	Which staff section identifies protected targets?	G-9/S-9 (with chief of fires / fire support officer)
+CQ009	81	SELECT	1	1-31	Which staff section evaluates threat COAs from an operational perspective?	G-3/S-3
+CQ010	55	SELECT	1	1-34	What processes does IPB support?	Targeting; risk management; information collection; planning; decision making
+CQ011	22	ASK	1	1-37	Is a high-payoff target a high-value target?	Yes (HPTs are those HVTs that must be acquired and attacked)
+CQ012	55	SELECT	1	1-50	What product does generate intelligence knowledge produce?	Initial data file
+CQ013	60a	SELECT	1	1-54	What are the domains of the operational environment?	Air; land; maritime; space; cyberspace
+CQ014	44	SELECT	1	1-60	What are the types of operational framework considerations?	Physical; temporal; cognitive; virtual
+CQ015	60a	SELECT	2	2-3	What are the steps of the MDMP?	Receipt of mission; mission analysis; COA development; COA analysis; COA comparison; COA approval; orders production
+CQ016	15	COUNT	2	2-12	How many steps comprise the troop leading procedures?	8
+CQ017	81	SELECT	2	2-6	Which MDMP step includes IPB?	Mission analysis (step 2)
+CQ018	55	SELECT	2	2-7	What IPB product does COA development require?	Threat situation template with associated COA statement
+CQ019	55	SELECT	2	2-8	What IPB products does COA analysis require?	Threat situation templates w/ COA statements; event templates & event matrices; relative combat power matrices
+CQ020	15	COUNT	2	2-25	How many steps comprise the rapid decision-making and synchronization process?	5
+CQ022	88	SELECT	3	3-7	Who establishes the area of interest?	Commander (with input from the G-2/S-2 or G-3/S-3)
+CQ023	29	ASK	3	3-6	Does the area of interest include the area of influence?	Yes
+CQ024	60a	SELECT	3	3-19	What are the characteristics of civil considerations?	Areas; structures; capabilities; organizations; people; events (ASCOPE)
+CQ025	60a	SELECT	3	3-17	What are the military aspects of terrain?	Observation and fields of fire; avenues of approach; key terrain; obstacles; cover and concealment (OAKOC)
+CQ026	44	SELECT	3	3-16	What are the types of terrain features?	Natural features; man-made features
+CQ028	60a	SELECT	4	4-54	What are the substeps of weather analysis?	Analyze the military aspects of weather; evaluate the weather's effects on military operations
+CQ030	81	SELECT	4	4-43	Which analytic tools determine terrain effects?	MCOO; terrain effects matrix
+CQ031	81	SELECT	4	4-68	Which work aids describe weather effects?	Weather forecast charts; light and illumination data tables; weather effects matrices
+CQ032	44	SELECT	4	4-9	What are the types of terrain?	Natural terrain; complex terrain
+CQ033	60a	SELECT	4	4-55	What are the military aspects of weather?	Visibility; wind; precipitation; cloud cover; temperature; humidity; atmospheric pressure
+CQ034	44	SELECT	4	4-46	What are the types of terrain mobility classification?	Severely restricted; restricted; unrestricted
+CQ035	44	SELECT	4	4-35	What are the types of tactical obstacle effects?	Disrupt; turn; fix; block
+CQ036	44	SELECT	4	4-18	What are the types of line of sight?	Horizontal LOS; oblique (vertical) LOS
+CQ037	44	SELECT	4	4-51	What are the types of terrain effects evaluation technique?	Concentric ring; belt; avenue in depth; box
+CQ038	22	ASK	4	4-34	Is decisive terrain key terrain?	Yes (key terrain is not necessarily decisive terrain)
+CQ039	15	COUNT	4	3-17	How many military aspects comprise terrain analysis (OAKOC)?	5
+CQ040	60a	SELECT	4	4-46	What are the elements of the MCOO?	Avenues of approach; key terrain; mobility corridors; natural & man-made obstacles; terrain mobility classifications
+CQ041	81	SELECT	4	4-50	Which product describes OAKOC effects on friendly and threat operations?	Terrain effects matrix
+CQ042	88	SELECT	4	4-10	Who conducts detailed terrain analysis?	Geospatial intelligence cells
+CQ043	42a	SELECT	4	4-92	What are the main categories of cultural factors?	Social structure; behavioral patterns; perceptions; religious beliefs; tribal relationships; behavioral taboos; centers of authority; lifestyles; social history; gender norms and roles
+CQ044	29	ASK	4	4-19, Step 2	Does weather affect threat operations?	Yes
+CQ045	56	SELECT	4	4-29	What terrain features can be key terrain in urban areas?	Bridges; medical facilities; choke points; intersections; industrial complexes; economic, social, government institutions
+CQ046	56	SELECT	4	4-48	What obstacles restrict mobility in urban areas?	Rubble & vehicles on roads; fixed barriers; fire hazards; rivers & lakes; power lines & cell towers; population; trenches & minefields; religious/cultural sites; wire obstacles
+CQ047	44	SELECT	5	5-8	What are the types of threat?	Regular threat; irregular threat; hybrid threat
+CQ049	55	SELECT	5	5-65	What outputs does step 3 of the IPB process produce?	Threat template; HVT list; threat capability statement
+CQ050	60a	SELECT	5	5-21	What are the characteristics of a threat?	Composition; disposition; strength; combat effectiveness; doctrine & tactics; support & relationships; electronic technical data; capabilities & limitations; current operations; historical data; miscellaneous data
+CQ051	15	COUNT	5	5-21	How many characteristics describe a threat?	11
+CQ052	60a	SELECT	5	5-45	What are the components of a threat model?	Threat template (doctrine converted to graphics); description of tactics, options, peculiarities; HVT identification
+CQ053	44	SELECT	5	5-60	What are the types of threat capability?	Conventional; irregular; disruptive; WMD
+CQ054	44	SELECT	5	5-7	What are the types of peer threat method?	Information warfare; preclusion; isolation; sanctuary; systems warfare
+CQ055	44	SELECT	5	5-33	What are the types of broad tactical COA?	Attack; defend; reinforce; retrograde
+CQ056	70	SELECT	5	5-15	What type of threat is a drug cartel?	Irregular threat
+CQ057	42a	SELECT	5	5-56	What are the main categories of high-value targets?	C2; movement and maneuver; intelligence; fires; sustainment; protection; cyberspace
+CQ058	60a	SELECT	5	5-59	What are the criteria of the CARVER matrix?	Criticality; accessibility; recuperability; vulnerability; effect; recognizability
+CQ059	81	SELECT	5	5-58	Which cell leads target value analysis?	Fires cell
+CQ060	55	SELECT	5	5-58	What IPB products does target value analysis require?	Threat template; HVT list; threat capability statement
+CQ061	8	ASK	5	5-68	Does a threat template have environmental effects?	No (threat templates do not include terrain/weather effects)
+CQ063	65	SELECT	6	2-25, 6-37, 6-64	What are the products of the step that determines threat COAs?	Situation template; threat COA statement; event template; event matrix
+CQ064	60a	SELECT	6	6-37	What are the products of a threat COA?	Situation template; threat COA statement
+CQ065	44	SELECT	6	6-13	What are the types of threat battlefield function?	Action function; enabling function
+CQ066	44	SELECT	6	6-16	What are the types of enabling function?	Disruption; fixing; security
+CQ067	70	SELECT	6	6-16	What type of battlefield function is the fixing function?	Enabling function
+CQ068	44	SELECT	6	6-46	What are the types of enemy situation template?	Enemy in the offense; enemy in the defense; irregular forces
+CQ069	60a	SELECT	6	6-34	What are the validity criteria of a threat COA?	Feasible; acceptable; suitable; distinguishable; complete
+CQ070	60a	SELECT	6	6-66	What are the components of the event template?	Time phase lines; NAIs; decision points
+CQ071	81	SELECT	6	6-65	Which product accompanies the event template?	Event matrix
+CQ072	53	SELECT	6	6-65, 6-71	What products derive from the event template?	Information collection overlay/matrix; decision support template (and matrix)
+CQ073	81	SELECT	6	6-58	Which list is developed from the HVT list?	HPT list
+CQ074	79a	SELECT	5	5-62	Which operations are supporting operations of threat COAs?	Use of CBRN weapons; intelligence collection; EW operations; use of air assets; engineering operations; air assault/airborne operations; amphibious operations; river operations; propaganda; recruitment; deception operations; … (5-62, 19 items)
+CQ076	29	ASK	6	6-56	Does the threat COA statement describe the situation template?	Yes
+CQ077	44	SELECT	7	7-4	What are the types of offensive task?	Movement to contact; attack; exploitation; pursuit
+CQ078	44	SELECT	7	7-10	What are the types of defensive task?	Area defense; mobile defense; retrograde
+CQ079	44	SELECT	7	7-24	What are the types of stability task?	Establish civil security; establish civil control; restore essential services; support governance; support economic & infrastructure development; conduct security cooperation
+CQ080	60a	SELECT	7	7-27	What are the subtasks of establishing civil security?	Protect external borders; combat internal threats; separate insurgents from the general population
+CQ081	55	SELECT	7	7-16	What IPB products does defensive task planning require?	MCOO; weather effects matrix; threat org chart; threat capability statement; situation templates w/ COA statements; event template & matrix; relative target value matrix; HVT lists; enemy-specific IRs
+CQ082	42a	SELECT	7	7-92	What are the main categories of urban infrastructure?	Economics & commerce; administration & human services; energy; cultural; communications & information; transportation & distribution
+CQ083	44	SELECT	7	7-104	What are the types of urban pattern effect?	Blocking; funnel; funnel fan
+CQ085	70	SELECT	7	7-153	What type of subterranean environment is a sewer?	Man-made subterranean environment (urban subsurface system → civil works)
+CQ086	60a	SELECT	7	7-54	What are the segments of the littoral?	Seaward; landward
+CQ087	60a	SELECT	8	8-35	What are the dimensions of the information environment?	Physical; informational; cognitive
+CQ088	29	ASK	8	1-54, 8-33	Does the information environment include cyberspace?	Yes
+CQ089	60a	SELECT	App D	D-4	What are the layers of cyberspace?	Physical network; logical network; cyber-persona
+CQ090	15	COUNT	App D	D-35	How many phases comprise the Cyber Kill Chain?	7
+CQ091	44	SELECT	5	5-15	What are the types of irregular threat?	Drug cartels; nationalist, antireligion, and political organizations; foreign terrorist organizations; transnational criminal organizations; insurgencies; militant activists
+CQ092	22	ASK	5	5-15	Is a transnational criminal organization an irregular threat?	Yes
+CQ093	70	SELECT	5	5-15	What type of threat is an insurgency?	Irregular threat
+CQ094	60a	SELECT	App C	C-4	What are the possible components of a hybrid threat?	Nation-state regular threat; nation-state irregular threat; insurgent organizations; guerrilla units; criminal organizations
+CQ095	65	SELECT	1	1-31, 4-46	What are the elements of the overlay that the engineer coordinator assists in developing?	Avenues of approach; key terrain; mobility corridors; natural & man-made obstacles; terrain mobility classifications (= MCOO)
+CQ096	65	SELECT	6	6-65, 6-66	What are the components of the template that the event matrix accompanies?	Time phase lines; NAIs; decision points (= event template)
+CQ097	65	SELECT	5	5-59	What are the criteria of the tool that supports target value analysis?	Criticality; accessibility; recuperability; vulnerability; effect; recognizability (= CARVER matrix)
+CQ098	65	SELECT	5	5-45	What are the components of the analytical tool that assists in developing situation templates?	Threat template (doctrine converted to graphics); description of tactics, options, peculiarities; HVT identification (= threat model)
+CQ099	65	SELECT	7	7-11, 7-12	What are the intelligence requirements of the defensive task that denies enemy forces access to designated terrain?	Natural lines of resistance, well-defined AAs, intervisibility lines, other terrain supporting defense; whether terrain favors forward defense or defense in depth (= area defense)
+CQ100	65	SELECT	7	7-7	What are the intelligence requirements of the offensive task that follows a successful attack?	Enemy reserves before commitment; enemy countermobility assets on exploitation routes; forces reestablishing the defense; enemy logistics/resupply (= exploitation)
+CQ101	65	SELECT	8	8-33, D-4	What are the layers of the domain that the information environment includes?	Physical network; logical network; cyber-persona (= cyberspace)
+CQ102	9	ASK	5	5-58, 5-65	Does an output of step 3 of the IPB process support target value analysis?	Yes (threat template, HVT list, threat capability statement)
+CQ103	9	ASK	8	1-54, D-4	Does a domain of the operational environment have a cyber-persona layer?	Yes (cyberspace)
+CQ104	46	SELECT	7	7-129, 7-132	What features are in the subsurface areas of urban environments?	Tunnels; cellars; subway & drainage systems; wells; sewers; underground irrigation systems; basements; civil defense shelters; other underground dwellings/utility systems
+CQ105	25	ASK	6	6-37	Is a product of a threat COA a template?	Yes (situation template)

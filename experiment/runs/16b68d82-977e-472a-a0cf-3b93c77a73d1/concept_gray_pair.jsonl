@@ -1,0 +1,15 @@
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"predicate","first_word":"be","second_word":"include","cosine":0.8406040558126984}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"predicate","first_word":"contain","second_word":"include","cosine":0.8070645836296051}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"predicate","first_word":"lapse","second_word":"terminate","cosine":0.8713584465309963}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"term","first_word":"any unpaid premium due","second_word":"due date of unpaid premium","cosine":0.8954718506963318}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"term","first_word":"Beneficiary","second_word":"Contingent Beneficiary","cosine":0.8040713255296121}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"term","first_word":"contract","second_word":"contractual rights","cosine":0.8136283063864805}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"term","first_word":"contract","second_word":"entire contract","cosine":0.8095647084744095}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"term","first_word":"Coverage","second_word":"Coverage Term","cosine":0.8162728215407193}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"term","first_word":"Death Benefit","second_word":"from the Death Benefit","cosine":0.8402387143556272}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"term","first_word":"Effective Date of this policy","second_word":"due on Effective Date of policy","cosine":0.8159295679849998}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"term","first_word":"entire contract","second_word":"entire contract between Policy Owner and Company","cosine":0.8250594083235938}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"term","first_word":"first premium","second_word":"premium","cosine":0.8653744704370292}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"term","first_word":"Owner","second_word":"Owner’s estate","cosine":0.8121768584434836}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"term","first_word":"policy","second_word":"policy void","cosine":0.8235967141893343}
+{"document_id":"16b68d82-977e-472a-a0cf-3b93c77a73d1","kind":"term","first_word":"Reinstatement","second_word":"Reinstatement Period","cosine":0.8762596566037567}

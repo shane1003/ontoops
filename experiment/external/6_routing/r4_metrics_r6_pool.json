@@ -1,0 +1,984 @@
+{
+ "router": {
+  "repo": "../ontorouter",
+  "commit": "17b82a5",
+  "dirty": true
+ },
+ "index": "runs/index.tsv",
+ "pool": "domain",
+ "store_docs": [
+  "IPB",
+  "ADRP",
+  "ADP"
+ ],
+ "runs": {
+  "r0": {
+   "IPB": {
+    "glossary_term": {
+     "items": 77,
+     "fold.overlap": {
+      "only": 0.4545,
+      "with_IPB": 0.0,
+      "with_ADRP": 0.1948,
+      "with_ADP": 0.1688,
+      "all_others": 0.1429,
+      "missing": 0.039
+     },
+     "strict.exact_own": 0.8312,
+     "strict.exact_only_own": 0.4286,
+     "strict.with_lexical": 0.974,
+     "fold.exact_own": 0.961,
+     "fold.exact_only_own": 0.4545,
+     "fold.with_lexical": 0.974,
+     "with_codes": {
+      "items": 77,
+      "fold.overlap": {
+       "only": 0.4545,
+       "with_IPB": 0.0,
+       "with_ADRP": 0.1948,
+       "with_ADP": 0.1688,
+       "all_others": 0.1429,
+       "missing": 0.039
+      },
+      "strict.exact_own": 0.8312,
+      "strict.exact_only_own": 0.4286,
+      "strict.with_lexical": 0.974,
+      "fold.exact_own": 0.961,
+      "fold.exact_only_own": 0.4545,
+      "fold.with_lexical": 0.974
+     }
+    },
+    "abbreviation": {
+     "items": 32,
+     "fold.overlap": {
+      "only": 0.4062,
+      "with_IPB": 0.0,
+      "with_ADRP": 0.0625,
+      "with_ADP": 0.1562,
+      "all_others": 0.0938,
+      "missing": 0.2812
+     },
+     "strict.exact_own": 0.5312,
+     "strict.exact_only_own": 0.2812,
+     "strict.with_lexical": 0.75,
+     "fold.exact_own": 0.7188,
+     "fold.exact_only_own": 0.4062,
+     "fold.with_lexical": 0.75,
+     "with_codes": {
+      "items": 54,
+      "fold.overlap": {
+       "only": 0.2963,
+       "with_IPB": 0.0,
+       "with_ADRP": 0.037,
+       "with_ADP": 0.1111,
+       "all_others": 0.0556,
+       "missing": 0.5
+      },
+      "strict.exact_own": 0.3889,
+      "strict.exact_only_own": 0.2222,
+      "strict.with_lexical": 0.5556,
+      "fold.exact_own": 0.5,
+      "fold.exact_only_own": 0.2963,
+      "fold.with_lexical": 0.5556
+     }
+    },
+    "index": {
+     "items": 225,
+     "fold.overlap": {
+      "only": 0.4667,
+      "with_IPB": 0.0,
+      "with_ADRP": 0.1644,
+      "with_ADP": 0.1022,
+      "all_others": 0.1289,
+      "missing": 0.1378
+     },
+     "strict.exact_own": 0.7511,
+     "strict.exact_only_own": 0.4089,
+     "strict.with_lexical": 0.9467,
+     "fold.exact_own": 0.8622,
+     "fold.exact_only_own": 0.4667,
+     "fold.with_lexical": 0.9467,
+     "with_codes": {
+      "items": 225,
+      "fold.overlap": {
+       "only": 0.4667,
+       "with_IPB": 0.0,
+       "with_ADRP": 0.1644,
+       "with_ADP": 0.1022,
+       "all_others": 0.1289,
+       "missing": 0.1378
+      },
+      "strict.exact_own": 0.7511,
+      "strict.exact_only_own": 0.4089,
+      "strict.with_lexical": 0.9467,
+      "fold.exact_own": 0.8622,
+      "fold.exact_only_own": 0.4667,
+      "fold.with_lexical": 0.9467
+     }
+    }
+   },
+   "ADRP": {
+    "glossary_term": {
+     "items": 110,
+     "fold.overlap": {
+      "only": 0.3455,
+      "with_IPB": 0.1182,
+      "with_ADRP": 0.0,
+      "with_ADP": 0.3091,
+      "all_others": 0.1636,
+      "missing": 0.0636
+     },
+     "strict.exact_own": 0.7545,
+     "strict.exact_only_own": 0.3182,
+     "strict.with_lexical": 0.9909,
+     "fold.exact_own": 0.9364,
+     "fold.exact_only_own": 0.3455,
+     "fold.with_lexical": 0.9909,
+     "with_codes": {
+      "items": 110,
+      "fold.overlap": {
+       "only": 0.3455,
+       "with_IPB": 0.1182,
+       "with_ADRP": 0.0,
+       "with_ADP": 0.3091,
+       "all_others": 0.1636,
+       "missing": 0.0636
+      },
+      "strict.exact_own": 0.7545,
+      "strict.exact_only_own": 0.3182,
+      "strict.with_lexical": 0.9909,
+      "fold.exact_own": 0.9364,
+      "fold.exact_only_own": 0.3455,
+      "fold.with_lexical": 0.9909
+     }
+    },
+    "abbreviation": {
+     "items": 3,
+     "fold.overlap": {
+      "only": 0.0,
+      "with_IPB": 0.0,
+      "with_ADRP": 0.0,
+      "with_ADP": 0.0,
+      "all_others": 0.0,
+      "missing": 1.0
+     },
+     "strict.exact_own": 0.0,
+     "strict.exact_only_own": 0.0,
+     "strict.with_lexical": 0.0,
+     "fold.exact_own": 0.0,
+     "fold.exact_only_own": 0.0,
+     "fold.with_lexical": 0.0,
+     "with_codes": {
+      "items": 11,
+      "fold.overlap": {
+       "only": 0.0,
+       "with_IPB": 0.0,
+       "with_ADRP": 0.0,
+       "with_ADP": 0.0,
+       "all_others": 0.0,
+       "missing": 1.0
+      },
+      "strict.exact_own": 0.0,
+      "strict.exact_only_own": 0.0,
+      "strict.with_lexical": 0.4545,
+      "fold.exact_own": 0.0,
+      "fold.exact_only_own": 0.0,
+      "fold.with_lexical": 0.4545
+     }
+    },
+    "index": {
+     "items": 193,
+     "fold.overlap": {
+      "only": 0.3005,
+      "with_IPB": 0.0984,
+      "with_ADRP": 0.0,
+      "with_ADP": 0.2073,
+      "all_others": 0.1762,
+      "missing": 0.2176
+     },
+     "strict.exact_own": 0.6684,
+     "strict.exact_only_own": 0.2953,
+     "strict.with_lexical": 0.9016,
+     "fold.exact_own": 0.7824,
+     "fold.exact_only_own": 0.3005,
+     "fold.with_lexical": 0.9016,
+     "with_codes": {
+      "items": 193,
+      "fold.overlap": {
+       "only": 0.3005,
+       "with_IPB": 0.0984,
+       "with_ADRP": 0.0,
+       "with_ADP": 0.2073,
+       "all_others": 0.1762,
+       "missing": 0.2176
+      },
+      "strict.exact_own": 0.6684,
+      "strict.exact_only_own": 0.2953,
+      "strict.with_lexical": 0.9016,
+      "fold.exact_own": 0.7824,
+      "fold.exact_only_own": 0.3005,
+      "fold.with_lexical": 0.9016
+     }
+    }
+   },
+   "ADP": {
+    "glossary_term": {
+     "items": 167,
+     "fold.overlap": {
+      "only": 0.5749,
+      "with_IPB": 0.0898,
+      "with_ADRP": 0.1677,
+      "with_ADP": 0.0,
+      "all_others": 0.1018,
+      "missing": 0.0659
+     },
+     "strict.exact_own": 0.8263,
+     "strict.exact_only_own": 0.521,
+     "strict.with_lexical": 0.9521,
+     "fold.exact_own": 0.9341,
+     "fold.exact_only_own": 0.5749,
+     "fold.with_lexical": 0.9521,
+     "with_codes": {
+      "items": 167,
+      "fold.overlap": {
+       "only": 0.5749,
+       "with_IPB": 0.0898,
+       "with_ADRP": 0.1677,
+       "with_ADP": 0.0,
+       "all_others": 0.1018,
+       "missing": 0.0659
+      },
+      "strict.exact_own": 0.8263,
+      "strict.exact_only_own": 0.521,
+      "strict.with_lexical": 0.9521,
+      "fold.exact_own": 0.9341,
+      "fold.exact_only_own": 0.5749,
+      "fold.with_lexical": 0.9521
+     }
+    },
+    "abbreviation": {
+     "items": 15,
+     "fold.overlap": {
+      "only": 0.5333,
+      "with_IPB": 0.1333,
+      "with_ADRP": 0.0,
+      "with_ADP": 0.0,
+      "all_others": 0.0667,
+      "missing": 0.2667
+     },
+     "strict.exact_own": 0.6667,
+     "strict.exact_only_own": 0.5333,
+     "strict.with_lexical": 0.9333,
+     "fold.exact_own": 0.7333,
+     "fold.exact_only_own": 0.5333,
+     "fold.with_lexical": 0.9333,
+     "with_codes": {
+      "items": 20,
+      "fold.overlap": {
+       "only": 0.4,
+       "with_IPB": 0.1,
+       "with_ADRP": 0.0,
+       "with_ADP": 0.0,
+       "all_others": 0.05,
+       "missing": 0.45
+      },
+      "strict.exact_own": 0.5,
+      "strict.exact_only_own": 0.4,
+      "strict.with_lexical": 0.8,
+      "fold.exact_own": 0.55,
+      "fold.exact_only_own": 0.4,
+      "fold.with_lexical": 0.8
+     }
+    },
+    "index": {
+     "items": 253,
+     "fold.overlap": {
+      "only": 0.419,
+      "with_IPB": 0.0672,
+      "with_ADRP": 0.1581,
+      "with_ADP": 0.0,
+      "all_others": 0.0949,
+      "missing": 0.2609
+     },
+     "strict.exact_own": 0.6561,
+     "strict.exact_only_own": 0.3755,
+     "strict.with_lexical": 0.8419,
+     "fold.exact_own": 0.7391,
+     "fold.exact_only_own": 0.419,
+     "fold.with_lexical": 0.8419,
+     "with_codes": {
+      "items": 253,
+      "fold.overlap": {
+       "only": 0.419,
+       "with_IPB": 0.0672,
+       "with_ADRP": 0.1581,
+       "with_ADP": 0.0,
+       "all_others": 0.0949,
+       "missing": 0.2609
+      },
+      "strict.exact_own": 0.6561,
+      "strict.exact_only_own": 0.3755,
+      "strict.with_lexical": 0.8419,
+      "fold.exact_own": 0.7391,
+      "fold.exact_only_own": 0.419,
+      "fold.with_lexical": 0.8419
+     }
+    }
+   }
+  },
+  "r1": {
+   "IPB": {
+    "glossary_term": {
+     "items": 77,
+     "fold.overlap": {
+      "only": 0.4545,
+      "with_IPB": 0.0,
+      "with_ADRP": 0.1948,
+      "with_ADP": 0.1948,
+      "all_others": 0.1169,
+      "missing": 0.039
+     },
+     "strict.exact_own": 0.8312,
+     "strict.exact_only_own": 0.4286,
+     "strict.with_lexical": 0.974,
+     "fold.exact_own": 0.961,
+     "fold.exact_only_own": 0.4545,
+     "fold.with_lexical": 0.974,
+     "with_codes": {
+      "items": 77,
+      "fold.overlap": {
+       "only": 0.4545,
+       "with_IPB": 0.0,
+       "with_ADRP": 0.1948,
+       "with_ADP": 0.1948,
+       "all_others": 0.1169,
+       "missing": 0.039
+      },
+      "strict.exact_own": 0.8312,
+      "strict.exact_only_own": 0.4286,
+      "strict.with_lexical": 0.974,
+      "fold.exact_own": 0.961,
+      "fold.exact_only_own": 0.4545,
+      "fold.with_lexical": 0.974
+     }
+    },
+    "abbreviation": {
+     "items": 32,
+     "fold.overlap": {
+      "only": 0.4062,
+      "with_IPB": 0.0,
+      "with_ADRP": 0.0625,
+      "with_ADP": 0.1562,
+      "all_others": 0.0938,
+      "missing": 0.2812
+     },
+     "strict.exact_own": 0.5312,
+     "strict.exact_only_own": 0.2812,
+     "strict.with_lexical": 0.75,
+     "fold.exact_own": 0.7188,
+     "fold.exact_only_own": 0.4062,
+     "fold.with_lexical": 0.75,
+     "with_codes": {
+      "items": 54,
+      "fold.overlap": {
+       "only": 0.2963,
+       "with_IPB": 0.0,
+       "with_ADRP": 0.037,
+       "with_ADP": 0.1111,
+       "all_others": 0.0556,
+       "missing": 0.5
+      },
+      "strict.exact_own": 0.3889,
+      "strict.exact_only_own": 0.2222,
+      "strict.with_lexical": 0.5556,
+      "fold.exact_own": 0.5,
+      "fold.exact_only_own": 0.2963,
+      "fold.with_lexical": 0.5556
+     }
+    },
+    "index": {
+     "items": 225,
+     "fold.overlap": {
+      "only": 0.4711,
+      "with_IPB": 0.0,
+      "with_ADRP": 0.1644,
+      "with_ADP": 0.1022,
+      "all_others": 0.1289,
+      "missing": 0.1333
+     },
+     "strict.exact_own": 0.7511,
+     "strict.exact_only_own": 0.4133,
+     "strict.with_lexical": 0.9467,
+     "fold.exact_own": 0.8667,
+     "fold.exact_only_own": 0.4711,
+     "fold.with_lexical": 0.9467,
+     "with_codes": {
+      "items": 225,
+      "fold.overlap": {
+       "only": 0.4711,
+       "with_IPB": 0.0,
+       "with_ADRP": 0.1644,
+       "with_ADP": 0.1022,
+       "all_others": 0.1289,
+       "missing": 0.1333
+      },
+      "strict.exact_own": 0.7511,
+      "strict.exact_only_own": 0.4133,
+      "strict.with_lexical": 0.9467,
+      "fold.exact_own": 0.8667,
+      "fold.exact_only_own": 0.4711,
+      "fold.with_lexical": 0.9467
+     }
+    }
+   },
+   "ADRP": {
+    "glossary_term": {
+     "items": 110,
+     "fold.overlap": {
+      "only": 0.3545,
+      "with_IPB": 0.1182,
+      "with_ADRP": 0.0,
+      "with_ADP": 0.3,
+      "all_others": 0.1636,
+      "missing": 0.0636
+     },
+     "strict.exact_own": 0.7545,
+     "strict.exact_only_own": 0.3273,
+     "strict.with_lexical": 0.9909,
+     "fold.exact_own": 0.9364,
+     "fold.exact_only_own": 0.3545,
+     "fold.with_lexical": 0.9909,
+     "with_codes": {
+      "items": 110,
+      "fold.overlap": {
+       "only": 0.3545,
+       "with_IPB": 0.1182,
+       "with_ADRP": 0.0,
+       "with_ADP": 0.3,
+       "all_others": 0.1636,
+       "missing": 0.0636
+      },
+      "strict.exact_own": 0.7545,
+      "strict.exact_only_own": 0.3273,
+      "strict.with_lexical": 0.9909,
+      "fold.exact_own": 0.9364,
+      "fold.exact_only_own": 0.3545,
+      "fold.with_lexical": 0.9909
+     }
+    },
+    "abbreviation": {
+     "items": 3,
+     "fold.overlap": {
+      "only": 0.0,
+      "with_IPB": 0.0,
+      "with_ADRP": 0.0,
+      "with_ADP": 0.0,
+      "all_others": 0.0,
+      "missing": 1.0
+     },
+     "strict.exact_own": 0.0,
+     "strict.exact_only_own": 0.0,
+     "strict.with_lexical": 0.0,
+     "fold.exact_own": 0.0,
+     "fold.exact_only_own": 0.0,
+     "fold.with_lexical": 0.0,
+     "with_codes": {
+      "items": 11,
+      "fold.overlap": {
+       "only": 0.0,
+       "with_IPB": 0.0,
+       "with_ADRP": 0.0,
+       "with_ADP": 0.0,
+       "all_others": 0.0,
+       "missing": 1.0
+      },
+      "strict.exact_own": 0.0,
+      "strict.exact_only_own": 0.0,
+      "strict.with_lexical": 0.4545,
+      "fold.exact_own": 0.0,
+      "fold.exact_only_own": 0.0,
+      "fold.with_lexical": 0.4545
+     }
+    },
+    "index": {
+     "items": 193,
+     "fold.overlap": {
+      "only": 0.3057,
+      "with_IPB": 0.0984,
+      "with_ADRP": 0.0,
+      "with_ADP": 0.2021,
+      "all_others": 0.1762,
+      "missing": 0.2176
+     },
+     "strict.exact_own": 0.6632,
+     "strict.exact_only_own": 0.2953,
+     "strict.with_lexical": 0.8964,
+     "fold.exact_own": 0.7824,
+     "fold.exact_only_own": 0.3057,
+     "fold.with_lexical": 0.8964,
+     "with_codes": {
+      "items": 193,
+      "fold.overlap": {
+       "only": 0.3057,
+       "with_IPB": 0.0984,
+       "with_ADRP": 0.0,
+       "with_ADP": 0.2021,
+       "all_others": 0.1762,
+       "missing": 0.2176
+      },
+      "strict.exact_own": 0.6632,
+      "strict.exact_only_own": 0.2953,
+      "strict.with_lexical": 0.8964,
+      "fold.exact_own": 0.7824,
+      "fold.exact_only_own": 0.3057,
+      "fold.with_lexical": 0.8964
+     }
+    }
+   },
+   "ADP": {
+    "glossary_term": {
+     "items": 167,
+     "fold.overlap": {
+      "only": 0.5749,
+      "with_IPB": 0.1078,
+      "with_ADRP": 0.1677,
+      "with_ADP": 0.0,
+      "all_others": 0.0898,
+      "missing": 0.0599
+     },
+     "strict.exact_own": 0.8563,
+     "strict.exact_only_own": 0.5449,
+     "strict.with_lexical": 0.9521,
+     "fold.exact_own": 0.9401,
+     "fold.exact_only_own": 0.5749,
+     "fold.with_lexical": 0.9521,
+     "with_codes": {
+      "items": 167,
+      "fold.overlap": {
+       "only": 0.5749,
+       "with_IPB": 0.1078,
+       "with_ADRP": 0.1677,
+       "with_ADP": 0.0,
+       "all_others": 0.0898,
+       "missing": 0.0599
+      },
+      "strict.exact_own": 0.8563,
+      "strict.exact_only_own": 0.5449,
+      "strict.with_lexical": 0.9521,
+      "fold.exact_own": 0.9401,
+      "fold.exact_only_own": 0.5749,
+      "fold.with_lexical": 0.9521
+     }
+    },
+    "abbreviation": {
+     "items": 15,
+     "fold.overlap": {
+      "only": 0.5333,
+      "with_IPB": 0.1333,
+      "with_ADRP": 0.0,
+      "with_ADP": 0.0,
+      "all_others": 0.0667,
+      "missing": 0.2667
+     },
+     "strict.exact_own": 0.6667,
+     "strict.exact_only_own": 0.5333,
+     "strict.with_lexical": 0.9333,
+     "fold.exact_own": 0.7333,
+     "fold.exact_only_own": 0.5333,
+     "fold.with_lexical": 0.9333,
+     "with_codes": {
+      "items": 20,
+      "fold.overlap": {
+       "only": 0.4,
+       "with_IPB": 0.1,
+       "with_ADRP": 0.0,
+       "with_ADP": 0.0,
+       "all_others": 0.05,
+       "missing": 0.45
+      },
+      "strict.exact_own": 0.5,
+      "strict.exact_only_own": 0.4,
+      "strict.with_lexical": 0.8,
+      "fold.exact_own": 0.55,
+      "fold.exact_only_own": 0.4,
+      "fold.with_lexical": 0.8
+     }
+    },
+    "index": {
+     "items": 253,
+     "fold.overlap": {
+      "only": 0.419,
+      "with_IPB": 0.0791,
+      "with_ADRP": 0.1581,
+      "with_ADP": 0.0,
+      "all_others": 0.087,
+      "missing": 0.2569
+     },
+     "strict.exact_own": 0.664,
+     "strict.exact_only_own": 0.3794,
+     "strict.with_lexical": 0.8458,
+     "fold.exact_own": 0.7431,
+     "fold.exact_only_own": 0.419,
+     "fold.with_lexical": 0.8458,
+     "with_codes": {
+      "items": 253,
+      "fold.overlap": {
+       "only": 0.419,
+       "with_IPB": 0.0791,
+       "with_ADRP": 0.1581,
+       "with_ADP": 0.0,
+       "all_others": 0.087,
+       "missing": 0.2569
+      },
+      "strict.exact_own": 0.664,
+      "strict.exact_only_own": 0.3794,
+      "strict.with_lexical": 0.8458,
+      "fold.exact_own": 0.7431,
+      "fold.exact_only_own": 0.419,
+      "fold.with_lexical": 0.8458
+     }
+    }
+   }
+  },
+  "r2": {
+   "IPB": {
+    "glossary_term": {
+     "items": 77,
+     "fold.overlap": {
+      "only": 0.4545,
+      "with_IPB": 0.0,
+      "with_ADRP": 0.1948,
+      "with_ADP": 0.1688,
+      "all_others": 0.1429,
+      "missing": 0.039
+     },
+     "strict.exact_own": 0.8312,
+     "strict.exact_only_own": 0.4286,
+     "strict.with_lexical": 0.974,
+     "fold.exact_own": 0.961,
+     "fold.exact_only_own": 0.4545,
+     "fold.with_lexical": 0.974,
+     "with_codes": {
+      "items": 77,
+      "fold.overlap": {
+       "only": 0.4545,
+       "with_IPB": 0.0,
+       "with_ADRP": 0.1948,
+       "with_ADP": 0.1688,
+       "all_others": 0.1429,
+       "missing": 0.039
+      },
+      "strict.exact_own": 0.8312,
+      "strict.exact_only_own": 0.4286,
+      "strict.with_lexical": 0.974,
+      "fold.exact_own": 0.961,
+      "fold.exact_only_own": 0.4545,
+      "fold.with_lexical": 0.974
+     }
+    },
+    "abbreviation": {
+     "items": 32,
+     "fold.overlap": {
+      "only": 0.4062,
+      "with_IPB": 0.0,
+      "with_ADRP": 0.0625,
+      "with_ADP": 0.1562,
+      "all_others": 0.0938,
+      "missing": 0.2812
+     },
+     "strict.exact_own": 0.5312,
+     "strict.exact_only_own": 0.2812,
+     "strict.with_lexical": 0.75,
+     "fold.exact_own": 0.7188,
+     "fold.exact_only_own": 0.4062,
+     "fold.with_lexical": 0.75,
+     "with_codes": {
+      "items": 54,
+      "fold.overlap": {
+       "only": 0.2963,
+       "with_IPB": 0.0,
+       "with_ADRP": 0.037,
+       "with_ADP": 0.1111,
+       "all_others": 0.0556,
+       "missing": 0.5
+      },
+      "strict.exact_own": 0.3889,
+      "strict.exact_only_own": 0.2222,
+      "strict.with_lexical": 0.5556,
+      "fold.exact_own": 0.5,
+      "fold.exact_only_own": 0.2963,
+      "fold.with_lexical": 0.5556
+     }
+    },
+    "index": {
+     "items": 225,
+     "fold.overlap": {
+      "only": 0.4622,
+      "with_IPB": 0.0,
+      "with_ADRP": 0.1644,
+      "with_ADP": 0.1022,
+      "all_others": 0.1244,
+      "missing": 0.1467
+     },
+     "strict.exact_own": 0.7422,
+     "strict.exact_only_own": 0.4044,
+     "strict.with_lexical": 0.9378,
+     "fold.exact_own": 0.8533,
+     "fold.exact_only_own": 0.4622,
+     "fold.with_lexical": 0.9378,
+     "with_codes": {
+      "items": 225,
+      "fold.overlap": {
+       "only": 0.4622,
+       "with_IPB": 0.0,
+       "with_ADRP": 0.1644,
+       "with_ADP": 0.1022,
+       "all_others": 0.1244,
+       "missing": 0.1467
+      },
+      "strict.exact_own": 0.7422,
+      "strict.exact_only_own": 0.4044,
+      "strict.with_lexical": 0.9378,
+      "fold.exact_own": 0.8533,
+      "fold.exact_only_own": 0.4622,
+      "fold.with_lexical": 0.9378
+     }
+    }
+   },
+   "ADRP": {
+    "glossary_term": {
+     "items": 110,
+     "fold.overlap": {
+      "only": 0.3545,
+      "with_IPB": 0.1182,
+      "with_ADRP": 0.0,
+      "with_ADP": 0.3,
+      "all_others": 0.1636,
+      "missing": 0.0636
+     },
+     "strict.exact_own": 0.7545,
+     "strict.exact_only_own": 0.3273,
+     "strict.with_lexical": 0.9909,
+     "fold.exact_own": 0.9364,
+     "fold.exact_only_own": 0.3545,
+     "fold.with_lexical": 0.9909,
+     "with_codes": {
+      "items": 110,
+      "fold.overlap": {
+       "only": 0.3545,
+       "with_IPB": 0.1182,
+       "with_ADRP": 0.0,
+       "with_ADP": 0.3,
+       "all_others": 0.1636,
+       "missing": 0.0636
+      },
+      "strict.exact_own": 0.7545,
+      "strict.exact_only_own": 0.3273,
+      "strict.with_lexical": 0.9909,
+      "fold.exact_own": 0.9364,
+      "fold.exact_only_own": 0.3545,
+      "fold.with_lexical": 0.9909
+     }
+    },
+    "abbreviation": {
+     "items": 3,
+     "fold.overlap": {
+      "only": 0.0,
+      "with_IPB": 0.0,
+      "with_ADRP": 0.0,
+      "with_ADP": 0.0,
+      "all_others": 0.0,
+      "missing": 1.0
+     },
+     "strict.exact_own": 0.0,
+     "strict.exact_only_own": 0.0,
+     "strict.with_lexical": 0.0,
+     "fold.exact_own": 0.0,
+     "fold.exact_only_own": 0.0,
+     "fold.with_lexical": 0.0,
+     "with_codes": {
+      "items": 11,
+      "fold.overlap": {
+       "only": 0.0,
+       "with_IPB": 0.0,
+       "with_ADRP": 0.0,
+       "with_ADP": 0.0,
+       "all_others": 0.0,
+       "missing": 1.0
+      },
+      "strict.exact_own": 0.0,
+      "strict.exact_only_own": 0.0,
+      "strict.with_lexical": 0.2727,
+      "fold.exact_own": 0.0,
+      "fold.exact_only_own": 0.0,
+      "fold.with_lexical": 0.2727
+     }
+    },
+    "index": {
+     "items": 193,
+     "fold.overlap": {
+      "only": 0.3057,
+      "with_IPB": 0.0984,
+      "with_ADRP": 0.0,
+      "with_ADP": 0.2073,
+      "all_others": 0.171,
+      "missing": 0.2176
+     },
+     "strict.exact_own": 0.6528,
+     "strict.exact_only_own": 0.2902,
+     "strict.with_lexical": 0.9067,
+     "fold.exact_own": 0.7824,
+     "fold.exact_only_own": 0.3057,
+     "fold.with_lexical": 0.9067,
+     "with_codes": {
+      "items": 193,
+      "fold.overlap": {
+       "only": 0.3057,
+       "with_IPB": 0.0984,
+       "with_ADRP": 0.0,
+       "with_ADP": 0.2073,
+       "all_others": 0.171,
+       "missing": 0.2176
+      },
+      "strict.exact_own": 0.6528,
+      "strict.exact_only_own": 0.2902,
+      "strict.with_lexical": 0.9067,
+      "fold.exact_own": 0.7824,
+      "fold.exact_only_own": 0.3057,
+      "fold.with_lexical": 0.9067
+     }
+    }
+   },
+   "ADP": {
+    "glossary_term": {
+     "items": 167,
+     "fold.overlap": {
+      "only": 0.5808,
+      "with_IPB": 0.0898,
+      "with_ADRP": 0.1677,
+      "with_ADP": 0.0,
+      "all_others": 0.1018,
+      "missing": 0.0599
+     },
+     "strict.exact_own": 0.8323,
+     "strict.exact_only_own": 0.5269,
+     "strict.with_lexical": 0.9581,
+     "fold.exact_own": 0.9401,
+     "fold.exact_only_own": 0.5808,
+     "fold.with_lexical": 0.9581,
+     "with_codes": {
+      "items": 167,
+      "fold.overlap": {
+       "only": 0.5808,
+       "with_IPB": 0.0898,
+       "with_ADRP": 0.1677,
+       "with_ADP": 0.0,
+       "all_others": 0.1018,
+       "missing": 0.0599
+      },
+      "strict.exact_own": 0.8323,
+      "strict.exact_only_own": 0.5269,
+      "strict.with_lexical": 0.9581,
+      "fold.exact_own": 0.9401,
+      "fold.exact_only_own": 0.5808,
+      "fold.with_lexical": 0.9581
+     }
+    },
+    "abbreviation": {
+     "items": 15,
+     "fold.overlap": {
+      "only": 0.5333,
+      "with_IPB": 0.1333,
+      "with_ADRP": 0.0,
+      "with_ADP": 0.0,
+      "all_others": 0.0667,
+      "missing": 0.2667
+     },
+     "strict.exact_own": 0.6667,
+     "strict.exact_only_own": 0.5333,
+     "strict.with_lexical": 0.9333,
+     "fold.exact_own": 0.7333,
+     "fold.exact_only_own": 0.5333,
+     "fold.with_lexical": 0.9333,
+     "with_codes": {
+      "items": 20,
+      "fold.overlap": {
+       "only": 0.4,
+       "with_IPB": 0.1,
+       "with_ADRP": 0.0,
+       "with_ADP": 0.0,
+       "all_others": 0.05,
+       "missing": 0.45
+      },
+      "strict.exact_own": 0.5,
+      "strict.exact_only_own": 0.4,
+      "strict.with_lexical": 0.8,
+      "fold.exact_own": 0.55,
+      "fold.exact_only_own": 0.4,
+      "fold.with_lexical": 0.8
+     }
+    },
+    "index": {
+     "items": 253,
+     "fold.overlap": {
+      "only": 0.4229,
+      "with_IPB": 0.0672,
+      "with_ADRP": 0.1581,
+      "with_ADP": 0.0,
+      "all_others": 0.0949,
+      "missing": 0.2569
+     },
+     "strict.exact_own": 0.6561,
+     "strict.exact_only_own": 0.3794,
+     "strict.with_lexical": 0.8498,
+     "fold.exact_own": 0.7431,
+     "fold.exact_only_own": 0.4229,
+     "fold.with_lexical": 0.8498,
+     "with_codes": {
+      "items": 253,
+      "fold.overlap": {
+       "only": 0.4229,
+       "with_IPB": 0.0672,
+       "with_ADRP": 0.1581,
+       "with_ADP": 0.0,
+       "all_others": 0.0949,
+       "missing": 0.2569
+      },
+      "strict.exact_own": 0.6561,
+      "strict.exact_only_own": 0.3794,
+      "strict.with_lexical": 0.8498,
+      "fold.exact_own": 0.7431,
+      "fold.exact_only_own": 0.4229,
+      "fold.with_lexical": 0.8498
+     }
+    }
+   }
+  }
+ },
+ "examples": {
+  "IPB": {
+   "only": "air domain",
+   "with_IPB": null,
+   "with_ADRP": "civil considerations",
+   "with_ADP": "area defense",
+   "all_others": "area of influence",
+   "missing": "operational environment"
+  },
+  "ADRP": {
+   "only": "Army design methodology",
+   "with_IPB": "center of gravity",
+   "with_ADRP": null,
+   "with_ADP": "adversary",
+   "all_others": "area of influence",
+   "missing": "alliance"
+  },
+  "ADP": {
+   "only": "actions on contact",
+   "with_IPB": "area defense",
+   "with_ADRP": "airspace control",
+   "with_ADP": null,
+   "all_others": "area of influence",
+   "missing": "battalion task force"
+  }
+ }
+}

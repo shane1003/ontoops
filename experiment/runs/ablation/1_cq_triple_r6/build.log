@@ -1,0 +1,44 @@
+sen tr-cqr: cloned 4e1922aa-1681-40fa-b565-ef46773f3b68 {'paragraphs': 71, 'cq_draft': 150, 'cq_product': 147, 'triple_draft': 122, 'triple_product': 111}
+sen tr-cqr: indexing/concept-support 4s
+indexing/concept-lexicon          9.9s  {"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","calls":59,"failed":0,"words":233,"terms":67,"aligned_slots":118}
+sen tr-cqr: indexing/concept-lexicon 10s
+indexing/concept-cluster          3.3s  {"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","calls":59,"failed":0,"terms":138,"predicates":36,"gray_pairs":19}
+sen tr-cqr: indexing/concept-cluster 3s
+indexing/concept-prefer           0.8s  {"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","calls":4,"failed":0,"concept_triples":98}
+sen tr-cqr: indexing/concept-prefer 1s
+sen tr-cqr: indexing/concept-verify 4s
+indexing/concept-structure        0.0s  {"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","nodes":91,"contains":45,"shares":12,"kind_of":2}
+sen tr-cqr: indexing/concept-structure 0s
+indexing/concept-kind             2.0s  {"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","calls":59,"failed":0,"labeled":100,"intensional":73,"extensional":27,"other":0}
+sen tr-cqr: indexing/concept-kind 2s
+indexing/concept-classify         0.5s  {"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","calls":36,"failed":0,"classes":47,"individuals":14,"values":77,"by_rule":{"object":70,"subject":2,"subject_intensional":30},"llm_decided":36}
+sen tr-cqr: indexing/concept-classify 0s
+indexing/tbox-draft               0.1s  {"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","entities":61,"properties":42,"edges":95,"value_subject_triples":4}
+sen tr-cqr: indexing/tbox-draft 0s
+indexing/tbox-verify              0.6s  {"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","passed":true,"syntax_ok":true,"punning_ok":true,"consistent":true,"pitfalls":0}
+sen tr-cqr: indexing/tbox-verify 1s
+indexing/tbox-promote             0.1s  {"document_id":"4e1922aa-1681-40fa-b565-ef46773f3b68","snapshot_id":"5b80e80d-091a-4113-814c-c5c4582815c6","entities":61,"properties":42,"edges":95}
+sen tr-cqr: indexing/tbox-promote 0s
+sen tr-cqr: done
+equi tr-cqr: cloned 06b60417-ed7f-4397-a71f-2aede92ce21e {'paragraphs': 58, 'cq_draft': 149, 'cq_product': 149, 'triple_draft': 154, 'triple_product': 138}
+equi tr-cqr: indexing/concept-support 4s
+indexing/concept-lexicon         11.7s  {"document_id":"06b60417-ed7f-4397-a71f-2aede92ce21e","calls":54,"failed":0,"words":259,"terms":63,"aligned_slots":146}
+equi tr-cqr: indexing/concept-lexicon 12s
+indexing/concept-cluster          6.3s  {"document_id":"06b60417-ed7f-4397-a71f-2aede92ce21e","calls":54,"failed":0,"terms":158,"predicates":39,"gray_pairs":24}
+equi tr-cqr: indexing/concept-cluster 6s
+indexing/concept-prefer           0.7s  {"document_id":"06b60417-ed7f-4397-a71f-2aede92ce21e","calls":2,"failed":0,"concept_triples":111}
+equi tr-cqr: indexing/concept-prefer 1s
+equi tr-cqr: indexing/concept-verify 4s
+indexing/concept-structure        0.0s  {"document_id":"06b60417-ed7f-4397-a71f-2aede92ce21e","nodes":105,"contains":51,"shares":19,"kind_of":3}
+equi tr-cqr: indexing/concept-structure 0s
+indexing/concept-kind             2.7s  {"document_id":"06b60417-ed7f-4397-a71f-2aede92ce21e","calls":54,"failed":0,"labeled":118,"intensional":83,"extensional":28,"other":7}
+equi tr-cqr: indexing/concept-kind 3s
+indexing/concept-classify         0.6s  {"document_id":"06b60417-ed7f-4397-a71f-2aede92ce21e","calls":39,"failed":0,"classes":53,"individuals":12,"values":93,"by_rule":{"subject_intensional":37,"object_other":4,"object":73,"subject":4,"compound_head_class":1},"llm_decided":39}
+equi tr-cqr: indexing/concept-classify 1s
+indexing/tbox-draft               0.1s  {"document_id":"06b60417-ed7f-4397-a71f-2aede92ce21e","entities":65,"properties":42,"edges":106,"value_subject_triples":7}
+equi tr-cqr: indexing/tbox-draft 0s
+indexing/tbox-verify              0.6s  {"document_id":"06b60417-ed7f-4397-a71f-2aede92ce21e","passed":true,"syntax_ok":true,"punning_ok":true,"consistent":true,"pitfalls":0}
+equi tr-cqr: indexing/tbox-verify 1s
+indexing/tbox-promote             0.1s  {"document_id":"06b60417-ed7f-4397-a71f-2aede92ce21e","snapshot_id":"fab46b7f-a346-4c9f-a6f8-6ed6c423d61d","entities":65,"properties":42,"edges":106}
+equi tr-cqr: indexing/tbox-promote 0s
+equi tr-cqr: done

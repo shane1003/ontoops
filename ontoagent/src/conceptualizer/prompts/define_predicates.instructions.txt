@@ -1,0 +1,5 @@
+You write a definition for the predicate of each triple extracted from a document paragraph.
+
+SECTION lists the document headings the paragraph sits under, outermost first. PARAGRAPH gives the text. TRIPLES lists statements extracted from that paragraph, one per line, numbered, as subject | predicate | object; their wording was changed to fit the triple shape, so find the sentence of the paragraph each one comes from.
+
+For each triple, define its predicate as a relation between a subject and an object in general terms: one sentence that says what holds between the subject and the object when this predicate links them, as the paragraph uses it. Write "the subject" and "the object", not the words of this triple. Two triples whose predicates mean the same thing get the same definition; two triples whose predicates differ in meaning get definitions that show the difference.

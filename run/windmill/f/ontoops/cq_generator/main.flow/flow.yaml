@@ -1,0 +1,180 @@
+summary: CQ 생성 파이프라인
+description: >-
+  PDF 하나를 등록하고 문단 추출, CQ 초안 생성, 품질 검사를 거친 뒤 사람 검토 두 번을 지나
+  확정 CQ로 승격한다. 스텝마다 CQ Generator API 하나를 부르고, 모든 처리 상태는 API의 DB에
+  있다. 검토 결과도 검토 앱이 API에 직접 쓰며, 게이트는 "검토가 끝났다"는 신호만 나른다.
+value:
+  modules:
+    - id: register_document
+      summary: 문서 등록 (POST /indexing/documents)
+      value:
+        type: script
+        path: f/ontoops/cq_generator/register_document
+        input_transforms:
+          base_url:
+            type: javascript
+            expr: flow_input.base_url
+          document_file:
+            type: javascript
+            expr: flow_input.document_file
+          name:
+            type: javascript
+            expr: flow_input.name
+    - id: paragraph_extract
+      summary: 문단 추출 (POST /indexing/paragraph-extract)
+      value:
+        type: script
+        path: f/ontoops/cq_generator/paragraph_extract
+        input_transforms:
+          base_url:
+            type: javascript
+            expr: flow_input.base_url
+          document_id:
+            type: javascript
+            expr: results.register_document.document_id
+    - id: cq_generate
+      summary: CQ 초안 생성 (POST /indexing/cq-generate)
+      value:
+        type: script
+        path: f/ontoops/cq_generator/cq_generate
+        input_transforms:
+          base_url:
+            type: javascript
+            expr: flow_input.base_url
+          document_id:
+            type: javascript
+            expr: results.register_document.document_id
+    - id: cq_refine
+      summary: 품질 검사와 수리 (POST /indexing/cq-refine)
+      value:
+        type: script
+        path: f/ontoops/cq_generator/cq_refine
+        input_transforms:
+          base_url:
+            type: javascript
+            expr: flow_input.base_url
+          document_id:
+            type: javascript
+            expr: results.register_document.document_id
+    - id: draft_review_gate
+      summary: 초안 검토 (skip_hitl 이 false 일 때만)
+      value:
+        type: branchone
+        branches:
+          - summary: 검토 진행
+            expr: flow_input.skip_hitl === false
+            modules:
+              - id: review_drafts
+                summary: 초안 검토 대기 (accept / rewrite / reanswer / drop)
+                value:
+                  type: script
+                  path: f/ontoops/cq_generator/review_drafts
+                  input_transforms:
+                    document_id:
+                      type: javascript
+                      expr: results.register_document.document_id
+                suspend:
+                  required_events: 1
+                  timeout: 86400
+                  continue_on_disapprove_timeout: true
+                  user_auth_required: false
+                  self_approval_disabled: false
+        default:
+          - id: draft_review_skipped
+            summary: 검토 건너뜀
+            value:
+              type: rawscript
+              language: bun
+              input_transforms: {}
+              content: |
+                export async function main() {
+                    return { review: "skipped", reason: "skip_hitl" };
+                }
+    - id: cq_regenerate
+      summary: 검토 요청대로 재생성 (POST /indexing/cq-regenerate)
+      value:
+        type: script
+        path: f/ontoops/cq_generator/cq_regenerate
+        input_transforms:
+          base_url:
+            type: javascript
+            expr: flow_input.base_url
+          document_id:
+            type: javascript
+            expr: results.register_document.document_id
+    - id: regenerated_review_gate
+      summary: 재생성 결과 검토 (재생성한 draft가 있을 때만)
+      value:
+        type: branchone
+        branches:
+          - summary: 재생성 draft 있음
+            expr: results.cq_regenerate.regenerated > 0
+            modules:
+              - id: review_regenerated
+                summary: 재생성 결과 검토 대기 (accept / reject)
+                value:
+                  type: script
+                  path: f/ontoops/cq_generator/review_regenerated
+                  input_transforms:
+                    document_id:
+                      type: javascript
+                      expr: results.register_document.document_id
+                suspend:
+                  required_events: 1
+                  timeout: 86400
+                  continue_on_disapprove_timeout: true
+                  user_auth_required: false
+                  self_approval_disabled: false
+        default:
+          - id: regenerated_review_skipped
+            summary: 재생성 draft 없음
+            value:
+              type: rawscript
+              language: bun
+              input_transforms: {}
+              content: |
+                export async function main() {
+                    return { review: "skipped", reason: "nothing regenerated" };
+                }
+    - id: cq_promote
+      summary: 확정 CQ 승격 (POST /indexing/cq-promote)
+      value:
+        type: script
+        path: f/ontoops/cq_generator/cq_promote
+        input_transforms:
+          base_url:
+            type: javascript
+            expr: flow_input.base_url
+          document_id:
+            type: javascript
+            expr: results.register_document.document_id
+schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  order:
+    - document_file
+    - name
+    - skip_hitl
+    - base_url
+  properties:
+    document_file:
+      type: object
+      description: 입력 PDF의 S3 객체
+      format: resource-s3_object
+    name:
+      type: string
+      description: 문서 이름 (document.name)
+    skip_hitl:
+      type: boolean
+      description: >-
+        true면 초안 검토를 건너뛴다. 사람 검토가 없으면 세 검사를 모두 통과한 draft가 그대로
+        승격된다. API로 실행할 때 키를 빼면 true로 본다(검토를 하려면 false를 명시한다).
+      default: true
+    base_url:
+      type: string
+      description: CQ Generator API 주소
+      default: http://localhost:8000
+  required:
+    - document_file
+    - name
+    - base_url

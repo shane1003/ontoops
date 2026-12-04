@@ -1,0 +1,53 @@
+@prefix od: <http://ontoops.local/equi/ablation1-tr-cqr/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+od:14a19323-965d-489a-a881-6204d3f8d382 a owl:NamedIndividual ;
+    od:f1c6c071-3072-447d-8c96-44cba0f42eda od:c401b3ee-2317-41b1-a6ae-c6444227442a ;
+    skos:prefLabel "Policy, together with attached application, any supplemental applications, riders, endorsements, and amendments issued by Company" .
+
+od:3fe3bfec-889e-409e-9bbe-08eb36f5efe0 a owl:NamedIndividual ;
+    od:75cb8e4a-a0bc-40dd-8e43-f18111bd4048 "Annual" ;
+    skos:prefLabel "Premium Mode" .
+
+od:440b6d08-5580-4562-be84-d86ed7dfc8c7 a owl:NamedIndividual ;
+    skos:prefLabel "personal information" .
+
+od:6e529479-7ffc-4756-bb0a-cfa2294fbcad a owl:NamedIndividual ;
+    od:75cb8e4a-a0bc-40dd-8e43-f18111bd4048 "Nonparticipating",
+        "complete agreement between the parties",
+        "construed in accordance with laws of State of New York",
+        "in full force",
+        "void ab initio" ;
+    od:a3ac8a2a-4aff-4f84-b53f-2d48566b9c43 "due date of unpaid premium" ;
+    od:b328f345-5f9e-4bdd-9049-dff47c4d2434 "in force" ;
+    skos:prefLabel "Policy" .
+
+od:7c77e740-1405-4795-a953-ab22b0056202 a owl:NamedIndividual ;
+    od:75cb8e4a-a0bc-40dd-8e43-f18111bd4048 "legal contract between Policy Owner and Equivita Mutual Life Insurance Company" ;
+    skos:prefLabel "This" .
+
+od:7d2a7dfe-26fb-4958-8d5c-eef30b858312 a owl:NamedIndividual ;
+    od:9cb57eeb-f864-4a43-a88e-50e07161e903 od:1c8d1143-609b-4519-b53b-067728d6c6ed ;
+    skos:prefLabel "Insured Person" .
+
+od:ae50cbea-4703-45f0-b84d-cb3e93d48539 a owl:NamedIndividual ;
+    skos:prefLabel "State of New York" .
+
+od:ca0095ba-bf08-4962-b119-6d4d3db098c9 a owl:NamedIndividual ;
+    skos:prefLabel "Equivita Mutual Life Insurance Company" .
+
+od:f78b550d-b650-4243-96ac-27c97e62f9fe a owl:NamedIndividual ;
+    od:75cb8e4a-a0bc-40dd-8e43-f18111bd4048 "submitted" ;
+    skos:prefLabel "Satisfactory evidence of the Insured’s insurability" .
+
+od:fd28f877-ffd0-454d-af17-70999bc8635a a owl:NamedIndividual ;
+    od:75cb8e4a-a0bc-40dd-8e43-f18111bd4048 "resolved in court of competent jurisdiction located in State of New York" ;
+    skos:prefLabel "Any dispute arising under or related to this Policy" .
+
+od:1c8d1143-609b-4519-b53b-067728d6c6ed a owl:NamedIndividual ;
+    skos:prefLabel "Jordan Ellis" .
+
+od:c401b3ee-2317-41b1-a6ae-c6444227442a a owl:NamedIndividual ;
+    skos:prefLabel "Entire Contract" .
+
