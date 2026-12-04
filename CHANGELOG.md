@@ -53,6 +53,8 @@ and results of 0.1.0 remain available at the tag `v0.1.0`.
 - `ontorouter` serves term lookups from the TTL snapshots alone; the pgvector
   tier is gone.
 - `NOTICE` lists the components of the new images and of the experiment stack.
+- The root `pyproject.toml` no longer builds a package or installs
+  dependencies; `uv run` below the root uses only what each command names.
 - `README.md` describes the new layout and how to reproduce the numbers, and
   `SETUP.md` (with `SETUP.ko.md`) how to bring up the service stack.
 
@@ -66,8 +68,8 @@ and results of 0.1.0 remain available at the tag `v0.1.0`.
 
 ### Notes
 
-- The version strings of `pyproject.toml`, `CITATION.cff` and the services
-  still read `0.1.0`.
+- The service packages (`cq-generation`, `ontoagent`, `ontorouter`) keep
+  their own version, `0.1.0`.
 - Recomputing the metrics needs the submodule: clone with `--recursive`, or
   run `git submodule update --init` once.
 
