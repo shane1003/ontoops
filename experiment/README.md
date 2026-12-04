@@ -17,9 +17,10 @@ Code, inputs, metrics and run records of the OntoOps v1.5 evaluation. The setup 
 | External-4 information retention | [external-4_information_retention.md](paper/v6/external-4_information_retention.md) | [external/4_information_retention](external/4_information_retention) | `layer_recall.py` |
 | External-5 gold CQ audit | [external-5_gold_origin.md](paper/v6/external-5_gold_origin.md) | [external/5_queryability](external/5_queryability) | `gold_origin.py` |
 | External-6 routing | [external-6_routing.md](paper/v6/external-6_routing.md) | [external/6_routing](external/6_routing) | `r1_routing.py`, `r2_robustness.py`, `r4_terms.py`, `r5_incremental.py` |
+| External-7 baseline comparison | [external-7_baseline_comparison.md](paper/v6/external-7_baseline_comparison.md) | [external/5_queryability](external/5_queryability) | `explore_run_r6_baselines.sh`, `baselines_r6.py` in `ablation/1_cq_triple` |
 | Ablation-1 consensus step | [ablation-1_consensus.md](paper/v6/ablation-1_consensus.md) | [ablation/1_cq_triple](ablation/1_cq_triple) | `build_variants.py`, `make_cqs.py`, `run_eval.sh`, `summarize.py`, `analyze_r6.py` |
 
-The query loop of Ablation-1 is `external/5_queryability/explore_loop.py`. External-6 needs OntoRouter.
+The query loop of External-7 and Ablation-1 is `external/5_queryability/explore_loop.py`. External-6 needs OntoRouter.
 
 ## Other folders
 
@@ -49,6 +50,7 @@ uv run --python 3.12 --with anthropic --with pypdf python external/5_queryabilit
 (cd internal/6_ragas_faithfulness && uv run --python 3.12 --with ragas==0.4.4 --with anthropic python ragas_faithfulness.py score --round 6)
 python3 ablation/1_cq_triple/summarize.py --dir runs/ablation/1_cq_triple_r6 --names r6 --rounds 7
 python3 ablation/1_cq_triple/analyze_r6.py                                            # Ablation-1
+python3 ablation/1_cq_triple/baselines_r6.py                                          # External-7
 ```
 
 External-6 needs the OntoRouter package. Set `R` to its path.
@@ -67,5 +69,5 @@ uv run --project $R --with python-dotenv python r5_incremental.py
 Needs model servers. Copy `.env.example` to `.env` and fill in the endpoints and keys. Generation model output differs between runs, so the numbers are not reproduced exactly.
 
 - **Pipeline runs:** start the stack with the command at the top of `compose.yml`, then `run_queue.py` runs the 15 runs in `queue.tsv`. The generation model is gemma-4-31B-it.
-- **Ablation-1:** run `build_variants.py`, `make_cqs.py`, then `run_eval.sh`. The query loop model is gpt-oss-120b; `LLM_BASE_URL` sets the server.
+- **Ablation-1 and External-7:** for Ablation-1 run `build_variants.py`, `make_cqs.py`, then `run_eval.sh`. External-7 is `external/5_queryability/explore_run_r6_baselines.sh`; download the baseline ontologies with the command at the top of that script. The query loop model is gpt-oss-120b; `LLM_BASE_URL` sets the server.
 - **Claude judgments:** `ragas_faithfulness.py run` and `gold_origin.py run` need `ANTHROPIC_API_KEY`.

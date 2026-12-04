@@ -27,11 +27,12 @@ and results of 0.1.0 remain available at the tag `v0.1.0`.
 
 #### Experiments (`experiment/`)
 
-- Code, inputs, metrics and run records of ten experiments: Internal-1
+- Code, inputs, metrics and run records of eleven experiments: Internal-1
   logical consistency, Internal-2 reproducibility, Internal-3 lossless check,
   Internal-4 provenance chain, Internal-6 faithfulness, External-3 term
   coverage, External-4 information retention, External-5 gold CQ audit,
-  External-6 routing and Ablation-1 consensus step. Each is written up in
+  External-6 routing, External-7 baseline comparison and Ablation-1
+  consensus step. Each is written up in
   `paper/v6/` (in Korean).
 - `runs/`: the dumps of the 15 pipeline runs (five documents, three runs
   each) and the judgment records the metrics are recomputed from, with no

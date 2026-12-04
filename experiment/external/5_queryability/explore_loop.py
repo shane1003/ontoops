@@ -77,6 +77,8 @@ LABELS = (RDFS.label, SKOS.prefLabel, SKOS.altLabel)
 TBOX, ABOX = URIRef("urn:tbox"), URIRef("urn:abox")
 MULTITURN = False  # --multiturn: one conversation per CQ across its rounds
 TRIM_TOKENS = 90000  # multiturn: above this prompt size the oldest tool results are blanked (gpt-oss context 131072)
+OVER_STOP = 200  # calls after the exploration budget before a round ends without a submission (one baseline run kept
+# calling tools for hours); every round of the 절제-1 6차 records stayed at 118 or fewer, so those are unchanged
 QUERY_SECONDS = 60  # one SPARQL run; rdflib has no limit and one runaway query held the graph lock for hours (절제-1)
 
 
@@ -228,7 +230,7 @@ def evaluate(cq, ds, prefixes, lock, client, model, judge, temperature, max_toke
                         {"role": "user", "content": f'Question: "{cq["question"]}"' + (
                             "\n\nYour submission in the previous round:\n```sparql\n" + prev[0] + "\n```\n" + prev[1]
                             if prev else "")}]
-        used, seen, sub, repeats = 0, set(), None, 0  # repeats are counted within a round, multiturn or not
+        used, seen, sub, repeats, over = 0, set(), None, 0, 0  # repeats are counted within a round, multiturn or not
         prev = None  # only the round just before is shown, never more
         while sub is None:
             tools = ([*EXPLORE_TOOLS] if used < EXPLORE else []) + [SUBMIT_TOOL]
@@ -306,9 +308,13 @@ def evaluate(cq, ds, prefixes, lock, client, model, judge, temperature, max_toke
                             out = out[:TOOL_CHARS] + (f"\n...[{len(out) - TOOL_CHARS} chars cut; "
                                                       "narrow the query or add LIMIT to see the rest]")
                 else:
+                    over += 1
                     out = "Exploration budget used up. Call submit_query." if used >= EXPLORE else f"Unknown tool {name}."
                 rec["shown"] = out[:300]
                 messages.append({"role": "tool", "tool_call_id": tc.id, "content": out})
+            if sub is None and over >= OVER_STOP:
+                calls.append({"round": cycles, "tool": None, "error": f"no submission after {over} calls past the exploration budget"})
+                sub = {}
         if sub.get("score", 0) > 0:
             end, score, justification = "judged", sub["score"], sub["justification"]
         elif cycles >= MAX_ROUNDS:  # every round failed: a failure, no partial credit

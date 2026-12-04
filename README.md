@@ -60,6 +60,7 @@ the gold standard. The setup and results of each experiment are described in
 | External-4 Information retention | Where on the way from paragraph to CQ, triple and ontology are the gold answers lost? | `external/4_information_retention` |
 | External-5 Gold CQ audit | Do the baseline's gold CQs come from the contracts, or from the generator prompt's examples? | `external/5_queryability` |
 | External-6 Routing | Does the lookup service find the document graph that holds the answer? | `external/6_routing` |
+| External-7 Baseline comparison | On the same contracts, how many gold CQs can OntoOps answer compared with an existing CQ-driven pipeline? | `external/5_queryability` |
 | Ablation-1 Consensus step | How does the consensus step change what the ontology can answer? | `ablation/1_cq_triple` |
 
 Folders are under `experiment/`. To run the pipeline again, start the

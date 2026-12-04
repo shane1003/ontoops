@@ -17,9 +17,10 @@ OntoOps v1.5 평가 실험의 코드, 입력, 지표, 실행 기록입니다. �
 | 외부-4 정보 보존 | [external-4_information_retention.md](paper/v6/external-4_information_retention.md) | [external/4_information_retention](external/4_information_retention) | `layer_recall.py` |
 | 외부-5 골드 CQ 사전 감사 | [external-5_gold_origin.md](paper/v6/external-5_gold_origin.md) | [external/5_queryability](external/5_queryability) | `gold_origin.py` |
 | 외부-6 라우팅 | [external-6_routing.md](paper/v6/external-6_routing.md) | [external/6_routing](external/6_routing) | `r1_routing.py`, `r2_robustness.py`, `r4_terms.py`, `r5_incremental.py` |
+| 외부-7 기존 파이프라인 비교 | [external-7_baseline_comparison.md](paper/v6/external-7_baseline_comparison.md) | [external/5_queryability](external/5_queryability) | `explore_run_r6_baselines.sh`, `ablation/1_cq_triple`의 `baselines_r6.py` |
 | 절제-1 합의 단계 | [ablation-1_consensus.md](paper/v6/ablation-1_consensus.md) | [ablation/1_cq_triple](ablation/1_cq_triple) | `build_variants.py`, `make_cqs.py`, `run_eval.sh`, `summarize.py`, `analyze_r6.py` |
 
-절제-1의 질의 루프는 `external/5_queryability/explore_loop.py`를 씁니다. 외부-6은 OntoRouter가 필요합니다.
+외부-7과 절제-1의 질의 루프는 `external/5_queryability/explore_loop.py`를 씁니다. 외부-6은 OntoRouter가 필요합니다.
 
 ## 나머지 폴더
 
@@ -49,6 +50,7 @@ uv run --python 3.12 --with anthropic --with pypdf python external/5_queryabilit
 (cd internal/6_ragas_faithfulness && uv run --python 3.12 --with ragas==0.4.4 --with anthropic python ragas_faithfulness.py score --round 6)
 python3 ablation/1_cq_triple/summarize.py --dir runs/ablation/1_cq_triple_r6 --names r6 --rounds 7
 python3 ablation/1_cq_triple/analyze_r6.py                                            # 절제-1
+python3 ablation/1_cq_triple/baselines_r6.py                                          # 외부-7
 ```
 
 외부-6은 OntoRouter 패키지가 필요합니다. `R`에 그 경로를 넣습니다.
@@ -67,5 +69,5 @@ uv run --project $R --with python-dotenv python r5_incremental.py
 모델 서버가 필요합니다. `.env.example`을 `.env`로 복사하고 엔드포인트와 키를 채웁니다. 생성 모델의 출력은 실행마다 달라지므로 수치가 그대로 재현되지는 않습니다.
 
 - **파이프라인 실행:** `compose.yml` 머리말의 명령으로 스택을 띄운 뒤 `run_queue.py`가 `queue.tsv`의 15개 실행을 돌립니다. 생성 모델은 gemma-4-31B-it입니다.
-- **절제-1:** `build_variants.py`, `make_cqs.py`, `run_eval.sh` 순서로 실행합니다. 질의 루프 모델은 gpt-oss-120b이고, `LLM_BASE_URL`로 서버를 지정합니다.
+- **절제-1과 외부-7:** 절제-1은 `build_variants.py`, `make_cqs.py`, `run_eval.sh` 순서로 실행합니다. 외부-7은 `external/5_queryability/explore_run_r6_baselines.sh`이며, 베이스라인 온톨로지는 스크립트 머리말의 명령으로 내려받습니다. 질의 루프 모델은 gpt-oss-120b이고, `LLM_BASE_URL`로 서버를 지정합니다.
 - **Claude 판정:** `ragas_faithfulness.py run`과 `gold_origin.py run`은 `ANTHROPIC_API_KEY`가 필요합니다.
