@@ -6,6 +6,14 @@ numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-23
+
+### Changed
+
+- `NOTICE` credits towards_automated_ontology_generation (Apache-2.0), the
+  source of the life-insurance baseline and the `sen`/`equi` contract PDFs,
+  which the repository links as a git submodule and does not redistribute.
+
 ## [0.1.1] - 2026-12-03
 
 Updates the OntoOps services and adds the experiments of the revised paper,
@@ -348,6 +356,7 @@ matches the `config_sha256` its manifest records.
 - No test suite and no CI workflow ship with this release. The lint and type
   gates above are run by hand.
 
-[Unreleased]: https://github.com/shane1003/ontoops/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/shane1003/ontoops/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/shane1003/ontoops/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/shane1003/ontoops/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/shane1003/ontoops/releases/tag/v0.1.0
