@@ -38,3 +38,8 @@ Apache-2.0) and vLLM (Apache-2.0), which serves gpt-oss-120b inside the
 stack. The other language and embedding models are served outside the stack.
 No model weights are distributed here; vLLM loads them from the local
 Hugging Face cache.
+
+The baseline and the sen/equi contract PDFs come from
+towards_automated_ontology_generation (Apache-2.0,
+https://github.com/brains-group/towards_automated_ontology_generation),
+linked as a git submodule under experiment/baselines/ and not redistributed here.
