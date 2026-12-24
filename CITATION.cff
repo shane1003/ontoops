@@ -21,7 +21,7 @@ abstract: >-
   output from the recorded runs.
 license: Apache-2.0
 repository-code: "https://github.com/shane1003/ontoops"
-version: 0.1.1
+version: 0.1.2
 keywords:
   - ontology engineering
   - competency questions
